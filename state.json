@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1795879873.9134045
+  }
+ },
  "daily_digest_date": "2026-11-27",
  "freebies": {
-  "last_check": 1795872680.4209068,
+  "last_check": 1795880156.7481554,
   "seen": {
    "3426": 1793288201.2109208,
    "3716": 1792306888.9735367,
@@ -34,56 +41,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-28 15:01 UTC",
+  "at": "2026-11-28 15:35 UTC",
   "gemini_error": "",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
+   "gemma-4-26b-a4b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795186954.2940214,
-   6504,
-   "🤖",
-   "Nvidia купує стартап Inception за $500 млн для розвитку моделей Nemotron",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup/",
-    "orig": "Nvidia bets at least $500 million on Inception's diffusion models to strengthen its open-source Nemotron lineup"
-   }
-  ],
-  [
-   1795188688.4369934,
-   6505,
-   "🎮",
-   "Ubisoft відкрила новий підрозділ, який займатиметься впровадженням ШІ в ігри",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/ubisoft-motherbrain-ai-subsidiary-317425/",
-    "orig": "Ubisoft відкрила новий підрозділ, який займатиметься впровадженням ШІ в ігри"
-   }
-  ],
-  [
-   1795188781.1896307,
-   6506,
-   "🎮",
-   "Fender випустила електрогітари до 30-річчя Pokemon",
-   "GameSpot",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamespot.com/articles/these-pokemon-anniversary-fender-guitars-have-a-secret-weapon-game-boy-sounds/",
-    "orig": "These Pokemon Anniversary Fender Guitars Have A Secret Weapon: Game Boy Sounds"
-   }
-  ],
   [
    1795190541.010356,
    6507,
@@ -8499,7 +8467,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Моделі за Armored Core стануть чудовим подарунком на Black Friday</b>\n\nПід час розпродажів Black Friday можна придбати модель Steel Haze Rusty від Bandai Namco. Цей меха з серії Armored Core доступний у магазині USA Gundam Store. Це чудовий варіант для фанатів мех та колекціонерів пластикових фігурок.\n\n🔗 <a href=\"https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/\">PC Gamer</a> · #ігри #ArmoredCore #BandaiNamco",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/",
     "orig": "All I want for Christmas is plastic crap based on Armored Core"
@@ -9354,6 +9321,20 @@
     "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
     "orig": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\""
    }
+  ],
+  [
+   1795880148.3620799,
+   7231,
+   "🎮",
+   "Кадзухіса Вада розповів про історію та майбутнє франшизи Persona",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>Кадзухіса Вада розповів про історію та майбутнє франшизи Persona</b>\n\nКреативний продюсер P-Studio Кадзухіса Вада поділився спогадами про свою 30-річну кар&#x27;єру в Atlus. Він обговорив розвиток серії Persona, від успіху Persona 3 до підготовки нової основної частини. Вада наголосив на важливості залучення молодих розробників до формування ідентичності франшизи.\n\n🔗 <a href=\"https://www.ign.com/articles/the-past-present-and-future-of-persona-with-p-studio-head-kazuhisa-wada-ign30-interview\">IGN</a> · #ігри #Persona #Atlus",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-p-studio-head-kazuhisa-wada-ign30-interview",
+    "orig": "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9416,7 +9397,8 @@
    1795777351.7164168
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
-   1795824086.8702638
+   1795824086.8702638,
+   1795880148.362316
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
    1795773721.8896458,
@@ -9651,6 +9633,7 @@
   "0454ffd1b2ccd1f4": 1795552267.2988262,
   "046000b4ffdc36e9": 1795611655.103084,
   "04623ce635725e68": 1795420853.9785311,
+  "048ffcf002dfe381": 1795880148.3622699,
   "049840941be75241": 1795865487.3490756,
   "04a3999e8b22eb98": 1795809656.078847,
   "04a702a6bd870247": 1794922318.0981417,
@@ -9965,7 +9948,6 @@
   "267feb801ef453eb": 1795800718.721784,
   "2687c11eafa3bf2e": 1795804274.6088061,
   "269e88e8bf42cecb": 1795194077.8276596,
-  "26bcadb7f4e8e281": 1794670326.7228556,
   "26be0405094b47fb": 1795323740.4129944,
   "26d2320c8c034d0b": 1794825085.8859608,
   "26efec1fecae59a2": 1795554093.1638534,
@@ -10983,7 +10965,6 @@
   "9164c73e8afbc21f": 1795222874.6014023,
   "9168fe3d06913f1d": 1794958379.0945005,
   "91951ff6046d0b4b": 1794997922.7442873,
-  "919be5e8534ffdf5": 1794670323.9271846,
   "91ba2dbeeb6f4207": 1795300262.5494199,
   "91d72bcce28cf6a9": 1794695679.6208858,
   "91e2717be99acda1": 1795705253.6833642,
@@ -11279,6 +11260,7 @@
   "afff48cfbd5a0952": 1795127474.2218285,
   "b010edc1a52374b6": 1795541457.6312466,
   "b0140d723ed4049a": 1795759275.8393552,
+  "b01d3683e46e8bfc": 1795879968.4982831,
   "b056e9a28adf5360": 1795032066.1770573,
   "b05a51106132a1fa": 1795352480.8464117,
   "b06a5a4736ee8ba8": 1795091577.2385314,
@@ -13289,7 +13271,7 @@
    "GameSpot": 1,
    "GamesIndustry.biz": 10,
    "Hugging Face": 5,
-   "IGN": 2,
+   "IGN": 3,
    "ITC.ua": 49,
    "IndieWire": 8,
    "Insider Gaming": 15,
@@ -13316,7 +13298,7 @@
    "DeepL": 40,
    "gemini-flash-latest": 13,
    "gemini-flash-lite-latest": 164,
-   "gemma-4-26b-a4b-it": 127,
+   "gemma-4-26b-a4b-it": 129,
    "gemma-4-31b-it": 131
   },
   "week": "2026-W48"
@@ -13361,11 +13343,6 @@
    "214490",
    "Alien: Isolation",
    1793467894.3007169
-  ],
-  "id:2190700": [
-   "2190700",
-   "Altered Alma",
-   1793287874.8903391
   ],
   "id:2231020": [
    "2231020",
@@ -13687,11 +13664,6 @@
    "",
    1795732274.2101488
   ],
-  "q:500": [
-   0,
-   "",
-   1795705284.6687326
-  ],
   "q:6 75": [
    0,
    "",
@@ -13791,11 +13763,6 @@
    3165340,
    "All Will Rise",
    1795874486.2193863
-  ],
-  "q:ambassador programme": [
-   0,
-   "",
-   1795705287.6071243
   ],
   "q:amnesia": [
    1823380,
@@ -14066,11 +14033,6 @@
    3204330,
    "County of Fortune",
    1794088874.6381137
-  ],
-  "q:creed": [
-   0,
-   "",
-   1795705277.9049819
   ],
   "q:crimson desert": [
    3321460,
@@ -14497,6 +14459,11 @@
    "Frostpunk 2",
    1793729160.9197223
   ],
+  "q:future of persona": [
+   0,
+   "",
+   1795879969.0770583
+  ],
   "q:gag order": [
    4288220,
    "Gag Order",
@@ -14511,16 +14478,6 @@
    1205680,
    "Game of the Year",
    1793442681.1337924
-  ],
-  "q:games ambassador": [
-   0,
-   "",
-   1795705287.1186745
-  ],
-  "q:games ambassador programme": [
-   0,
-   "",
-   1795705286.6273253
   ],
   "q:gang of dragon": [
    4146000,
@@ -14617,6 +14574,16 @@
    "",
    1795820483.4702854
   ],
+  "q:head kazuhisa": [
+   0,
+   "",
+   1795879972.3708944
+  ],
+  "q:head kazuhisa wada": [
+   0,
+   "",
+   1795879971.8718321
+  ],
   "q:hearing": [
    682730,
    "Hearing",
@@ -14676,6 +14643,11 @@
    1133520,
    "ICONIC",
    1795095021.3312762
+  ],
+  "q:ign30 interview": [
+   0,
+   "",
+   1795879974.1887252
   ],
   "q:ill": [
    1757350,
@@ -14756,6 +14728,16 @@
    3073310,
    "K-Pop!",
    1793826091.0230763
+  ],
+  "q:kazuhisa": [
+   0,
+   "",
+   1795879973.2749336
+  ],
+  "q:kazuhisa wada": [
+   0,
+   "",
+   1795879972.824554
   ],
   "q:keychron v6": [
    0,
@@ -14992,11 +14974,6 @@
    "Muv-Luv",
    1795671135.071653
   ],
-  "q:nearly 500": [
-   0,
-   "",
-   1795705283.9680438
-  ],
   "q:neosis echoes": [
    5049580,
    "Neosis Echoes",
@@ -15127,6 +15104,26 @@
    "Overcome",
    1793327483.8994296
   ],
+  "q:p studio": [
+   0,
+   "",
+   1795879971.4160268
+  ],
+  "q:p studio head": [
+   0,
+   "",
+   1795879970.9414897
+  ],
+  "q:p studio head kazuhisa": [
+   0,
+   "",
+   1795879970.488241
+  ],
+  "q:p studio head kazuhisa wada": [
+   0,
+   "",
+   1795879970.0242994
+  ],
   "q:path of exile 2": [
    2694490,
    "Path of Exile 2",
@@ -15136,6 +15133,11 @@
    1068490,
    "Peanut",
    1793694788.444233
+  ],
+  "q:persona": [
+   0,
+   "",
+   1795879969.5493894
   ],
   "q:piece by piece": [
    3179050,
@@ -15907,6 +15909,11 @@
    "VRChat",
    1793394133.1038349
   ],
+  "q:wada": [
+   0,
+   "",
+   1795879973.735449
+  ],
   "q:wardogs": [
    1867240,
    "WARDOGS",
@@ -16037,21 +16044,6 @@
    "",
    1795710685.6648715
   ],
-  "q:women in games": [
-   0,
-   "",
-   1795705286.1377194
-  ],
-  "q:women in games ambassador": [
-   0,
-   "",
-   1795705285.6474724
-  ],
-  "q:women in games ambassador programme": [
-   0,
-   "",
-   1795705285.1568477
-  ],
   "q:workers resources soviet republic": [
    784150,
    "Workers & Resources: Soviet Republic",
@@ -16154,18 +16146,6 @@
   1795865606.9534075
  ],
  "titles": [
-  [
-   1795705329.548239,
-   "Nearly 500 new members joined Women in Games Ambassador Programme over the past year"
-  ],
-  [
-   1795707252.8165545,
-   "75% of Rockstar’s workers have voted against unionizing"
-  ],
-  [
-   1795707254.949125,
-   "Скільки гравців уже пройшли GTA 6: статистика трофеїв здивувала"
-  ],
   [
    1795708946.160593,
    "Microsoft виправила порожнє вікно Office, яке блокувало Word, Excel та Outlook"
@@ -16845,21 +16825,13 @@
   [
    1795878112.93449,
    "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\""
+  ],
+  [
+   1795880148.362272,
+   "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview"
   ]
  ],
  "titles_uk": [
-  [
-   1795705329.5482397,
-   "Програма Women in Games Ambassador Programme поповнилася майже 500 новими учасниками"
-  ],
-  [
-   1795707252.8165555,
-   "75% працівників Rockstar проголосували проти створення профспілки"
-  ],
-  [
-   1795707254.949126,
-   "Скільки гравців уже пройшли GTA 6: статистика трофеїв здивувала"
-  ],
   [
    1795708946.1605942,
    "Microsoft виправила порожнє вікно Office, яке блокувало Word, Excel та Outlook"
@@ -17539,6 +17511,10 @@
   [
    1795878112.9344907,
    "Теренс Тао прогнозує епоху «Великої математики» завдяки ШІ та критикує результати техгігантів"
+  ],
+  [
+   1795880148.3622727,
+   "Кадзухіса Вада розповів про історію та майбутнє франшизи Persona"
   ]
  ],
  "ukrainian": {
@@ -20033,7 +20009,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1795876668.075854,
+  "last_check": 1795880156.6403995,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
