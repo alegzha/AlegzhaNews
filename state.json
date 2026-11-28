@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1795874482.211501
+  }
+ },
  "daily_digest_date": "2026-11-27",
  "freebies": {
   "last_check": 1795872680.4209068,
@@ -34,11 +41,10 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-28 13:04 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-11-28 14:07 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 2
   },
   "used": [
@@ -46,58 +52,6 @@
   ]
  },
  "post_log": [
-  [
-   1795181616.1428688,
-   6498,
-   "🎮",
-   "Pokémon залучатиме молодь до карткової гри через сімейні заходи у Великобританії",
-   "VGC",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.videogameschronicle.com/news/pokemon-to-hold-family-focused-tcg-events-across-the-uk-to-get-younger-players-into-the-card-game/",
-    "orig": "Pokémon to hold family focused TCG events across the UK to get younger players into the card game"
-   }
-  ],
-  [
-   1795181712.698408,
-   6499,
-   "🎬",
-   "A24 може стати мейджор-студією на рівні з Disney та Universal",
-   "IndieWire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.indiewire.com/news/analysis/is-a24-big-enough-major-studio-1235229546/",
-    "orig": "Is A24 Finally Big Enough to Be Considered a Major Studio?"
-   }
-  ],
-  [
-   1795183287.506914,
-   6500,
-   "🤖",
-   "Посуньтесь Intel та AMD: Architect Labs представила у 4,6 разів ефективніший процесор",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/posuntes-intel-ta-amd-architect-labs-predstavyla-u-4-6-raziv-efektyvnishyj-protsesor/",
-    "orig": "Посуньтесь Intel та AMD: Architect Labs представила у 4,6 разів ефективніший процесор"
-   }
-  ],
-  [
-   1795183335.597688,
-   6501,
-   "🎮",
-   "Стартувало голосування за найкращі ПК-ігри за версією читачів RPS 100",
-   "Rock Paper Shotgun",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.rockpapershotgun.com/vote-now-for-2026s-rps-100-reader-edition",
-    "orig": "Vote now for 2026's RPS 100: Reader Edition"
-   }
-  ],
   [
    1795185079.159977,
    6502,
@@ -8513,7 +8467,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>OpenAI подала зустрічний позов проти Apple через крадіжку комерційної таємниці</b>\n\nOpenAI звинувачує Apple у крадіжці комерційної таємниці та тиску на спільних постачальників у рамках зустрічного позову в суді Каліфорнії.\n\n🔗 <a href=\"https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/\">The Decoder</a> · #ШІ",
     "kind": "photo",
     "link": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
     "orig": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers"
@@ -8527,7 +8480,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>Google готує для режиму ШІ окрему бібліотеку, закріплені чати і перейменування розмов</b>\n\nGoogle працює над новими інструментами для режиму ШІ, які мають спростити навігацію та керування створеним контентом. Відповідні зміни виявили фахівці Android Authority в коді застосунку Google версії 17.78.14.sa.arm64 під час аналізу APK-файлу.\n\n🔗 <a href=\"https://mezha.ua/news/google-gotuye-dlya-ai-mode-biblioteku-zakripleni-chati-ta-jih-pereymenuvannya-317673/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/google-gotuye-dlya-ai-mode-biblioteku-zakripleni-chati-ta-jih-pereymenuvannya-317673/",
     "orig": "Google готує для режиму ШІ окрему бібліотеку, закріплені чати і перейменування розмов"
@@ -8541,7 +8493,6 @@
    "Distorted Sound",
    {
     "also": [],
-    "caption": "🤘 <b>The Hara представили новий кліп на Every Part Of Me</b>\n▶️ <a href=\"https://youtu.be/lmJpBWeXqKU\">Дивитися кліп</a>\n🎧 Слухати: <a href=\"https://open.spotify.com/search/The%20Hara%20Every%20Part%20Of%20Me\">Spotify</a> · <a href=\"https://music.youtube.com/search?q=The%20Hara%20Every%20Part%20Of%20Me\">YouTube Music</a>\n\nМанчестерський гурт The Hara випустив новий кліп на трек Every Part Of Me, що є продовженням епохи The Fallout. Відео, створене Cosmic Joke, показує вокаліста Джоша Тейлора, який виконує хореографію в інтер&#x27;єрах соціального клубу. Робота присвячена темам вразливості та самоприйняття.\n\n🔗 <a href=\"https://distortedsoundmag.com/the-hara-release-new-music-video-for-every-part-of-me/\">Distorted Sound</a> · #музика #TheHara",
     "kind": "photo",
     "link": "https://distortedsoundmag.com/the-hara-release-new-music-video-for-every-part-of-me/",
     "orig": "The Hara release new music video for ‘Every Part Of Me’"
@@ -9368,6 +9319,48 @@
     "link": "https://itc.ua/ua/novini/bijtsivskyj-klub-najkrashhi-filmy-breda-pitta/",
     "orig": "«Бійцівський клуб» навіть не в десятці: найкращі фільми Бреда Пітта"
    }
+  ],
+  [
+   1795874685.5447948,
+   7226,
+   "🎮",
+   "All Will Rise — карткова гра про судові драми та боротьбу з корпораціями",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/3165340/\">All Will Rise</a> — карткова гра про судові драми та боротьбу з корпораціями</b>\n🕹 <a href=\"https://store.steampowered.com/app/3165340/\">All Will Rise</a> — ще не вийшла\n\nAll Will Rise від Speculative Agency — це карткова гра у жанрі декбілдінгу, натхненна Phoenix Wright. Гравці гратимуть за адвокатку Kuyili, яка бореться проти корпорацій, що нищать природу. Ігровий процес поєднує збір колоди та судові засідання, де карти слугують інструментами для ведення аргументації.\n\n🔗 <a href=\"https://www.eurogamer.net/all-will-rise-speculative-agency-preview\">Eurogamer</a> · #ігри #AllWillRise",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/all-will-rise-speculative-agency-preview",
+    "orig": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective"
+   }
+  ],
+  [
+   1795874844.1612866,
+   7227,
+   "🎬",
+   "Macy’s Thanksgiving Day Parade увійшов в історію",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Macy’s Thanksgiving Day Parade увійшов в історію</b>\n\nУ Нью-Йорку було близько 40 градусів, без дощу та з легким вітром. Перенесений Macy’s Thanksgiving Day Parade розпочався сьогодні о 8:30 за часом ET. Це перший парад за 100-річну історію заходу, що пройшов через Manhattan.\n\n🔗 <a href=\"https://deadline.com/2026/11/macys-thanksgiving-day-parade-2026-saturday-1237234526/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/11/macys-thanksgiving-day-parade-2026-saturday-1237234526/",
+    "orig": "Macy’s Thanksgiving Day Parade Kicks Off, Making History On A Dry And Breezy Saturday"
+   }
+  ],
+  [
+   1795874846.561743,
+   7228,
+   "🤖",
+   "У Південній Кореї почали платити за відео з прибиранням та миттям посуду для навчання роботів з ШІ",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>У Південній Кореї почали платити за відео з прибиранням та миттям посуду для навчання роботів з ШІ</b>\n\nУ Південній Кореї набирає популярності новий спосіб підробітку: люди знімають на відео, як виконують повсякденні домашні справи, а отримані записи використовуються для навчання роботів зі штучним інтелектом.\n\n🔗 <a href=\"https://mezha.ua/news/u-pivdenniy-koreji-prodayut-video-z-pribirannyam-dlya-navchannya-robotiv-317679/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/u-pivdenniy-koreji-prodayut-video-z-pribirannyam-dlya-navchannya-robotiv-317679/",
+    "orig": "У Південній Кореї почали платити за відео з прибиранням та миттям посуду для навчання роботів з ШІ"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9392,9 +9385,9 @@
    1795800685.7156637
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1795768438.6536818,
    1795791705.8640916,
-   1795816884.8483365
+   1795816884.8483365,
+   1795874846.5618515
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1795798925.2542524,
@@ -9415,10 +9408,10 @@
    1795786408.51214
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1795784859.6061876,
    1795831355.5670161,
    1795836714.7782133,
-   1795870970.8957238
+   1795870970.8957238,
+   1795874685.545036
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1795658542.3181212
@@ -9488,9 +9481,6 @@
    1793025225.7726166
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1795781628.345832,
-   1795784869.3406534,
-   1795788178.4441814,
    1795824090.3888118,
    1795824128.9416013,
    1795826046.9224348,
@@ -9500,7 +9490,8 @@
    1795836804.6148856,
    1795840275.0588975,
    1795847551.3589296,
-   1795862266.4383051
+   1795862266.4383051,
+   1795874844.1614325
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1795789899.3146515,
@@ -9781,6 +9772,7 @@
   "1170adc197d29b61": 1794702686.0977051,
   "11b0d0ea895fab50": 1794963651.7044976,
   "11d30fef53882846": 1795244487.6158328,
+  "11d7cf1204fe031f": 1795874485.7158842,
   "11e70fdc63eb7126": 1795123855.034798,
   "12070a887467a01f": 1795114863.5731728,
   "123d1a5209e8b22c": 1794801687.5797327,
@@ -10452,6 +10444,7 @@
   "5af096e49a694176": 1794855717.7101283,
   "5b34940197a448d6": 1795010462.958915,
   "5b41d6aa843de6b5": 1795224729.2704449,
+  "5b5a0800f7355a45": 1795874846.561824,
   "5b7bcc59db636b58": 1795134919.4814339,
   "5b97842de015809e": 1795039384.3064091,
   "5ba9b5832ada88ed": 1794682854.575637,
@@ -10834,6 +10827,7 @@
   "7f3c26e76c7f1e24": 1795840484.9436662,
   "7f6b285aacd8a7f8": 1795084636.9413862,
   "7f6d0e0769788b54": 1795831547.5361028,
+  "7f7ebc0c0c1716b8": 1795874469.0226371,
   "7fa3bc1a4ca31470": 1795579313.5807724,
   "8006cfce387357ff": 1794819660.751173,
   "8011ccba91951021": 1795091475.6579704,
@@ -11163,6 +11157,7 @@
   "a3c2f2868b560997": 1794765683.238813,
   "a439838e8c932501": 1795843949.1277351,
   "a43fd01e23c59d49": 1795365052.7700858,
+  "a45eb2763adad2b2": 1795874685.5449924,
   "a480148929e393c7": 1795354457.7085402,
   "a4b13d36a94e6d0b": 1794983451.0594394,
   "a4b361ce51683291": 1795170655.6016555,
@@ -11996,6 +11991,7 @@
   "f98d3257ddccee04": 1795253456.1008854,
   "f991dd82d59c081e": 1795175649.8989193,
   "f9a5ea2d1ba92182": 1795388797.4549172,
+  "f9afa22ab425a2c2": 1795874844.1613972,
   "f9b321b96bb447bd": 1794884533.1063545,
   "f9cd35fa9fdcba83": 1795113055.7763176,
   "f9e77393cda5951f": 1795575880.6097283,
@@ -13275,7 +13271,7 @@
    "Mezha": 1,
    "PC Gamer": 26,
    "PlayUA": 2,
-   "Polygon": 55,
+   "Polygon": 56,
    "Revolver": 1,
    "Rock Paper Shotgun": 2,
    "SteamDB": 1,
@@ -13290,11 +13286,11 @@
    "Bloomberg": 40,
    "DOU": 5,
    "DOU Gamedev": 4,
-   "Deadline": 75,
+   "Deadline": 76,
    "Decibel": 1,
    "Digital Foundry": 2,
    "Distorted Sound": 8,
-   "Eurogamer": 15,
+   "Eurogamer": 16,
    "GameSpot": 1,
    "GamesIndustry.biz": 10,
    "Hugging Face": 5,
@@ -13306,7 +13302,7 @@
    "Lambgoat": 23,
    "Loudwire": 1,
    "Metal Hammer (Louder)": 17,
-   "Mezha": 40,
+   "Mezha": 41,
    "Neformat": 17,
    "PC Gamer": 15,
    "Pitchfork": 3,
@@ -13325,7 +13321,7 @@
    "DeepL": 38,
    "gemini-flash-latest": 13,
    "gemini-flash-lite-latest": 164,
-   "gemma-4-26b-a4b-it": 124,
+   "gemma-4-26b-a4b-it": 126,
    "gemma-4-31b-it": 131
   },
   "week": "2026-W48"
@@ -13751,16 +13747,6 @@
    "群島物語 - 實習鍊金術士的 90 天之旅",
    1793370764.3196456
   ],
-  "q:90 g6 he mouse combines": [
-   0,
-   "",
-   1795699887.6892982
-  ],
-  "q:90 g6 he mouse combines swappable": [
-   0,
-   "",
-   1795699887.1679904
-  ],
   "q:aaa": [
    3408350,
    "AAA",
@@ -13811,6 +13797,11 @@
    "",
    1795818893.0334923
   ],
+  "q:all will rise": [
+   3165340,
+   "All Will Rise",
+   1795874486.2193863
+  ],
   "q:ambassador programme": [
    0,
    "",
@@ -13820,11 +13811,6 @@
    1823380,
    "AMNESIA",
    1793293313.2259138
-  ],
-  "q:anywhere": [
-   4386680,
-   "Anywhere",
-   1793280734.6665943
   ],
   "q:appulse": [
    3498700,
@@ -14471,11 +14457,6 @@
    "",
    1795824080.2587104
   ],
-  "q:explodes": [
-   4615220,
-   "EXPLODES",
-   1793280762.2264638
-  ],
   "q:extremes": [
    0,
    "",
@@ -14796,11 +14777,6 @@
    "K-Pop!",
    1793826091.0230763
   ],
-  "q:keychron": [
-   0,
-   "",
-   1795699886.6581466
-  ],
   "q:keychron v6": [
    0,
    "",
@@ -14820,31 +14796,6 @@
    0,
    "",
    1795786305.8749883
-  ],
-  "q:keychron's 90": [
-   0,
-   "",
-   1795699886.0630581
-  ],
-  "q:keychron's 90 g6": [
-   0,
-   "",
-   1795699885.5591936
-  ],
-  "q:keychron's 90 g6 he": [
-   0,
-   "",
-   1795699885.0605824
-  ],
-  "q:keychron's 90 g6 he mouse": [
-   0,
-   "",
-   1795699884.5636282
-  ],
-  "q:keychron's 90 g6 he mouse combines": [
-   0,
-   "",
-   1795699884.048766
   ],
   "q:king's psychological": [
    0,
@@ -15381,11 +15332,6 @@
    "Resident Evil Requiem",
    1794614668.9253628
   ],
-  "q:review keychron": [
-   0,
-   "",
-   1795699883.544246
-  ],
   "q:review keychron v6": [
    0,
    "",
@@ -15401,21 +15347,6 @@
    "",
    1795786304.5116553
   ],
-  "q:review keychron's 90": [
-   0,
-   "",
-   1795699883.046886
-  ],
-  "q:review keychron's 90 g6": [
-   0,
-   "",
-   1795699882.5479746
-  ],
-  "q:review keychron's 90 g6 he": [
-   0,
-   "",
-   1795699882.0485098
-  ],
   "q:riki": [
    2832370,
    "RIKI",
@@ -15430,16 +15361,6 @@
    1107940,
    "Rocket Boy",
    1795014100.4285238
-  ],
-  "q:rockstar gta": [
-   0,
-   "",
-   1795699879.6315842
-  ],
-  "q:rockstar gta 6": [
-   0,
-   "",
-   1795699879.0687242
   ],
   "q:rumored": [
    0,
@@ -16248,24 +16169,11 @@
   ]
  },
  "telegraph": [
-  1795786407.9704206,
   1795829531.6724908,
   1795849349.5789344,
   1795865606.9534075
  ],
  "titles": [
-  [
-   1795700004.7805772,
-   "Review: Keychron's $90 G6 HE Mouse Combines Swappable Batteries and Magnetic Clicks for Half the Price of Its Rivals"
-  ],
-  [
-   1795701748.1331756,
-   "FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040"
-  ],
-  [
-   1795701754.1027193,
-   "FIFA Says Hackers Accessed Personal Data in Cyberattack"
-  ],
   [
    1795703575.5822165,
    "We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says"
@@ -16949,21 +16857,21 @@
   [
    1795872671.297749,
    "«Бійцівський клуб» навіть не в десятці: найкращі фільми Бреда Пітта"
+  ],
+  [
+   1795874685.5449944,
+   "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective"
+  ],
+  [
+   1795874844.1613984,
+   "Macy’s Thanksgiving Day Parade Kicks Off, Making History On A Dry And Breezy Saturday"
+  ],
+  [
+   1795874846.5618248,
+   "У Південній Кореї почали платити за відео з прибиранням та миттям посуду для навчання роботів з ШІ"
   ]
  ],
  "titles_uk": [
-  [
-   1795700004.7805784,
-   "Keychron випускає мишу G6 HE з магнітними кліками за $90"
-  ],
-  [
-   1795701748.1331763,
-   "FCC дозволила SpaceX розгорнути до 1 мільйона супутників Starmind для ШІ"
-  ],
-  [
-   1795701754.1027198,
-   "FIFA стала жертвою кібератаки"
-  ],
   [
    1795703575.5822175,
    "Розробник Citizen Sleeper заявив про появу тренду на рекламу ігор як створених людьми"
@@ -17647,6 +17555,18 @@
   [
    1795872671.2977495,
    "«Бійцівський клуб» навіть не в десятці: найкращі фільми Бреда Пітта"
+  ],
+  [
+   1795874685.5449948,
+   "All Will Rise — карткова гра про судові драми та боротьбу з корпораціями"
+  ],
+  [
+   1795874844.1613991,
+   "Macy’s Thanksgiving Day Parade увійшов в історію"
+  ],
+  [
+   1795874846.5618253,
+   "У Південній Кореї почали платити за відео з прибиранням та миттям посуду для навчання роботів з ШІ"
   ]
  ],
  "ukrainian": {
