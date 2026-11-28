@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:software|AIN.ua|https://ain.ua/feed/": {
-   "detail": "https://ain.ua/feed/ → HTTPSConnectionPool(host='ain.ua', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «AIN.ua» не працює",
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
    "sent": 0,
-   "since": 1795885302.815845
+   "since": 1795887076.8062143
   }
  },
  "daily_digest_date": "2026-11-27",
@@ -41,7 +41,7 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-28 17:03 UTC",
+  "at": "2026-11-28 17:32 UTC",
   "gemini_error": "",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
@@ -52,19 +52,6 @@
   ]
  },
  "post_log": [
-  [
-   1795195879.3548815,
-   6513,
-   "💾",
-   "Вразливість Windows 11 дозволяє обійти екран блокування та BitLocker без входу в систему",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/windows-11-narrator-vulnerability-fastunlock-317439/",
-    "orig": "Вразливість Windows 11 дозволяє обійти екран блокування та BitLocker без входу в систему"
-   }
-  ],
   [
    1795195937.4422781,
    6514,
@@ -8436,7 +8423,6 @@
    "Distorted Sound",
    {
     "also": [],
-    "caption": "🤘 <b>Знайомство з The Salt Pale Collective: історія створення гурту</b>\n\nThe Salt Pale Collective — музичний проєкт, що створює похмурі композиції у стилі Neurosis та Amenra. Гурт розпочав роботу під час локдауну як випадковий експеримент, який згодом переріс у серйозний колектив. Учасники діляться історією створення свого дебютного EP та розвитком звучання.\n\n🔗 <a href=\"https://distortedsoundmag.com/introducing-the-salt-pale-collective/\">Distorted Sound</a> · #музика #TheSaltPaleCollective",
     "kind": "photo",
     "link": "https://distortedsoundmag.com/introducing-the-salt-pale-collective/",
     "orig": "INTRODUCING: The Salt Pale Collective"
@@ -9291,6 +9277,20 @@
     "link": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
     "orig": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet"
    }
+  ],
+  [
+   1795887134.7797172,
+   7235,
+   "🎮",
+   "Знайдено спосіб зробити Лусію повністю голою в GTA 6",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Знайдено спосіб зробити Лусію повністю голою в GTA 6</b>\n\nГеймери знайшли глітч у GTA 6, який дозволяє зробити Лусію повністю голою. Для цього потрібно поєднувати джинсову куртку та купальник-сліп, що призводить до візуального багу. Попри регулярні патчі від Rockstar Games, цей метод наразі залишається робочим.\n\n🔗 <a href=\"https://insider-gaming.com/lucia-bottomless-nude-glitch/\">Insider Gaming</a> · #ігри #GTA6",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/lucia-bottomless-nude-glitch/",
+    "orig": "Lucia Bottomless Nude Glitch Method, Explained"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9362,10 +9362,10 @@
    1795797085.2860625
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
-   1795768436.3871317,
    1795822433.2552855,
    1795825959.1815286,
-   1795842094.5620565
+   1795842094.5620565,
+   1795887134.779993
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1795865487.9770834
@@ -9621,6 +9621,7 @@
   "07edf45b889118e3": 1794699052.266333,
   "080813f6e6514518": 1794756680.6636622,
   "0814cb884dd14798": 1794740484.8247116,
+  "086830b90d410961": 1795887134.7799466,
   "0889ade6d9f63738": 1794875461.7247117,
   "08ab6f25aa1462ec": 1794875504.7401118,
   "08cd740c1304b694": 1795276859.0083566,
@@ -11687,6 +11688,7 @@
   "e1282edbb8857ed0": 1795559547.1554837,
   "e139384b2e043d17": 1795482149.6060832,
   "e145f331f21cea7b": 1795228077.574488,
+  "e14dc8c0803593f9": 1795887054.1770184,
   "e15b553e45986df7": 1794695682.7557752,
   "e1611e13ec128ab8": 1795651336.2862628,
   "e191d57c8956f816": 1794988870.6610136,
@@ -13203,7 +13205,7 @@
    "Mezha": 1,
    "PC Gamer": 27,
    "PlayUA": 2,
-   "Polygon": 57,
+   "Polygon": 58,
    "Revolver": 1,
    "Rock Paper Shotgun": 2,
    "SteamDB": 1,
@@ -13229,7 +13231,7 @@
    "IGN": 3,
    "ITC.ua": 49,
    "IndieWire": 8,
-   "Insider Gaming": 15,
+   "Insider Gaming": 16,
    "Kerrang!": 2,
    "Lambgoat": 23,
    "Loudwire": 1,
@@ -13253,17 +13255,12 @@
    "DeepL": 40,
    "gemini-flash-latest": 13,
    "gemini-flash-lite-latest": 165,
-   "gemma-4-26b-a4b-it": 131,
+   "gemma-4-26b-a4b-it": 132,
    "gemma-4-31b-it": 131
   },
   "week": "2026-W48"
  },
  "steam": {
-  "id:1142050": [
-   "1142050",
-   "Deadhaus Sonata",
-   1793293535.2504394
-  ],
   "id:1225130": [
    "1225130",
    "The Adventures of Ten and Till",
@@ -13634,11 +13631,6 @@
    "群島物語 - 實習鍊金術士的 90 天之旅",
    1793370764.3196456
   ],
-  "q:aaa": [
-   3408350,
-   "AAA",
-   1793293536.3002434
-  ],
   "q:admits": [
    0,
    "",
@@ -13688,11 +13680,6 @@
    3165340,
    "All Will Rise",
    1795874486.2193863
-  ],
-  "q:amnesia": [
-   1823380,
-   "AMNESIA",
-   1793293313.2259138
   ],
   "q:angry they": [
    0,
@@ -13858,6 +13845,26 @@
    0,
    "",
    1795885305.7390811
+  ],
+  "q:bottomless": [
+   0,
+   "",
+   1795887084.6688402
+  ],
+  "q:bottomless nude": [
+   0,
+   "",
+   1795887084.159583
+  ],
+  "q:bottomless nude glitch": [
+   0,
+   "",
+   1795887083.6510253
+  ],
+  "q:bottomless nude glitch method": [
+   0,
+   "",
+   1795887083.1079144
   ],
   "q:buggy": [
    2289860,
@@ -14784,6 +14791,31 @@
    "Lords of the Fallen II",
    1793727333.2537503
   ],
+  "q:lucia": [
+   0,
+   "",
+   1795887082.6072445
+  ],
+  "q:lucia bottomless": [
+   0,
+   "",
+   1795887082.0056493
+  ],
+  "q:lucia bottomless nude": [
+   0,
+   "",
+   1795887081.5122783
+  ],
+  "q:lucia bottomless nude glitch": [
+   0,
+   "",
+   1795887081.0062313
+  ],
+  "q:lucia bottomless nude glitch method": [
+   0,
+   "",
+   1795887080.5093353
+  ],
   "q:luna": [
    3437200,
    "LUNA",
@@ -15048,6 +15080,21 @@
    1082900,
    "none",
    1793311390.3620691
+  ],
+  "q:nude": [
+   0,
+   "",
+   1795887086.2198374
+  ],
+  "q:nude glitch": [
+   0,
+   "",
+   1795887085.6751127
+  ],
+  "q:nude glitch method": [
+   0,
+   "",
+   1795887085.1737819
   ],
   "q:official pok": [
    0,
@@ -16779,6 +16826,10 @@
   [
    1795885407.1767893,
    "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet"
+  ],
+  [
+   1795887134.7799487,
+   "Lucia Bottomless Nude Glitch Method, Explained"
   ]
  ],
  "titles_uk": [
@@ -17445,6 +17496,10 @@
   [
    1795885407.17679,
    "Makoto Koji анонсувала пазл The Botanist and the Translator"
+  ],
+  [
+   1795887134.7799497,
+   "Знайдено спосіб зробити Лусію повністю голою в GTA 6"
   ]
  ],
  "ukrainian": {
@@ -18126,7 +18181,7 @@
    "9900": "",
    "990080": ""
   },
-  "last_check": 1795864060.5386002,
+  "last_check": 1795887146.8951747,
   "with_uk": 100
  },
  "weekly_releases_week": "2026-W48",
