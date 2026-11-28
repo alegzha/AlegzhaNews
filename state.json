@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
+  "src:software|AIN.ua|https://ain.ua/feed/": {
+   "detail": "https://ain.ua/feed/ → HTTPSConnectionPool(host='ain.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «AIN.ua» не працює",
    "sent": 0,
-   "since": 1795879873.9134045
+   "since": 1795885302.815845
   }
  },
  "daily_digest_date": "2026-11-27",
@@ -41,11 +41,10 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-28 16:03 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-11-28 17:03 UTC",
+  "gemini_error": "",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
@@ -53,76 +52,6 @@
   ]
  },
  "post_log": [
-  [
-   1795190633.3558867,
-   6508,
-   "🎮",
-   "Розробники Star Wars: Galactic Racer здивовані популярністю Biddy Blas",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/biddy-blas-star-wars-galactic-racer-viral-scrib-doon",
-    "orig": "Star Wars: Galactic Racer studio \"didn't dream\" Biddy Blas would be as popular as he is"
-   }
-  ],
-  [
-   1795192397.4347634,
-   6509,
-   "🎮",
-   "Чому Grand Theft Auto 6 працює лише в 60fps?",
-   "Digital Foundry",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.digitalfoundry.net/features/why-isnt-grand-theft-auto-6-60fps",
-    "orig": "Feature: Why Isn't Grand Theft Auto 6 60fps?"
-   }
-  ],
-  [
-   1795192445.4363275,
-   6510,
-   "🎮",
-   "Творець Undertale натякнув на фінал Deltarune",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/deltarune-chapter-6-7-finale-update-toby-fox/",
-    "orig": "Undertale Creator Officially Teases the End of Deltarune"
-   }
-  ],
-  [
-   1795194075.9231834,
-   6511,
-   "💾",
-   "Apple розробляє ШІ-агента, який керуватиме застосунками та писатиме код замість користувача",
-   "AIN.ua",
-   {
-    "also": [
-     [
-      "Deadline",
-      "https://deadline.com/feature/presumed-innocent-season-2-news-updates-1236568924/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://ain.ua/2026/11/20/apple-rozrobliaje-si-agenta-iakii-keruvatime-zastosunkami-ta-pisatime-kod-zamist-koristuvaca/",
-    "orig": "Apple розробляє ШІ-агента, який керуватиме застосунками та писатиме код замість користувача"
-   }
-  ],
-  [
-   1795194077.8274078,
-   6512,
-   "💾",
-   "Швидший пошук, зручніший інтерфейс: користувачі хвалять останні оптимізації Windows 11",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/shvydshyj-poshuk-zruchnishyj-interfejs-korystuvachi-hvalyat-ostanni-optymizatsiyi-windows-11/",
-    "orig": "Швидший пошук, зручніший інтерфейс: користувачі хвалять останні оптимізації Windows 11"
-   }
-  ],
   [
    1795195879.3548815,
    6513,
@@ -8494,7 +8423,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>The Last of Us на HBO завершиться третім сезоном</b>\n\nТретій сезон The Last of Us стане фінальним для серіалу від HBO. Шоуранер Крейг Мейзін планував завершення адаптації саме так, а вихід фінальної частини заплановано на 2027 рік.\n\n🔗 <a href=\"https://www.polygon.com/the-last-of-us-season-3-end-finale-hbo-2027/\">Polygon</a> · #ігри #TheLastOfUs #HBO",
     "kind": "photo",
     "link": "https://www.polygon.com/the-last-of-us-season-3-end-finale-hbo-2027/",
     "orig": "It’s Officially the End of an Era for HBO’s The Last of Us"
@@ -9349,6 +9277,20 @@
     "link": "https://www.polygon.com/yooka-laylee-and-the-impossible-lair-no-xbox-port/",
     "orig": "Xbox players Angry They Aren't Getting The Next Official Yooka-Laylee Release"
    }
+  ],
+  [
+   1795885407.176615,
+   7234,
+   "🎮",
+   "Makoto Koji анонсувала пазл The Botanist and the Translator",
+   "Rock Paper Shotgun",
+   {
+    "also": [],
+    "caption": "🎮 <b>Makoto Koji анонсувала пазл The Botanist and the Translator</b>\n🕹 <a href=\"https://store.steampowered.com/app/1030300/\">Hollow Knight: Silksong</a> — 415,00₴\n\nMakoto Koji, яка озвучувала Hornet у Hollow Knight: Silksong, розробляє гру The Botanist and the Translator. Це пазл про дослідження рослин на чужій планеті з ручною графікою, де гравці керуватимуть ботаніком Hatti та перекладачем Oliver. Видавцем проєкту виступить Team Cherry.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet\">Rock Paper Shotgun</a> · #ігри #TeamCherry #HollowKnight",
+    "kind": "photo",
+    "link": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+    "orig": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9448,10 +9390,7 @@
    1795881821.2577994
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
-   1795734147.5841238,
-   1795745120.8958242,
-   1795781475.283624,
-   1795793501.3001902
+   1795885407.176834
   ],
   "games|SteamDB|https://bsky.app/profile/steamdb.info/rss": [
    1795501919.0043178,
@@ -10528,6 +10467,7 @@
   "63c6eae86c1e97a9": 1795106159.1350882,
   "63fb1a3be3833345": 1795611751.333816,
   "6427b0f967c9e6a6": 1794920454.799004,
+  "646a9194cd5f53da": 1795885407.1767864,
   "6482ca1d89e0bb3e": 1795471431.7761016,
   "648ccc55f45aea20": 1795435304.6913989,
   "64a0cf7f43056473": 1794929457.0480187,
@@ -10860,7 +10800,6 @@
   "8374391cb396cdd8": 1795179654.744277,
   "8388ee38815daaf4": 1795516283.404429,
   "83c18438031440f9": 1795077182.9679258,
-  "83def6411e7ad1a3": 1794673879.3453333,
   "83f7d16126d0d484": 1794697284.9680347,
   "84260ab465fa1f01": 1795627984.6863475,
   "84b00af36c22dd61": 1795186853.8663404,
@@ -11401,7 +11340,6 @@
   "bd12796d271c4d1b": 1795087856.688431,
   "bd25599b8c5c1a62": 1795278653.9636526,
   "bd28dc198e354d61": 1795476708.2504475,
-  "bd33d17f2ff5c865": 1794673881.9477994,
   "bd4bc2ce19de7d37": 1794969087.790321,
   "bd4fec8eba81c105": 1794880908.74793,
   "bd53f3324dc22d9c": 1795755653.1728623,
@@ -13303,7 +13241,7 @@
    "PlayUA": 7,
    "Polygon": 27,
    "Product Hunt": 13,
-   "Rock Paper Shotgun": 13,
+   "Rock Paper Shotgun": 14,
    "SteamDB": 2,
    "Stereogum": 3,
    "The Decoder": 16,
@@ -13315,7 +13253,7 @@
    "DeepL": 40,
    "gemini-flash-latest": 13,
    "gemini-flash-lite-latest": 165,
-   "gemma-4-26b-a4b-it": 130,
+   "gemma-4-26b-a4b-it": 131,
    "gemma-4-31b-it": 131
   },
   "week": "2026-W48"
@@ -13610,26 +13548,6 @@
    0,
    "",
    1795793504.836153
-  ],
-  "q:3 update": [
-   0,
-   "",
-   1795710690.307634
-  ],
-  "q:3 update 5 02": [
-   0,
-   "",
-   1795710689.703308
-  ],
-  "q:3 update 5 02 patch": [
-   0,
-   "",
-   1795710689.2245724
-  ],
-  "q:3 update 5 02 patch notes": [
-   0,
-   "",
-   1795710688.743026
   ],
   "q:38": [
    3061580,
@@ -13931,6 +13849,16 @@
    "Borderlands 4",
    1793646105.721347
   ],
+  "q:botanist": [
+   0,
+   "",
+   1795885306.3067079
+  ],
+  "q:botanist and the translator": [
+   0,
+   "",
+   1795885305.7390811
+  ],
   "q:buggy": [
    2289860,
    "Buggy",
@@ -14005,6 +13933,11 @@
    2269460,
    "創業王 CEO",
    1794456080.6666977
+  ],
+  "q:cherry": [
+   0,
+   "",
+   1795885307.9452147
   ],
   "q:chronicles medieval": [
    2231020,
@@ -14601,11 +14534,6 @@
    "",
    1795773723.8668752
   ],
-  "q:halloween night": [
-   2658090,
-   "Halloween Night",
-   1793291771.4803154
-  ],
   "q:haven": [
    983970,
    "Haven",
@@ -14680,6 +14608,11 @@
    1030300,
    "Hollow Knight: Silksong",
    1795624358.789175
+  ],
+  "q:hornet": [
+   0,
+   "",
+   1795885308.4618046
   ],
   "q:hull rupture": [
    4358660,
@@ -15786,6 +15719,11 @@
    "",
    1795836681.5723917
   ],
+  "q:team cherry": [
+   0,
+   "",
+   1795885307.4507098
+  ],
   "q:team skips": [
    0,
    "",
@@ -15856,6 +15794,11 @@
    "Touchdown",
    1793626281.855268
   ],
+  "q:translator": [
+   0,
+   "",
+   1795885306.812455
+  ],
   "q:trek": [
    0,
    "",
@@ -15900,16 +15843,6 @@
    0,
    "",
    1795755676.4870408
-  ],
-  "q:update 5 02 patch": [
-   0,
-   "",
-   1795710691.3065712
-  ],
-  "q:update 5 02 patch notes": [
-   0,
-   "",
-   1795710690.8288784
   ],
   "q:usb": [
    0,
@@ -16061,16 +15994,6 @@
    "Wishlist",
    1793797603.1037817
   ],
-  "q:witcher": [
-   0,
-   "",
-   1795710688.204079
-  ],
-  "q:witcher 3": [
-   0,
-   "",
-   1795710687.6354532
-  ],
   "q:witcher 3 remastered": [
    0,
    "",
@@ -16090,26 +16013,6 @@
    0,
    "",
    1795793503.299467
-  ],
-  "q:witcher 3 update": [
-   0,
-   "",
-   1795710687.1276083
-  ],
-  "q:witcher 3 update 5 02": [
-   0,
-   "",
-   1795710686.638926
-  ],
-  "q:witcher 3 update 5 02 patch": [
-   0,
-   "",
-   1795710686.1564147
-  ],
-  "q:witcher 3 update 5 02 patch notes": [
-   0,
-   "",
-   1795710685.6648715
   ],
   "q:workers resources soviet republic": [
    784150,
@@ -16213,30 +16116,6 @@
   1795865606.9534075
  ],
  "titles": [
-  [
-   1795710683.475511,
-   "Коаліція із 42 генпрокурорів США намагається заблокувати продаж приватних чатів мільйонів користувачів Character.AI"
-  ],
-  [
-   1795710727.4164402,
-   "The Witcher 3 Update 5.02 Patch Notes—Photo Mode Improvements, Bug Fixes, and More"
-  ],
-  [
-   1795712480.7627492,
-   "SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring"
-  ],
-  [
-   1795712482.6820426,
-   "У GTA 6 тепер можна грати українською: як працює паралельний дубляж"
-  ],
-  [
-   1795712587.7931209,
-   "NVIDIA обмежує постачання ШІ-чипів до чотирьох країн Азії через ризик їхнього потрапляння до Китаю"
-  ],
-  [
-   1795712590.0863578,
-   "Платиш так само, а отримуєш менше: ChatGPT змінює ліміти для активних"
-  ],
   [
    1795714508.8689165,
    "Claude-Mem Cloud Sync"
@@ -16896,33 +16775,13 @@
   [
    1795881821.2577565,
    "Xbox players Angry They Aren't Getting The Next Official Yooka-Laylee Release"
+  ],
+  [
+   1795885407.1767893,
+   "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet"
   ]
  ],
  "titles_uk": [
-  [
-   1795710683.4755116,
-   "Коаліція із 42 генпрокурорів США намагається заблокувати продаж приватних чатів мільйонів користувачів Character.AI"
-  ],
-  [
-   1795710727.4164412,
-   "The Witcher 3 Remastered отримала патч 5.02 із покращеннями фоторежиму та виправленнями помилок"
-  ],
-  [
-   1795712480.76275,
-   "SAP планує скоротити щонайменше 10 000 співробітників через перехід на ШІ"
-  ],
-  [
-   1795712482.6820433,
-   "У GTA 6 тепер можна грати українською: як працює паралельний дубляж"
-  ],
-  [
-   1795712587.7931213,
-   "NVIDIA обмежує постачання ШІ-чипів до чотирьох країн Азії через ризик їхнього потрапляння до Китаю"
-  ],
-  [
-   1795712590.0863585,
-   "Платиш так само, а отримуєш менше: ChatGPT змінює ліміти для активних"
-  ],
   [
    1795714508.8689175,
    "Claude-Mem отримав хмарну синхронізацію"
@@ -17582,6 +17441,10 @@
   [
    1795881821.2577586,
    "Yooka-Laylee and the Impossible Lair: Definitive Edition не отримає реліз на Xbox Series X/S"
+  ],
+  [
+   1795885407.17679,
+   "Makoto Koji анонсувала пазл The Botanist and the Translator"
   ]
  ],
  "ukrainian": {
@@ -20076,7 +19939,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1795880156.6403995,
+  "last_check": 1795885416.4745698,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
