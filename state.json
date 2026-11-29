@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1795937475.8107848
+  }
+ },
  "daily_digest_date": "2026-11-28",
  "freebies": {
   "last_check": 1795934067.5967538,
@@ -34,56 +41,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-29 07:02 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-11-29 07:34 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795244748.699937,
-   6571,
-   "🎬",
-   "Як світовий режисер Андрій Звягінцев повертається до кіно з проєктом Minotaur",
-   "IndieWire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.indiewire.com/features/interviews/andrey-zvyagintsev-cannes-interview-minotaur-1235195741/",
-    "orig": "How World-Class Filmmaker Andrey Zvyagintsev Came Back to Life for ‘Minotaur’"
-   }
-  ],
-  [
-   1795244826.8842728,
-   6572,
-   "🤘",
-   "Вілл Рамос із Lorna Shore поголив голову",
-   "Metal Injection",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://metalinjection.net/news/lorna-shore-will-ramos-shaves-head",
-    "orig": "Lorna Shore's Will Ramos Shaves His Head"
-   }
-  ],
-  [
-   1795246402.325394,
-   6573,
-   "🎮",
-   "Grand Theft Auto 6 побила рекорди продажів за один день",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/grand-theft-auto-6-breaks-sales-records-in-one-day/",
-    "orig": "Grand Theft Auto 6 Breaks Sales Records In One Day"
-   }
-  ],
   [
    1795246712.6541688,
    6574,
@@ -8327,7 +8295,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Ліванський трилер Furies став офіційною заявкою на «Оскар» 2027 року</b>\n📖 <a href=\"https://telegra.ph/Lіvanskij-triler-Furies-stav-ofіcіjnoyu-zayavkoyu-na-Oskar-2027-roku-11-28\">Читати повністю українською</a>\n\nФільм Furies режисера Рамі Кодейха став офіційною заявкою Лібану на премію «Оскар» 2027 року. Це трилер про пограбування банку, сюжет якого натхненний реальним економічним колапсом у країні. Стрічка досліджує, як героїні намагаються повернути власні заощадження та виживати в умовах несправедливості.\n\n🔗 <a href=\"https://variety.com/2026/film/global/furies-rami-kodeih-nora-mariana-lebanon-doha-1236959954/\">Variety</a> · #кіно_і_серіали #Furies",
     "kind": "photo",
     "link": "https://variety.com/2026/film/global/furies-rami-kodeih-nora-mariana-lebanon-doha-1236959954/",
     "orig": "Filmmakers Behind Lebanon’s Oscar Contender ‘Furies’ on Cinema as ‘an Act of Resilience and Catharsis’"
@@ -8341,7 +8308,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>XL Games може закритися через низькі продажі <a href=\"https://store.steampowered.com/app/3218230/\">ArcheAge Chronicles</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/3218230/\">ArcheAge Chronicles</a> — 620,00₴\n\nСтудія XL Games, розробник ArcheAge Chronicles, планує масові звільнення та розглядає можливість повного закриття. Продажі гри склали лише 100 000 копій за перші 10 днів, що значно менше за бюджет у £57 млн. Компанія сподівається виправити ситуацію за допомогою оновлення у грудні.\n\n🔗 <a href=\"https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure\">Eurogamer</a> · #ігри #ArcheAgeChronicles #XLGames",
     "kind": "photo",
     "link": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
     "orig": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales"
@@ -8704,7 +8670,12 @@
    "Subnautica 2 отримає масштабне оновлення Tar Trek із новим мехом та левіафаном",
    "Rock Paper Shotgun",
    {
-    "also": [],
+    "also": [
+     [
+      "PlayUA",
+      "https://playua.net/subnautica-2-otrymaye-masshtabne-onovlennya-tar-trek-1-grudnya/"
+     ]
+    ],
     "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/1962700/\">Subnautica 2</a> отримає масштабне оновлення Tar Trek із новим мехом та левіафаном</b>\n🕹 <a href=\"https://store.steampowered.com/app/1962700/\">Subnautica 2</a> — 899,00₴\n\n1 грудня для Subnautica 2 вийде масштабне оновлення Tar Trek. Воно додасть нову локацію Tar Delta, механічний костюм frog chassis та гігантського левіафана Collector Leviathan. Креативний директор Ентоні Галлегос зазначив, що це буде значний обсяг контенту.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more\">Rock Paper Shotgun</a> · #ігри #Subnautica2",
     "kind": "photo",
     "link": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
@@ -9195,6 +9166,34 @@
     "link": "https://variety.com/2026/film/markets-festivals/tiktok-beats-critics-indonesian-viewers-hop-between-screens-1236960290/",
     "orig": "TikTok Beats Critics as Indonesian Moviegoers Hop Between Cinema and Streaming"
    }
+  ],
+  [
+   1795937642.4399934,
+   7284,
+   "🎬",
+   "Єдиний традиційний вестерн із Шоном Коннері — забутий провал 60-х",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Єдиний традиційний вестерн із Шоном Коннері — забутий провал 60-х</b>\n\nШон Коннері знявся лише в одному традиційному вестерні. Фільм став провалом 60-х, над яким актор працював одразу після першого виходу з франшизи James Bond.\n\n🔗 <a href=\"https://www.slashfilm.com/2325736/sean-connery-60s-western-movie-flop-shalako/\">/Film</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2325736/sean-connery-60s-western-movie-flop-shalako/",
+    "orig": "Sean Connery's Only Traditional Western Movie Was This Forgotten '60s Flop"
+   }
+  ],
+  [
+   1795937652.090899,
+   7285,
+   "🎮",
+   "PUBG: Battlegrounds отримає режим 5 на 5 у стилі Counter-Strike 2",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/578080/\">PUBG: Battlegrounds</a> отримає режим 5 на 5 у стилі <a href=\"https://store.steampowered.com/app/730/\">Counter-Strike 2</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/578080/\">PUBG: BATTLEGROUNDS</a> — безкоштовно\n🕹 <a href=\"https://store.steampowered.com/app/730/\">Counter-Strike 2</a> — безкоштовно\n\nKrafton представила трейлер нового режиму Demolition для PUBG: Battlegrounds, заснованого на механіках класичного режиму Counter-Strike 2 із встановленням бомби. Запуск нововведення на ПК запланований на 2 грудня 2026 року, а на консолях — на 10 грудня. У Demolition дві команди по п’ять гравців змагатимуться у форматі раундових протистоянь із видом від першої особи.\n\n🔗 <a href=\"https://playua.net/pubg-battlegrounds-otrymaye-rezhym-5-na-5-u-styli-counter-strike-2/\">PlayUA</a> · #ігри",
+    "kind": "photo",
+    "link": "https://playua.net/pubg-battlegrounds-otrymaye-rezhym-5-na-5-u-styli-counter-strike-2/",
+    "orig": "PUBG: Battlegrounds отримає режим 5 на 5 у стилі Counter-Strike 2"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9281,9 +9280,9 @@
    1795925062.229508
   ],
   "games|PlayUA|https://playua.net/feed/": [
-   1795807880.3188531,
    1795888879.9981503,
-   1795890676.435178
+   1795890676.435178,
+   1795937652.0911286
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
    1795881821.2577994,
@@ -9309,12 +9308,12 @@
    1795781304.907754
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1795849349.9553533,
    1795871084.6331522,
    1795876659.3099205,
    1795881770.8540602,
    1795905215.370899,
-   1795906973.6654267
+   1795906973.6654267,
+   1795937642.4402478
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1792944099.3403795,
@@ -9597,7 +9596,6 @@
   "105bebd4e28775d7": 1795683674.0163376,
   "107680502cf0baad": 1795113081.8806236,
   "108d78f85bb5f3a7": 1795820477.131936,
-  "10ac305df3233805": 1794727870.9768376,
   "10d10c6d739006c8": 1795541457.6312466,
   "11234f645b34c5c3": 1795829532.1097648,
   "112ceb82b47bef2d": 1795557962.5181015,
@@ -9829,6 +9827,7 @@
   "28a7d9eb7887e21e": 1795235481.3496768,
   "28ca4b507ad3aaf9": 1795462411.1482604,
   "28d1c6854f470f26": 1795181478.8360128,
+  "28e5b71d7dff850f": 1795937652.0910792,
   "28f6eafc3b7955ef": 1795062698.9614763,
   "291357e3ab9659e4": 1794801684.2401192,
   "2915e0ffe1e22590": 1795404779.8770533,
@@ -10697,6 +10696,7 @@
   "8369124588b6b50c": 1795143682.665886,
   "8374391cb396cdd8": 1795179654.744277,
   "8388ee38815daaf4": 1795516283.404429,
+  "83a89521dbdcd910": 1795937642.4401958,
   "83c18438031440f9": 1795077182.9679258,
   "84260ab465fa1f01": 1795627984.6863475,
   "84b00af36c22dd61": 1795186853.8663404,
@@ -10755,7 +10755,6 @@
   "8a28ef2f885eb01c": 1795264283.7526472,
   "8a3a3a3a8dcf3370": 1795368653.7654736,
   "8a55817dadee62bd": 1795320052.6450949,
-  "8a998e0ae3c0bdfd": 1794727888.1773684,
   "8ad6034143a3fa80": 1795188688.437206,
   "8b337b3a0e21cc16": 1795071868.3931797,
   "8b5b670089c2a0b5": 1794789233.0809011,
@@ -11078,6 +11077,7 @@
   "ac7c280cb8b6019f": 1795069877.7112758,
   "ace3eeb55347e289": 1795752077.64294,
   "acef0590d00add28": 1795712454.4846113,
+  "ad467b309658fd87": 1795937658.7325296,
   "ad4e6e4520155239": 1795908674.7985764,
   "ad528fda3d4a813b": 1794830453.3805504,
   "ad5b0d6b684f397b": 1795359662.99869,
@@ -11425,7 +11425,6 @@
   "d09594a345018c09": 1794943900.7336898,
   "d0a3a7f662b58965": 1795602779.6824787,
   "d0a6427a67e9ff35": 1795611655.103084,
-  "d0b0910c2f17839b": 1794727878.8783674,
   "d13ca0c7a908618a": 1795753887.128493,
   "d14505ec7550480e": 1795640457.7143178,
   "d1628a0d3dd5b01e": 1795185063.5654962,
@@ -12329,7 +12328,7 @@
   ],
   "artists_checked": 1795921707.22406,
   "blocked_until": 1795919763.01953,
-  "cursor": 93,
+  "cursor": 103,
   "digest_week": "2026-W48",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13112,7 +13111,7 @@
    "Variety": 20
   },
   "sources": {
-   "/Film": 22,
+   "/Film": 23,
    "AIN.ua": 3,
    "Blabbermouth": 10,
    "Bloomberg": 40,
@@ -13138,7 +13137,7 @@
    "Neformat": 17,
    "PC Gamer": 18,
    "Pitchfork": 3,
-   "PlayUA": 9,
+   "PlayUA": 10,
    "Polygon": 32,
    "Product Hunt": 13,
    "Rock Paper Shotgun": 17,
@@ -13153,7 +13152,7 @@
    "DeepL": 42,
    "gemini-flash-latest": 15,
    "gemini-flash-lite-latest": 181,
-   "gemma-4-26b-a4b-it": 151,
+   "gemma-4-26b-a4b-it": 152,
    "gemma-4-31b-it": 144
   },
   "week": "2026-W48"
@@ -13374,6 +13373,11 @@
    "007 First Light",
    1795100491.5252728
   ],
+  "q:1": [
+   0,
+   "",
+   1795937658.3109882
+  ],
   "q:10": [
    0,
    "",
@@ -13473,6 +13477,36 @@
    0,
    "",
    1795849352.017695
+  ],
+  "q:5": [
+   0,
+   "",
+   1795937647.5650256
+  ],
+  "q:5 5": [
+   0,
+   "",
+   1795937647.0503404
+  ],
+  "q:5 5 counter strike": [
+   0,
+   "",
+   1795937646.566055
+  ],
+  "q:5 5 counter strike 2": [
+   0,
+   "",
+   1795937646.0584605
+  ],
+  "q:5 counter strike": [
+   0,
+   "",
+   1795937648.5785131
+  ],
+  "q:5 counter strike 2": [
+   0,
+   "",
+   1795937648.0774686
   ],
   "q:6": [
    0,
@@ -13958,6 +13992,11 @@
    0,
    "",
    1795822342.775168
+  ],
+  "q:counter strike 2": [
+   730,
+   "Counter-Strike 2",
+   1795937649.098101
   ],
   "q:county of fortune": [
    3204330,
@@ -15379,6 +15418,21 @@
    "PUBG: BATTLEGROUNDS",
    1793826087.257368
   ],
+  "q:pubg battlegrounds 5": [
+   0,
+   "",
+   1795937645.5322967
+  ],
+  "q:pubg battlegrounds 5 5": [
+   0,
+   "",
+   1795937645.0353124
+  ],
+  "q:pubg battlegrounds 5 5 counter strike": [
+   0,
+   "",
+   1795937644.513155
+  ],
   "q:qssr": [
    0,
    "",
@@ -15854,6 +15908,21 @@
    "Subnautica 2",
    1795906975.705471
   ],
+  "q:subnautica 2 tar": [
+   0,
+   "",
+   1795937655.0941024
+  ],
+  "q:subnautica 2 tar trek": [
+   0,
+   "",
+   1795937654.6080227
+  ],
+  "q:subnautica 2 tar trek 1": [
+   0,
+   "",
+   1795937654.1165543
+  ],
   "q:sunder": [
    4702440,
    "Sunder",
@@ -15868,6 +15937,21 @@
    3218570,
    "TANUKI: Pon's Summer",
    1794232937.79644
+  ],
+  "q:tar": [
+   0,
+   "",
+   1795937656.7184303
+  ],
+  "q:tar trek": [
+   0,
+   "",
+   1795937656.0755658
+  ],
+  "q:tar trek 1": [
+   0,
+   "",
+   1795937655.5847416
   ],
   "q:tau": [
    0,
@@ -15983,6 +16067,16 @@
    0,
    "",
    1795885306.812455
+  ],
+  "q:trek": [
+   0,
+   "",
+   1795937657.7989602
+  ],
+  "q:trek 1": [
+   0,
+   "",
+   1795937657.2382188
   ],
   "q:tyler": [
    390460,
@@ -16288,21 +16382,12 @@
   ]
  },
  "telegraph": [
-  1795849349.5789344,
   1795865606.9534075,
   1795917741.779792,
   1795926809.5414338,
   1795935748.1178763
  ],
  "titles": [
-  [
-   1795763169.1756136,
-   "Asha Bhosle and S. Janaki Remembered by Singer K.S. Chithra and Suhasini Maniratnam at IFFI’s Lata Mangeshkar Talk"
-  ],
-  [
-   1795764683.4223936,
-   "Акторка GTA 6 працювала над роллю Люсії майже десять років"
-  ],
   [
    1795766490.331984,
    "Equities Extend Recovery as AI Trade Rebounds"
@@ -16946,17 +17031,17 @@
   [
    1795935748.4515584,
    "TikTok Beats Critics as Indonesian Moviegoers Hop Between Cinema and Streaming"
+  ],
+  [
+   1795937642.4401984,
+   "Sean Connery's Only Traditional Western Movie Was This Forgotten '60s Flop"
+  ],
+  [
+   1795937652.0910811,
+   "PUBG: Battlegrounds отримає режим 5 на 5 у стилі Counter-Strike 2"
   ]
  ],
  "titles_uk": [
-  [
-   1795763169.1756144,
-   "К. С. Чітра та Сухасіні Маніратнам віддали шану Аші Бхосле та С. Джанакі на Lata Mangeshkar Talk"
-  ],
-  [
-   1795764683.4223943,
-   "Акторка GTA 6 працювала над роллю Люсії майже десять років"
-  ],
   [
    1795766490.3319857,
    "Світові ринки відновлюються завдяки зростанню в секторі ШІ"
@@ -17600,6 +17685,14 @@
   [
    1795935748.4515603,
    "TikTok став головним джерелом кіноінтересу в Індонезії"
+  ],
+  [
+   1795937642.4401991,
+   "Єдиний традиційний вестерн із Шоном Коннері — забутий провал 60-х"
+  ],
+  [
+   1795937652.091082,
+   "PUBG: Battlegrounds отримає режим 5 на 5 у стилі Counter-Strike 2"
   ]
  ],
  "ukrainian": {
