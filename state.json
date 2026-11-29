@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1795962673.9359522
+  }
+ },
  "daily_digest_date": "2026-11-28",
  "freebies": {
   "last_check": 1795957278.3521516,
@@ -34,7 +41,7 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-29 13:34 UTC",
+  "at": "2026-11-29 14:34 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
@@ -45,19 +52,6 @@
   ]
  },
  "post_log": [
-  [
-   1795269759.434596,
-   6592,
-   "🎮",
-   "Акторський склад The Odyssey спростував головний міф про роботу з Крістофером Ноланом",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/christopher-nolan-isnt-nearly-as-serious-as-you-might-think-according-to-the-odysseys-cast-and-crew/",
-    "orig": "'The Odyssey' Cast Debunks a Major Misconception About Working with Christopher Nolan"
-   }
-  ],
   [
    1795275136.5632238,
    6593,
@@ -8231,7 +8225,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Знайдено спосіб зробити Лусію повністю голою в GTA 6</b>\n\nГеймери знайшли глітч у GTA 6, який дозволяє зробити Лусію повністю голою. Для цього потрібно поєднувати джинсову куртку та купальник-сліп, що призводить до візуального багу. Попри регулярні патчі від Rockstar Games, цей метод наразі залишається робочим.\n\n🔗 <a href=\"https://insider-gaming.com/lucia-bottomless-nude-glitch/\">Insider Gaming</a> · #ігри #GTA6",
     "kind": "photo",
     "link": "https://insider-gaming.com/lucia-bottomless-nude-glitch/",
     "orig": "Lucia Bottomless Nude Glitch Method, Explained"
@@ -9104,6 +9097,20 @@
     "link": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
     "orig": "Grand Theft Auto 6 is what happens when fidelity becomes game design"
    }
+  ],
+  [
+   1795962854.9941616,
+   7298,
+   "🎬",
+   "Роджер Еберт захистив фільм-катастрофу Роланда Еммеріха, яку розгромили критики",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Роджер Еберт захистив фільм-катастрофу Роланда Еммеріха, яку розгромили критики</b>\n\nРоджер Еберт ніколи не відмовлявся від голлівудського трешу, тому вважав цей фільм Роланда Еммеріха чудовим (хоч і безглуздим) способом розважитися\n\n🔗 <a href=\"https://www.slashfilm.com/2327024/roger-ebert-roland-emmerich-disaster-movie-2012-defense/\">/Film</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2327024/roger-ebert-roland-emmerich-disaster-movie-2012-defense/",
+    "orig": "Roger Ebert Defended A Roland Emmerich Disaster Movie That Most Critics Despised"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9219,12 +9226,12 @@
    1795781304.907754
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1795871084.6331522,
    1795876659.3099205,
    1795881770.8540602,
    1795905215.370899,
    1795906973.6654267,
-   1795937642.4402478
+   1795937642.4402478,
+   1795962854.9945335
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1792944099.3403795,
@@ -10210,6 +10217,7 @@
   "5e5ff05ab050f1e0": 1795768263.6200461,
   "5e62baf62de3191d": 1795939562.8563619,
   "5e6ae8f093eb6df5": 1795771855.9844167,
+  "5e8a11b05a4d6519": 1795962854.994488,
   "5ea5112be4e209ac": 1795044680.769061,
   "5ec50e342e51ead1": 1795658701.063867,
   "5ed07ad4c00112f9": 1794924098.452095,
@@ -10955,6 +10963,7 @@
   "aa2f0c411aa049ee": 1795222893.6279979,
   "aaa4566ea209bbef": 1795095036.2873633,
   "aaaa1e01f51d10cf": 1795932237.5060742,
+  "aac7accecd32d60f": 1795962655.7834086,
   "aaddc5e1da7c658f": 1795570378.2678633,
   "aaf592fe25aeb117": 1795618855.8470001,
   "ab228902b2eb76d0": 1795125655.0498836,
@@ -11090,7 +11099,6 @@
   "b7560196b1d1c140": 1794771126.3487391,
   "b75cce52d2f5c019": 1795946837.4046745,
   "b760e74150a905e1": 1795437054.9153414,
-  "b761befe780aeb95": 1794751279.1553652,
   "b7730c7fc9061948": 1795069878.1635556,
   "b7a6e8b9a3875109": 1795078888.843694,
   "b7c5ffa09651edba": 1795917742.3197398,
@@ -11522,7 +11530,6 @@
   "e4da97cc344964ea": 1795276859.0083566,
   "e4e87b942f9ee1ad": 1795421304.336332,
   "e50f71f83ebd200e": 1795298490.477409,
-  "e516df992423df85": 1794753081.674545,
   "e531100642cc5280": 1794952981.0864894,
   "e5595bab4a912d2b": 1795557658.0006702,
   "e57de9a9f47205a3": 1795786267.8966155,
@@ -12983,7 +12990,7 @@
    "Халява": 3
   },
   "filtered": {
-   "/Film": 21,
+   "/Film": 22,
    "Blabbermouth": 1,
    "Bloomberg": 39,
    "Deadline": 8,
@@ -13011,7 +13018,7 @@
    "Variety": 21
   },
   "sources": {
-   "/Film": 23,
+   "/Film": 24,
    "AIN.ua": 3,
    "Blabbermouth": 10,
    "Bloomberg": 40,
@@ -13052,7 +13059,7 @@
    "DeepL": 49,
    "gemini-flash-latest": 16,
    "gemini-flash-lite-latest": 183,
-   "gemma-4-26b-a4b-it": 155,
+   "gemma-4-26b-a4b-it": 156,
    "gemma-4-31b-it": 145
   },
   "week": "2026-W48"
@@ -13822,11 +13829,6 @@
    0,
    "",
    1795885307.9452147
-  ],
-  "q:chronicles medieval": [
-   2231020,
-   "Chronicles: Medieval",
-   1793369046.0317242
   ],
   "q:chrono punk": [
    5081550,
@@ -16137,22 +16139,6 @@
  ],
  "titles": [
   [
-   1795788097.5578084,
-   "SkyFall розширює AI/ML-команду. Які вимоги та умови роботи"
-  ],
-  [
-   1795788178.4441378,
-   "Wildling Pictures Acquires Screen Rights To WWII Spy Story ‘Operation Sparrow’ & Folk Horror Novel ‘Queen Mab’"
-  ],
-  [
-   1795789899.3146143,
-   "«Голодні ігри» обійшли новинки Disney і Universal перед Днем подяки"
-  ],
-  [
-   1795789901.8645394,
-   "Samsung розробляє захищену хмару для ШІ за аналогією з Apple"
-  ],
-  [
    1795791705.8640466,
    "ШІ Google перевантажив токсикологічні центри у Франції через хибні медичні поради"
   ],
@@ -16731,25 +16717,13 @@
   [
    1795959261.916006,
    "Grand Theft Auto 6 is what happens when fidelity becomes game design"
+  ],
+  [
+   1795962854.9944897,
+   "Roger Ebert Defended A Roland Emmerich Disaster Movie That Most Critics Despised"
   ]
  ],
  "titles_uk": [
-  [
-   1795788097.557809,
-   "SkyFall розширює AI/ML-команду. Які вимоги та умови роботи"
-  ],
-  [
-   1795788178.4441385,
-   "Wildling Pictures отримала права на екранізацію шпигунського трилера та фолк-хоррору"
-  ],
-  [
-   1795789899.314615,
-   "«Голодні ігри» обійшли новинки Disney і Universal перед Днем подяки"
-  ],
-  [
-   1795789901.8645399,
-   "Samsung розробляє захищену хмару для ШІ за аналогією з Apple"
-  ],
   [
    1795791705.864047,
    "ШІ Google перевантажив токсикологічні центри у Франції через хибні медичні поради"
@@ -17329,6 +17303,10 @@
   [
    1795959261.9160068,
    "Grand Theft Auto 6: коли візуальна точність стає частиною геймдизайну"
+  ],
+  [
+   1795962854.9944906,
+   "Роджер Еберт захистив фільм-катастрофу Роланда Еммеріха, яку розгромили критики"
   ]
  ],
  "ukrainian": {
@@ -19817,7 +19795,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1795959270.9437625,
+  "last_check": 1795962863.417047,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
