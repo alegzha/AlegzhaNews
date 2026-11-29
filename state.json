@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1795959075.7568896
+  }
+ },
  "daily_digest_date": "2026-11-28",
  "freebies": {
   "last_check": 1795957278.3521516,
@@ -34,11 +41,10 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-29 12:04 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-11-29 13:34 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
@@ -46,102 +52,6 @@
   ]
  },
  "post_log": [
-  [
-   1795262898.8026905,
-   6585,
-   "🎬",
-   "Документальний фільм про Кейт Міддлтон «Heal» вийде на BBC та NBC; спеціальний випуск про виклик «Три вершини» принцеси та її боротьбу з раком отримав дату виходу та трейлер",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/kate-middleton-documentary-heal-release-date-trailer-1237230712/",
-    "orig": "Kate Middleton Documentary ‘Heal’ Set At BBC & NBC; Special About Princess’ Three Peaks Challenge & Cancer Journey Gets Release Date & Trailer"
-   }
-  ],
-  [
-   1795262900.6922164,
-   6586,
-   "🤖",
-   "Загальний дохід Lenovo у другому кварталі сягнув рекордних $30,2 млрд, а дохід від ШІ вперше перевищив $10 млрд",
-   "AIN.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://ain.ua/2026/11/20/vitorg-lenovo-u-drugomu-kvartali-siagnuv-rekordnix-302-mlrd-a-doxid-vid-si-vperse-perevishhiv-10-mlrd/",
-    "orig": "Загальний дохід Lenovo у другому кварталі сягнув рекордних $30,2 млрд, а дохід від ШІ вперше перевищив $10 млрд"
-   }
-  ],
-  [
-   1795264283.7524211,
-   6587,
-   "🎮",
-   "Не лише GTA. Топ 10 найуспішніших ігор усіх часів",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/articles/top-10-nayuspishnishih-igor-usih-chasiv-317428/",
-    "orig": "Не лише GTA. Топ 10 найуспішніших ігор усіх часів"
-   }
-  ],
-  [
-   1795264286.1573393,
-   6588,
-   "🤖",
-   "Китай планує посилити стандарти токенів ШІ в межах розвитку обчислювальних технологій",
-   "Mezha",
-   {
-    "also": [
-     [
-      "Bloomberg",
-      "https://www.bloomberg.com/news/articles/2026-11-21/china-plans-to-strengthen-ai-token-standards-in-computing-push"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/kitay-vdoskonalit-standarti-vimiryuvannya-i-tarifikaciji-tokeniv-shi-317450/",
-    "orig": "Китай планує посилити стандарти токенів ШІ в межах розвитку обчислювальних технологій"
-   }
-  ],
-  [
-   1795264288.181885,
-   6589,
-   "🤖",
-   "250 000 сторінок: Claude «довів» гіпотезу Рімана, над якою билися 167 років",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/claude-doviv-gipotezu-rimana-bylysya-167-rokiv/",
-    "orig": "250 000 сторінок: Claude «довів» гіпотезу Рімана, над якою билися 167 років"
-   }
-  ],
-  [
-   1795267934.945494,
-   6590,
-   "🎮",
-   "Шостий розділ Deltarune структурно завершено, а розробка сьомого вже стартувала",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/rpg/deltarune-chapter-6-is-structurally-complete-while-development-has-begun-on-chapter-7-according-to-toby-fox/",
-    "orig": "Deltarune chapter 6 is 'structurally complete' while development has begun on chapter 7, according to Toby Fox"
-   }
-  ],
-  [
-   1795267937.45931,
-   6591,
-   "💾",
-   "NVIDIA випустила GeForce Hotfix-драйвер версії 621.35 для усунення надмірного запису даних на SSD",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/nvidia-vipustila-drayver-621-35-dlya-usunennya-problem-z-ssd-317451/",
-    "orig": "NVIDIA випустила GeForce Hotfix-драйвер версії 621.35 для усунення надмірного запису даних на SSD"
-   }
-  ],
   [
    1795269759.434596,
    6592,
@@ -8315,7 +8225,6 @@
    "Rock Paper Shotgun",
    {
     "also": [],
-    "caption": "🎮 <b>Makoto Koji анонсувала пазл The Botanist and the Translator</b>\n🕹 <a href=\"https://store.steampowered.com/app/1030300/\">Hollow Knight: Silksong</a> — 415,00₴\n\nMakoto Koji, яка озвучувала Hornet у Hollow Knight: Silksong, розробляє гру The Botanist and the Translator. Це пазл про дослідження рослин на чужій планеті з ручною графікою, де гравці керуватимуть ботаніком Hatti та перекладачем Oliver. Видавцем проєкту виступить Team Cherry.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet\">Rock Paper Shotgun</a> · #ігри #TeamCherry #HollowKnight",
     "kind": "photo",
     "link": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
     "orig": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet"
@@ -9188,6 +9097,20 @@
     "link": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
     "orig": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins"
    }
+  ],
+  [
+   1795959261.9157984,
+   7297,
+   "🎮",
+   "Grand Theft Auto 6: коли візуальна точність стає частиною геймдизайну",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Grand Theft Auto 6: коли візуальна точність стає частиною геймдизайну</b>\n\nБуду чесним: я трохи недолюблюю фокус на візуальній точності. Принаймні мені набридло, наскільки сильно люди на ній зациклені. Часто поняття «красива гра» помилково ототожнюють лише з високою деталізацією. Ігри називають прекрасними лише через складну фізику частинок, закруглені краї об&#x27;єктів, густу рослинність чи кришталево чисту воду.\n\n🔗 <a href=\"https://www.eurogamer.net/gta-6-fidelity-design-beauty\">Eurogamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+    "orig": "Grand Theft Auto 6 is what happens when fidelity becomes game design"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9235,10 +9158,10 @@
    1795786408.51214
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1795870970.8957238,
    1795874685.545036,
    1795919582.8961008,
-   1795953841.291401
+   1795953841.291401,
+   1795959261.916076
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1795658542.3181212
@@ -10786,6 +10709,7 @@
   "90ae966875c99f69": 1795278653.9636526,
   "90b9fbaf9f61fe6d": 1795061035.296347,
   "90c523b9ea78f6c7": 1794805252.091764,
+  "90d53573a338782a": 1795959261.9160044,
   "90d58e351d53b0ea": 1795862266.438245,
   "90e9c1442facc08f": 1795811456.59827,
   "90ebb63299ec8ad0": 1795363253.945743,
@@ -13106,7 +13030,7 @@
    "Decibel": 1,
    "Digital Foundry": 2,
    "Distorted Sound": 13,
-   "Eurogamer": 18,
+   "Eurogamer": 19,
    "GameSpot": 1,
    "GamesIndustry.biz": 10,
    "Hugging Face": 5,
@@ -13137,7 +13061,7 @@
    "DeepL": 49,
    "gemini-flash-latest": 16,
    "gemini-flash-lite-latest": 183,
-   "gemma-4-26b-a4b-it": 154,
+   "gemma-4-26b-a4b-it": 155,
    "gemma-4-31b-it": 145
   },
   "week": "2026-W48"
@@ -14773,11 +14697,6 @@
    "",
    1795786305.8749883
   ],
-  "q:lake": [
-   1118240,
-   "Lake",
-   1793365304.6703696
-  ],
   "q:last of us": [
    0,
    "",
@@ -15663,11 +15582,6 @@
    "Slay the Spire 2",
    1794524495.6271117
   ],
-  "q:slop": [
-   4221670,
-   "SLOP",
-   1793365294.3814354
-  ],
   "q:songs of the past": [
    4825960,
    "Songs of the Past",
@@ -16093,11 +16007,6 @@
    "Wildcard",
    1793907142.5413218
   ],
-  "q:wildcat": [
-   4960310,
-   "Wildcat",
-   1793365305.9304438
-  ],
   "q:winds and waves": [
    0,
    "",
@@ -16297,18 +16206,6 @@
   1795935748.1178763
  ],
  "titles": [
-  [
-   1795784859.606146,
-   "Are you a warlock tired of being summon-kicked in World of Warcraft: Forever? There's now a mod to fight back with"
-  ],
-  [
-   1795784869.3406096,
-   "International Insider: Doha Days; Tricky Week For BAFTA; ‘Remarried Empress’ Interview"
-  ],
-  [
-   1795786408.5120938,
-   "Review: Keychron V6 Ultra HE 8K: $110 for a Huge, Silent Mechanical Keyboard Is Excellent Value"
-  ],
   [
    1795788097.5578084,
    "SkyFall розширює AI/ML-команду. Які вимоги та умови роботи"
@@ -16900,21 +16797,13 @@
   [
    1795953841.2913613,
    "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins"
+  ],
+  [
+   1795959261.916006,
+   "Grand Theft Auto 6 is what happens when fidelity becomes game design"
   ]
  ],
  "titles_uk": [
-  [
-   1795784859.606147,
-   "Ти — чаклун, якому набридло, що тебе виганяють із супутників у грі «World of Warcraft: Forever»? Тепер є мод, який допоможе тобі дати відсіч"
-  ],
-  [
-   1795784869.3406103,
-   "BAFTA втрачає спонсора EE та стикається з бойкотом фільму про Майкла Джексона"
-  ],
-  [
-   1795786408.5120945,
-   "Keychron V6 Ultra HE 8K виявилася чудовим варіантом за $108"
-  ],
   [
    1795788097.557809,
    "SkyFall розширює AI/ML-команду. Які вимоги та умови роботи"
@@ -17506,6 +17395,10 @@
   [
    1795953841.2913618,
    "Блогер може втратити дім через судовий поп від розробників MindsEye"
+  ],
+  [
+   1795959261.9160068,
+   "Grand Theft Auto 6: коли візуальна точність стає частиною геймдизайну"
   ]
  ],
  "ukrainian": {
@@ -19994,7 +19887,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1795953851.1259453,
+  "last_check": 1795959270.9437625,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
