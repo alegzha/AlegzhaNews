@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1795932066.979851
+  }
+ },
  "daily_digest_date": "2026-11-28",
  "freebies": {
   "last_check": 1795926819.002051,
@@ -34,69 +41,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-29 05:31 UTC",
+  "at": "2026-11-29 06:04 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795239214.042765,
-   6565,
-   "🤘",
-   "5 найкращих пісень цього тижня",
-   "Stereogum",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://stereogum.com/2518768/the-5-best-songs-of-the-week-653/lists/the-5-best-songs-of-the-week/",
-    "orig": "The 5 Best Songs Of The Week"
-   }
-  ],
-  [
-   1795239290.1723228,
-   6566,
-   "🎮",
-   "Deltarune Chapter 6 вже можна пройти від початку до кінця",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/deltarune-chapter-6-playable-start-to-finish/",
-    "orig": "Deltarune Chapter 6 Is Playable From Start to Finish"
-   }
-  ],
-  [
-   1795240911.7936382,
-   6567,
-   "🤘",
-   "Реслер зламав ногу під час концерту It Dies Today у мошпі",
-   "Loudwire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://loudwire.com/it-dies-today-wrestler-injury/",
-    "orig": "Wrestler Breaks Leg at Metalcore Band's 25th Anniversary Show"
-   }
-  ],
-  [
-   1795240915.2678359,
-   6568,
-   "🎬",
-   "Спецефекти у фільмі ‘Disclosure Day’ Стівена Спілберга створювали так, щоб вони були непомітними",
-   "IndieWire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.indiewire.com/features/craft/disclosure-day-vfx-craft-roundtables-1235229693/",
-    "orig": "‘Disclosure Day’ Did Its Biggest Stunts Practically, So the VFX Team Worked Hard to Look Invisible — Watch"
-   }
-  ],
   [
    1795242819.6477194,
    6569,
@@ -8340,7 +8296,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🎬 <b>Трилогію «Дюна» Вільньов зняв заради одного кадру: яким буде фінал</b>\n\nРежисер Дені Вільньов зізнався, що вся його трилогія «Дюна» народилася з одного образу, фінального кадру з Полом Атрідом. Саме його глядачі побачать у «Дюні 3», яка виходить 18 грудня, того ж дня, що й «Месники: Судний день».\n\n🔗 <a href=\"https://itc.ua/ua/novini/vilnov-znyav-dyuna-3-zarady-odnogo-kadru-final/\">ITC.ua</a> · #кіно_і_серіали",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/vilnov-znyav-dyuna-3-zarady-odnogo-kadru-final/",
     "orig": "Трилогію «Дюна» Вільньов зняв заради одного кадру: яким буде фінал"
@@ -8354,7 +8309,6 @@
    "Product Hunt",
    {
     "also": [],
-    "caption": "💾 <b>RankTheSearch</b>\n\nСтворюйте TikTok-дописи, які ваші покупці вже шукають\n\n🔗 <a href=\"https://www.producthunt.com/products/rankthesearch\">Product Hunt</a> · #софт",
     "kind": "text",
     "link": "https://www.producthunt.com/products/rankthesearch",
     "orig": "RankTheSearch"
@@ -9169,6 +9123,10 @@
      [
       "Stereogum",
       "https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/"
+     ],
+     [
+      "Loudwire",
+      "https://loudwire.com/beach-boys-mike-love-dies-85/"
      ]
     ],
     "caption": "🎬 <b>Помер Майк Лав, співзасновник гурту The Beach Boys</b>\n📖 <a href=\"https://telegra.ph/Pomer-Majk-Lav-spіvzasnovnik-gurtu-The-Beach-Boys-11-29\">Читати повністю українською</a>\n\nСпівзасновник та вокаліст гурту The Beach Boys Майк Лав помер у віці 85 років. Він був співавтором багатьох хітів, серед яких Good Vibrations та California Girls. Його творчість відіграла значну роль у формуванні музичного образу Каліфорнії.\n\n🔗 <a href=\"https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/\">Deadline</a> · #кіно_і_серіали #TheBeachBoys",
@@ -9203,6 +9161,34 @@
     "kind": "photo",
     "link": "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/",
     "orig": "‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)"
+   }
+  ],
+  [
+   1795932168.5110323,
+   7279,
+   "🎮",
+   "Культовий трилер Fight Club тепер можна дивитися безплатно на стрімінгу",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Культовий трилер Fight Club тепер можна дивитися безплатно на стрімінгу</b>\n\nКультовий фільм Девіда Фінчера Fight Club став доступним для безплатного перегляду з рекламою на платформі Pluto TV. Стрічка розповідає про страждаючого від безсоння страхового агента, який знайомиться з харизматичним продавцем мила та створює підпільний бійцівський клуб.\n\n🔗 <a href=\"https://www.polygon.com/fight-club-free-to-stream/\">Polygon</a> · #ігри #FightClub",
+    "kind": "photo",
+    "link": "https://www.polygon.com/fight-club-free-to-stream/",
+    "orig": "David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming"
+   }
+  ],
+  [
+   1795932237.5059047,
+   7280,
+   "🤘",
+   "Katatonia, Soen та Bloodbath стануть хедлайнерами London Metal Fest",
+   "Lambgoat",
+   {
+    "also": [],
+    "caption": "🤘 <b>Katatonia, Soen та Bloodbath стануть хедлайнерами London Metal Fest</b>\n\nLondon Metal Fest пройде в Camden Town 10–11 вересня наступного року. Хедлайнерами фестивалю стануть Katatonia, Soen та Bloodbath. Також оголошено другий склад учасників, серед яких Scardust, Forged In Black та Bear.\n\n🔗 <a href=\"https://lambgoat.com/news/56103/katatoniam-soen-bloodbath-and-more-announced-for-london-metal-fest/\">Lambgoat</a> · #музика #LondonMetalFest #Katatonia",
+    "kind": "photo",
+    "link": "https://lambgoat.com/news/56103/katatoniam-soen-bloodbath-and-more-announced-for-london-metal-fest/",
+    "orig": "Katatonia, Soen, Bloodbath and more announced for London Metal Fest"
    }
   ]
  ],
@@ -9295,12 +9281,12 @@
    1795890676.435178
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1795843949.127782,
    1795845932.2402825,
    1795881821.2577994,
    1795905302.7785654,
    1795909057.1979573,
-   1795921702.5013258
+   1795921702.5013258,
+   1795932168.5112443
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1795885407.176834,
@@ -9386,10 +9372,8 @@
    1795746716.3130453
   ],
   "music|Lambgoat|https://feeds.feedburner.com/LambgoatcomNewsHeadlines": [
-   1795826121.3971002,
-   1795838599.3324907,
-   1795838722.1735148,
-   1795910735.7115622
+   1795910735.7115622,
+   1795932237.5061018
   ],
   "music|Loudwire|https://loudwire.com/feed/": [
    1795908849.2705352
@@ -9637,6 +9621,7 @@
   "132e3956b61780c4": 1794893459.6418285,
   "133cdddc2fde138e": 1795237362.1854103,
   "133df0752acd0a06": 1795462323.2517316,
+  "136ac611b0e2244f": 1795932051.4115589,
   "1384678544a8eeef": 1795219282.8535988,
   "138e316a30c220bf": 1795231890.2785,
   "13b8d5717d999f2b": 1795678279.5631053,
@@ -10046,7 +10031,6 @@
   "3fb2a65184671418": 1795815053.1218767,
   "3fd3d0c7750d8738": 1795123855.034798,
   "4008484993ced6fa": 1795226488.9150054,
-  "40185ced1634ed99": 1794722573.6509268,
   "40279761d4213d95": 1794868444.818007,
   "402d255d632ed657": 1795685567.5804667,
   "40345959e8b7840e": 1795050069.409945,
@@ -10096,6 +10080,7 @@
   "461a9b3b39ce3952": 1795017717.6111512,
   "461ddb441b66c792": 1795285856.5140746,
   "4626a064892d7d4a": 1795509054.4727116,
+  "462e5cd716a213ac": 1795932168.5112123,
   "4641da65427ec7a3": 1795908653.9506288,
   "469d93e7fd46199c": 1795275057.4489214,
   "46c85dd894c49114": 1795925062.229471,
@@ -10833,6 +10818,7 @@
   "924154c52b2e946d": 1795059077.2800844,
   "92460a85edc99873": 1795698055.8746934,
   "926ca9232c128dae": 1795100607.302115,
+  "92702c4087c7fa47": 1795932070.070043,
   "9273dee187e93379": 1795914461.3008442,
   "935dd02587c2e47e": 1795255253.744273,
   "935f7d0695998845": 1795482102.0037186,
@@ -11070,6 +11056,7 @@
   "aa2ef2e62e846d1e": 1795647653.4532554,
   "aa2f0c411aa049ee": 1795222893.6279979,
   "aaa4566ea209bbef": 1795095036.2873633,
+  "aaaa1e01f51d10cf": 1795932237.5060742,
   "aaddc5e1da7c658f": 1795570378.2678633,
   "aaf592fe25aeb117": 1795618855.8470001,
   "ab228902b2eb76d0": 1795125655.0498836,
@@ -11476,7 +11463,6 @@
   "d426d987bdc57691": 1794873679.9926894,
   "d430d5bc895beb6c": 1795403139.135301,
   "d46578824ac4420e": 1795042855.9275043,
-  "d473cb58c4cce837": 1794722570.257613,
   "d484bc4cfa7b1042": 1795219282.851751,
   "d496c7e92fb9ab65": 1795804254.1806166,
   "d4af44c10503c07f": 1794931286.4437768,
@@ -11654,6 +11640,7 @@
   "e708db835912785c": 1795170655.6016555,
   "e71c1d28b79ed336": 1794934856.9933658,
   "e73a115e1e1afff3": 1795008699.1682863,
+  "e749c86bfe1c4b5a": 1795932070.0707204,
   "e74a7ce90058f41e": 1795456857.6403613,
   "e751fd0f3b13fe95": 1794771113.625774,
   "e75cdf0950c3ec4e": 1795437078.4422162,
@@ -12341,7 +12328,7 @@
   ],
   "artists_checked": 1795921707.22406,
   "blocked_until": 1795919763.01953,
-  "cursor": 63,
+  "cursor": 73,
   "digest_week": "2026-W48",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13121,7 +13108,7 @@
    "SteamDB": 1,
    "ThePRP": 1,
    "VGC": 45,
-   "Variety": 19
+   "Variety": 20
   },
   "sources": {
    "/Film": 22,
@@ -13143,7 +13130,7 @@
    "IndieWire": 8,
    "Insider Gaming": 18,
    "Kerrang!": 2,
-   "Lambgoat": 24,
+   "Lambgoat": 25,
    "Loudwire": 2,
    "Metal Hammer (Louder)": 20,
    "Mezha": 42,
@@ -13151,7 +13138,7 @@
    "PC Gamer": 18,
    "Pitchfork": 3,
    "PlayUA": 9,
-   "Polygon": 30,
+   "Polygon": 31,
    "Product Hunt": 13,
    "Rock Paper Shotgun": 17,
    "SteamDB": 2,
@@ -13164,8 +13151,8 @@
   "translators": {
    "DeepL": 42,
    "gemini-flash-latest": 15,
-   "gemini-flash-lite-latest": 177,
-   "gemma-4-26b-a4b-it": 149,
+   "gemini-flash-lite-latest": 178,
+   "gemma-4-26b-a4b-it": 150,
    "gemma-4-31b-it": 144
   },
   "week": "2026-W48"
@@ -14026,6 +14013,31 @@
    "Date Everything!",
    1793914293.2013562
   ],
+  "q:david fincher": [
+   0,
+   "",
+   1795932072.5801747
+  ],
+  "q:david fincher's misunderstood": [
+   0,
+   "",
+   1795932072.09004
+  ],
+  "q:david fincher's misunderstood cult": [
+   0,
+   "",
+   1795932071.5878422
+  ],
+  "q:david fincher's misunderstood cult classic": [
+   0,
+   "",
+   1795932071.1123846
+  ],
+  "q:david fincher's misunderstood cult classic thriller": [
+   0,
+   "",
+   1795932070.624474
+  ],
   "q:days gone": [
    1259420,
    "Days Gone",
@@ -14371,6 +14383,36 @@
    "Final Days",
    1793901783.8363655
   ],
+  "q:fincher": [
+   0,
+   "",
+   1795932075.580666
+  ],
+  "q:fincher's misunderstood": [
+   0,
+   "",
+   1795932075.0687237
+  ],
+  "q:fincher's misunderstood cult": [
+   0,
+   "",
+   1795932074.585945
+  ],
+  "q:fincher's misunderstood cult classic": [
+   0,
+   "",
+   1795932074.0882783
+  ],
+  "q:fincher's misunderstood cult classic thriller": [
+   0,
+   "",
+   1795932073.6033916
+  ],
+  "q:fincher's misunderstood cult classic thriller is": [
+   0,
+   "",
+   1795932073.109337
+  ],
   "q:forbidden zone": [
    2117450,
    "Forbidden zone",
@@ -14696,31 +14738,6 @@
    "",
    1795786305.8749883
   ],
-  "q:king's psychological": [
-   0,
-   "",
-   1795757814.4872038
-  ],
-  "q:king's psychological thriller": [
-   0,
-   "",
-   1795757813.9044828
-  ],
-  "q:king's psychological thriller officially": [
-   0,
-   "",
-   1795757813.4371216
-  ],
-  "q:king's psychological thriller officially says": [
-   0,
-   "",
-   1795757812.9701364
-  ],
-  "q:king's psychological thriller officially says goodbye": [
-   0,
-   "",
-   1795757812.5137706
-  ],
   "q:lake": [
    1118240,
    "Lake",
@@ -14895,6 +14912,11 @@
    17410,
    "Mirror's Edge™",
    1794092479.460713
+  ],
+  "q:misunderstood cult classic thriller is officially": [
+   0,
+   "",
+   1795932076.0748293
   ],
   "q:mixtape": [
    2582320,
@@ -15295,16 +15317,6 @@
    5120160,
    "Proximity",
    1795568495.30679
-  ],
-  "q:psychological thriller officially says": [
-   0,
-   "",
-   1795757815.5765898
-  ],
-  "q:psychological thriller officially says goodbye": [
-   0,
-   "",
-   1795757815.0270145
   ],
   "q:pubg battlegrounds": [
    578080,
@@ -15750,31 +15762,6 @@
    4626680,
    "STEEL GULLET",
    1794915083.3447583
-  ],
-  "q:stephen king": [
-   0,
-   "",
-   1795757811.970428
-  ],
-  "q:stephen king's psychological": [
-   0,
-   "",
-   1795757811.5171142
-  ],
-  "q:stephen king's psychological thriller": [
-   0,
-   "",
-   1795757811.0411372
-  ],
-  "q:stephen king's psychological thriller officially": [
-   0,
-   "",
-   1795757810.5691965
-  ],
-  "q:stephen king's psychological thriller officially says": [
-   0,
-   "",
-   1795757810.112163
   ],
   "q:story of seasons": [
    0,
@@ -16266,18 +16253,6 @@
   1795926809.5414338
  ],
  "titles": [
-  [
-   1795757808.0461645,
-   "What’s New on Netflix for December 2026"
-  ],
-  [
-   1795757873.3108413,
-   "Stephen King's Psychological Thriller Officially Says Goodbye to Streaming"
-  ],
-  [
-   1795759381.6843035,
-   "New Book Alleges Former Disney Chief Bob Iger Impregnated Employee Leading To “Traumatic Termination Procedure”"
-  ],
   [
    1795761101.0587277,
    "The Show Must Go On: Broadway Will Perform Saturday In Macy’s Thanksgiving Parade"
@@ -16921,21 +16896,17 @@
   [
    1795930290.4916859,
    "‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)"
+  ],
+  [
+   1795932168.5112138,
+   "David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming"
+  ],
+  [
+   1795932237.5060754,
+   "Katatonia, Soen, Bloodbath and more announced for London Metal Fest"
   ]
  ],
  "titles_uk": [
-  [
-   1795757808.0461655,
-   "Новинки Netflix у грудні 2026"
-  ],
-  [
-   1795757873.3108423,
-   "Культовий горор Carrie Браяна Де Пальми покине HBO Max"
-  ],
-  [
-   1795759381.6843047,
-   "Нова книга звинувачує колишнього голову Disney Bob Iger у вагітності підлеглої"
-  ],
   [
    1795761101.0587285,
    "Бродвейські шоу виступлять у суботу на параді Macy’s"
@@ -17579,6 +17550,14 @@
   [
    1795930290.4916863,
    "Visinema Studios показала новий кадр із науково-фантастичного мультфільму Kancil"
+  ],
+  [
+   1795932168.5112143,
+   "Культовий трилер Fight Club тепер можна дивитися безплатно на стрімінгу"
+  ],
+  [
+   1795932237.5060756,
+   "Katatonia, Soen та Bloodbath стануть хедлайнерами London Metal Fest"
   ]
  ],
  "ukrainian": {
@@ -18261,8 +18240,8 @@
    "9900": "",
    "990080": ""
   },
-  "last_check": 1795909068.7775319,
-  "with_uk": 100
+  "last_check": 1795932256.1076424,
+  "with_uk": 101
  },
  "weekly_releases_week": "2026-W48",
  "wishlist": {
@@ -20074,7 +20053,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1795926818.863595,
+  "last_check": 1795932246.2304914,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
