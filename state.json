@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1795923071.987819
+  }
+ },
  "daily_digest_date": "2026-11-28",
  "freebies": {
   "last_check": 1795919592.577482,
@@ -34,44 +41,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-29 03:08 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-11-29 03:33 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 2
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795230551.788682,
-   6556,
-   "🎬",
-   "Альбом «Голодні ігри: Світанок на Жнивах» містить 29 пісень; вийде до прем’єри фільму",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/feature/hunger-games-sunrise-on-the-reaping-songs-soundtrack-album-1237165820/",
-    "orig": "‘The Hunger Games: Sunrise On The Reaping’ Album Boasts 29 Songs; Releases Ahead Of Film"
-   }
-  ],
-  [
-   1795231939.9444892,
-   6557,
-   "🎮",
-   "Grand Theft Auto спричинила рекордне навантаження на інтернет-провайдерів",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-20/-grand-theft-auto-drives-internet-providers-to-busiest-day-ever",
-    "orig": "‘Grand Theft Auto’ Drives Internet Providers to Record Usage"
-   }
-  ],
   [
    1795232088.0745835,
    6558,
@@ -8349,7 +8330,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Огляд епохи James Bond з Деніелом Крейгом</b>\n📖 <a href=\"https://telegra.ph/Oglyad-epohi-James-Bond-z-Denіelom-Krejgom-11-28\">Читати повністю українською</a>\n\nАвтор вперше переглянув фільми про James Bond з Деніелом Крейгом на тлі новин про призначення Роберта Паттінсона на роль агента 007. Епоха Крейга виділяється серед інших шпигунських трилерів завдяки високій якості кінематографії та унікальним підходам до жанру.\n\n🔗 <a href=\"https://www.slashfilm.com/2329744/daniel-craig-james-bond-movies-2026-first-watch-thoughts/\">/Film</a> · #кіно_і_серіали #JamesBond",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2329744/daniel-craig-james-bond-movies-2026-first-watch-thoughts/",
     "orig": "It's 2026, And I Just Watched Daniel Craig's James Bond Movies For The First Time – These Are My Honest Thoughts"
@@ -8363,7 +8343,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Бездротова гарнітура Sony Inzone H9 отримала знижку $40 на Black Friday</b>\n\nГарнітура Sony Inzone H9 продається на Black Friday за $138 замість звичних цін. Модель пропонує якісний звук, легку конструкцію, 32 години автономності, активне шумозаглушення та підтримку 2.4 GHz і Bluetooth.\n\n🔗 <a href=\"https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/\">PC Gamer</a> · #ігри #Sony #InzoneH9",
     "kind": "photo",
     "link": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
     "orig": "The better version of the wireless headset I love is $40 off right now"
@@ -9100,7 +9079,12 @@
    "Кріс Гарза залишив Suicide Silence через подкаст, тверезість та майбутню дружину",
    "Metal Hammer (Louder)",
    {
-    "also": [],
+    "also": [
+     [
+      "ThePRP",
+      "https://www.theprp.com/2026/11/28/news/guitarist-chris-garza-quits-suicide-silence/"
+     ]
+    ],
     "caption": "🤘 <b>Кріс Гарза залишив Suicide Silence через подкаст, тверезість та майбутню дружину</b>\n\nКріс Гарза покинув Suicide Silence після смерті матері, зазначивши, що стосунки з майбутньою дружиною тепер у пріоритеті\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/i-no-longer-associate-myself-with-suicide-silence-guitarist-chris-garza-quits-citing-podcast-sobriety-and-commitment-to-future-wife\">Metal Hammer (Louder)</a> · #музика",
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/i-no-longer-associate-myself-with-suicide-silence-guitarist-chris-garza-quits-citing-podcast-sobriety-and-commitment-to-future-wife",
@@ -9204,6 +9188,34 @@
     "link": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
     "orig": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie"
    }
+  ],
+  [
+   1795923126.9516819,
+   7271,
+   "🎮",
+   "PC Gamer обговорює повернення багатогодинних підземель у MMO",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>PC Gamer обговорює повернення багатогодинних підземель у MMO</b>\n🕹 <a href=\"https://store.steampowered.com/app/4042080/\">초동수사 추리게임 - 에피소드 3, 4</a> — 124,00₴\n\nСучасні підземелля в MMO зазвичай проходять за 30 хвилин, тоді як у Everquest та WoW Classic вони могли тривати годинами. Автор зазначає, що на прикладі чотиригодинного рейду в Blackrock Depths такі забіги створюють відчуття справжньої пригоди та сильніше згуртовують гравців.\n\n🔗 <a href=\"https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/\">PC Gamer</a> · #ігри #WorldOfWarcraft",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
+    "orig": "Do you think 3-4 hour long MMO dungeons should make a comeback?"
+   }
+  ],
+  [
+   1795923192.0037634,
+   7272,
+   "🤘",
+   "Outbreak Fest оголосив перших учасників на 2027 рік",
+   "Distorted Sound",
+   {
+    "also": [],
+    "caption": "🤘 <b>Outbreak Fest оголосив перших учасників на 2027 рік</b>\n\nФестиваль Outbreak Fest розкрив першу хвилю гуртів на 2027 рік. Глядачів очікують виступи THE HAYLEY WILLIAMS SHOW, BLOOD ORANGE, DINOSAUR JR, AMERICAN FOOTBALL та ще понад 30 колективів.\n\n🔗 <a href=\"https://distortedsoundmag.com/outbreak-fest-announce-first-bands-for-2027/\">Distorted Sound</a> · #музика #OutbreakFest",
+    "kind": "photo",
+    "link": "https://distortedsoundmag.com/outbreak-fest-announce-first-bands-for-2027/",
+    "orig": "Outbreak Fest announce first bands for 2027"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9285,7 +9297,8 @@
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1795849354.3666315,
-   1795916216.07368
+   1795916216.07368,
+   1795923126.9519026
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1795807880.3188531,
@@ -9374,12 +9387,12 @@
    1795577483.8300083
   ],
   "music|Distorted Sound|https://distortedsoundmag.com/feed/": [
-   1795834956.9099133,
    1795855208.1612508,
    1795903367.65132,
    1795905354.8344557,
    1795907085.5888116,
-   1795917683.4636075
+   1795917683.4636075,
+   1795923192.0039744
   ],
   "music|Kerrang!|https://www.kerrang.com/feed.rss": [
    1795746716.3130453
@@ -9531,7 +9544,6 @@
   "0779c4c5f6156f45": 1795561557.4031196,
   "07d2726f6e23edf6": 1794832383.472545,
   "07d7120a28937cb9": 1795042890.8339348,
-  "07eb24776200c433": 1794713476.5142853,
   "07eb8e476513f05f": 1794771054.9261434,
   "07ebe78b4e0787c7": 1795633258.3978205,
   "07edd7c5a4979118": 1795094014.6517174,
@@ -10142,6 +10154,7 @@
   "4b089d5d2423e746": 1795446056.8912985,
   "4b1c142ff6039d79": 1795228006.0215333,
   "4b1c9272580c6f46": 1795626060.0451415,
+  "4b57d9870d31870c": 1795923192.003924,
   "4b79d9bf27e091c6": 1795584675.7447755,
   "4bc82ee1f750b2f5": 1795372273.2383964,
   "4bcf3744ba7bc130": 1795469457.0355752,
@@ -10481,7 +10494,6 @@
   "6bfad1890bdcb42a": 1795266083.4140286,
   "6c5d6002eb4157df": 1795094373.626306,
   "6c6a92ad5055faca": 1795365052.7700858,
-  "6c7b301e5d5526b6": 1794713474.5924284,
   "6c8132120270ccc7": 1795744011.1653557,
   "6c8858bedfd8c46b": 1794857514.3717523,
   "6c8f9e8d9bef2c10": 1795566994.7255425,
@@ -10618,6 +10630,7 @@
   "7ac04193668c81e1": 1795536070.620261,
   "7ac34781fce60a85": 1795141499.5975015,
   "7ae546f7a2857dba": 1795140442.0977042,
+  "7ae5b893bb12394b": 1795923076.1834893,
   "7b27a081027da3a5": 1795741486.9970841,
   "7b2adf1e701e14cc": 1794830574.1164346,
   "7b3b411dcee488aa": 1794717099.7117941,
@@ -10780,7 +10793,6 @@
   "8bcb4c9b6a2acf13": 1795217582.0033872,
   "8bcc595abe240c3b": 1795437092.8483765,
   "8bcf2251ec335357": 1794990716.128772,
-  "8bd933f459bcf3eb": 1794713481.876106,
   "8bf2450b25289305": 1795530656.5277925,
   "8bf24a55f9bd1032": 1795082840.639321,
   "8c37f44cebdbd06e": 1795311254.9923077,
@@ -11644,6 +11656,7 @@
   "e5595bab4a912d2b": 1795557658.0006702,
   "e57de9a9f47205a3": 1795786267.8966155,
   "e5955e31117a0937": 1795473125.2395716,
+  "e59a8f41a7c27a44": 1795923126.9518542,
   "e5a87980e985bf81": 1795339885.7154677,
   "e5bd9ced5c667db0": 1795266057.369592,
   "e5d33a93a3e70596": 1795195879.3550894,
@@ -12342,7 +12355,7 @@
   ],
   "artists_checked": 1795921707.22406,
   "blocked_until": 1795919763.01953,
-  "cursor": 13,
+  "cursor": 23,
   "digest_week": "2026-W48",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13134,7 +13147,7 @@
    "Deadline": 82,
    "Decibel": 1,
    "Digital Foundry": 2,
-   "Distorted Sound": 12,
+   "Distorted Sound": 13,
    "Eurogamer": 17,
    "GameSpot": 1,
    "GamesIndustry.biz": 10,
@@ -13149,7 +13162,7 @@
    "Metal Hammer (Louder)": 18,
    "Mezha": 42,
    "Neformat": 17,
-   "PC Gamer": 16,
+   "PC Gamer": 17,
    "Pitchfork": 3,
    "PlayUA": 9,
    "Polygon": 30,
@@ -13165,9 +13178,9 @@
   "translators": {
    "DeepL": 42,
    "gemini-flash-latest": 15,
-   "gemini-flash-lite-latest": 174,
+   "gemini-flash-lite-latest": 175,
    "gemma-4-26b-a4b-it": 145,
-   "gemma-4-31b-it": 142
+   "gemma-4-31b-it": 143
   },
   "week": "2026-W48"
  },
@@ -13451,6 +13464,11 @@
    0,
    "",
    1795908998.8940969
+  ],
+  "q:3 4": [
+   4042080,
+   "초동수사 추리게임 - 에피소드 3, 4",
+   1795923076.88205
   ],
   "q:3 remastered": [
    0,
@@ -14967,6 +14985,11 @@
    "Mixtape",
    1793919701.005821
   ],
+  "q:mmo": [
+   0,
+   "",
+   1795923077.6186485
+  ],
   "q:mobile suit gundam battle operation 3": [
    2303000,
    "MOBILE SUIT GUNDAM BATTLE OPERATION 3",
@@ -16307,14 +16330,6 @@
  ],
  "titles": [
   [
-   1795750284.2083554,
-   "Knosis debut latest single \"Gareki\" featuring From First To Last's Lil Lotus"
-  ],
-  [
-   1795750287.9909272,
-   "Ulver announce LP15, share official visualizer for lead single \"Shadow Of '96\""
-  ],
-  [
    1795752142.313598,
    "Jesse Eisenberg Says “There’s No Sexuality To My Work” & Why Life Is “Different” When Fans “Want To Sleep With A Person Onscreen”"
   ],
@@ -16957,17 +16972,17 @@
   [
    1795921702.5012858,
    "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie"
+  ],
+  [
+   1795923126.9518561,
+   "Do you think 3-4 hour long MMO dungeons should make a comeback?"
+  ],
+  [
+   1795923192.003926,
+   "Outbreak Fest announce first bands for 2027"
   ]
  ],
  "titles_uk": [
-  [
-   1795750284.2083561,
-   "Knosis випустили новий сингл Gareki за участю Lil Lotus"
-  ],
-  [
-   1795750287.990928,
-   "Ulver анонсували новий альбом Neverland II та випустили сингл Shadow Of '96"
-  ],
   [
    1795752142.3135986,
    "Джессі Айзенберг розповів про відсутність сексуальності у своїх ролях та стосунки з фанатами"
@@ -17611,6 +17626,14 @@
   [
    1795921702.501287,
    "Алан Річсон замінить Джейсона Момоа у фільмі Helldivers"
+  ],
+  [
+   1795923126.951857,
+   "PC Gamer обговорює повернення багатогодинних підземель у MMO"
+  ],
+  [
+   1795923192.003927,
+   "Outbreak Fest оголосив перших учасників на 2027 рік"
   ]
  ],
  "ukrainian": {
@@ -20106,7 +20129,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1795919592.1400607,
+  "last_check": 1795923200.9144952,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
