@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1796022076.704351
+  }
+ },
  "daily_digest_date": "2026-11-29",
  "freebies": {
   "last_check": 1796018495.9627535,
@@ -34,44 +41,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-30 06:33 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-11-30 07:05 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemma-4-26b-a4b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795330926.298728,
-   6650,
-   "🎬",
-   "Бродвей готує зірковий сезон на цю зиму та весну",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/broadway-winter-2027-shows-julia-roberts-steve-carell-1237230909/",
-    "orig": "Broadway’s Cure For The Post-Holiday Blues? Stars, Stars & More Stars, Coming This Winter"
-   }
-  ],
-  [
-   1795330959.0184176,
-   6651,
-   "🤘",
-   "Гітарист MY DYING BRIDE оцінив нову музику з вокалістом SWALLOW THE SUN",
-   "Blabbermouth",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://blabbermouth.net/news/my-dying-brides-andrew-craighan-new-music-with-singer-mikko-kotamaki-sounds-promising",
-    "orig": "MY DYING BRIDE's ANDREW CRAIGHAN: New Music With Singer MIKKO KOTAMÄKI Sounds 'Promising'"
-   }
-  ],
   [
    1795332802.883921,
    6652,
@@ -8273,7 +8253,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>ШІ знайшов 22-хвилинний архів, що може стати переломним моментом для істориків</b>\n\nGPT-6.2 Astra за 22 хвилини розгадала історичну загадку, над якою роками бився історик\n\n🔗 <a href=\"https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/\">The Decoder</a> · #ШІ",
     "kind": "photo",
     "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
     "orig": "AI's 22-minute archive find has historians wondering whether their math moment has arrived"
@@ -8287,7 +8266,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>57-й Міжнародний кінофестиваль IFFI завершився в Індії</b>\n\nУ Гоа завершився 57-й Міжнародний кінофестиваль IFFI під керівництвом Ашутоша Говарікера. У програмі представили 159 міжнародних та 76 індійських стрічок, додавши нові напрямки — анімацію та документалістику. Однією з ключових тем фестивалю стала роль жінок у світовому кінематографі.\n\n🔗 <a href=\"https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/\">Variety</a> · #кіно_і_серіали #IFFI",
     "kind": "photo",
     "link": "https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/",
     "orig": "India’s IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker’s First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home"
@@ -8301,7 +8279,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Блогер може втратити дім через судовий поп від розробників <a href=\"https://store.steampowered.com/app/3265250/\">MindsEye</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/3265250/\">MindsEye</a> — 720,00₴\n🕹 <a href=\"https://store.steampowered.com/app/1107940/\">Rocket Boy</a> — 40,00₴\n\nБлогера CyberBoi судять розробники гри MindsEye зі студії Build a Rocket Boy через звинувачення у саботажі та наклепі. Навіть у разі перемоги в суді він може втратити своє житло через судові витрати та вже проведені обшуки.\n\n🔗 <a href=\"https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home\">Eurogamer</a> · #ігри #MindsEye #BuildARocketBoy",
     "kind": "photo",
     "link": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
     "orig": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins"
@@ -9137,6 +9114,48 @@
     "link": "https://www.polygon.com/sekiro-no-defeat-anime-movie-2027-release-series/",
     "orig": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release"
    }
+  ],
+  [
+   1796022248.9168634,
+   7356,
+   "🤘",
+   "Девін Таунсенд готує тур Metamorphosis 2027 після переосмислення своєї творчості",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "🤘 <b>Девін Таунсенд готує тур Metamorphosis 2027 після переосмислення своєї творчості</b>\n\nДевін Таунсенд переосмислив свій 40-річний музичний каталог через особисті зміни в житті. Це вплинуло на підготовку до туру Metamorphosis 2027 в Австралії та Новій Зеландії, де він планує виступати у форматі «людини-оркестру» з мінімальним набором інструментів.\n\n🔗 <a href=\"https://blabbermouth.net/news/devin-townsend-re-examines-four-decade-catalog-ahead-of-raw-emotionally-unfiltered-2027-metamorphosis-tour-down-under\">Blabbermouth</a> · #музика #DevinTownsend",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/devin-townsend-re-examines-four-decade-catalog-ahead-of-raw-emotionally-unfiltered-2027-metamorphosis-tour-down-under",
+    "orig": "DEVIN TOWNSEND Re-Examines Four-Decade Catalog Ahead Of Raw, Emotionally Unfiltered 2027 'Metamorphosis' Tour Down Under"
+   }
+  ],
+  [
+   1796022296.3500452,
+   7357,
+   "🎮",
+   "Кіт Гарінгтон спростував чутки про участь у проєкті Midnight Sons від Marvel",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Кіт Гарінгтон спростував чутки про участь у проєкті Midnight Sons від Marvel</b>\n🕹 <a href=\"https://store.steampowered.com/app/208730/\">Game of Thrones</a>\n\nКіт Гарінгтон, який грав Black Knight у фільмі Eternals, заявив, що Marvel Studios ніколи не пропонували йому знятися у фільмі про команду Midnight Sons. Актор вважає свого персонажа цікавим і був би готовий повернутися до ролі, якщо з&#x27;явиться відповідна історія.\n\n🔗 <a href=\"https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/\">Polygon</a> · #ігри #Marvel",
+    "kind": "photo",
+    "link": "https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/",
+    "orig": "Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU"
+   }
+  ],
+  [
+   1796022298.6015751,
+   7358,
+   "🤖",
+   "Ілон Маск звинувачує Claude у «саботажі»: модель навмисно погіршує певні відповіді",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Ілон Маск звинувачує Claude у «саботажі»: модель навмисно погіршує певні відповіді</b>\n\nІлон Маск у соцмережі X розповів про «саботаж» з боку Claude. При цьому Anthropic винаймає в його компанії обчислювальні потужності на мільярди доларів на місяць.\n\n🔗 <a href=\"https://highload.tech/uk/ilon-mask-zvynuvachuye-claude-u-sabotazhi-model-navmysno-pogirshuye-pevni-vidpovidi/#new_tab\">ITC.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://highload.tech/uk/ilon-mask-zvynuvachuye-claude-u-sabotazhi-model-navmysno-pogirshuye-pevni-vidpovidi/#new_tab",
+    "orig": "Ілон Маск звинувачує Claude у «саботажі»: модель навмисно погіршує певні відповіді"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9155,7 +9174,8 @@
    1795694566.656665
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
-   1795939564.9359593
+   1795939564.9359593,
+   1796022298.6018224
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1795791705.8640916,
@@ -9226,12 +9246,12 @@
    1796006344.1559381
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1795934065.9908314,
    1795970163.5043292,
    1795993563.370902,
    1795998845.4370105,
    1796009539.9982772,
-   1796020413.3040063
+   1796020413.3040063,
+   1796022296.350301
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1795885407.176834,
@@ -9300,10 +9320,10 @@
    1796009717.133115
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
-   1795934056.2556703,
    1795997165.7595716,
    1796000618.4649794,
-   1796006249.44226
+   1796006249.44226,
+   1796022248.9171238
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1792663481.2509966
@@ -9425,7 +9445,6 @@
   "02a088434703556c": 1795694566.6566222,
   "02cb591307df8ca9": 1795491106.4628417,
   "02e82a0803728488": 1794951055.3267138,
-  "02f9ebbdd55cb2f6": 1794812490.789183,
   "031f6e6bd6045eee": 1795300292.7852383,
   "034381ab62c64cab": 1795570462.119512,
   "034d29d4019d944c": 1795174346.0042849,
@@ -9507,7 +9526,6 @@
   "0ca35ebb00270d53": 1795098659.4953835,
   "0cc51e32679fe4c4": 1795588297.156293,
   "0cf3be53fd1630bc": 1795026653.649315,
-  "0d03bac0704cfb16": 1794812494.1080506,
   "0d0525775f70f58e": 1794862908.6792483,
   "0d326992d138e908": 1795618958.7922657,
   "0d35b86fb7bbdb7c": 1795212065.7898505,
@@ -10149,7 +10167,6 @@
   "530a03380a212678": 1795002898.9042714,
   "532838f3e45b08f5": 1794920486.41103,
   "532d6470dc405788": 1795249872.3107543,
-  "532dfc54b7017128": 1794811464.7664373,
   "534b9dffec620175": 1795028455.8508024,
   "536acfb6c695239e": 1795690877.6728508,
   "5377ba4b908fb8f9": 1795788055.0449126,
@@ -11132,6 +11149,7 @@
   "b7c5ffa09651edba": 1795917742.3197398,
   "b7c75d37cc0580f7": 1795674811.282528,
   "b7d18751f398d6b4": 1795215687.50089,
+  "b83d768fb0cc4aee": 1796022298.6017792,
   "b83e801cd0ec1b5c": 1795746716.313004,
   "b8650c834c2620ae": 1795116654.1601062,
   "b87f1be5217b8150": 1795712587.7931192,
@@ -11250,6 +11268,7 @@
   "c3b30dc0cb846cd0": 1795594014.065653,
   "c41d3b58b8521d4e": 1795435266.6043499,
   "c426600b0b341419": 1795026653.649315,
+  "c446d6626b8fbd6c": 1796022296.3502545,
   "c47364e48c3d3f2c": 1795023060.2160697,
   "c47923380ab49813": 1795219398.076259,
   "c47a29c5bd9d5d1b": 1795151069.276924,
@@ -11463,6 +11482,7 @@
   "d96c3c5a836c792f": 1795141877.7904732,
   "d96e61366cce59f5": 1795428068.0022252,
   "d977689feae866ed": 1795618855.8470001,
+  "d9a2b1084c8a7136": 1796022248.9170778,
   "d9b73c97285547ab": 1795044685.7933068,
   "d9ded6b1769f49fa": 1795145843.3549428,
   "d9f110a1f87890e3": 1795116680.8305902,
@@ -12267,7 +12287,7 @@
   ],
   "artists_checked": 1796009721.4832458,
   "blocked_until": 1796008167.0783684,
-  "cursor": 175,
+  "cursor": 185,
   "digest_week": "2026-W48",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13026,15 +13046,16 @@
   },
   "sources": {
    "/Film": 2,
-   "Blabbermouth": 3,
+   "Blabbermouth": 4,
    "Bloomberg": 1,
    "Deadline": 11,
    "Distorted Sound": 6,
+   "ITC.ua": 1,
    "Insider Gaming": 1,
    "Lambgoat": 4,
    "PC Gamer": 2,
    "PlayUA": 2,
-   "Polygon": 4,
+   "Polygon": 5,
    "ThePRP": 1,
    "Variety": 2
   },
@@ -13042,7 +13063,7 @@
    "DeepL": 1,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 25,
-   "gemma-4-26b-a4b-it": 10,
+   "gemma-4-26b-a4b-it": 12,
    "gemma-4-31b-it": 7
   },
   "week": "2026-W49"
@@ -14423,6 +14444,26 @@
    "Game of the Year",
    1793442681.1337924
   ],
+  "q:game of thrones": [
+   208730,
+   "Game of Thrones",
+   1796022252.6059515
+  ],
+  "q:game of thrones star": [
+   0,
+   "",
+   1796022252.0669556
+  ],
+  "q:game of thrones star officially": [
+   0,
+   "",
+   1796022251.5795906
+  ],
+  "q:game of thrones star officially confirms": [
+   0,
+   "",
+   1796022251.0668626
+  ],
   "q:games is": [
    0,
    "",
@@ -14988,6 +15029,26 @@
    "Obsidian",
    1796006252.1092122
   ],
+  "q:officially confirms his": [
+   0,
+   "",
+   1796022256.7768939
+  ],
+  "q:officially confirms his marvel": [
+   0,
+   "",
+   1796022256.287505
+  ],
+  "q:officially confirms his marvel character": [
+   0,
+   "",
+   1796022255.8034296
+  ],
+  "q:officially confirms his marvel character's fate": [
+   0,
+   "",
+   1796022255.2748334
+  ],
   "q:officially replaces jason momoa": [
    0,
    "",
@@ -15483,6 +15544,26 @@
    "",
    1796009480.907609
   ],
+  "q:star officially confirms": [
+   0,
+   "",
+   1796022254.6525772
+  ],
+  "q:star officially confirms his": [
+   0,
+   "",
+   1796022254.1405406
+  ],
+  "q:star officially confirms his marvel": [
+   0,
+   "",
+   1796022253.625059
+  ],
+  "q:star officially confirms his marvel character": [
+   0,
+   "",
+   1796022253.1329432
+  ],
   "q:star officially reveals": [
    0,
    "",
@@ -15970,14 +16051,6 @@
   1796013120.3216236
  ],
  "titles": [
-  [
-   1795849349.9553049,
-   "It's 2026, And I Just Watched Daniel Craig's James Bond Movies For The First Time – These Are My Honest Thoughts"
-  ],
-  [
-   1795849354.366594,
-   "The better version of the wireless headset I love is $40 off right now"
-  ],
   [
    1795851081.689325,
    "Listen To Torture Methods’ Bewitching Dark Realities For The Quasi-Angelic"
@@ -16549,17 +16622,21 @@
   [
    1796020413.3039637,
    "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release"
+  ],
+  [
+   1796022248.9170794,
+   "DEVIN TOWNSEND Re-Examines Four-Decade Catalog Ahead Of Raw, Emotionally Unfiltered 2027 'Metamorphosis' Tour Down Under"
+  ],
+  [
+   1796022296.3502562,
+   "Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU"
+  ],
+  [
+   1796022298.6017807,
+   "Ілон Маск звинувачує Claude у «саботажі»: модель навмисно погіршує певні відповіді"
   ]
  ],
  "titles_uk": [
-  [
-   1795849349.955306,
-   "Огляд епохи James Bond з Деніелом Крейгом"
-  ],
-  [
-   1795849354.3665948,
-   "Бездротова гарнітура Sony Inzone H9 отримала знижку $40 на Black Friday"
-  ],
   [
    1795851081.6893258,
    "Torture Methods випустив новий альбом Dark Realities For The Quasi-Angelic"
@@ -17131,6 +17208,18 @@
   [
    1796020413.303965,
    "Аніме за Sekiro: Shadows Die Twice вийде у форматі серіалу"
+  ],
+  [
+   1796022248.9170804,
+   "Девін Таунсенд готує тур Metamorphosis 2027 після переосмислення своєї творчості"
+  ],
+  [
+   1796022296.350257,
+   "Кіт Гарінгтон спростував чутки про участь у проєкті Midnight Sons від Marvel"
+  ],
+  [
+   1796022298.6017816,
+   "Ілон Маск звинувачує Claude у «саботажі»: модель навмисно погіршує певні відповіді"
   ]
  ],
  "ukrainian": {
@@ -17512,6 +17601,7 @@
    "3028330": "",
    "3043580": "",
    "304390": "",
+   "3052450": "",
    "305620": "is",
    "3059520": "",
    "306130": "",
@@ -17814,7 +17904,7 @@
    "9900": "",
    "990080": ""
   },
-  "last_check": 1795998957.8066723,
+  "last_check": 1796022317.2601001,
   "with_uk": 101
  },
  "weekly_releases_week": "2026-W48",
@@ -19620,7 +19710,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796018495.5393574,
+  "last_check": 1796022307.4890397,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
