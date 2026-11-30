@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1796013074.1467178
+  }
+ },
  "daily_digest_date": "2026-11-29",
  "freebies": {
   "last_check": 1796009718.7214203,
@@ -34,56 +41,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-30 04:03 UTC",
+  "at": "2026-11-30 04:32 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemini-flash-lite-latest": 3
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795320207.9288023,
-   6638,
-   "🎮",
-   "Анонсовано роман-приквел Baldur's Gate 3 про Shadowheart",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/baldurs-gate/astarions-baldurs-gate-3-prequel-novel-infuriated-fans-now-its-shadowhearts-turn/",
-    "orig": "Astarion's Baldur's Gate 3 prequel novel infuriated fans, now it's Shadowheart's turn"
-   }
-  ],
-  [
-   1795320297.0766206,
-   6639,
-   "🎬",
-   "Шон Астін і SAG-AFTRA борються за універсальне медичне страхування",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://deadline.com/2026/11/sean-astin-mobilizes-sag-aftra-iuniversal-healthcare-1237231076/",
-    "orig": "Sean Astin Mobilizes SAG-AFTRA In Fight For Universal Healthcare As “Substantial Majority” Of Members Don’t Qualify For Insurance"
-   }
-  ],
-  [
-   1795321882.7459502,
-   6640,
-   "🤘",
-   "Сонні Сандовал розповів про секретний чат зірок рок-музики, які вірять у Бога",
-   "Blabbermouth",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://blabbermouth.net/news/p-o-d-s-sonny-sandoval-i-am-on-a-text-group-with-some-of-the-biggest-rock-stars-who-love-god",
-    "orig": "P.O.D.'s SONNY SANDOVAL: 'I Am On A Text Group With Some Of The Biggest Rock Stars' Who 'Love God'"
-   }
-  ],
   [
    1795321991.1755865,
    6641,
@@ -8337,7 +8305,6 @@
    "Product Hunt",
    {
     "also": [],
-    "caption": "💾 <b>Пошук науковців за допомогою Context.dev</b>\n\nЯк знайти наукову статтю, якщо пам&#x27;ятаєте лише частину деталей\n\n🔗 <a href=\"https://www.producthunt.com/products/context-dev\">Product Hunt</a> · #софт",
     "kind": "text",
     "link": "https://www.producthunt.com/products/context-dev",
     "orig": "Scholar Search by Context.dev"
@@ -8351,7 +8318,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Британія створить винищувач 6-го покоління GCAP за допомогою ШІ</b>\n\nМіністерство оборони Великої Британії планує використовувати агентний штучний інтелект для проєктування, випробування та модернізації свого бойового авіаційного комплексу наступного покоління. Це передбачає Стратегія цифрової інженерії Future Combat Air System (FCAS), яку відомство оприлюднило 24 листопада. Ключовим елементом цієї системи є винищувач шостого покоління, який Британія розробляє разом з Японією та Італією в межах програми GCAP.\n\n🔗 <a href=\"https://itc.ua/ua/novini/brytaniya-stvoryt-vynyshhuvach-6-go-pokolinnya-gcap-za-dopomogoyu-shi/\">ITC.ua</a> · #ШІ",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/brytaniya-stvoryt-vynyshhuvach-6-go-pokolinnya-gcap-za-dopomogoyu-shi/",
     "orig": "Британія створить винищувач 6-го покоління GCAP за допомогою ШІ"
@@ -9106,7 +9072,12 @@
    "Чесна прогулянка (PP Studio)",
    "PlayUA",
    {
-    "also": [],
+    "also": [
+     [
+      "ThePRP",
+      "https://www.theprp.com/2026/11/29/news/far-less-have-been-in-the-studio-demoing-new-material/"
+     ]
+    ],
     "caption": "🎮 <b>Чесна прогулянка (PP Studio)</b>\n\nМожливо, вам знайоме це відчуття… Спецвипуск веб-серіала “Відром“ на Noirvember. PP Studio на різних платформах: Instagram, Facebook, YouTube.\n\n🔗 <a href=\"https://playua.net/chesna-progulyanka-pp-studio/\">PlayUA</a> · #ігри",
     "kind": "photo",
     "link": "https://playua.net/chesna-progulyanka-pp-studio/",
@@ -9196,6 +9167,34 @@
     "link": "https://deadline.com/2026/11/aaron-rodgers-mike-mccarthy-steelers-media-storm-1237235011/",
     "orig": "Aaron Rodgers-Steelers Media Storm Enters Second Week, Shows Little Sign Of Slowing Down"
    }
+  ],
+  [
+   1796013120.7846158,
+   7349,
+   "🎮",
+   "Саундтрек до Queen's Domain написав новачок",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Саундтрек до <a href=\"https://store.steampowered.com/app/1799840/\">Queen&#x27;s Domain</a> написав новачок</b>\n🕹 <a href=\"https://store.steampowered.com/app/1799840/\">Queen&#x27;s Domain</a> — 470,00₴\n📖 <a href=\"https://telegra.ph/Saundtrek-do-Queens-Domain-napisav-novachok-11-30\">Читати повністю українською</a>\n\nУнікальний саундтрек пригодницької гри Queen&#x27;s Domain із 61 треку створив Ерік Бергер, для якого це був перший досвід композиторства. Розробник вирішив самостійно написати музику, щоб вона максимально відповідала атмосфері та духу гри.\n\n🔗 <a href=\"https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/\">PC Gamer</a> · #ігри #QueensDomain",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+    "orig": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer"
+   }
+  ],
+  [
+   1796013124.3122923,
+   7350,
+   "🤘",
+   "Romero випустили новий сингл “Days Are Roses” за участю Nate Barcalow із Finch",
+   "ThePRP",
+   {
+    "also": [],
+    "caption": "🤘 <b>Romero випустили новий сингл “Days Are Roses” за участю Nate Barcalow із Finch</b>\n\nГурт Romero випустив новий сингл “Days Are Roses”, записаний за участю вокаліста Finch Nate Barcalow. У створенні треку також взяли участь музиканти з Converge, Mutoid Man, Sombra Fatal та Myeverest.\n\n🔗 <a href=\"https://www.theprp.com/2026/11/29/news/romero-converge-ex-mutoid-man-etc-welcome-finchs-nate-barcalow-on-new-track-days-are-roses/\">ThePRP</a> · #музика #Romero",
+    "kind": "photo",
+    "link": "https://www.theprp.com/2026/11/29/news/romero-converge-ex-mutoid-man-etc-welcome-finchs-nate-barcalow-on-new-track-days-are-roses/",
+    "orig": "Romero (Converge, Ex-Mutoid Man, Etc.) Welcome Finch’s Nate Barcalow On New Track “Days Are Roses”"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9274,10 +9273,9 @@
    1795941083.498546
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1795923126.9519026,
-   1795925062.229508,
    1795950179.426063,
-   1796006341.4934678
+   1796006341.4934678,
+   1796013120.7848568
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1795937652.0911286,
@@ -9416,10 +9414,7 @@
    1795851081.6893666
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
-   1795737738.2513306,
-   1795744144.6732674,
-   1795746678.0431907,
-   1795752216.2894971
+   1796013124.3125463
   ],
   "software|AIN.ua|https://ain.ua/feed/": [
    1795975067.0979934
@@ -9498,6 +9493,7 @@
   "03d1efed32cd145b": 1795957256.031018,
   "03e2f6c846dfae62": 1795536070.620261,
   "03ee526d0ed8fdfa": 1794868348.3863418,
+  "03f209f4d18fb1a2": 1796013124.3125036,
   "040bfd9a76098491": 1794841326.9254682,
   "0431a3df410942d2": 1795149173.4702308,
   "044076a2abaa59c8": 1795510854.5541842,
@@ -9748,6 +9744,7 @@
   "1f060f5beb84aadc": 1795811456.59827,
   "1f13333715503e57": 1795105887.5865674,
   "1f4a336146abe2ab": 1795716209.190702,
+  "1fa6e9319487cd70": 1796013079.0231886,
   "1faf10aa475a92dc": 1795716058.1032677,
   "1fb256ce62b78d40": 1794994393.6393545,
   "1fb920e2264c6a5c": 1794974479.7680006,
@@ -9999,6 +9996,7 @@
   "3a828f83d3420d77": 1795005060.1889544,
   "3ad6dfcbbee37c67": 1794837716.6236005,
   "3b11bc09014e9035": 1795532457.367497,
+  "3b1b50b3f0a33966": 1796013120.7848132,
   "3b201679c54d75e8": 1795534284.16761,
   "3b540482af12224c": 1794981744.9886048,
   "3b60d83aa5c78632": 1795377657.419943,
@@ -10413,6 +10411,7 @@
   "67965f016a2c2120": 1795008653.7476661,
   "67b0f27f30f7ad91": 1795921702.501284,
   "67bd9e39f1f0aaa9": 1795168853.9241796,
+  "6825155c5b247d9c": 1796013078.5526316,
   "6830423723d9c8d8": 1795330959.0186293,
   "68321c890662ccae": 1794985293.465611,
   "68568fa319868a72": 1795226458.765301,
@@ -10454,7 +10453,6 @@
   "6b419b52338881d4": 1795451466.621939,
   "6b443038782082d8": 1795201509.537692,
   "6b549b93791719aa": 1795519887.1194704,
-  "6b55fa25bf5d35d1": 1794803489.1798482,
   "6b82329dd5cf29f3": 1795997165.7595208,
   "6ba3a23fa211ace0": 1794866643.4631548,
   "6bafffd953461dc6": 1795977336.2141669,
@@ -10682,7 +10680,6 @@
   "81fa9d8f96e0c5f4": 1795285856.5140746,
   "821207bbd38f582e": 1795608099.5116847,
   "821365a87a80db52": 1796000618.4649343,
-  "82307797187afb2a": 1794803486.1178198,
   "8259a40d83b8f10a": 1795280454.879558,
   "826d29550a05cd7e": 1794979908.303383,
   "82b66046a6494248": 1794871890.616934,
@@ -12327,7 +12324,7 @@
   ],
   "artists_checked": 1796009721.4832458,
   "blocked_until": 1796008167.0783684,
-  "cursor": 125,
+  "cursor": 135,
   "digest_week": "2026-W48",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13090,15 +13087,16 @@
    "Distorted Sound": 5,
    "Insider Gaming": 1,
    "Lambgoat": 3,
-   "PC Gamer": 1,
+   "PC Gamer": 2,
    "PlayUA": 2,
    "Polygon": 3,
+   "ThePRP": 1,
    "Variety": 1
   },
   "translators": {
    "DeepL": 1,
    "gemini-flash-latest": 1,
-   "gemini-flash-lite-latest": 18,
+   "gemini-flash-lite-latest": 21,
    "gemma-4-26b-a4b-it": 9,
    "gemma-4-31b-it": 6
   },
@@ -16139,17 +16137,10 @@
   1795935748.1178763,
   1795970001.8855412,
   1795998598.8683698,
-  1796000618.1000566
+  1796000618.1000566,
+  1796013120.3216236
  ],
  "titles": [
-  [
-   1795838722.1734738,
-   "Ignite deliver latest single, \"Dissonate\", off upcoming new LP"
-  ],
-  [
-   1795840275.058854,
-   "BET Announces New Chaka Khan Humanitarian Prize At Friday’s Soul Train Awards"
-  ],
   [
    1795840484.9436681,
    "Dimmu Borgir on criticism and how satanic black metal should be"
@@ -16737,17 +16728,17 @@
   [
    1796011390.6465268,
    "Aaron Rodgers-Steelers Media Storm Enters Second Week, Shows Little Sign Of Slowing Down"
+  ],
+  [
+   1796013120.7848144,
+   "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer"
+  ],
+  [
+   1796013124.312505,
+   "Romero (Converge, Ex-Mutoid Man, Etc.) Welcome Finch’s Nate Barcalow On New Track “Days Are Roses”"
   ]
  ],
  "titles_uk": [
-  [
-   1795838722.1734743,
-   "Ignite представили новий сингл «Dissonate» та кліп до нього"
-  ],
-  [
-   1795840275.0588546,
-   "BET заснувала гуманітарну премію імені Chaka Khan"
-  ],
   [
    1795840484.9436693,
    "Dimmu Borgir про критику та суть сатанинського black metal"
@@ -17335,6 +17326,14 @@
   [
    1796011390.6465275,
    "Конфлікт між Aaron Rodgers та Mike McCarthy триває другий тиждень"
+  ],
+  [
+   1796013120.7848148,
+   "Саундтрек до Queen's Domain написав новачок"
+  ],
+  [
+   1796013124.3125055,
+   "Romero випустили новий сингл “Days Are Roses” за участю Nate Barcalow із Finch"
   ]
  ],
  "ukrainian": {
