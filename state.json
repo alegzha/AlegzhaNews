@@ -2,7 +2,7 @@
  "alerts": {},
  "daily_digest_date": "2026-11-29",
  "freebies": {
-  "last_check": 1796025983.2473872,
+  "last_check": 1796034890.6289084,
   "seen": {
    "3426": 1793288201.2109208,
    "3716": 1792306888.9735367,
@@ -34,10 +34,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-30 09:32 UTC",
-  "gemini_error": "",
+  "at": "2026-11-30 10:34 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
+   "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
@@ -45,45 +46,6 @@
   ]
  },
  "post_log": [
-  [
-   1795341793.5306718,
-   6656,
-   "🎬",
-   "SXSW став партнером єгипетського фестивалю UTH",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/global/sxsw-partnership-egypt-uth-festival-youth-culture-1236955220/",
-    "orig": "SXSW Forges Partnership With Egypt’s UTH Festival Dedicated to Youth Culture"
-   }
-  ],
-  [
-   1795341795.5156832,
-   6657,
-   "🤖",
-   "Signal обмежить створення скриншотів на смартфонах, щоб захистити листування від ШІ",
-   "AIN.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://ain.ua/2026/11/20/signal-obmezit-stvorennia-skrinsotiv-na-smartfonax-shhob-zaxistiti-listuvannia-vid-si/",
-    "orig": "Signal обмежить створення скриншотів на смартфонах, щоб захистити листування від ШІ"
-   }
-  ],
-  [
-   1795341888.547384,
-   6658,
-   "🤘",
-   "Firewind та Powerglove анонсували спільний тур Північною Америкою",
-   "Distorted Sound",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://distortedsoundmag.com/firewind-and-powerglove-announce-co-headline-north-american-tour/",
-    "orig": "Firewind and Powerglove announce co-headline North American tour"
-   }
-  ],
   [
    1795343877.8386095,
    6659,
@@ -8427,9 +8389,12 @@
      [
       "PC Gamer",
       "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
+     ],
+     [
+      "ITC.ua",
+      "https://itc.ua/ua/novini/bethesda-nikhto-nikogo-ne-zmushuye-fallout-elder-scrolls-vi/"
      ]
     ],
-    "caption": "🎮 <b>Тодд Говард запевнив, що розробка The Elder Scrolls 6: Sentinel іде за планом</b>\n\nГлава Bethesda Тодд Говард повідомив, що розробка The Elder Scrolls 6: Sentinel іде згідно з планом. Більшість працівників студії працюють над проєктом, а дія відбуватиметься в Hammerfell. Точну дату виходу гри поки не розкрили.\n\n🔗 <a href=\"https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be\">IGN</a> · #ігри #Bethesda #TheElderScrolls",
     "kind": "photo",
     "link": "https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be",
     "orig": "Todd Howard Promises The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip,' Says Bethesda Is Where It 'Planned to Be'"
@@ -8443,7 +8408,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Воєнна драма The Mosquito Bowl із Ніколасом Галлітіном стала хітом Netflix</b>\n\nФільм The Mosquito Bowl про солдатів під час Другої світової війни став популярним на Netflix, очоливши чарти у семи країнах. Режисер Пітер Берг зняв екранізацію роману Базза Біссінгера про футбольний матч морпіхів у 1944 році та їхній досвід на полі бою. У головних ролях знялися Ніколас Галлітін та Білл Скарсгард.\n\n🔗 <a href=\"https://www.slashfilm.com/2330287/nicholas-galitzine-war-movie-the-mosquito-bowl-streaming-netflix/\">/Film</a> · #кіно_і_серіали #Netflix #TheMosquitoBowl",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2330287/nicholas-galitzine-war-movie-the-mosquito-bowl-streaming-netflix/",
     "orig": "Nicholas Galitzine's 127-Minute War Movie Is One Of Netflix's Biggest Streaming Hits"
@@ -9077,7 +9041,12 @@
    "Ілон Маск звинувачує Claude у «саботажі»: модель навмисно погіршує певні відповіді",
    "ITC.ua",
    {
-    "also": [],
+    "also": [
+     [
+      "GitHub Trending",
+      "https://github.com/elementalsouls/Claude-BugHunter"
+     ]
+    ],
     "caption": "🤖 <b>Ілон Маск звинувачує Claude у «саботажі»: модель навмисно погіршує певні відповіді</b>\n\nІлон Маск у соцмережі X розповів про «саботаж» з боку Claude. При цьому Anthropic винаймає в його компанії обчислювальні потужності на мільярди доларів на місяць.\n\n🔗 <a href=\"https://highload.tech/uk/ilon-mask-zvynuvachuye-claude-u-sabotazhi-model-navmysno-pogirshuye-pevni-vidpovidi/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/ilon-mask-zvynuvachuye-claude-u-sabotazhi-model-navmysno-pogirshuye-pevni-vidpovidi/#new_tab",
@@ -9279,6 +9248,34 @@
     "link": "https://itc.ua/ua/novini/patchy-bezplatna-alternatyva-photoshop-psd-98-7/",
     "orig": "Безплатна альтернатива Photoshop працює на Windows, macOS, Linux та у браузері"
    }
+  ],
+  [
+   1796034695.910466,
+   7374,
+   "🤖",
+   "Principal Asset Management радить зберігати інвестиції в ШІ попри волатильність",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Principal Asset Management радить зберігати інвестиції в ШІ попри волатильність</b>\n\nГоловна глобальна стратегиня Principal Asset Management Сіма Шах радить утримувати акції американських компаній і зберігати експозицію на ШІ-сектор. Попри побоювання щодо політики Федеральної резервної системи та невизначеність інвестицій, експертка закликає спиратися на сектори зростання.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-11-30/principal-s-shah-keep-ai-exposure-brace-for-volatility-video\">Bloomberg</a> · #ШІ #AI",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-11-30/principal-s-shah-keep-ai-exposure-brace-for-volatility-video",
+    "orig": "Principal's Shah Says Keep AI Exposure, Brace for Volatility"
+   }
+  ],
+  [
+   1796034881.8393574,
+   7375,
+   "🎮",
+   "У Jagex стався витік даних: гравцям RuneScape радять змінити паролі",
+   "Rock Paper Shotgun",
+   {
+    "also": [],
+    "caption": "🎮 <b>У Jagex стався витік даних: гравцям RuneScape радять змінити паролі</b>\n\nРозробники RuneScape підтвердили витік даних. Невідомі могли отримати доступ до електронних адрес, хешованих паролів та токенів автентифікації гравців. Студія заявила, що ситуацію вже локалізовано, проте закликає користувачів оновити дані для входу та остерігатися фішингу\n\n🔗 <a href=\"https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing\">Rock Paper Shotgun</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
+    "orig": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9286,7 +9283,8 @@
    1795721475.7204225
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1795991503.596423
+   1795991503.596423,
+   1796034695.9107177
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1795717876.4776678,
@@ -9373,10 +9371,7 @@
    1796022296.350301
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
-   1795885407.176834,
-   1795892497.3017037,
-   1795903293.8236053,
-   1795907023.3876083
+   1796034881.8396015
   ],
   "games|SteamDB|https://bsky.app/profile/steamdb.info/rss": [
    1795968319.1319335
@@ -9875,7 +9870,6 @@
   "2687c11eafa3bf2e": 1795804274.6088061,
   "269e88e8bf42cecb": 1795194077.8276596,
   "26be0405094b47fb": 1795323740.4129944,
-  "26d2320c8c034d0b": 1794825085.8859608,
   "26efec1fecae59a2": 1795554093.1638534,
   "270089b6c4abd78f": 1795510886.620585,
   "2705c88e0a367dd4": 1795008701.2971165,
@@ -10007,6 +10001,7 @@
   "348b7231caca9ba2": 1795843991.7652683,
   "34de26b3a6821446": 1795872671.297747,
   "351e500a178cbd45": 1794963668.215512,
+  "351f55b3aac70cae": 1796034881.8395576,
   "35284cd9e91b9afb": 1795783349.4949317,
   "352ea413af77e2ad": 1795925003.7528384,
   "35ab349aa9777645": 1795320137.6138074,
@@ -10028,7 +10023,6 @@
   "3750e254f64e7a96": 1795764737.463999,
   "37704206e3110eeb": 1795116654.1601062,
   "377a2cbff027c518": 1795354267.0035863,
-  "3781448153b0315f": 1794823495.8280075,
   "3795745779329dde": 1795791705.8640451,
   "37a8709304e91818": 1795001460.8855703,
   "37b5c9ba93266751": 1795633328.4335182,
@@ -10342,7 +10336,6 @@
   "5a7f3db70cdaee86": 1794879184.689089,
   "5a816630502b807b": 1795172717.2839258,
   "5a9ae3b8ccc53e6e": 1795719723.4086812,
-  "5ac13cd68b665ef0": 1794825090.6416328,
   "5ad82123ba82344c": 1795105867.4596348,
   "5af096ce7060882b": 1795707058.8773746,
   "5af096e49a694176": 1794855717.7101283,
@@ -10913,6 +10906,7 @@
   "95dece6e693f25f3": 1795395681.3621402,
   "95e0723e8343151d": 1795971834.5444734,
   "95e50df688033b27": 1795042855.9275043,
+  "95f082f1f726ca47": 1796034690.7577074,
   "9604b2c5ea31561e": 1795228645.1996634,
   "962c2ff848d0d721": 1795881821.257755,
   "964038f212491432": 1795501888.596877,
@@ -11215,6 +11209,7 @@
   "b3ae0231c981982f": 1794844886.9726446,
   "b3daa2d6912f86dd": 1795064479.5724437,
   "b3f3580418e0f28f": 1795689058.2360141,
+  "b40b52ed9e4ccc44": 1796034695.9106693,
   "b41e2782d523a29d": 1795163455.9823968,
   "b4379cb5c6a0d86e": 1795905354.83441,
   "b43bd61a6e37587e": 1795610014.9278946,
@@ -11406,6 +11401,7 @@
   "c6352192e15b0cea": 1795104287.0355167,
   "c638b111d9b19432": 1795266083.4125357,
   "c64f2b08a7bc4447": 1795396087.7082129,
+  "c6524b3bb676a860": 1796034690.3400395,
   "c668885413064aa1": 1795084733.9857078,
   "c672d4a12025f2b7": 1795909057.197914,
   "c685158dff676eaa": 1795945104.5835266,
@@ -11444,7 +11440,6 @@
   "cac0acbce765ab76": 1794858079.9655144,
   "cac11850d73e9700": 1795557948.939768,
   "cad196686954e8df": 1795680106.6832137,
-  "cae36b629c02a618": 1794825055.973085,
   "cb03ec9b2d435a67": 1795664050.42801,
   "cb08cab5d7e0c702": 1795408345.8540425,
   "cb0e5721666d64e8": 1795934056.2556226,
@@ -11825,7 +11820,6 @@
   "f2f374731e3158ae": 1795396215.5888333,
   "f2f4098b2ec0b8ce": 1795915872.9842534,
   "f2fc0791b2639df1": 1795618855.8470001,
-  "f2fd3668622bccaf": 1794823302.0580728,
   "f321a013f5b012ec": 1795303970.5790293,
   "f38c721f57747dc6": 1795737738.2512836,
   "f3c208ffa2a71075": 1795606436.0267487,
@@ -13157,7 +13151,7 @@
   "sources": {
    "/Film": 2,
    "Blabbermouth": 4,
-   "Bloomberg": 1,
+   "Bloomberg": 2,
    "DOU Gamedev": 1,
    "Deadline": 11,
    "Distorted Sound": 6,
@@ -13171,14 +13165,15 @@
    "PlayUA": 3,
    "Polygon": 5,
    "Product Hunt": 1,
+   "Rock Paper Shotgun": 1,
    "ThePRP": 1,
    "Variety": 4
   },
   "translators": {
    "DeepL": 1,
    "gemini-flash-latest": 1,
-   "gemini-flash-lite-latest": 28,
-   "gemma-4-26b-a4b-it": 13,
+   "gemini-flash-lite-latest": 29,
+   "gemma-4-26b-a4b-it": 14,
    "gemma-4-31b-it": 9
   },
   "week": "2026-W49"
@@ -14589,11 +14584,6 @@
    "",
    1795970006.5830574
   ],
-  "q:game of the year": [
-   1205680,
-   "Game of the Year",
-   1793442681.1337924
-  ],
   "q:game of thrones": [
    208730,
    "Game of Thrones",
@@ -14808,6 +14798,11 @@
    0,
    "",
    1795950076.0075839
+  ],
+  "q:jagex": [
+   0,
+   "",
+   1796034698.0166266
   ],
   "q:jason and lucia": [
    0,
@@ -16213,29 +16208,28 @@
    "technics",
    "technics eah-a1000",
    "авто",
-   "авіація",
+   "автономне керування",
    "бронетехніка",
    "гуманоїдний робот",
    "залізо",
    "кинджал",
    "криптографія",
-   "літак",
    "навушники",
+   "наземні дрони",
    "новини",
+   "нрк",
    "оборонка",
    "огляди",
    "опк",
-   "повітряні сили",
    "росія",
    "с-400",
    "санкції",
+   "сбс зсу",
    "софт",
    "супутники",
    "супутниковий зв'язок",
    "сша",
    "технології",
-   "україна",
-   "швеція",
    "штучний інтелект",
    "єс",
    "іскандер"
@@ -16855,6 +16849,14 @@
   [
    1796032893.1203136,
    "Безплатна альтернатива Photoshop працює на Windows, macOS, Linux та у браузері"
+  ],
+  [
+   1796034695.9106705,
+   "Principal's Shah Says Keep AI Exposure, Brace for Volatility"
+  ],
+  [
+   1796034881.8395593,
+   "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing"
   ]
  ],
  "titles_uk": [
@@ -17465,6 +17467,14 @@
   [
    1796032893.1203144,
    "Безплатна альтернатива Photoshop працює на Windows, macOS, Linux та у браузері"
+  ],
+  [
+   1796034695.9106717,
+   "Principal Asset Management радить зберігати інвестиції в ШІ попри волатильність"
+  ],
+  [
+   1796034881.8395603,
+   "У Jagex стався витік даних: гравцям RuneScape радять змінити паролі"
   ]
  ],
  "ukrainian": {
@@ -19955,7 +19965,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796031131.9362426,
+  "last_check": 1796034890.5024302,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
