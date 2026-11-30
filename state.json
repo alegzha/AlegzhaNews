@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1795996874.6335466
+  }
+ },
  "daily_digest_date": "2026-11-29",
  "freebies": {
   "last_check": 1795995227.3968964,
@@ -34,8 +41,8 @@
   }
  },
  "last_translation": {
-  "at": "2026-11-29 23:33 UTC",
-  "gemini_error": "",
+  "at": "2026-11-30 00:08 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
@@ -47,45 +54,6 @@
   ]
  },
  "post_log": [
-  [
-   1795305751.7075047,
-   6619,
-   "🎬",
-   "Зірка шоу The Vow Джейс Кейтс вибачився за непристойний жест",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/chris-harrison-the-vow-star-apologizes-grabbing-contestant-butt-1237231025/",
-    "orig": "Chris Harrison’s ‘The Vow’ Star Apologizes For Grabbing Contestant’s Butt: “I Made A Mistake”"
-   }
-  ],
-  [
-   1795305838.9510846,
-   6620,
-   "🎮",
-   "Wizards of the Coast передасть авторам D&D усі виплати за авторські права від ШІ",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/rpg/wizards-of-the-coast-to-pass-full-ai-copyright-payout-to-d-and-d-writers/",
-    "orig": "Wizards of the Coast to pass full AI copyright payout to D&D writers"
-   }
-  ],
-  [
-   1795305928.6847062,
-   6621,
-   "🎬",
-   "Девід Фінчер знову застосував генеративний ШІ у новому фільмі",
-   "IndieWire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.indiewire.com/features/craft/generative-ai-tools-david-fincher-cliff-booth-1235229866/",
-    "orig": "If There’s Generative AI in ‘The Mis-Adventures of Cliff Booth,’ It’s Not the First Time David Fincher’s Used It"
-   }
-  ],
   [
    1795307527.7206738,
    6622,
@@ -8308,7 +8276,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Потужні землетруси струснули район Лос-Анджелеса</b>\n\nУ районі Лос-Анджелеса сталися два землетруси, найсильніший з яких мав магнітуду 4.7. Епіцентри знаходилися біля узбережжя Manhattan Beach та Hermosa Beach. Серйозних травм немає, проте в аеропорту LAX зафіксували розбиті вікна та прорив водопроводу.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/\">Variety</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/",
     "orig": "Strong Earthquake Rattles Los Angeles Area"
@@ -8322,7 +8289,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/275850/\">No Man&#x27;s Sky</a> отримає підтримку QSSR на PS5 для покращення якості зображення</b>\n🕹 <a href=\"https://store.steampowered.com/app/275850/\">No Man&#x27;s Sky</a> — 1 125,00₴\n🕹 <a href=\"https://store.steampowered.com/app/1292440/\">Night and Day</a> — 311,00₴ (−25%)\n\nHello Games замінить апскейлінг на базі FSR на нову технологію Sony — Quick Spectral Super Resolution (QSSR). Це забезпечить чіткіші деталі та стабільніше зображення при оптимальній частоті кадрів. Оновлення для PS5 вийде протягом наступних кількох тижнів.\n\n🔗 <a href=\"https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games\">Eurogamer</a> · #ігри #NoMansSky #Sony",
     "kind": "photo",
     "link": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
     "orig": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer"
@@ -8405,7 +8371,12 @@
    "З'явилися кадри геймплею скасованої гри Star Wars: Orca",
    "PC Gamer",
    {
-    "also": [],
+    "also": [
+     [
+      "Polygon",
+      "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/"
+     ]
+    ],
     "caption": "🎮 <b>З&#x27;явилися кадри геймплею скасованої гри Star Wars: Orca</b>\n\nУ мережі оприлюднено трихвилинний геймплейний ролик скасованої гри Star Wars: Orca від EA Vancouver. Проєкт мав базуватися на ассетах попередньої гри Ragtag, але його скасували на користь меншого проєкту для PlayStation 5 та Xbox Series X|S. Наступний проєкт студії, спінофф Battlefront під назвою Viking, також було скасовано.\n\n🔗 <a href=\"https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/\">PC Gamer</a> · #ігри #StarWars #EA",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
@@ -9171,6 +9142,34 @@
     "link": "https://deadline.com/2026/11/judi-dench-the-first-female-m-james-bond-1237234979/",
     "orig": "Judi Dench Looks Back On The Pressure Of Being “M” In The James Bond Films"
    }
+  ],
+  [
+   1795997007.880461,
+   7329,
+   "🎬",
+   "«All Of A Sudden» виходить у прокат: огляд американського бокс-офісу",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>«All Of A Sudden» виходить у прокат: огляд американського бокс-офісу</b>\n\nГучні інді-фільми з чудовими відгуками заповнили кінотеатри на вихідних напередодні премії Gotham Awards\n\n🔗 <a href=\"https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934/",
+    "orig": "‘All Of A Sudden’ Arrives, ‘Elsinore’ Expands In Dense Indie Weekend Ahead Of Gotham Awards — Specialty Box Office"
+   }
+  ],
+  [
+   1795997165.4237788,
+   7330,
+   "🤘",
+   "Ексбарабанщик Slipknot Джей Вайнберг згадав тур із Metallica та виступи в масках",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "⭐ 🤘 <b>Ексбарабанщик Slipknot Джей Вайнберг згадав тур із Metallica та виступи в масках</b>\n\nДжей Вайнберг, колишній барабанщик Slipknot та Suicidal Tendencies, поділився враженнями від турне Metallica «M72». Він відзначив професіоналізм гурту та особливу атмосферу виступів на круглому стадіонній сцені. Також музикант розповів про фізичні труднощі гри в масці та про те, як батьківство змінило його творчі пріоритети.\n\n🔗 <a href=\"https://blabbermouth.net/news/former-slipknot-drummer-jay-weinberg-reflects-on-opening-for-metallica-in-the-round-mask-wearing-rigors-and-fatherhood\">Blabbermouth</a> · #музика #Metallica #Slipknot",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/former-slipknot-drummer-jay-weinberg-reflects-on-opening-for-metallica-in-the-round-mask-wearing-rigors-and-fatherhood",
+    "orig": "Former SLIPKNOT Drummer JAY WEINBERG Reflects On Opening For METALLICA In The Round, Mask-Wearing Rigors And Fatherhood"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9294,7 +9293,6 @@
    1793025225.7726166
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1795909578.2608688,
    1795910671.8548791,
    1795912463.6543899,
    1795916037.9371204,
@@ -9306,7 +9304,8 @@
    1795979068.2337472,
    1795991478.0907423,
    1795995146.9114978,
-   1795995217.7771018
+   1795995217.7771018,
+   1795997007.880712
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1795789899.3146515,
@@ -9332,10 +9331,9 @@
    1795968123.4936266
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
-   1795908993.885205,
-   1795910617.6778247,
    1795917742.3197849,
-   1795934056.2556703
+   1795934056.2556703,
+   1795997165.7595716
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1792663481.2509966
@@ -10424,6 +10422,7 @@
   "6b443038782082d8": 1795201509.537692,
   "6b549b93791719aa": 1795519887.1194704,
   "6b55fa25bf5d35d1": 1794803489.1798482,
+  "6b82329dd5cf29f3": 1795997165.7595208,
   "6ba3a23fa211ace0": 1794866643.4631548,
   "6bafffd953461dc6": 1795977336.2141669,
   "6bba7e58d44edbb2": 1795541457.6312466,
@@ -10557,6 +10556,7 @@
   "795ee1ac9ad510aa": 1795094034.5790455,
   "7966cc479959a31e": 1795604455.3233364,
   "797720852a672e4a": 1795667479.7278543,
+  "79c841dde6137f2d": 1795997304.4575102,
   "79c9d1dfc4b40405": 1795192256.6890233,
   "79d8909366f2b3e6": 1795307621.279421,
   "79ea7102cbd4ce83": 1795494703.878512,
@@ -10589,7 +10589,6 @@
   "7cc0aeac02d93d1d": 1795759275.838278,
   "7cd8cbdc96df0366": 1795930290.4916844,
   "7ceb67d30947352a": 1794790875.7513986,
-  "7cfb4731798252b0": 1794787353.4840808,
   "7d0179b752cf73cb": 1795359679.9831817,
   "7d14349e375cf09f": 1795811456.59827,
   "7d22aaeca2dde5aa": 1795620686.3503275,
@@ -10727,6 +10726,7 @@
   "8b5b670089c2a0b5": 1794789233.0809011,
   "8b5d7036a7a798f4": 1795741253.5375075,
   "8b648218609e950a": 1795559476.8575454,
+  "8b8675c6de952b5d": 1795997007.8806667,
   "8b93cfcbd366393c": 1794875490.1073031,
   "8bcb4c9b6a2acf13": 1795217582.0033872,
   "8bcc595abe240c3b": 1795437092.8483765,
@@ -11415,7 +11415,6 @@
   "d2b43976e57e8460": 1795620660.2160394,
   "d2bf206038dc3bc0": 1794846655.2895768,
   "d2df987ce8fe2f61": 1795100487.7128925,
-  "d325111f039821d9": 1794787350.4929416,
   "d32f734a4c660d06": 1795525257.4294307,
   "d3314acbcaff8eae": 1794963651.1854727,
   "d3362eeed0450381": 1795152758.4494374,
@@ -13048,17 +13047,18 @@
   },
   "sources": {
    "/Film": 1,
+   "Blabbermouth": 1,
    "Bloomberg": 1,
-   "Deadline": 3,
+   "Deadline": 4,
    "Distorted Sound": 3,
    "Insider Gaming": 1,
    "Lambgoat": 2,
    "Polygon": 1
   },
   "translators": {
-   "gemini-flash-lite-latest": 5,
-   "gemma-4-26b-a4b-it": 6,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 6,
+   "gemma-4-26b-a4b-it": 7,
+   "gemma-4-31b-it": 2
   },
   "week": "2026-W49"
  },
@@ -13808,6 +13808,36 @@
    "Call of Duty®: Warzone™",
    1793606482.6005132
   ],
+  "q:canceled": [
+   2651130,
+   "Canceled",
+   1795997170.536263
+  ],
+  "q:canceled ea": [
+   0,
+   "",
+   1795997169.9763012
+  ],
+  "q:canceled ea star": [
+   0,
+   "",
+   1795997169.4524121
+  ],
+  "q:canceled ea star wars": [
+   0,
+   "",
+   1795997168.9264414
+  ],
+  "q:canceled ea star wars game": [
+   0,
+   "",
+   1795997168.431576
+  ],
+  "q:canceled ea star wars game revealed": [
+   0,
+   "",
+   1795997167.8078625
+  ],
   "q:capacity": [
    3317350,
    "Capacity",
@@ -13903,11 +13933,6 @@
    "Columbine",
    1795532499.9640963
   ],
-  "q:common sense": [
-   0,
-   "",
-   1795822340.417541
-  ],
   "q:concern for rumored": [
    0,
    "",
@@ -13917,11 +13942,6 @@
    0,
    "",
    1795869076.8631163
-  ],
-  "q:controls are": [
-   0,
-   "",
-   1795822342.775168
   ],
   "q:counter strike 2": [
    730,
@@ -14067,16 +14087,6 @@
    0,
    "",
    1795833079.4126737
-  ],
-  "q:dev": [
-   0,
-   "",
-   1795822343.9695716
-  ],
-  "q:dev says": [
-   0,
-   "",
-   1795822343.3702147
   ],
   "q:dev's explanation": [
    0,
@@ -14227,6 +14237,26 @@
    0,
    "",
    1795831285.0644312
+  ],
+  "q:ea star": [
+   0,
+   "",
+   1795997172.5779612
+  ],
+  "q:ea star wars": [
+   0,
+   "",
+   1795997172.0396476
+  ],
+  "q:ea star wars game": [
+   0,
+   "",
+   1795997171.5375767
+  ],
+  "q:ea star wars game revealed": [
+   0,
+   "",
+   1795997171.039816
   ],
   "q:elfie": [
    2955180,
@@ -15603,6 +15633,16 @@
    "STAR WARS: Galactic Racer™",
    1794913437.4642582
   ],
+  "q:star wars game revealed": [
+   0,
+   "",
+   1795997173.6491249
+  ],
+  "q:star wars game revealed in huge": [
+   0,
+   "",
+   1795997173.0907843
+  ],
   "q:stardeus": [
    1380910,
    "Stardeus",
@@ -15647,16 +15687,6 @@
    4260840,
    "STRANGER THAN HEAVEN",
    1795822342.216258
-  ],
-  "q:stranger than heaven controls": [
-   0,
-   "",
-   1795822341.6461241
-  ],
-  "q:stranger than heaven controls are": [
-   0,
-   "",
-   1795822341.0180519
   ],
   "q:subnautica 2": [
    1962700,
@@ -15893,11 +15923,6 @@
    "",
    1795937657.2382188
   ],
-  "q:tyler": [
-   390460,
-   "Tyler",
-   1793403098.8882158
-  ],
   "q:unannounced": [
    0,
    "",
@@ -16007,11 +16032,6 @@
    846870,
    "Yooka-Laylee and the Impossible Lair",
    1795824077.3287742
-  ],
-  "q:yooka laylee and the impossible lair dev": [
-   0,
-   "",
-   1795824076.6959956
   ],
   "q:yooka laylee team": [
    0,
@@ -16139,26 +16159,6 @@
   1795970001.8855412
  ],
  "titles": [
-  [
-   1795822433.2552433,
-   "Stranger Than Heaven Controls Are “Common Sense,” Dev Says"
-  ],
-  [
-   1795822501.5619328,
-   "96 Bitter Beings (ex-CKY) announce “Infiltrate•Destroy•Rebuild” 25th anniversary UK tour"
-  ],
-  [
-   1795824086.8702257,
-   "Yooka-Laylee and the Impossible Lair Dev's Explanation for Skipping Xbox Sparks Backlash"
-  ],
-  [
-   1795824090.3887722,
-   "Gayle King Taking Next Week Off From ‘CBS Mornings’ Following Son-In-Law’s Death"
-  ],
-  [
-   1795824128.9415689,
-   "Donald Trump Jr.’s Outrage Gifts Netflix’s ‘Hunting Wives’ Some Priceless Streisand Effect PR"
-  ],
   [
    1795825959.1814847,
    "Official Pokémon Winds and Waves Plushies Revealed"
@@ -16738,29 +16738,17 @@
   [
    1795995217.7770338,
    "Judi Dench Looks Back On The Pressure Of Being “M” In The James Bond Films"
+  ],
+  [
+   1795997007.8806686,
+   "‘All Of A Sudden’ Arrives, ‘Elsinore’ Expands In Dense Indie Weekend Ahead Of Gotham Awards — Specialty Box Office"
+  ],
+  [
+   1795997165.7595243,
+   "Former SLIPKNOT Drummer JAY WEINBERG Reflects On Opening For METALLICA In The Round, Mask-Wearing Rigors And Fatherhood"
   ]
  ],
  "titles_uk": [
-  [
-   1795822433.2552443,
-   "Керівник RGG Studio захистив незвичне керування в Stranger Than Heaven"
-  ],
-  [
-   1795822501.5619338,
-   "96 Bitter Beings анонсували тур Великою Британією до 25-річчя Infiltrate•Destroy•Rebuild"
-  ],
-  [
-   1795824086.8702264,
-   "Студія Playtonic зіткнулася з критикою через відмову від версії Yooka-Laylee and the Impossible Lair для Xbox"
-  ],
-  [
-   1795824090.388773,
-   "Гейл Кінг візьме тижневу відпустку на CBS Mornings через смерть зятя"
-  ],
-  [
-   1795824128.9415693,
-   "Скандал із Дональдом Трампом-молодшим підняв The Hunting Wives у чартах Netflix"
-  ],
   [
    1795825959.1814857,
    "Pokémon представили плюшеві іграшки до Pokémon Winds and Waves"
@@ -17340,6 +17328,14 @@
   [
    1795995217.7770343,
    "Джуді Денч згадала про тиск ролі M у фільмах про James Bond"
+  ],
+  [
+   1795997007.8806694,
+   "«All Of A Sudden» виходить у прокат: огляд американського бокс-офісу"
+  ],
+  [
+   1795997165.7595255,
+   "Ексбарабанщик Slipknot Джей Вайнберг згадав тур із Metallica та виступи в масках"
   ]
  ],
  "ukrainian": {
