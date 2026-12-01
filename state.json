@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1796130095.7187526
+  }
+ },
  "daily_digest_date": "2026-11-30",
  "freebies": {
   "last_check": 1796128325.0707679,
@@ -34,30 +41,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-01 12:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-01 13:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795438887.373189,
-   6752,
-   "🤖",
-   "COMFY хоче доручити ШІ 80% створення коду, тестів і документації. Шукає керівника відділу",
-   "DOU",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://dou.ua/lenta/news/comfy-ai-agents-80-percent-code/",
-    "orig": "COMFY хоче доручити ШІ 80% створення коду, тестів і документації. Шукає керівника відділу"
-   }
-  ],
   [
    1795439291.68912,
    6753,
@@ -8613,7 +8608,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Генрі Роллінз пояснив переїзд до Нешвілла після 40 років у Лос-Анджелесі</b>\n\nКолишній вокаліст Black Flag Генрі Роллінз розповів, чому після 40 років у Лос-Анджелесі переїхав до Нешвілла. Основними причинами стали фінансові міркування, зручніше географічне розташування та розвиток пересувного музею Cool Evidence.\n\n🔗 <a href=\"https://lambgoat.com/news/56125/henry-rollins-elaborates-on-his-choice-to-move-to-nashville-and-leave-la-after-40-years/\">Lambgoat</a> · #музика #HenryRollins #BlackFlag",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56125/henry-rollins-elaborates-on-his-choice-to-move-to-nashville-and-leave-la-after-40-years/",
     "orig": "Henry Rollins elaborates on his choice to move to Nashville and leave LA after 40 years"
@@ -8627,7 +8621,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Голлі Лонгдейл очолила розвиток класичних ігор Blizzard, зокрема StarCraft та Diablo</b>\n\nГоллі Лонгдейл перейшла на нову посаду, де керуватиме ініціативою Franchise Development &amp; Strategic Ventures. Вона формує команду для підтримки та розвитку таких ігор, як Warcraft, StarCraft, Diablo та Heroes of the Storm, а також шукатиме нові способи розширення всесвітів Blizzard.\n\n🔗 <a href=\"https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo\">Eurogamer</a> · #ігри #Blizzard",
     "kind": "photo",
     "link": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
     "orig": "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\""
@@ -9468,6 +9461,34 @@
     "link": "https://highload.tech/uk/nvidia-anonsuvala-nemotron-4-vidkryti-modeli-dlya-shi-agentiv/#new_tab",
     "orig": "NVIDIA анонсувала Nemotron 4: відкриті моделі для агентів і програмування"
    }
+  ],
+  [
+   1796130149.6515894,
+   7481,
+   "🎮",
+   "Анонсовано нову трилогію Professor Layton, дія якої вперше відбуватиметься в Японії",
+   "VGC",
+   {
+    "also": [],
+    "caption": "🎮 <b>Анонсовано нову трилогію Professor Layton, дія якої вперше відбуватиметься в Японії</b>\n\nLevel-5 анонсувала нову трилогію Professor Layton, де події вперше розгортатимуться в Японії. Наступного тижня вийде восьма частина серії — Professor Layton and the New World of Steam. Також компанія працює над ремейком першої гри, реліз якого заплановано на 2027 рік.\n\n🔗 <a href=\"https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/\">VGC</a> · #ігри #ProfessorLayton #Level5",
+    "kind": "photo",
+    "link": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/",
+    "orig": "The ninth Professor Layton game has been announced, and will be set in Japan for the first time"
+   }
+  ],
+  [
+   1796130300.947955,
+   7482,
+   "🎮",
+   "Фанати Critical Role вже здогадалися, кого гратиме Травіс Віллінгем у Campaign 4",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Фанати Critical Role вже здогадалися, кого гратиме Травіс Віллінгем у Campaign 4</b>\n\nВ інтерв&#x27;ю Polygon Аабрія Ієнгар проговорилася, що уважні глядачі вже точно знають, якого персонажа в Critical Role отримав Травіс\n\n🔗 <a href=\"https://www.polygon.com/critical-role-travis-willingham-new-character/\">Polygon</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.polygon.com/critical-role-travis-willingham-new-character/",
+    "orig": "Critical Role Fans Officially Think They Know Who Travis Willingham Is Playing in Campaign 4"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9570,7 +9591,8 @@
    1796081524.5518343,
    1796085253.166987,
    1796104381.4379368,
-   1796119370.248824
+   1796119370.248824,
+   1796130300.9482112
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1796034881.8396015,
@@ -9581,9 +9603,7 @@
    1795968319.1319335
   ],
   "games|VGC|https://www.videogameschronicle.com/feed/": [
-   1795707252.816607,
-   1795732388.9681342,
-   1795781304.907754
+   1796130149.6518738
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1796076081.8975255,
@@ -10170,6 +10190,7 @@
   "2f8e87a0c57291da": 1794963653.7262375,
   "2fa45663b0c3af9d": 1795599058.851747,
   "2ff337a9fc123acd": 1796085282.7743616,
+  "2ffb6ec2cca79b9b": 1796130300.9481664,
   "301e9c99282ec04c": 1795080652.932032,
   "301f468ee8b9ffa3": 1795275057.4489214,
   "302e28319bc0ab8c": 1795626060.0451415,
@@ -10281,7 +10302,6 @@
   "3b9c76519297f6c3": 1796052809.9801092,
   "3bc1f3b5b1abf64e": 1795365269.3428257,
   "3bcce6d74ca02dbd": 1795406479.0217135,
-  "3c28d9c06d808769": 1794918911.241829,
   "3c3eaf69ef8cc48c": 1795809773.1869178,
   "3c6d8a23568e1f90": 1795300262.5494199,
   "3c81bd21a2a8bb66": 1795066295.3549402,
@@ -10290,6 +10310,7 @@
   "3caec65b4e3f6fb2": 1795656740.362352,
   "3cdc1e9688609114": 1795260086.5881538,
   "3ce31539a245c886": 1795374092.4444613,
+  "3ce8398960006112": 1796130060.0608952,
   "3d44dcacb6e9a819": 1795039284.2790308,
   "3d4e52568aedc8f0": 1795588367.9344149,
   "3d60ed7fe7b8c344": 1795840275.0588522,
@@ -10420,6 +10441,7 @@
   "4cc886911f1b9442": 1795800684.9607544,
   "4ce91fd08641cb01": 1795636857.6494942,
   "4d13a487bc5df9a4": 1795676583.5412974,
+  "4d3bede07ba218f6": 1796130060.0608952,
   "4d3c850fb8e3704f": 1795577483.8299608,
   "4d41e70658ad4fda": 1795523467.6205294,
   "4d437422489f52f7": 1795744144.6732347,
@@ -10480,7 +10502,6 @@
   "52bd07850cffa4e0": 1795033859.217856,
   "530445c44caff7bb": 1795536110.6212318,
   "530a03380a212678": 1795002898.9042714,
-  "532838f3e45b08f5": 1794920486.41103,
   "532d6470dc405788": 1795249872.3107543,
   "534b9dffec620175": 1795028455.8508024,
   "536acfb6c695239e": 1795690877.6728508,
@@ -10490,7 +10511,6 @@
   "53b7233a384aa098": 1796043674.6576614,
   "53f804c9fdfe5036": 1795187035.2631474,
   "544396b7298dff1b": 1795282267.5256326,
-  "545e38a10926324b": 1794920510.3703232,
   "5468bcce840467cc": 1795782696.401175,
   "5470111df8825930": 1794961884.5306056,
   "54839cc7c333f5d0": 1795221054.2974577,
@@ -10549,6 +10569,7 @@
   "59db95497983ae04": 1795797055.9880111,
   "59dd9b6d7530d938": 1795916127.9269023,
   "5a166844d0c5aa08": 1796036472.7265308,
+  "5a2c65c03a8380ac": 1796130149.6518292,
   "5a49b7d892eb104a": 1795042855.9275043,
   "5a50b0c50bdaa8f2": 1795073480.8754609,
   "5a5ea12435433997": 1795910456.2231922,
@@ -10647,7 +10668,6 @@
   "6390b50884d7428a": 1795150855.389229,
   "63c6eae86c1e97a9": 1795106159.1350882,
   "63fb1a3be3833345": 1795611751.333816,
-  "6427b0f967c9e6a6": 1794920454.799004,
   "646a9194cd5f53da": 1795885407.1767864,
   "646e07c117caef8a": 1796041963.353582,
   "6482ca1d89e0bb3e": 1795471431.7761016,
@@ -10862,7 +10882,6 @@
   "786b9ed727f62019": 1794972690.7789228,
   "787657c8fa784dc2": 1795917683.463554,
   "788ab5836e20a945": 1795175520.336644,
-  "789655e8ca912d99": 1794918915.4973063,
   "78bf4c326803ceaa": 1795098825.54422,
   "78ce70916882a055": 1795735975.9785287,
   "78d43e6f010eb15b": 1796079819.5135252,
@@ -11094,7 +11113,6 @@
   "90ebb63299ec8ad0": 1795363253.945743,
   "90ebdca55f21f23b": 1795350667.914637,
   "912e4d0980a802df": 1795539683.9859934,
-  "9130ec7cd03a3f9d": 1794920486.4114764,
   "9163af6f61078e0b": 1795100489.5185406,
   "9164c73e8afbc21f": 1795222874.6014023,
   "9168fe3d06913f1d": 1794958379.0945005,
@@ -11217,7 +11235,6 @@
   "9e50fdab136b752a": 1795771970.9481454,
   "9e52213f998a9731": 1795926809.9500892,
   "9e59a41981e0e8f1": 1795527243.1793513,
-  "9e5fb1e477b95fb9": 1794920486.4120889,
   "9e6a327297b64b9b": 1795676524.9488115,
   "9e8afc5b12fe9b3b": 1795275080.273022,
   "9eb1f90b527a2351": 1795385098.7136455,
@@ -11230,7 +11247,6 @@
   "9f53b38428119f41": 1795393941.9547427,
   "9f692b5e51b13008": 1795429936.4390645,
   "9f74f9b4a3619ddd": 1795041093.9003131,
-  "9f753fb3fae6679e": 1794920493.724533,
   "9f7b023d8e900838": 1795269669.4867003,
   "9f7b85cf88a87c90": 1794999653.1275568,
   "9f87bbfcc68042df": 1796104912.7365603,
@@ -11414,6 +11430,7 @@
   "b09e3cd5022c6444": 1795476656.8345494,
   "b09f58cf26bbce22": 1795916216.0736363,
   "b0b9c615c1518dc8": 1795280692.535206,
+  "b0d0ee9eaea1484f": 1796130060.0608952,
   "b0f9d889eb180940": 1796004085.7819855,
   "b13683e199e814bc": 1795781475.2835763,
   "b142d49319b80543": 1794988872.4974785,
@@ -11511,7 +11528,6 @@
   "ba24364777aad6a2": 1796046969.670824,
   "ba4aa020574142fa": 1795487476.1568887,
   "ba68af57f5cc314e": 1795701658.5073392,
-  "ba917f886ce52e90": 1794920454.799004,
   "ba9a4d5bf1804b22": 1795465853.2477036,
   "ba9aa3ec9b51e1a4": 1795998680.8932412,
   "baa0550b9814fd83": 1795084273.2512887,
@@ -13393,16 +13409,16 @@
    "Вішліст Steam": 4
   },
   "filtered": {
-   "/Film": 3,
+   "/Film": 4,
    "Bloomberg": 7,
    "Deadline": 1,
    "Decibel": 1,
    "IGN": 11,
    "IndieWire": 1,
-   "Insider Gaming": 8,
+   "Insider Gaming": 9,
    "Lambgoat": 1,
    "Loudwire": 1,
-   "PC Gamer": 4,
+   "PC Gamer": 5,
    "Polygon": 13,
    "Stereogum": 2,
    "VGC": 8,
@@ -13431,19 +13447,20 @@
    "Neformat": 2,
    "PC Gamer": 4,
    "PlayUA": 3,
-   "Polygon": 9,
+   "Polygon": 10,
    "Product Hunt": 1,
    "Rock Paper Shotgun": 3,
    "The Decoder": 4,
    "ThePRP": 2,
+   "VGC": 1,
    "Variety": 8
   },
   "translators": {
    "DeepL": 3,
    "gemini-flash-latest": 2,
    "gemini-flash-lite-latest": 68,
-   "gemma-4-26b-a4b-it": 36,
-   "gemma-4-31b-it": 32
+   "gemma-4-26b-a4b-it": 37,
+   "gemma-4-31b-it": 33
   },
   "week": "2026-W49"
  },
@@ -14318,6 +14335,26 @@
    "",
    1796095886.3034313
   ],
+  "q:critical role fans": [
+   0,
+   "",
+   1796130153.2106855
+  ],
+  "q:critical role fans officially": [
+   0,
+   "",
+   1796130152.7102833
+  ],
+  "q:critical role fans officially think": [
+   0,
+   "",
+   1796130152.1953828
+  ],
+  "q:critical role fans officially think they": [
+   0,
+   "",
+   1796130151.687332
+  ],
   "q:crowned": [
    4709990,
    "Crowned",
@@ -14627,6 +14664,21 @@
    0,
    "",
    1796088679.8934329
+  ],
+  "q:fans officially think they": [
+   0,
+   "",
+   1796130157.4696503
+  ],
+  "q:fans officially think they know": [
+   0,
+   "",
+   1796130156.812932
+  ],
+  "q:fans officially think they know who": [
+   0,
+   "",
+   1796130156.3049524
   ],
   "q:faraway": [
    2831000,
@@ -14967,6 +15019,11 @@
    0,
    "",
    1796121131.8099222
+  ],
+  "q:layton": [
+   0,
+   "",
+   1796130104.858462
   ],
   "q:legend of zelda": [
    0,
@@ -15508,6 +15565,11 @@
    "",
    1795993557.6329234
   ],
+  "q:professor layton": [
+   0,
+   "",
+   1796130104.2616348
+  ],
   "q:projekt": [
    0,
    "",
@@ -15707,6 +15769,31 @@
    0,
    "",
    1796095889.4091418
+  ],
+  "q:role fans": [
+   0,
+   "",
+   1796130155.7818885
+  ],
+  "q:role fans officially": [
+   0,
+   "",
+   1796130155.279501
+  ],
+  "q:role fans officially think": [
+   0,
+   "",
+   1796130154.7724988
+  ],
+  "q:role fans officially think they": [
+   0,
+   "",
+   1796130154.2322674
+  ],
+  "q:role fans officially think they know": [
+   0,
+   "",
+   1796130153.7279816
   ],
   "q:rts": [
    0,
@@ -16312,6 +16399,7 @@
  "tag_hints": {
   "Mezha": [
    "cursor",
+   "esim",
    "google",
    "grok",
    "grok build",
@@ -16321,17 +16409,14 @@
    "nvidia",
    "rockstar",
    "spacex",
+   "uklon",
    "авіація",
-   "бпла",
-   "вмс зсу",
    "генштаб",
-   "гур",
    "залізо",
    "консолі",
    "космос",
    "литва",
-   "монітори",
-   "морські дрони",
+   "мобільний зв'язок",
    "нато",
    "новини",
    "оборонка",
@@ -16341,8 +16426,8 @@
    "росія",
    "сили оборони",
    "софт",
-   "статті",
    "технології",
+   "україна",
    "штучний інтелект",
    "ігри",
    "інтернет"
@@ -17064,6 +17149,14 @@
   [
    1796128316.2002957,
    "NVIDIA анонсувала Nemotron 4: відкриті моделі для агентів і програмування"
+  ],
+  [
+   1796130149.6518312,
+   "The ninth Professor Layton game has been announced, and will be set in Japan for the first time"
+  ],
+  [
+   1796130300.948168,
+   "Critical Role Fans Officially Think They Know Who Travis Willingham Is Playing in Campaign 4"
   ]
  ],
  "titles_uk": [
@@ -17774,6 +17867,14 @@
   [
    1796128316.2002964,
    "NVIDIA анонсувала Nemotron 4: відкриті моделі для агентів і програмування"
+  ],
+  [
+   1796130149.6518319,
+   "Анонсовано нову трилогію Professor Layton, дія якої вперше відбуватиметься в Японії"
+  ],
+  [
+   1796130300.948169,
+   "Фанати Critical Role вже здогадалися, кого гратиме Травіс Віллінгем у Campaign 4"
   ]
  ],
  "ukrainian": {
