@@ -1,5 +1,30 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1796310162.1216056
+  },
+  "src:games|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1796310088.4141243
+  },
+  "src:movies|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1796310115.6734366
+  },
+  "src:software|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1796310137.7452726
+  }
+ },
  "daily_digest_date": "2026-12-02",
  "freebies": {
   "last_check": 1796304779.0048702,
@@ -35,56 +60,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 14:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-03 15:11 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795618885.3984833,
-   6947,
-   "🎮",
-   "Найкраща гра для фанатів екшенів — Onimusha: Way of the Sword (Rendaros UA)",
-   "PlayUA",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://playua.net/najkrashha-gra-dlya-fanativ-eksheniv-onimusha-way-of-the-sword-rendaros-ua/",
-    "orig": "Найкраща гра для фанатів екшенів — Onimusha: Way of the Sword (Rendaros UA)"
-   }
-  ],
-  [
-   1795618956.1359947,
-   6948,
-   "🎮",
-   "Ігрова індустрія отримає понад £45 млн у межах плану розвитку креативних індустрій",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/gaming-sector-to-benefit-from-funding-package-of-over-45m-as-part-of-creative-industries-sector-plan",
-    "orig": "Gaming sector to benefit from funding package of over £45m as part of Creative Industries Sector Plan"
-   }
-  ],
-  [
-   1795618958.7920597,
-   6949,
-   "🎮",
-   "Звільнили через ШІ — грай у відеоігри: що запропонував керівник Anthropic",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/amodei-videoigry-bezrobittya-shi-wsj/",
-    "orig": "Звільнили через ШІ — грай у відеоігри: що запропонував керівник Anthropic"
-   }
-  ],
   [
    1795620686.3501086,
    6950,
@@ -8752,7 +8740,6 @@
    "Distorted Sound",
    {
     "also": [],
-    "caption": "🤘 <b>Black Coast анонсували новий альбом INVISIBLE SCARS</b>\n🎧 Слухати: <a href=\"https://open.spotify.com/search/Black%20Coast%20INVISIBLE%20SCARS\">Spotify</a> · <a href=\"https://music.youtube.com/search?q=Black%20Coast%20INVISIBLE%20SCARS\">YouTube Music</a>\n\nBlack Coast анонсували другий повноформатний альбом INVISIBLE SCARS, реліз якого заплановано на 14 травня 2027 року. Альбом вийде за підтримки BLOODBLAST, а разом із новиною гурт представив новий сингл Invisible.\n\n🔗 <a href=\"https://distortedsoundmag.com/black-coast-announce-new-album-invisible-scars/\">Distorted Sound</a> · #музика #BlackCoast",
     "kind": "photo",
     "link": "https://distortedsoundmag.com/black-coast-announce-new-album-invisible-scars/",
     "orig": "Black Coast announce new album ‘INVISIBLE SCARS’"
@@ -8766,7 +8753,6 @@
    "IGN",
    {
     "also": [],
-    "caption": "🎮 <b>Звільнення в id Software стали шоком для команди</b>\n\nКолишні розробники id Software розповіли про несподівані та болісні звільнення під час липневої реструктуризації Xbox. Попри невеликий розмір студії та роботу над DLC для нової гри серії Doom, компанія скоротила 136 співробітників.\n\n🔗 <a href=\"https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size\">IGN</a> · #ігри #idSoftware #Xbox",
     "kind": "photo",
     "link": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
     "orig": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size"
@@ -9607,6 +9593,34 @@
     "link": "https://ain.ua/2026/12/03/apple-brakuje-ekraniv-dlia-remontu-skladanogo-iphone-duo-castina-pokupciv-uze-cekaje-na-zaminu/",
     "orig": "Apple бракує екранів для ремонту складаного iPhone Duo: частина покупців уже чекає на заміну"
    }
+  ],
+  [
+   1796310571.8857012,
+   7686,
+   "🎮",
+   "Діно Патті про юристів Playdead: вони були «нещадними бульдогами», що намагалися заплутати суддю",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>Діно Патті про юристів Playdead: вони були «нещадними бульдогами», що намагалися заплутати суддю</b>\n\nПісля трьох днів судових засідань минулого тижня співзасновник Playdead Діно Патті поділився своєю версією подій щодо судового позову про порушення прав інтелектуальної власності, поданого проти нього співзасновником і креативним директором Арнтом Єнсеном.\n\n🔗 <a href=\"https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge\">GamesIndustry.biz</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge",
+    "orig": "Dino Patti: \"Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge\""
+   }
+  ],
+  [
+   1796310673.6328082,
+   7687,
+   "🎮",
+   "Вийшов анонс Rayman Legends Retold на двигуні Snowdrop",
+   "Digital Foundry",
+   {
+    "also": [],
+    "caption": "🎮 <b>Вийшов анонс <a href=\"https://store.steampowered.com/app/4084710/\">Rayman Legends Retold</a> на двигуні Snowdrop</b>\n🕹 <a href=\"https://store.steampowered.com/app/4084710/\">Rayman Legends Retold</a> — ще не вийшла\n\nRayman Legends Retold пропонує альтернативний погляд на оригінальний платформер 2013 року з перенесенням на рушій Snowdrop для PS5, Xbox Series X/S та Switch 2 у 60fps. Розробники від Ubisoft Montpellier та Ubisoft Milan додали нові рівні, музичні етапи, локації та перероблений хаб-світ.\n\n🔗 <a href=\"https://www.digitalfoundry.net/reviews/rayman-legends-retold-a-beautiful-fun-alternative-to-the-2013-original\">Digital Foundry</a> · #ігри #Rayman #Ubisoft",
+    "kind": "photo",
+    "link": "https://www.digitalfoundry.net/reviews/rayman-legends-retold-a-beautiful-fun-alternative-to-the-2013-original",
+    "orig": "Review: Rayman Legends Retold: A Beautiful, Fun Alternative to the 2013 Original"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9657,7 +9671,7 @@
    1796202151.9679961
   ],
   "games|Digital Foundry|https://www.digitalfoundry.net/feed": [
-   1796058262.4046214
+   1796310673.6330616
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
    1796299313.0966475,
@@ -9667,11 +9681,10 @@
    1795658542.3181212
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
-   1796221935.0821438,
-   1796223699.5229325,
    1796227447.7661455,
    1796288480.5379405,
-   1796294029.9586082
+   1796294029.9586082,
+   1796310571.8859653
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796200329.805824,
@@ -10306,7 +10319,6 @@
   "33d67d90093afa10": 1796036472.7267618,
   "33fb1011ed0c0742": 1795809656.078847,
   "33fbff79f18d684b": 1795280454.879558,
-  "343bc93302671639": 1795100487.7113585,
   "345fd25367ec07c8": 1795386833.1763525,
   "3486bfd8f1dd3804": 1795227981.8186276,
   "34871fb69dc681dc": 1795809656.078847,
@@ -10417,6 +10429,7 @@
   "41224f0192363b30": 1795573925.672122,
   "412f52aabd441c50": 1795665775.7838078,
   "414c29ba4691857b": 1796196688.1424131,
+  "4154a0770a40ce98": 1796310571.885922,
   "416bb7b25ad9d034": 1795888912.1919231,
   "41937d1154365cd1": 1796216458.8770342,
   "41a3b738105980c9": 1795203087.458505,
@@ -10705,7 +10718,6 @@
   "5f4037c695c2f6ac": 1795277275.7717788,
   "5f44611f266a7176": 1796301056.8420289,
   "5f46e454047f06cc": 1796268758.3895943,
-  "5f521b871c88a910": 1795100487.7106519,
   "5f57c1c5e3c454a2": 1796270749.0258317,
   "5f5ac26759d8219c": 1795170655.6016555,
   "5f6ddbe03969372d": 1795498391.7007651,
@@ -10886,13 +10898,13 @@
   "7109abbf0ea90c5c": 1796126455.8448067,
   "71109cc71f242a15": 1795478481.2123759,
   "711529974353442d": 1795471479.1393435,
-  "71162aad9bac6a88": 1795100487.7145374,
   "713f6dbda6ec1870": 1796137256.3898299,
   "714031a2104f6454": 1795779056.4356866,
   "7150eea99e4a5123": 1795121160.9480224,
   "71cad9aae14c1682": 1795338504.2785425,
   "71fdec6a7f7b97a1": 1795408443.1460824,
   "7203879df98082f0": 1795298814.8709586,
+  "72103b6d13b503cb": 1796310058.0178583,
   "723f133fa68e96c3": 1795372260.5712729,
   "72586569a7e3b78e": 1795190538.9688873,
   "728bf287f3e7db37": 1796063465.8253171,
@@ -10941,7 +10953,6 @@
   "7879f54a4d055c7e": 1796162481.2954245,
   "788ab5836e20a945": 1795175520.336644,
   "78b0bd23864b3423": 1796263310.3303447,
-  "78bf4c326803ceaa": 1795098825.54422,
   "78ce70916882a055": 1795735975.9785287,
   "78d43e6f010eb15b": 1796079819.5135252,
   "78e64b5cf05f1902": 1796119280.8988621,
@@ -11014,7 +11025,6 @@
   "7f99268308cc6910": 1795896107.64575,
   "7fa3bc1a4ca31470": 1795579313.5807724,
   "7ffc0e977b3be9ff": 1796126857.947865,
-  "8020a0b3f62e6ca6": 1795100456.85752,
   "8056ab7d216cb670": 1795183287.50716,
   "808553e8ab83b011": 1795905215.3708498,
   "80a3f4dc93b20059": 1795132915.5140429,
@@ -11160,7 +11170,6 @@
   "90ebb63299ec8ad0": 1795363253.945743,
   "90ebdca55f21f23b": 1795350667.914637,
   "912e4d0980a802df": 1795539683.9859934,
-  "9163af6f61078e0b": 1795100489.5185406,
   "9164c73e8afbc21f": 1795222874.6014023,
   "91ba2dbeeb6f4207": 1795300262.5494199,
   "91c3e02019455f5b": 1796241973.1703722,
@@ -11169,7 +11178,6 @@
   "9213f57f12a9a2ac": 1796157084.8146312,
   "92190a233975f4bd": 1795386882.0349102,
   "92460a85edc99873": 1795698055.8746934,
-  "926ca9232c128dae": 1795100607.302115,
   "92702c4087c7fa47": 1795932070.070043,
   "9273dee187e93379": 1795914461.3008442,
   "92bf2e5e725eaac4": 1796016654.1390433,
@@ -11340,6 +11348,7 @@
   "a376136cd195a6de": 1795786267.8966155,
   "a3992a976394f65e": 1796218257.1864674,
   "a3b8c68c8b61c087": 1796254256.5942314,
+  "a3bf1296204a36f0": 1796310673.6330194,
   "a439838e8c932501": 1795843949.1277351,
   "a43fd01e23c59d49": 1795365052.7700858,
   "a45eb2763adad2b2": 1795874685.5449924,
@@ -11454,6 +11463,7 @@
   "af2a18e81ffa043e": 1795390379.0757344,
   "af3830161b712a24": 1796009539.9982266,
   "af49298cf98bb258": 1795775462.3648236,
+  "af5b0321d7affe39": 1796310058.0178583,
   "af60c308cb8b1eae": 1795725054.3554904,
   "af7b57f2c9f793e6": 1795777328.5917666,
   "af8e2fd4911ca960": 1795755675.8787036,
@@ -11490,7 +11500,6 @@
   "b2316dd723f8040b": 1796166092.3262334,
   "b26f8c30aa4b6d2d": 1796133680.873045,
   "b2978e8d01be305d": 1795537910.488209,
-  "b29c6b619b90c5e0": 1795100487.7136989,
   "b2a4ed0e83ef860f": 1795307527.7208495,
   "b2ad58bb5781e0e5": 1796196681.7291992,
   "b2f5737097e82503": 1795777306.8244064,
@@ -11555,7 +11564,6 @@
   "b8f5d1e7336b39ab": 1795717874.487969,
   "b91b4f79625bb783": 1796081483.6467695,
   "b91e37091955dce5": 1795896053.6367342,
-  "b92a042427fad4b0": 1795098787.404411,
   "b93b05e5973fbe96": 1795372273.2381911,
   "b96fe73f3d855560": 1795330926.298928,
   "b9a3917ee0adb923": 1795831256.0434089,
@@ -11804,7 +11812,6 @@
   "d28fe934a7d1272c": 1795601002.5972533,
   "d296c7abf457a6d2": 1795618885.3987021,
   "d2b43976e57e8460": 1795620660.2160394,
-  "d2df987ce8fe2f61": 1795100487.7128925,
   "d2f81d06847845de": 1796117484.3844879,
   "d32b6ca6034911bf": 1796142690.8315432,
   "d32f734a4c660d06": 1795525257.4294307,
@@ -11926,7 +11933,6 @@
   "debb052e03097dcf": 1795185082.072191,
   "def08088b0c9e459": 1795707058.8773746,
   "df3b5076857707e8": 1796286688.116889,
-  "df3c5797c30e338d": 1795100487.7132893,
   "df44208b3394f70d": 1795102332.2895555,
   "df4ed901c3e15158": 1795415550.5629163,
   "dfa8b4ae3c654893": 1795105867.4596348,
@@ -12047,7 +12053,6 @@
   "eadbd6d91ead0af2": 1795312933.294345,
   "eb00c529bd3f736f": 1795708945.1372654,
   "eb0c4ee4c503b1c9": 1796254275.7547245,
-  "eb7188a71c381305": 1795100487.7141306,
   "eb75c80d3f05bccf": 1795777351.7163723,
   "eb794a5547005fed": 1795327503.1055524,
   "eb914ac5b3670695": 1795273254.563207,
@@ -12241,6 +12246,7 @@
   "fd93b6eaa2afa7db": 1795678280.261984,
   "fd97a6d57c43f0ea": 1795172937.9451418,
   "fda05d0b0cd988cc": 1795824086.8702247,
+  "fda7ead1889d0a37": 1796310058.0178583,
   "fdf18af8d93777fe": 1796040055.6737425,
   "fe24b349965a7422": 1795219394.4960806,
   "fe3406a94f452d40": 1795987862.4202445,
@@ -13472,12 +13478,12 @@
    "Digital Foundry": 1,
    "IGN": 15,
    "IndieWire": 1,
-   "Insider Gaming": 42,
+   "Insider Gaming": 44,
    "Lambgoat": 1,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 1,
    "PC Gamer": 16,
-   "Polygon": 27,
+   "Polygon": 28,
    "Rock Paper Shotgun": 1,
    "Stereogum": 2,
    "VGC": 20,
@@ -13492,10 +13498,10 @@
    "DOU Gamedev": 3,
    "Deadline": 49,
    "Decibel": 1,
-   "Digital Foundry": 1,
+   "Digital Foundry": 2,
    "Distorted Sound": 9,
    "Eurogamer": 9,
-   "GamesIndustry.biz": 11,
+   "GamesIndustry.biz": 12,
    "GitHub Trending": 7,
    "Hugging Face": 6,
    "IGN": 9,
@@ -13518,10 +13524,10 @@
    "Variety": 20
   },
   "translators": {
-   "DeepL": 11,
+   "DeepL": 12,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 166,
-   "gemma-4-26b-a4b-it": 84,
+   "gemini-flash-lite-latest": 167,
+   "gemma-4-26b-a4b-it": 85,
    "gemma-4-31b-it": 61
   },
   "week": "2026-W49"
@@ -13752,6 +13758,16 @@
    "明星志願2000",
    1793819044.8424327
   ],
+  "q:2013": [
+   0,
+   "",
+   1796310579.2008173
+  ],
+  "q:2013 original": [
+   0,
+   "",
+   1796310578.6680048
+  ],
   "q:2022": [
    1807750,
    "封神榜2022",
@@ -13841,6 +13857,16 @@
    3165340,
    "All Will Rise",
    1795874486.2193863
+  ],
+  "q:alternative to the 2013": [
+   0,
+   "",
+   1796310578.1525893
+  ],
+  "q:alternative to the 2013 original": [
+   0,
+   "",
+   1796310577.5564685
   ],
   "q:announces new satirical open world adventure game": [
    0,
@@ -13976,26 +14002,6 @@
    0,
    "",
    1796175119.1554468
-  ],
-  "q:beyond officially": [
-   0,
-   "",
-   1796137330.8036578
-  ],
-  "q:beyond officially gets": [
-   0,
-   "",
-   1796137330.3104062
-  ],
-  "q:beyond officially gets a release": [
-   0,
-   "",
-   1796137329.730791
-  ],
-  "q:beyond officially gets a release date": [
-   0,
-   "",
-   1796137329.2350929
   ],
   "q:bill": [
    1897470,
@@ -14432,6 +14438,11 @@
    "",
    1796175116.604273
   ],
+  "q:dino patti": [
+   0,
+   "",
+   1796310163.949094
+  ],
   "q:dmz": [
    2650890,
    "DMZ",
@@ -14722,6 +14733,21 @@
    "Frostpunk 2",
    1793729160.9197223
   ],
+  "q:fun alternative": [
+   0,
+   "",
+   1796310577.0511696
+  ],
+  "q:fun alternative to the 2013": [
+   0,
+   "",
+   1796310576.532746
+  ],
+  "q:fun alternative to the 2013 original": [
+   0,
+   "",
+   1796310576.0299087
+  ],
   "q:game of thrones": [
    208730,
    "Game of Thrones",
@@ -14972,30 +14998,10 @@
    "Indiana Jones and the Great Circle",
    1794655882.998761
   ],
-  "q:infinite": [
-   0,
-   "",
-   1796137279.5323997
-  ],
-  "q:infinite warfare": [
-   0,
-   "",
-   1796137278.9118257
-  ],
-  "q:infinity": [
-   0,
-   "",
-   1796137281.1187863
-  ],
   "q:infinity nikki": [
    3164330,
    "Infinity Nikki",
    1794979894.094324
-  ],
-  "q:infinity ward": [
-   0,
-   "",
-   1796137280.5867126
   ],
   "q:invincible": [
    0,
@@ -15086,26 +15092,6 @@
    3073310,
    "K-Pop!",
    1793826091.0230763
-  ],
-  "q:kirby": [
-   0,
-   "",
-   1796137326.7008417
-  ],
-  "q:kirby and the world": [
-   0,
-   "",
-   1796137326.1853487
-  ],
-  "q:kirby and the world beyond": [
-   0,
-   "",
-   1796137325.6783772
-  ],
-  "q:kirby and the world beyond officially": [
-   0,
-   "",
-   1796137325.1647747
   ],
   "q:light a final": [
    0,
@@ -15512,6 +15498,11 @@
    "Path of Exile 2",
    1794009694.6159854
   ],
+  "q:patti": [
+   0,
+   "",
+   1796310164.6195655
+  ],
   "q:piece by piece": [
    3179050,
    "Piece by Piece",
@@ -15551,6 +15542,11 @@
    0,
    "",
    1796263314.9065979
+  ],
+  "q:playdead": [
+   0,
+   "",
+   1796310163.4438298
   ],
   "q:pok": [
    4513280,
@@ -15631,6 +15627,11 @@
    4084710,
    "Rayman Legends Retold",
    1795613571.4574697
+  ],
+  "q:rayman legends retold a beautiful": [
+   0,
+   "",
+   1796310575.5228777
   ],
   "q:rayman legends retold is": [
    0,
@@ -15721,6 +15722,21 @@
    0,
    "",
    1796299320.6256175
+  ],
+  "q:review rayman": [
+   0,
+   "",
+   1796310574.9405084
+  ],
+  "q:review rayman legends": [
+   0,
+   "",
+   1796310574.432041
+  ],
+  "q:review rayman legends retold": [
+   0,
+   "",
+   1796310573.9280279
   ],
   "q:riki": [
    2832370,
@@ -16047,11 +16063,6 @@
    "Walk Hero",
    1796202149.7636957
   ],
-  "q:warfare": [
-   0,
-   "",
-   1796137280.0688338
-  ],
   "q:warlords 4 heroes of etheria": [
    4834780,
    "Warlords IV: Heroes of Etheria",
@@ -16101,31 +16112,6 @@
    0,
    "",
    1796261563.4688392
-  ],
-  "q:workers resources soviet republic": [
-   784150,
-   "Workers & Resources: Soviet Republic",
-   1793716440.2198927
-  ],
-  "q:world beyond": [
-   0,
-   "",
-   1796137328.7445428
-  ],
-  "q:world beyond officially": [
-   0,
-   "",
-   1796137328.2311094
-  ],
-  "q:world beyond officially gets": [
-   0,
-   "",
-   1796137327.727316
-  ],
-  "q:world beyond officially gets a release": [
-   0,
-   "",
-   1796137327.2113166
   ],
   "q:wow forever": [
    0,
@@ -16190,22 +16176,23 @@
  },
  "tag_hints": {
   "Mezha": [
-   "apple",
+   "amd",
    "boe",
-   "fire point",
+   "facebook",
    "google",
    "google meet",
    "himars",
-   "iphone duo",
+   "instagram",
    "lg",
    "lockheed martin",
+   "meta",
    "nvidia",
+   "ryzen",
    "youtube",
-   "балістика",
    "бпла",
    "бізнес",
    "відеодзвінки",
-   "генштаб",
+   "залізо",
    "китай",
    "київ",
    "крилаті ракети",
@@ -16213,14 +16200,14 @@
    "оборонка",
    "платформи",
    "ппо",
+   "процесори",
    "реб",
-   "смартфони",
    "софт",
+   "соціальні мережі",
    "супутники",
    "сша",
    "технології",
    "україна",
-   "фламінго",
    "флеш",
    "чипи",
    "шахед",
@@ -16231,21 +16218,12 @@
   ]
  },
  "telegraph": [
-  1796221934.1468163,
   1796234601.6279485,
   1796265139.2759414,
   1796272290.5416353,
   1796275931.6744492
  ],
  "titles": [
-  [
-   1796137321.3320155,
-   "The making of Infinite Warfare, Call of Duty's most daring and downvoted campaign: 'I think that the folks at Infinity Ward probably thought I was a little crazy when I came in'"
-  ],
-  [
-   1796137423.7698314,
-   "Kirby and the World Beyond Officially Gets a Release Date From Nintendo"
-  ],
   [
    1796139095.0563827,
    "Найвище оцінена Need for Speed тепер працює в браузері: як зіграти в Hot Pursuit 2"
@@ -17013,17 +16991,17 @@
   [
    1796308344.6342883,
    "Apple бракує екранів для ремонту складаного iPhone Duo: частина покупців уже чекає на заміну"
+  ],
+  [
+   1796310571.8859234,
+   "Dino Patti: \"Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge\""
+  ],
+  [
+   1796310673.633021,
+   "Review: Rayman Legends Retold: A Beautiful, Fun Alternative to the 2013 Original"
   ]
  ],
  "titles_uk": [
-  [
-   1796137321.3320167,
-   "Створення найамбітнішої та найзаслуженіше задизлайканої кампанії Call of Duty"
-  ],
-  [
-   1796137423.7698321,
-   "Nintendo оголосила дату виходу Kirby and the World Beyond"
-  ],
   [
    1796139095.056384,
    "Найвище оцінена Need for Speed тепер працює в браузері: як зіграти в Hot Pursuit 2"
@@ -17791,6 +17769,14 @@
   [
    1796308344.6342895,
    "Apple бракує екранів для ремонту складаного iPhone Duo: частина покупців уже чекає на заміну"
+  ],
+  [
+   1796310571.8859243,
+   "Діно Патті про юристів Playdead: вони були «нещадними бульдогами», що намагалися заплутати суддю"
+  ],
+  [
+   1796310673.6330223,
+   "Вийшов анонс Rayman Legends Retold на двигуні Snowdrop"
   ]
  ],
  "ukrainian": {
@@ -18371,6 +18357,7 @@
    "4740930": "",
    "4760480": "ia",
    "476600": "",
+   "47890": "",
    "4810650": "is",
    "4817620": "",
    "482400": "",
@@ -18416,6 +18403,7 @@
    "534380": "",
    "5378110": "is",
    "5472080": "is",
+   "548430": "is",
    "552520": "",
    "5527800": "is",
    "552990": "i",
@@ -18490,8 +18478,8 @@
    "9900": "",
    "990080": ""
   },
-  "last_check": 1796288645.5430288,
-  "with_uk": 100
+  "last_check": 1796310685.2964118,
+  "with_uk": 101
  },
  "weekly_releases_week": "2026-W49",
  "wishlist": {
