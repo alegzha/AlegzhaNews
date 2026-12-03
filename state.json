@@ -35,10 +35,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 08:01 UTC",
-  "gemini_error": "",
+  "at": "2026-12-03 09:04 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
+   "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
@@ -46,58 +47,6 @@
   ]
  },
  "post_log": [
-  [
-   1795595796.806726,
-   6921,
-   "🎬",
-   "Нумі Рапас заснувала продюсерську компанію Boom Films для жіночоцентричних проєктів за підтримки Lumina Media Томаса Бенскі",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/global/noomi-rapace-production-company-boom-films-1236956766/",
-    "orig": "Noomi Rapace Launches Production Company Boom Films, Dedicated to Female-Driven Projects and Backed by Thomas Benski’s Lumina Media (EXCLUSIVE)"
-   }
-  ],
-  [
-   1795595930.5959713,
-   6922,
-   "🎬",
-   "Готують документальний фільм про винний регіон Napa Valley",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/napa-valley-wine-region-feature-doc-docsville-pmg-slam-1237232680/",
-    "orig": "Inside Story Of California’s Napa Valley Wine Region Explored In Feature Doc"
-   }
-  ],
-  [
-   1795596448.408416,
-   6923,
-   "💾",
-   "Тест Homa IR",
-   "Product Hunt",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.producthunt.com/products/homa-ir-test",
-    "orig": "Homa IR Test"
-   }
-  ],
-  [
-   1795597289.0746496,
-   6924,
-   "🎮",
-   "Як я створив браузерну гру, у якій донат на ЗСУ відкриває нового персонажа",
-   "DOU Gamedev",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://gamedev.dou.ua/blogs/how-i-made-charity-game/",
-    "orig": "Як я створив браузерну гру, у якій донат на ЗСУ відкриває нового персонажа"
-   }
-  ],
   [
    1795597552.0706763,
    6925,
@@ -8773,7 +8722,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Інститут Клея не знає, кому дати $1 млн за доведення гіпотези Рімана за участі ШІ</b>\n\nМатематик Левент Алпьоге заявив, що розв&#x27;язав вікову задачу за допомогою чатбота Claude від Anthropic. Проте правила премії створювалися до появи ШІ, тому Інститут математики Клея поки не вирішив, хто саме має отримати приз.\n\n🔗 <a href=\"https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/\">The Decoder</a> · #ШІ #Anthropic",
     "kind": "photo",
     "link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
     "orig": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof"
@@ -8787,7 +8735,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>Google запустила розділ Favorites для улюблених сайтів у Пошуку, Discover та режиму ШІ</b>\n\nGoogle Пошук розгортає оновлення, яке дозволить користувачам частіше бачити матеріали з улюблених сайтів у розділі &quot;Головні новини&quot;, стрічці Discover, а також ШІ-видачі в режимах AI Mode та AI Overviews.\n\n🔗 <a href=\"https://mezha.ua/news/google-search-adds-favorites-feature-317792/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/google-search-adds-favorites-feature-317792/",
     "orig": "Google запустила розділ Favorites для улюблених сайтів у Пошуку, Discover та режиму ШІ"
@@ -8856,7 +8803,12 @@
    "Google випустила аудіомоделі Gemini 4 Live та Gemini 4 Live Translate для роботи в реальному часі",
    "The Decoder",
    {
-    "also": [],
+    "also": [
+     [
+      "Mezha",
+      "https://mezha.ua/news/google-gemini-live-4-317814/"
+     ]
+    ],
     "caption": "🤖 <b>Google випустила аудіомоделі Gemini 4 Live та Gemini 4 Live Translate для роботи в реальному часі</b>\n\nGoogle запускає дві нові моделі обробки аудіо в режимі реального часу — Gemini 4 Live та Gemini 4 Live Translate. За даними компанії, Gemini 4 Live починає відповідати за 0,39 секунди, що більш ніж утричі швидше, ніж у попередньої версії, і може говорити без підказки, коли змінюється поле зору камери. За даними Artificial Analysis, ця модель посідає четверте місце в рейтингу обслуговування клієнтів Tau-Voice 2.0.\n\n🔗 <a href=\"https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/\">The Decoder</a> · #ШІ",
     "kind": "photo",
     "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
@@ -9623,6 +9575,34 @@
     "link": "https://mezha.ua/news/anb-zaklikalo-terminovo-posiliti-shifruvannya-317818/",
     "orig": "АНБ закликало терміново посилити шифрування даних через нові відкриття ШІ-компаній"
    }
+  ],
+  [
+   1796288480.5377085,
+   7662,
+   "🎮",
+   "Ден Гаузер йде з посади CEO Twitch",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>Ден Гаузер йде з посади CEO Twitch</b>\n\nДен Гаузер залишає посаду генерального директора Twitch після трьох років роботи на чолі компанії. Він залишиться CEO до призначення наступника, після чого планує приділити час іншим захопленням і власним стримам на платформі.\n\n🔗 <a href=\"https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures\">GamesIndustry.biz</a> · #ігри #Twitch",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
+    "orig": "Twitch CEO Dan Clancy steps down, wants \"time to explore\" other ventures"
+   }
+  ],
+  [
+   1796288634.247834,
+   7663,
+   "🎮",
+   "Міа Малкова стала амбасадором BC.Game",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Міа Малкова стала амбасадором BC.Game</b>\n\nАктриса дорослих фільмів Міа Малкова приєдналася до BC.Game як амбасадор бренду, про що повідомила компанія\n\n🔗 <a href=\"https://insider-gaming.com/mia-malkova-joins-bc-game-as-ambassador/\">Insider Gaming</a> · #ігри",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/mia-malkova-joins-bc-game-as-ambassador/",
+    "orig": "Mia Malkova Joins BC.Game as Ambassador"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9688,7 +9668,8 @@
    1796202147.7663705,
    1796221935.0821438,
    1796223699.5229325,
-   1796227447.7661455
+   1796227447.7661455,
+   1796288480.5379405
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796200329.805824,
@@ -9704,7 +9685,8 @@
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1796206061.1164908,
    1796227371.6967702,
-   1796275973.2009406
+   1796275973.2009406,
+   1796288634.2480538
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1796036476.7062953
@@ -9932,7 +9914,6 @@
   "06745d04fb098838": 1796167880.579219,
   "0676e5e774b0c0e9": 1795942852.9933972,
   "0690c1e404d53c0f": 1795907085.588766,
-  "06948e2ed8c2a27f": 1795078854.576999,
   "06ab79560085083c": 1795327283.0516202,
   "06c06cf8f23def0a": 1796036453.8954287,
   "06d398a66b12cd0f": 1795183335.5979233,
@@ -10308,7 +10289,6 @@
   "306dd097bb8233ad": 1796050911.1734219,
   "3076f18b3f822916": 1796083287.495319,
   "30944cc5c1b58e87": 1796047414.8564901,
-  "30c39f7c0037e24f": 1795078884.037032,
   "30c481d9d2140be9": 1795392283.744128,
   "3106617a6fc02aa8": 1795557658.0006702,
   "3134a64754df1401": 1795183286.971858,
@@ -10325,6 +10305,7 @@
   "32bb715aea56b237": 1795080773.3149936,
   "32be057f3d259eeb": 1796173628.9394374,
   "32f47c2eed707c0b": 1796258041.6772623,
+  "3303084b4ce3153f": 1796288472.39044,
   "330e786c048a86ea": 1795836714.7781675,
   "331afc228741fe35": 1795894254.8774698,
   "33468859003d1c5c": 1796227371.6967251,
@@ -10741,7 +10722,6 @@
   "5ff33f70fd03bee9": 1795408260.7997556,
   "60014e4ba480dc28": 1795356056.5762572,
   "607be02153229428": 1795786267.8966155,
-  "6096cc3a83ecce40": 1795077192.619326,
   "60b76622194bc6de": 1795953841.2913601,
   "60bf22133061e795": 1795559454.9732094,
   "60c6d061b7d68686": 1795150879.178336,
@@ -10955,6 +10935,7 @@
   "76310de56c8ac62e": 1795609879.9105468,
   "76439351dd6b6958": 1795476705.7846272,
   "76483e7f408e18c8": 1795460456.8112307,
+  "7651b8c6c555147f": 1796288634.2480078,
   "768e5600b73c2008": 1795696290.5372956,
   "76c577d8e8080f24": 1795212247.0605948,
   "76cea17eda069bf4": 1795838599.3324518,
@@ -11086,7 +11067,6 @@
   "8388ee38815daaf4": 1795516283.404429,
   "83a89521dbdcd910": 1795937642.4401958,
   "83b2f4c4d4084fec": 1796182340.1302288,
-  "83c18438031440f9": 1795077182.9679258,
   "83f1e3f12fd346e3": 1796214658.2229302,
   "84260ab465fa1f01": 1795627984.6863475,
   "84b00af36c22dd61": 1795186853.8663404,
@@ -11588,7 +11568,6 @@
   "b75cce52d2f5c019": 1795946837.4046745,
   "b760e74150a905e1": 1795437054.9153414,
   "b76b839aca55d595": 1796043702.413519,
-  "b7a6e8b9a3875109": 1795078888.843694,
   "b7b07890d650d949": 1796148061.061062,
   "b7c5ffa09651edba": 1795917742.3197398,
   "b7c75d37cc0580f7": 1795674811.282528,
@@ -11794,6 +11773,7 @@
   "cbd052b6ae6784c2": 1795554066.8746243,
   "cbd79254fb7f3df0": 1795991456.3920739,
   "cc490354d2d98ce4": 1795444286.3161101,
+  "cc5975cf77ca8924": 1796288459.9921045,
   "cc7622dd3d953342": 1795267880.622071,
   "cc7e64cc060f1a5e": 1795773725.6428678,
   "cc9d83e4859eda75": 1795939980.3915522,
@@ -11943,6 +11923,7 @@
   "db29b4eadb1d44ac": 1795869053.2698836,
   "db554fe2504000d1": 1795239214.0430043,
   "db5dc362e86ccdcc": 1795759381.6843016,
+  "db5df2a372e56d00": 1796288480.5378942,
   "db629bcf3001a815": 1796000529.0951538,
   "db8518ed59b9b9d8": 1795852778.2697508,
   "db9a90d7e8e88a5c": 1796258132.6808016,
@@ -12146,6 +12127,7 @@
   "f0b3c7d674b7807f": 1795710657.9819598,
   "f0f25b21a751e58d": 1795838722.1734724,
   "f10eeea6a2217826": 1795672921.892586,
+  "f15c678ed7b3d97f": 1796288472.0586424,
   "f174e59f0f20249b": 1796142668.673408,
   "f1802df8f8de1a9b": 1795366860.0415857,
   "f1863cbdda884dd4": 1795437081.875038,
@@ -12753,7 +12735,7 @@
   ],
   "artists_checked": 1796272333.307662,
   "blocked_until": 1796270779.913224,
-  "cursor": 128,
+  "cursor": 138,
   "digest_week": "2026-W48",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13519,7 +13501,7 @@
    "Lambgoat": 1,
    "Loudwire": 3,
    "PC Gamer": 13,
-   "Polygon": 26,
+   "Polygon": 27,
    "Rock Paper Shotgun": 1,
    "Stereogum": 2,
    "VGC": 18,
@@ -13537,13 +13519,13 @@
    "Digital Foundry": 1,
    "Distorted Sound": 9,
    "Eurogamer": 7,
-   "GamesIndustry.biz": 9,
+   "GamesIndustry.biz": 10,
    "GitHub Trending": 5,
    "Hugging Face": 6,
    "IGN": 9,
    "ITC.ua": 29,
    "IndieWire": 13,
-   "Insider Gaming": 6,
+   "Insider Gaming": 7,
    "Lambgoat": 15,
    "Loudwire": 1,
    "Metal Hammer (Louder)": 11,
@@ -13562,8 +13544,8 @@
   "translators": {
    "DeepL": 11,
    "gemini-flash-latest": 4,
-   "gemini-flash-lite-latest": 159,
-   "gemma-4-26b-a4b-it": 80,
+   "gemini-flash-lite-latest": 160,
+   "gemma-4-26b-a4b-it": 81,
    "gemma-4-31b-it": 59
   },
   "week": "2026-W49"
@@ -13979,6 +13961,11 @@
    "Battleground",
    1795690883.7033238
   ],
+  "q:bc game": [
+   0,
+   "",
+   1796288487.1795819
+  ],
   "q:beautiful light": [
    1313230,
    "Beautiful Light",
@@ -14149,6 +14136,16 @@
    "創業王 CEO",
    1794456080.6666977
   ],
+  "q:ceo dan": [
+   0,
+   "",
+   1796288475.5432491
+  ],
+  "q:ceo dan clancy": [
+   0,
+   "",
+   1796288475.020104
+  ],
   "q:chrono punk": [
    5081550,
    "CHRONO PUNK",
@@ -14168,6 +14165,11 @@
    1903340,
    "Clair Obscur: Expedition 33",
    1795069878.7627897
+  ],
+  "q:clancy": [
+   0,
+   "",
+   1796288476.6765573
   ],
   "q:clank": [
    1722870,
@@ -14333,6 +14335,11 @@
    1091500,
    "Cyberpunk 2077",
    1794825088.4918373
+  ],
+  "q:dan clancy": [
+   0,
+   "",
+   1796288476.147589
   ],
   "q:dark carnival": [
    0,
@@ -15074,6 +15081,16 @@
    "",
    1796133749.4024203
   ],
+  "q:joins": [
+   0,
+   "",
+   1796288486.6739259
+  ],
+  "q:joins bc game": [
+   0,
+   "",
+   1796288486.151486
+  ],
   "q:jurassic world evolution 2": [
    1244460,
    "Jurassic World Evolution 2",
@@ -15159,6 +15176,21 @@
    "LUNA",
    1793919699.612868
   ],
+  "q:malkova": [
+   0,
+   "",
+   1796288485.6542535
+  ],
+  "q:malkova joins": [
+   0,
+   "",
+   1796288485.1527956
+  ],
+  "q:malkova joins bc game": [
+   0,
+   "",
+   1796288484.6536007
+  ],
   "q:mama": [
    4227120,
    "Mama",
@@ -15208,6 +15240,26 @@
    0,
    "",
    1796115686.3974502
+  ],
+  "q:mia": [
+   0,
+   "",
+   1796288484.110809
+  ],
+  "q:mia malkova": [
+   0,
+   "",
+   1796288483.585801
+  ],
+  "q:mia malkova joins": [
+   0,
+   "",
+   1796288483.0636199
+  ],
+  "q:mia malkova joins bc game": [
+   0,
+   "",
+   1796288482.5479643
   ],
   "q:micron": [
    290380,
@@ -15478,11 +15530,6 @@
    2694490,
    "Path of Exile 2",
    1794009694.6159854
-  ],
-  "q:peanut": [
-   1068490,
-   "Peanut",
-   1793694788.444233
   ],
   "q:piece by piece": [
    3179050,
@@ -15954,10 +16001,30 @@
    "Thief: The Dark Project Remastered",
    1796220084.380266
   ],
+  "q:time to explore": [
+   0,
+   "",
+   1796288472.9220102
+  ],
   "q:tomb raider": [
    203160,
    "Tomb Raider Game of the Year",
    1794727882.9234078
+  ],
+  "q:twitch ceo": [
+   0,
+   "",
+   1796288474.5060613
+  ],
+  "q:twitch ceo dan": [
+   0,
+   "",
+   1796288474.0039515
+  ],
+  "q:twitch ceo dan clancy": [
+   0,
+   "",
+   1796288473.4363012
   ],
   "q:undertale": [
    391540,
@@ -16183,9 +16250,9 @@
  "tag_hints": {
   "Mezha": [
    "binance",
+   "gemini",
+   "google",
    "instagram",
-   "openai",
-   "twitch",
    "авто",
    "аоз",
    "безпілотники",
@@ -16200,12 +16267,12 @@
    "кібербезпека",
    "міноборони",
    "новини",
+   "новини партнерів",
    "оборонка",
    "резерв+",
    "софт",
    "соціальні мережі",
    "статті",
-   "стримінгові платформи",
    "танки",
    "україна",
    "штучний інтелект",
@@ -16222,14 +16289,6 @@
   1796275931.6744492
  ],
  "titles": [
-  [
-   1796115683.7398336,
-   "Нові моделі Anthropic чекатимуть 14 днів, перш ніж навчати наступні: чому компанія вводить «обмежувач швидкості» для власного ШІ"
-  ],
-  [
-   1796115687.63401,
-   "«Ми всі помремо, але не скоро». Синематик-артист — про старт у «Кварталі 95», роботу над Metro та майбутнє без джунів"
-  ],
   [
    1796117484.9205828,
    "«Такого ще ніхто не робив»: НРК в ЗСУ проїхав 93% маршруту на ШІ"
@@ -16985,17 +17044,17 @@
   [
    1796286688.1168911,
    "АНБ закликало терміново посилити шифрування даних через нові відкриття ШІ-компаній"
+  ],
+  [
+   1796288480.537896,
+   "Twitch CEO Dan Clancy steps down, wants \"time to explore\" other ventures"
+  ],
+  [
+   1796288634.24801,
+   "Mia Malkova Joins BC.Game as Ambassador"
   ]
  ],
  "titles_uk": [
-  [
-   1796115683.739834,
-   "Нові моделі Anthropic чекатимуть 14 днів, перш ніж навчати наступні: чому компанія вводить «обмежувач швидкості» для власного ШІ"
-  ],
-  [
-   1796115687.6340108,
-   "«Ми всі помремо, але не скоро». Синематик-артист — про старт у «Кварталі 95», роботу над Metro та майбутнє без джунів"
-  ],
   [
    1796117484.9205835,
    "«Такого ще ніхто не робив»: НРК в ЗСУ проїхав 93% маршруту на ШІ"
@@ -17751,6 +17810,14 @@
   [
    1796286688.1168919,
    "АНБ закликало терміново посилити шифрування даних через нові відкриття ШІ-компаній"
+  ],
+  [
+   1796288480.5378969,
+   "Ден Гаузер йде з посади CEO Twitch"
+  ],
+  [
+   1796288634.2480106,
+   "Міа Малкова стала амбасадором BC.Game"
   ]
  ],
  "ukrainian": {
@@ -18259,6 +18326,7 @@
    "3978820": "",
    "3981100": "",
    "4001890": "isa",
+   "4004820": "",
    "400750": "is",
    "4018330": "is",
    "4019220": "",
@@ -18287,6 +18355,7 @@
    "4172450": "",
    "418370": "",
    "4199910": "",
+   "4200960": "",
    "4218360": "",
    "4231820": "",
    "4251460": "",
@@ -18448,7 +18517,7 @@
    "9900": "",
    "990080": ""
   },
-  "last_check": 1796265333.4849377,
+  "last_check": 1796288645.5430288,
   "with_uk": 100
  },
  "weekly_releases_week": "2026-W49",
