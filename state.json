@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|ThePRP|https://www.theprp.com/feed/": {
-   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ThePRP» не працює",
-   "sent": 0,
-   "since": 1796299298.206682
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-02",
  "freebies": {
   "last_check": 1796297597.008476,
@@ -42,44 +35,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 12:03 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-03 12:34 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795609880.27413,
-   6939,
-   "🤖",
-   "ШІ розв'язав задачу, над якою люди билися 47 років — двічі різними моделями",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/shi-za-kilka-dniv-prosunuv-zadachu-1979-roku/",
-    "orig": "ШІ розв'язав задачу, над якою люди билися 47 років — двічі різними моделями"
-   }
-  ],
-  [
-   1795610014.927681,
-   6940,
-   "🎮",
-   "Сервери шутера про динозаврів Exoprimal від Capcom закриють наступного року",
-   "Rock Paper Shotgun",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.rockpapershotgun.com/capcom-dinosaur-shooter-exoprimals-servers-will-go-extinct-next-year-as-shutdown-meteor-looms",
-    "orig": "Capcom dinosaur shooter Exoprimal's servers will go extinct next year, as shutdown meteor looms"
-   }
-  ],
   [
    1795611747.9077218,
    6941,
@@ -8742,7 +8708,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>У &quot;Резерв+&quot; з’явиться спецвідмітка для кандидатів рекрутингового відбору</b>\n\nУ застосунку &quot;Резерв+&quot; з&#x27;явиться спеціальна відмітка &quot;Кандидат рекрутингового відбору&quot; для військовозобов&#x27;язаних, які проходять відбір до обраного підрозділу. Вона підтверджуватиме, що людина вже розпочала процес долучення до війська і допоможе уникнути направлення до іншої військової частини.\n\n🔗 <a href=\"https://mezha.ua/news/reserve-adds-recruitment-status-317812/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/reserve-adds-recruitment-status-317812/",
     "orig": "У \"Резерв+\" з’явиться спецвідмітка для кандидатів рекрутингового відбору"
@@ -8756,7 +8721,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Starz показав тизер-трейлер серіалу Power: Origins</b>\n▶️ <a href=\"https://youtu.be/i6E5zlnnwgM\">Дивитися трейлер</a>\n\nКанал Starz оголосив прем&#x27;єру серіалу Power: Origins на березень. У новому тизері показали, як юні Ghost і Tommy націлилися на імперію свого наставника Kanan. Перший сезон кримінальної драми складатиметься з 18 епізодів.\n\n🔗 <a href=\"https://deadline.com/2026/12/power-origins-teaser-trailer-premiere-window-1237238807/\">Deadline</a> · #кіно_і_серіали #PowerOrigins",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/power-origins-teaser-trailer-premiere-window-1237238807/",
     "orig": "‘Power: Origins’ Teaser Trailer Reveals Ghost & Tommy Are Gunning For Kanan’s Empire; Premiere Window Set"
@@ -9592,6 +9556,34 @@
     "link": "https://www.polygon.com/michael-caine-inception-ending-christopher-nolan/",
     "orig": "Christopher Nolan Revealed His Biggest Sci-Fi Secret to Michael Caine"
    }
+  ],
+  [
+   1796301126.5391178,
+   7677,
+   "🎮",
+   "Sony випустила четверте оновлення прошивки PS5 за шість тижнів для боротьби з джейлбрейком",
+   "VGC",
+   {
+    "also": [],
+    "caption": "🎮 <b>Sony випустила четверте оновлення прошивки PS5 за шість тижнів для боротьби з джейлбрейком</b>\n\nSony випустила нову версію системного програмного забезпечення 26.08-14.40.00 для PS5. Це вже четверте оновлення за останні півтора місяця, спрямоване на підвищення стабільності та безпеки задля протидії хакерам, які намагаються зламати консоль.\n\n🔗 <a href=\"https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/\">VGC</a> · #ігри #Sony #PlayStation",
+    "kind": "photo",
+    "link": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
+    "orig": "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks"
+   }
+  ],
+  [
+   1796301261.3258178,
+   7678,
+   "🎮",
+   "State of Decay 3 знайшла нового видавця та дату раннього доступу",
+   "Rock Paper Shotgun",
+   {
+    "also": [],
+    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/1340720/\">State of Decay 3</a> знайшла нового видавця та дату раннього доступу</b>\n🕹 <a href=\"https://store.steampowered.com/app/1340720/\">State of Decay 3</a> — ще не вийшла\n\nРозробники з Undead Labs залишили Microsoft і Xbox, знайшовши нового видавця в особі Secret Mode. Вихід їхнього зомбі-сувайвалу в ранній доступ у Steam заплановано на 2 березня 2027 року.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date\">Rock Paper Shotgun</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
+    "orig": "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9694,15 +9686,14 @@
    1796299407.897304
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
-   1796207492.7267401,
-   1796213042.6646645
+   1796301261.3260171
   ],
   "games|SteamDB|https://bsky.app/profile/steamdb.info/rss": [
    1795968319.1319335
   ],
   "games|VGC|https://www.videogameschronicle.com/feed/": [
-   1796211147.3099968,
-   1796218289.559105
+   1796218289.559105,
+   1796301126.5393562
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1796265322.4894755,
@@ -10130,7 +10121,6 @@
   "21cc50589efc95a4": 1795217454.61787,
   "21cf949877d47ad2": 1795500082.9158704,
   "21d11a907889b5d9": 1796203859.23239,
-  "21ea1ffdc25552cc": 1795091580.1649384,
   "21f601bc14ebefc3": 1795170780.7427707,
   "21f8f23be99dc4df": 1796139058.8542163,
   "2212b7a5ca8ca798": 1795546859.5531194,
@@ -10301,6 +10291,7 @@
   "3486bfd8f1dd3804": 1795227981.8186276,
   "34871fb69dc681dc": 1795809656.078847,
   "348b7231caca9ba2": 1795843991.7652683,
+  "348cd64c6501f16b": 1796301126.539284,
   "34de26b3a6821446": 1795872671.297747,
   "3504867c0f4d7d3c": 1796083257.6741621,
   "351f55b3aac70cae": 1796034881.8395576,
@@ -10368,7 +10359,6 @@
   "3c4538cc2fc8e617": 1796232676.690883,
   "3c6d8a23568e1f90": 1795300262.5494199,
   "3c9f8bb228a616ed": 1795525625.439463,
-  "3ca8def2211c3892": 1795091455.8380237,
   "3caec65b4e3f6fb2": 1795656740.362352,
   "3cb4d460cc4318aa": 1796170062.4075649,
   "3cdc1e9688609114": 1795260086.5881538,
@@ -10457,6 +10447,7 @@
   "4802beafc6cf73e0": 1795604455.3233364,
   "480ee55127bcb11d": 1795690853.9511383,
   "4832ebc3cee63870": 1795865487.97704,
+  "483ca27ccd2d676a": 1796301056.8420289,
   "484be33331d7f28d": 1795489396.8073578,
   "48c46f4790fcd497": 1795842334.95249,
   "48d02bef0b5df30e": 1796259749.1546779,
@@ -10534,6 +10525,7 @@
   "4efffa2eb80042ff": 1795831355.5669696,
   "4f340a9131799a9d": 1795539658.0331025,
   "4f47c2183fec8c1c": 1795469457.0355752,
+  "4f47d6746ea2ad7d": 1796301261.3259733,
   "4f51a5bc4f5a470f": 1795314690.4972925,
   "4f52185c2addfa80": 1796020256.5951765,
   "4f528a19fed965e4": 1796045674.6592891,
@@ -10627,6 +10619,7 @@
   "59285571b3fe25fa": 1796265372.0311615,
   "59353a3560d59063": 1796211147.3099484,
   "595111f0a8364d8c": 1796029279.9744334,
+  "5997674732cd2f91": 1796301056.8420289,
   "59a21098568062ce": 1795800719.3191867,
   "59ceae0ded9cfabf": 1795275057.4489214,
   "59db95497983ae04": 1795797055.9880111,
@@ -10687,6 +10680,7 @@
   "5f2890763739d2c5": 1795383086.810193,
   "5f3d70f231f7b26d": 1796149854.1390665,
   "5f4037c695c2f6ac": 1795277275.7717788,
+  "5f44611f266a7176": 1796301056.8420289,
   "5f46e454047f06cc": 1796268758.3895943,
   "5f521b871c88a910": 1795100487.7106519,
   "5f57c1c5e3c454a2": 1796270749.0258317,
@@ -10785,7 +10779,6 @@
   "685979783bfabae4": 1795788055.0449126,
   "6868028639bb0d78": 1795201253.256003,
   "686ec95da3ca8b76": 1795431749.1144834,
-  "68ae780c7b749539": 1795091475.6596055,
   "68af6d030c7640b0": 1795539658.0331025,
   "68bd205cc8a1ea5c": 1795186853.8663404,
   "68bd9a8a16a27c1d": 1795849349.9553025,
@@ -10885,7 +10878,6 @@
   "723f133fa68e96c3": 1795372260.5712729,
   "72586569a7e3b78e": 1795190538.9688873,
   "728bf287f3e7db37": 1796063465.8253171,
-  "73242c26032fa66f": 1795091475.6584551,
   "73635f50ed86ca0d": 1795519966.7356188,
   "736a43a5dbf869ee": 1795804254.1806166,
   "737005c69634c59f": 1796045681.5541942,
@@ -11005,7 +10997,6 @@
   "7f99268308cc6910": 1795896107.64575,
   "7fa3bc1a4ca31470": 1795579313.5807724,
   "7ffc0e977b3be9ff": 1796126857.947865,
-  "8011ccba91951021": 1795091475.6579704,
   "8020a0b3f62e6ca6": 1795100456.85752,
   "8056ab7d216cb670": 1795183287.50716,
   "808553e8ab83b011": 1795905215.3708498,
@@ -11467,7 +11458,6 @@
   "b034acdb11e7e218": 1796027474.8650491,
   "b0495668c6c61441": 1796250655.7599945,
   "b05a51106132a1fa": 1795352480.8464117,
-  "b06a5a4736ee8ba8": 1795091577.2385314,
   "b07052648e86a831": 1795757873.3108397,
   "b070544312346c32": 1796045454.9569457,
   "b0838da76a6a729c": 1795444268.4054976,
@@ -12020,7 +12010,6 @@
   "e7ae8631d452ed24": 1795266083.413159,
   "e7b9b2a3f43edde0": 1795462276.9024045,
   "e7c00d9add2a3bf4": 1795516257.382111,
-  "e7dd22a700795b2a": 1795091455.8380237,
   "e7f0035c54ccb231": 1795478667.6758318,
   "e800804fb61601e4": 1796047006.8792505,
   "e80a089effb34585": 1795618880.805241,
@@ -13471,9 +13460,9 @@
    "Deadline": 5,
    "Decibel": 1,
    "Digital Foundry": 1,
-   "IGN": 14,
+   "IGN": 15,
    "IndieWire": 1,
-   "Insider Gaming": 38,
+   "Insider Gaming": 40,
    "Lambgoat": 1,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 1,
@@ -13512,16 +13501,16 @@
    "PlayUA": 5,
    "Polygon": 19,
    "Product Hunt": 3,
-   "Rock Paper Shotgun": 5,
+   "Rock Paper Shotgun": 6,
    "The Decoder": 10,
    "ThePRP": 9,
-   "VGC": 3,
+   "VGC": 4,
    "Variety": 20
   },
   "translators": {
    "DeepL": 11,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 164,
+   "gemini-flash-lite-latest": 166,
    "gemma-4-26b-a4b-it": 84,
    "gemma-4-31b-it": 59
   },
@@ -13807,6 +13796,11 @@
    0,
    "",
    1796203884.1472895
+  ],
+  "q:a bit of a blur": [
+   0,
+   "",
+   1796301128.632264
   ],
   "q:after multiple": [
    0,
@@ -14512,11 +14506,6 @@
    975370,
    "Dwarf Fortress",
    1794672074.7887242
-  ],
-  "q:eclipse": [
-   0,
-   "",
-   1796128276.6160297
   ],
   "q:edgerunners": [
    0,
@@ -15613,16 +15602,6 @@
    "",
    1796205680.867762
   ],
-  "q:quantic": [
-   0,
-   "",
-   1796128277.794999
-  ],
-  "q:quantic dream": [
-   0,
-   "",
-   1796128277.212534
-  ],
   "q:queen's domain": [
    1799840,
    "Queen's Domain",
@@ -15913,16 +15892,6 @@
    "Standard Edition",
    1793797484.0764632
   ],
-  "q:star wars": [
-   0,
-   "",
-   1796128275.4486864
-  ],
-  "q:star wars eclipse": [
-   0,
-   "",
-   1796128274.9168737
-  ],
   "q:star wars galactic racer": [
    4078430,
    "STAR WARS: Galactic Racer™",
@@ -15937,6 +15906,11 @@
    413150,
    "Stardew Valley",
    1794749497.770741
+  ],
+  "q:state of decay 3": [
+   1340720,
+   "State of Decay 3",
+   1796301129.7795641
   ],
   "q:steam deck": [
    1675200,
@@ -16078,11 +16052,6 @@
    "Warlords IV: Heroes of Etheria",
    1795393882.5479772
   ],
-  "q:wars eclipse": [
-   0,
-   "",
-   1796128275.984625
-  ],
   "q:wick": [
    418300,
    "Wick",
@@ -16193,6 +16162,11 @@
    "",
    1796225547.6749988
   ],
+  "q:xboxalypse": [
+   0,
+   "",
+   1796301129.215816
+  ],
   "q:yooka laylee": [
    360830,
    "Yooka-Laylee",
@@ -16253,18 +16227,6 @@
   1796275931.6744492
  ],
  "titles": [
-  [
-   1796126857.947867,
-   "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history"
-  ],
-  [
-   1796128314.0447595,
-   "Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring"
-  ],
-  [
-   1796128316.2002957,
-   "NVIDIA анонсувала Nemotron 4: відкриті моделі для агентів і програмування"
-  ],
   [
    1796130149.6518312,
    "The ninth Professor Layton game has been announced, and will be set in Japan for the first time"
@@ -17024,21 +16986,17 @@
   [
    1796299407.897256,
    "Christopher Nolan Revealed His Biggest Sci-Fi Secret to Michael Caine"
+  ],
+  [
+   1796301126.5392857,
+   "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks"
+  ],
+  [
+   1796301261.325975,
+   "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date"
   ]
  ],
  "titles_uk": [
-  [
-   1796126857.9478676,
-   "Ранній доступ до гри «Warhammer 40,000: Dawn of War 4» користується такою популярністю, що вже став наймасштабнішим за всю історію запуском цієї серії RTS на Steam"
-  ],
-  [
-   1796128314.04476,
-   "Розробку Star Wars Eclipse зачепила реструктуризація Quantic Dream"
-  ],
-  [
-   1796128316.2002964,
-   "NVIDIA анонсувала Nemotron 4: відкриті моделі для агентів і програмування"
-  ],
   [
    1796130149.6518319,
    "Анонсовано нову трилогію Professor Layton, дія якої вперше відбуватиметься в Японії"
@@ -17798,6 +17756,14 @@
   [
    1796299407.8972573,
    "Майкл Кейн розкрив секрет фіналу Inception"
+  ],
+  [
+   1796301126.5392864,
+   "Sony випустила четверте оновлення прошивки PS5 за шість тижнів для боротьби з джейлбрейком"
+  ],
+  [
+   1796301261.325976,
+   "State of Decay 3 знайшла нового видавця та дату раннього доступу"
   ]
  ],
  "ukrainian": {
@@ -20310,7 +20276,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796297596.6000626,
+  "last_check": 1796301270.1562889,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
