@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1796299298.206682
+  }
+ },
  "daily_digest_date": "2026-12-02",
  "freebies": {
   "last_check": 1796297597.008476,
@@ -35,9 +42,9 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 11:33 UTC",
+  "at": "2026-12-03 12:03 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 1
@@ -47,58 +54,6 @@
   ]
  },
  "post_log": [
-  [
-   1795606436.0266232,
-   6935,
-   "🎮",
-   "Dirt Dash, аркадний конкурент Sega Rally від Namco, вперше вийде на домашніх консолях",
-   "VGC",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.videogameschronicle.com/news/dirt-dash-namcos-arcade-rival-to-sega-rally-is-getting-a-home-release-for-the-first-time-ever/",
-    "orig": "Dirt Dash, Namco’s arcade rival to Sega Rally, is getting a home release for the first time ever"
-   }
-  ],
-  [
-   1795606495.332945,
-   6936,
-   "🎮",
-   "Rust впроваджує платний сервіс Rust Premium із кастомізацією персонажів",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/rust-premium-character-customization-details/",
-    "orig": "Rust Will Officially Introduce Premium Paid Service With a Most-Requested Feature"
-   }
-  ],
-  [
-   1795608079.0401137,
-   6937,
-   "💾",
-   "З'їдає до 20 FPS: проблемний драйвер NVIDIA б'є по ігровій продуктивності",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/drajver-nvidia-znyzhuye-fps-u-modern-warfare-4/",
-    "orig": "З'їдає до 20 FPS: проблемний драйвер NVIDIA б'є по ігровій продуктивності"
-   }
-  ],
-  [
-   1795608099.511518,
-   6938,
-   "🤖",
-   "Startup PrismML styskyvaye movnu model Qwen do 5,9 GB",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/",
-    "orig": "PrismML shrinks a 54 GB language model to 5.9 GB by reducing every weight to just three possible values"
-   }
-  ],
   [
    1795609880.27413,
    6939,
@@ -8761,7 +8716,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Сенатор-республіканець заблокував призначення кандидата Трампа до FCC</b>\n\nСпроба адміністрації Трампа призначити третього республіканського комісара до FCC під час роботи сенату наразі забуксувала. Кандидатуру Danielle Thumann Severs висунули на початку цього року, що мало забезпечити республіканцям більшість 3-1 за однієї вакансії\n\n🔗 <a href=\"https://deadline.com/2026/12/trump-fcc-nomination-hold-1237238808/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/trump-fcc-nomination-hold-1237238808/",
     "orig": "GOP Senator Puts Hold On Trump’s Nominee To The FCC"
@@ -8775,7 +8729,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Басист гурту RIOT V Дон Ван Ставерн розповідає про зміну вокаліста та майбутній 18-й студійний альбом</b>\n\nБасист гурту RIOT V Дон Ван Ставерн відверто розповів про раптовий відхід багаторічного фронтмена Тодда Майкла Холла, про те, як італійський співак і гітарист Валентіно Франкавілла вступив у склад гурту, щоб врятувати гастрольні зобов’язання гурту на 2026 рік, а також про те, як філософія написання пісень покійного засновника RIOT Марка Реале продовжує впливати на...\n\n🔗 <a href=\"https://blabbermouth.net/news/riot-v-bassist-don-van-stavern-talks-vocalist-transition-and-upcoming-18th-studio-album\">Blabbermouth</a> · #музика",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/riot-v-bassist-don-van-stavern-talks-vocalist-transition-and-upcoming-18th-studio-album",
     "orig": "RIOT V Bassist DON VAN STAVERN Talks Vocalist Transition And Upcoming 18th Studio Album"
@@ -9611,6 +9564,34 @@
     "link": "https://github.com/openvinotoolkit/openvino",
     "orig": "openvinotoolkit/openvino"
    }
+  ],
+  [
+   1796299313.0963287,
+   7675,
+   "🎮",
+   "Microsoft бореться з маніпуляціями системою досягнень на Xbox",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Microsoft бореться з маніпуляціями системою досягнень на Xbox</b>\n\nMicrosoft змінює правила магазину Xbox задля запобігання штучному збільшенню Gamerscore через дублювання досягнень в однакових іграх на різних платформах. Тепер розробникам заборонено випускати ігри без унікального досвіду як окремі версії з різними списками ачівментів.\n\n🔗 <a href=\"https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft\">Eurogamer</a> · #ігри #Xbox #Microsoft",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft",
+    "orig": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore"
+   }
+  ],
+  [
+   1796299407.8970168,
+   7676,
+   "🎮",
+   "Майкл Кейн розкрив секрет фіналу Inception",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Майкл Кейн розкрив секрет фіналу Inception</b>\n\nМайкл Кейн розкрив секрет фіналу Inception, пояснивши, як Крістофер Нолан допоміг йому зрозуміти реальність подій. За словами актора, режисер зазначив: якщо персонаж перебуває в сцені, то це реальність. Це дає відповідь на питання, чи повернувся Dom Cobb до своїх дітей у кінці стрічки.\n\n🔗 <a href=\"https://www.polygon.com/michael-caine-inception-ending-christopher-nolan/\">Polygon</a> · #ігри #Inception",
+    "kind": "photo",
+    "link": "https://www.polygon.com/michael-caine-inception-ending-christopher-nolan/",
+    "orig": "Christopher Nolan Revealed His Biggest Sci-Fi Secret to Michael Caine"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9664,9 +9645,8 @@
    1796058262.4046214
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1796142749.2261992,
-   1796205998.2545643,
-   1796220180.6462626
+   1796220180.6462626,
+   1796299313.0966475
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1795658542.3181212
@@ -9708,11 +9688,10 @@
    1796292085.1578915
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1796193356.8297951,
-   1796209502.5156534,
    1796220232.67029,
    1796225666.071588,
-   1796263363.9228315
+   1796263363.9228315,
+   1796299407.897304
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1796207492.7267401,
@@ -10013,7 +9992,6 @@
   "112736ec9b3b0db8": 1796216500.3354604,
   "112ceb82b47bef2d": 1795557962.5181015,
   "115c6aa663640fb2": 1795325643.694829,
-  "1169e3acab6ba6fd": 1795089654.0120451,
   "116e8d1fda116d86": 1795163455.9823968,
   "11a34a9dc9233c23": 1795919485.800026,
   "11d30fef53882846": 1795244487.6158328,
@@ -10442,6 +10420,7 @@
   "42a78ea0035323d9": 1795143815.220135,
   "42d2a60bf4fd8aa4": 1795681956.8202906,
   "42f6ce786235c40f": 1796290255.556759,
+  "4301fc57044814e9": 1796299313.0965967,
   "430f54177c96cf76": 1795786267.8966155,
   "431c3a3e53835bd4": 1795838455.4037693,
   "43495398a9236e70": 1795745028.6345856,
@@ -10604,11 +10583,9 @@
   "54b03a299e7e4e7e": 1795487529.6466672,
   "54c18695cf76db75": 1796295656.5954409,
   "54e6c6ba75d1dfbb": 1795471381.9446864,
-  "54fc74513568f025": 1795089708.537198,
   "55129f524b1ef4be": 1795579375.410961,
   "5528ee5e5368e2b2": 1795701658.5073392,
   "55318baf98a2ce75": 1796186081.2771275,
-  "5536b9e33aa62b92": 1795089082.142321,
   "558a00ee09d013a2": 1796207486.4570658,
   "55b882f0cdc9b984": 1796023879.5926805,
   "55ba40a660469cc4": 1795429855.1499202,
@@ -10637,6 +10614,7 @@
   "5872354484dec09d": 1795500082.9161215,
   "5876519fff1e97dc": 1795129523.5830646,
   "587beb3264b9c030": 1796027478.7471404,
+  "588c825f592d4db5": 1796299258.9276042,
   "589a7e824ced98de": 1795572233.210968,
   "58b38eacc14e4806": 1795892497.3016586,
   "58e0a24cf4683c43": 1795624356.7313986,
@@ -11001,7 +10979,6 @@
   "7d4a14b478e3a0bc": 1795109701.6310992,
   "7d6f0364fb7195a8": 1795156389.7652364,
   "7d75fbf5660cfd4c": 1795113261.9904413,
-  "7d9153c0bf2c6f9a": 1795089086.610102,
   "7d9b843b1c65e2ff": 1795689138.1097498,
   "7d9fb16fe51dfeff": 1795510888.5961578,
   "7dce10bc603fd485": 1795420874.9038956,
@@ -11136,7 +11113,6 @@
   "8c3123455fc79fa6": 1796218289.559056,
   "8c37f44cebdbd06e": 1795311254.9923077,
   "8ce253a3f85cd04a": 1796140990.4752069,
-  "8d505fa9b6a387f8": 1795089654.0120451,
   "8d8108772c83326b": 1795770100.1880677,
   "8d99fb491011606c": 1795102261.0800154,
   "8dea90055a7ab594": 1795356056.5762572,
@@ -11618,7 +11594,6 @@
   "bdac3f19fa43946e": 1795311180.7282226,
   "bdad6a1f36107f90": 1796117483.9434142,
   "bdbf7651ea7d7d25": 1795671321.8342478,
-  "bdd1199f666d029f": 1795089808.0403147,
   "bdd1da4d1a543cec": 1795952178.410485,
   "bdf4a0182875f7c7": 1795185063.5654962,
   "be2857cc2f65b8c9": 1795908849.2704608,
@@ -12060,6 +12035,7 @@
   "e8df055e7ed4d81b": 1795440749.402015,
   "e90c1f3062d6e65d": 1796248860.8027291,
   "e910724f800dc0c2": 1795467677.6474686,
+  "e91276a0fe25333f": 1796299407.897254,
   "e925cca1858404ec": 1795793453.8001592,
   "e9266b4ae5601e98": 1795773721.8895974,
   "e96521a20d580530": 1795403186.7103083,
@@ -12287,6 +12263,7 @@
   "ff7fdf61d2bb8ec3": 1796218257.1864674,
   "ff8204ecee7bfea3": 1795365052.7700858,
   "ff89406cdcc84234": 1795964454.0896182,
+  "ffb09a3cce4417ed": 1796299306.6408849,
   "ffb8f21dec9f45a0": 1795345256.5599492,
   "fff13782dcc2aa25": 1795345279.07515
  },
@@ -13496,7 +13473,7 @@
    "Digital Foundry": 1,
    "IGN": 14,
    "IndieWire": 1,
-   "Insider Gaming": 37,
+   "Insider Gaming": 38,
    "Lambgoat": 1,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 1,
@@ -13518,7 +13495,7 @@
    "Decibel": 1,
    "Digital Foundry": 1,
    "Distorted Sound": 9,
-   "Eurogamer": 7,
+   "Eurogamer": 8,
    "GamesIndustry.biz": 11,
    "GitHub Trending": 7,
    "Hugging Face": 6,
@@ -13533,7 +13510,7 @@
    "Neformat": 5,
    "PC Gamer": 11,
    "PlayUA": 5,
-   "Polygon": 18,
+   "Polygon": 19,
    "Product Hunt": 3,
    "Rock Paper Shotgun": 5,
    "The Decoder": 10,
@@ -13544,8 +13521,8 @@
   "translators": {
    "DeepL": 11,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 163,
-   "gemma-4-26b-a4b-it": 83,
+   "gemini-flash-lite-latest": 164,
+   "gemma-4-26b-a4b-it": 84,
    "gemma-4-31b-it": 59
   },
   "week": "2026-W49"
@@ -13696,21 +13673,6 @@
    "Pillars of Eternity II: Deadfire",
    1793880097.5789783
   ],
-  "q:000 dawn": [
-   0,
-   "",
-   1796126488.9267054
-  ],
-  "q:000 dawn of war": [
-   0,
-   "",
-   1796126488.1730578
-  ],
-  "q:000 dawn of war 4": [
-   0,
-   "",
-   1796126487.4419622
-  ],
   "q:007 first light": [
    3768760,
    "007 First Light",
@@ -13765,11 +13727,6 @@
    0,
    "",
    1796261560.8804085
-  ],
-  "q:11": [
-   0,
-   "",
-   1796126482.378182
   ],
   "q:14 years of development": [
    0,
@@ -13840,11 +13797,6 @@
    0,
    "",
    1796211079.8427248
-  ],
-  "q:40": [
-   0,
-   "",
-   1796126486.1180882
   ],
   "q:5": [
    0,
@@ -14166,6 +14118,31 @@
    "",
    1796288475.020104
   ],
+  "q:christopher nolan": [
+   0,
+   "",
+   1796299317.1696725
+  ],
+  "q:christopher nolan revealed": [
+   0,
+   "",
+   1796299316.6736767
+  ],
+  "q:christopher nolan revealed his": [
+   0,
+   "",
+   1796299316.0873194
+  ],
+  "q:christopher nolan revealed his biggest": [
+   0,
+   "",
+   1796299315.590386
+  ],
+  "q:christopher nolan revealed his biggest sci fi": [
+   0,
+   "",
+   1796299315.0914469
+  ],
   "q:chrono punk": [
    5081550,
    "CHRONO PUNK",
@@ -14380,16 +14357,6 @@
    2201320,
    "Date Everything!",
    1793914293.2013562
-  ],
-  "q:dawn of war": [
-   0,
-   "",
-   1796126490.3036544
-  ],
-  "q:dawn of war 4": [
-   0,
-   "",
-   1796126489.4589698
   ],
   "q:deathloop": [
    1252330,
@@ -14766,11 +14733,6 @@
    "Fragmentary",
    1793876540.636054
   ],
-  "q:friendslop": [
-   5019410,
-   "Friendslop",
-   1793707292.0109887
-  ],
   "q:frostpunk 2": [
    1601580,
    "Frostpunk 2",
@@ -14780,6 +14742,11 @@
    208730,
    "Game of Thrones",
    1796022252.6059515
+  ],
+  "q:gamerscore": [
+   0,
+   "",
+   1796299307.3599334
   ],
   "q:games for people who": [
    0,
@@ -15461,6 +15428,36 @@
    "No Man's Sky",
    1795919537.5518806
   ],
+  "q:nolan": [
+   0,
+   "",
+   1796299320.1339998
+  ],
+  "q:nolan revealed": [
+   0,
+   "",
+   1796299319.632796
+  ],
+  "q:nolan revealed his": [
+   0,
+   "",
+   1796299319.1365492
+  ],
+  "q:nolan revealed his biggest": [
+   0,
+   "",
+   1796299318.6472054
+  ],
+  "q:nolan revealed his biggest sci fi": [
+   0,
+   "",
+   1796299318.1532454
+  ],
+  "q:nolan revealed his biggest sci fi secret": [
+   0,
+   "",
+   1796299317.6610622
+  ],
   "q:obsidian": [
    2471130,
    "Obsidian",
@@ -15721,6 +15718,11 @@
    "",
    1796206001.761399
   ],
+  "q:revealed his biggest sci fi secret": [
+   0,
+   "",
+   1796299320.6256175
+  ],
   "q:riki": [
    2832370,
    "RIKI",
@@ -15815,11 +15817,6 @@
    0,
    "",
    1796206004.8115308
-  ],
-  "q:rts": [
-   0,
-   "",
-   1796126491.7423456
   ],
   "q:rust": [
    252490,
@@ -15940,11 +15937,6 @@
    413150,
    "Stardew Valley",
    1794749497.770741
-  ],
-  "q:steam 11": [
-   0,
-   "",
-   1796126481.830125
   ],
   "q:steam deck": [
    1675200,
@@ -16071,11 +16063,6 @@
    "Walk Hero",
    1796202149.7636957
   ],
-  "q:war 4": [
-   0,
-   "",
-   1796126490.8934875
-  ],
   "q:wardogs": [
    1867240,
    "WARDOGS",
@@ -16085,11 +16072,6 @@
    0,
    "",
    1796137280.0688338
-  ],
-  "q:warhammer 40": [
-   0,
-   "",
-   1796126485.599537
   ],
   "q:warlords 4 heroes of etheria": [
    4834780,
@@ -16229,10 +16211,13 @@
  },
  "tag_hints": {
   "Mezha": [
+   "apple",
    "chatgpt",
    "dots",
+   "fire point",
    "gemini",
    "google",
+   "iphone duo",
    "m777",
    "openai",
    "protector",
@@ -16240,10 +16225,8 @@
    "tecno",
    "артилерія",
    "балістика",
-   "безпілотники",
-   "добірка",
-   "енергетика",
-   "китай",
+   "генштаб",
+   "крилаті ракети",
    "кібербезпека",
    "кіно",
    "новини",
@@ -16254,10 +16237,8 @@
    "ппо",
    "смартфони",
    "софт",
-   "статті",
-   "танки",
-   "україна",
    "українська бронетехніка",
+   "фламінго",
    "штучний інтелект",
    "ші-агенти",
    "ізраїль"
@@ -16272,10 +16253,6 @@
   1796275931.6744492
  ],
  "titles": [
-  [
-   1796126482.9879618,
-   "Безкоштовні ігри в Steam: 11 новинок листопада з високими оцінками гравців"
-  ],
   [
    1796126857.947867,
    "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history"
@@ -17039,13 +17016,17 @@
   [
    1796297587.8640418,
    "openvinotoolkit/openvino"
+  ],
+  [
+   1796299313.0965989,
+   "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore"
+  ],
+  [
+   1796299407.897256,
+   "Christopher Nolan Revealed His Biggest Sci-Fi Secret to Michael Caine"
   ]
  ],
  "titles_uk": [
-  [
-   1796126482.987963,
-   "Безкоштовні ігри в Steam: 11 новинок листопада з високими оцінками гравців"
-  ],
   [
    1796126857.9478676,
    "Ранній доступ до гри «Warhammer 40,000: Dawn of War 4» користується такою популярністю, що вже став наймасштабнішим за всю історію запуском цієї серії RTS на Steam"
@@ -17809,6 +17790,14 @@
   [
    1796297587.8640425,
    "Оновлення інструментів та документації OpenVINO"
+  ],
+  [
+   1796299313.0965998,
+   "Microsoft бореться з маніпуляціями системою досягнень на Xbox"
+  ],
+  [
+   1796299407.8972573,
+   "Майкл Кейн розкрив секрет фіналу Inception"
   ]
  ],
  "ukrainian": {
