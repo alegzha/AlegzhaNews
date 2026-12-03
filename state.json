@@ -1,48 +1,5 @@
 {
- "alerts": {
-  "src:ai|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → 503 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1796315501.9210227
-  },
-  "src:games|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → 503 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1796315472.6731126
-  },
-  "src:movies|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → 503 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1796315500.6479938
-  },
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1796315499.517659
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1796315500.5050895
-  },
-  "src:music|ThePRP|https://www.theprp.com/feed/": {
-   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ThePRP» не працює",
-   "sent": 0,
-   "since": 1796315494.147584
-  },
-  "src:software|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → 503 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1796315500.652391
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-02",
  "freebies": {
   "last_check": 1796311929.3751738,
@@ -78,69 +35,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 16:32 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-03 17:04 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795624356.7311728,
-   6954,
-   "🤖",
-   "Nasdaq 100 перейшов у «ведмежий» ринок через побоювання щодо ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-25/nasdaq-100-enters-bear-market-territory-on-ai-angst-video",
-    "orig": "Nasdaq 100 Enters Bear Market Territory as AI Angst Fuels Losses"
-   }
-  ],
-  [
-   1795624430.596564,
-   6955,
-   "🎮",
-   "Team Cherry розповість новини про Hollow Knight: Silksong – Sea of Sorrow у п'ятницю",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/hollow-knight-silksong-sea-of-sorrow-update-coming/",
-    "orig": "Hollow Knight: Silksong – Sea of Sorrow Update Coming Friday"
-   }
-  ],
-  [
-   1795626221.9030848,
-   6956,
-   "💾",
-   "Позов про корпоративне шпигунство в SAP викрив прогалини в розкритті інформації",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/sap-corporate-espionage-complaint-exposes-gaps-in-disclosure",
-    "orig": "SAP Corporate Espionage Complaint Exposes Gaps in Disclosure"
-   }
-  ],
-  [
-   1795626244.9891682,
-   6957,
-   "🤖",
-   "ФРС та страхи перед ШІ сколихнули ринки",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-25/fed-ai-fears-rattle-markets-video",
-    "orig": "Fed, AI Fears Rattle Markets"
-   }
-  ],
   [
    1795627906.6955223,
    6958,
@@ -8808,7 +8714,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "⭐ 🤘 <b>Savage Lands випустили сингл Blind Architects за участі Lena Scissorhands та Fernanda Lira</b>\n\nМетал-колектив Savage Lands під керівництвом Дірка Вербеурена (Megadeth) та Сільвена Демеркастеля випустив сингл Blind Architects та кліп до нього. У записі взяли участь Lena Scissorhands (Infected Rain) та Fernanda Lira (Crypta). Реліз має на меті привернути увагу до організацій Pacific Forest Trust та Bergwaldprojekt.\n\n🔗 <a href=\"https://lambgoat.com/news/56166/savage-lands-team-with-lena-scissorhands-fernanda-lira-on-new-single-blind-architects/\">Lambgoat</a> · #музика #SavageLands",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56166/savage-lands-team-with-lena-scissorhands-fernanda-lira-on-new-single-blind-architects/",
     "orig": "Savage Lands team with Lena Scissorhands & Fernanda Lira on new single, \"Blind Architects\""
@@ -8822,7 +8727,6 @@
    "Decibel",
    {
     "also": [],
-    "caption": "🤘 <b>Grindcore-гурт Naiite презентував новий альбом Risuka</b>\n\nПівденнокорейський гурт Naiite випустив самостійний альбом Risuka. Музика проєкту — це хаотичний grindcore, що за звучанням нагадує Gridlink та Human Remains. Реліз вирізняється надзвичайно інтенсивним звуком та агресивним вокалом.\n\n🔗 <a href=\"https://www.decibelmagazine.com/2026/12/02/blast-worship-naiite/\">Decibel</a> · #музика #Naiite",
     "kind": "photo",
     "link": "https://www.decibelmagazine.com/2026/12/02/blast-worship-naiite/",
     "orig": "Blast Worship: Naiite"
@@ -9672,6 +9576,34 @@
     "link": "https://ain.ua/2026/12/03/cipi-nvidia-vikoristali-dlia-navcannia-si-kitaiskogo-suputnika-iakii-iran-zaluciv-do-atak-na-bazi-ssa/",
     "orig": "Чипи NVIDIA використали для навчання ШІ китайського супутника, який Іран залучив до атак на бази США"
    }
+  ],
+  [
+   1796317401.7816737,
+   7696,
+   "💾",
+   "Meta розглядає створення пристрою, схожого на телефон",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "💾 <b>Meta розглядає створення пристрою, схожого на телефон</b>\n\nКомпанія Meta планує розвивати апаратну стратегію Constellation, створивши пристрій, схожий на телефон, що базуватиметься на Muse. Про це стало відомо під час заходу Meta Connect, де Андрю Босворт продемонстрував VR-окуляри.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse\">Bloomberg</a> · #софт #Meta",
+    "kind": "photo",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+    "orig": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse"
+   }
+  ],
+  [
+   1796317459.3821998,
+   7697,
+   "💾",
+   "Акції квантових компаній зростають на тлі побоювань щодо шифрування через ШІ",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "💾 <b>Акції квантових компаній зростають на тлі побоювань щодо шифрування через ШІ</b>\n\nАкції компаній у сфері кібербезпеки та квантових технологій різко зростають через побоювання, що прогрес у сфері ШІ загрожує цифровому шифруванню. На цьому тлі криптоактиви демонструють падіння.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-03/quantum-stocks-encryption-concern-salesforce-falls-video\">Bloomberg</a> · #софт #CrowdStrike #QuantumComputing",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-stocks-encryption-concern-salesforce-falls-video",
+    "orig": "Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9894,12 +9826,13 @@
    1796308344.6343355
   ],
   "software|Bloomberg|https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss": [
-   1793547082.3914192
+   1796317401.781881
   ],
   "software|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1796241678.5973284,
    1796284913.5842042,
-   1796315535.0325634
+   1796315535.0325634,
+   1796317459.3824396
   ],
   "software|DOU|https://dou.ua/feed/": [
    1794843085.3208008
@@ -10698,6 +10631,7 @@
   "587beb3264b9c030": 1796027478.7471404,
   "588c825f592d4db5": 1796299258.9276042,
   "589a7e824ced98de": 1795572233.210968,
+  "58a24fb380cbc085": 1796317257.383743,
   "58b38eacc14e4806": 1795892497.3016586,
   "58e0a24cf4683c43": 1795624356.7313986,
   "58e3781504357845": 1795131055.6482096,
@@ -10782,6 +10716,7 @@
   "5fdb2c9e7694e917": 1796202151.967954,
   "5ff33f70fd03bee9": 1795408260.7997556,
   "60014e4ba480dc28": 1795356056.5762572,
+  "607796d1452507c5": 1796317257.383743,
   "607be02153229428": 1795786267.8966155,
   "6096cc3a83ecce40": 1796290348.72406,
   "60b76622194bc6de": 1795953841.2913601,
@@ -10811,7 +10746,6 @@
   "6371d5e684400800": 1795564698.2293072,
   "637df1615d6ebb98": 1795860053.5484774,
   "6390b50884d7428a": 1795150855.389229,
-  "63c6eae86c1e97a9": 1795106159.1350882,
   "63cab946e054f947": 1796221876.249794,
   "63fb1a3be3833345": 1795611751.333816,
   "646a9194cd5f53da": 1795885407.1767864,
@@ -11621,6 +11555,7 @@
   "b91e37091955dce5": 1795896053.6367342,
   "b93b05e5973fbe96": 1795372273.2381911,
   "b96fe73f3d855560": 1795330926.298928,
+  "b980fca38ef6f7ba": 1796317401.7818358,
   "b9a3917ee0adb923": 1795831256.0434089,
   "b9aaff8d85e8862c": 1795777257.3700647,
   "b9b7183ab6de00ec": 1795390671.7912314,
@@ -11824,6 +11759,7 @@
   "cde22cffeac53d6e": 1796086863.3820536,
   "ce0525d6b3684094": 1795249978.0018566,
   "ce05cb1b502b883b": 1796045647.7389069,
+  "ce1135eb7b95c59c": 1796317459.382394,
   "ce13cb17fe6f3ec6": 1795723256.2414763,
   "ce37ba0e83d52ab4": 1795132854.102984,
   "ce397a2ef7be80b4": 1795154506.9423568,
@@ -13534,12 +13470,12 @@
    "Digital Foundry": 1,
    "IGN": 15,
    "IndieWire": 1,
-   "Insider Gaming": 46,
+   "Insider Gaming": 47,
    "Lambgoat": 1,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 1,
    "PC Gamer": 16,
-   "Polygon": 29,
+   "Polygon": 30,
    "Rock Paper Shotgun": 1,
    "Stereogum": 2,
    "VGC": 22,
@@ -13549,7 +13485,7 @@
    "/Film": 14,
    "AIN.ua": 6,
    "Blabbermouth": 9,
-   "Bloomberg": 25,
+   "Bloomberg": 27,
    "DOU": 1,
    "DOU Gamedev": 3,
    "Deadline": 49,
@@ -13582,9 +13518,9 @@
   "translators": {
    "DeepL": 12,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 168,
+   "gemini-flash-lite-latest": 169,
    "gemma-4-26b-a4b-it": 86,
-   "gemma-4-31b-it": 61
+   "gemma-4-31b-it": 62
   },
   "week": "2026-W49"
  },
@@ -14979,11 +14915,6 @@
    "Hollow Knight: Silksong",
    1795624358.789175
   ],
-  "q:hunter wilds'": [
-   0,
-   "",
-   1796142704.7545264
-  ],
   "q:huntsman": [
    3814680,
    "Huntsman",
@@ -15298,16 +15229,6 @@
    2303000,
    "MOBILE SUIT GUNDAM BATTLE OPERATION 3",
    1793725363.7039416
-  ],
-  "q:monster hunter": [
-   0,
-   "",
-   1796142704.1617367
-  ],
-  "q:monster hunter wilds'": [
-   0,
-   "",
-   1796142703.591454
   ],
   "q:mount blade 2 bannerlord": [
    261550,
@@ -16119,11 +16040,6 @@
    "Wildcard",
    1793907142.5413218
   ],
-  "q:wilds'": [
-   0,
-   "",
-   1796142705.2636185
-  ],
   "q:wins its": [
    0,
    "",
@@ -16305,14 +16221,6 @@
   1796275931.6744492
  ],
  "titles": [
-  [
-   1796144480.0784295,
-   "Pimco's Karoui Sees AI Driving IG Credit Divide"
-  ],
-  [
-   1796144636.3820617,
-   "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
-  ],
   [
    1796148178.1683714,
    "Amazon to Deploy Faster AI Chip That Competes With Cerebras"
@@ -17068,17 +16976,17 @@
   [
    1796315537.0682511,
    "Чипи NVIDIA використали для навчання ШІ китайського супутника, який Іран залучив до атак на бази США"
+  ],
+  [
+   1796317401.7818375,
+   "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse"
+  ],
+  [
+   1796317459.3823957,
+   "Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers"
   ]
  ],
  "titles_uk": [
-  [
-   1796144480.0784302,
-   "У Pimco вважають, що ШІ може розділити ринок інвестиційного кредитування"
-  ],
-  [
-   1796144636.382063,
-   "Інженерія через конфігурацію: чого VAKRA навчила CUGA"
-  ],
   [
    1796148178.1683722,
    "Amazon запускає новий швидкий ШІ-чип для конкуренції з Cerebras"
@@ -17834,6 +17742,14 @@
   [
    1796315537.0682518,
    "Чипи NVIDIA використали для навчання ШІ китайського супутника, який Іран залучив до атак на бази США"
+  ],
+  [
+   1796317401.7818382,
+   "Meta розглядає створення пристрою, схожого на телефон"
+  ],
+  [
+   1796317459.3823965,
+   "Акції квантових компаній зростають на тлі побоювань щодо шифрування через ШІ"
   ]
  ],
  "ukrainian": {
