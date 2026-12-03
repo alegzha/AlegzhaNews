@@ -1,33 +1,8 @@
 {
- "alerts": {
-  "src:ai|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1796310162.1216056
-  },
-  "src:games|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1796310088.4141243
-  },
-  "src:movies|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1796310115.6734366
-  },
-  "src:software|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1796310137.7452726
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-02",
  "freebies": {
-  "last_check": 1796304779.0048702,
+  "last_check": 1796311929.3751738,
   "seen": {
    "3426": 1793288201.2109208,
    "3716": 1792306888.9735367,
@@ -60,32 +35,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 15:11 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-03 15:32 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795620686.3501086,
-   6950,
-   "🎮",
-   "EA поверне голос покійного коментатора Джона Мотсона у FC 27 за допомогою ШІ",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/fc-27-will-bring-dead-commentator-with-ai-317581/",
-    "orig": "EA поверне голос покійного коментатора Джона Мотсона у FC 27 за допомогою ШІ"
-   }
-  ],
   [
    1795620739.1836717,
    6951,
@@ -8766,7 +8726,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Померла впливова драматургиня Едрієн Кеннеді</b>\n\nПомерла відома американська драматургиня Едрієн Кеннеді у віці 95 років. Вона стала значущою постаттю в театрі завдяки сюрреалістичним творам про расизм і насильство в США, зокрема п&#x27;єсі Funnyhouse of a Negro. У 2022 році вона здійснила свій дебют на Бродвеї з постановкою The Ohio State Murders.\n\n🔗 <a href=\"https://deadline.com/2026/12/adrienne-kennedy-dead-1237238994/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/adrienne-kennedy-dead-1237238994/",
     "orig": "Adrienne Kennedy Dies: Celebrated Black Playwright Whose Belated Broadway Debut Made Headlines Was 95"
@@ -8780,7 +8739,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Помер легендарний саксофоніст Maceo Parker</b>\n\nУ віці 83 років помер Maceo Parker — видатний саксофоніст, який грав із Джеймсом Брауном, Prince, Parliament-Funkadelic та багатьма іншими іконами музики. Про смерть музиканта повідомили на його сторінці у Facebook, причину наразі не розголошують.\n\n🔗 <a href=\"https://deadline.com/2026/12/maceo-parker-dead-funk-sax-player-1237238788/\">Deadline</a> · #кіно_і_серіали #MaceoParker",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/maceo-parker-dead-funk-sax-player-1237238788/",
     "orig": "Maceo Parker Dies: Influential Funk Architect Who Played Sax For James Brown, Parliament & Prince Was 83"
@@ -9621,6 +9579,34 @@
     "link": "https://www.digitalfoundry.net/reviews/rayman-legends-retold-a-beautiful-fun-alternative-to-the-2013-original",
     "orig": "Review: Rayman Legends Retold: A Beautiful, Fun Alternative to the 2013 Original"
    }
+  ],
+  [
+   1796311895.1247792,
+   7688,
+   "🎮",
+   "Microsoft спрощує розробку ігор для XBOX: менше бюрократії, швидше тестування та нові інструменти",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎮 <b>Microsoft спрощує розробку ігор для XBOX: менше бюрократії, швидше тестування та нові інструменти</b>\n\nMicrosoft спрощує розробку та випуск ігор для XBOX. Компанія скасовує підтвердження концепції, дозволяє використовувати звичайні консолі як devkit і додає нові інструменти для розробників.\n\n🔗 <a href=\"https://mezha.ua/news/xbox-makes-releasing-games-easier-317826/\">Mezha</a> · #ігри",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/xbox-makes-releasing-games-easier-317826/",
+    "orig": "Microsoft спрощує розробку ігор для XBOX: менше бюрократії, швидше тестування та нові інструменти"
+   }
+  ],
+  [
+   1796311919.7992005,
+   7689,
+   "🎮",
+   "Big Walk отримала нагороду Mac Game of the Year на App Store Awards",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/1478500/\">Big Walk</a> отримала нагороду Mac Game of the Year на App Store Awards</b>\n🕹 <a href=\"https://store.steampowered.com/app/1478500/\">Big Walk</a> — 449,00₴\n\nMultiplayer-гра Big Walk від розробника House House перемогла в категорії Mac Game of the Year на щорічній премії App Store Awards. Це друга значна нагорода проєкту на тлі нещодавнього скандалу через використання генеративного ШІ для виправлення багів.\n\n🔗 <a href=\"https://www.polygon.com/big-walk-2026-apple-app-store-winners/\">Polygon</a> · #ігри #BigWalk",
+    "kind": "photo",
+    "link": "https://www.polygon.com/big-walk-2026-apple-app-store-winners/",
+    "orig": "Big Walk Officially Wins Its First Game of the Year Award"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9703,7 +9689,8 @@
    1796297537.3114872
   ],
   "games|Mezha|https://mezha.ua/feed/": [
-   1796306536.507445
+   1796306536.507445,
+   1796311895.1250257
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1796213048.7561154,
@@ -9716,10 +9703,10 @@
    1796292085.1578915
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1796220232.67029,
    1796225666.071588,
    1796263363.9228315,
-   1796299407.897304
+   1796299407.897304,
+   1796311919.7994742
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1796301261.3260171
@@ -10013,6 +10000,7 @@
   "11234f645b34c5c3": 1795829532.1097648,
   "112736ec9b3b0db8": 1796216500.3354604,
   "112ceb82b47bef2d": 1795557962.5181015,
+  "11544c632b7ac740": 1796311893.4857392,
   "115c6aa663640fb2": 1795325643.694829,
   "116e8d1fda116d86": 1795163455.9823968,
   "11a34a9dc9233c23": 1795919485.800026,
@@ -10736,7 +10724,6 @@
   "60d17730cbd8d5f2": 1795615269.537142,
   "60d2949018781a78": 1795447915.5257704,
   "610862e77a3e4b86": 1795878112.9344876,
-  "612233012e44aa74": 1795102261.0800154,
   "6130c5e6de9c7afd": 1795701754.1027172,
   "614017e5a0641d55": 1795126083.9034739,
   "614556e16df9000c": 1795438959.3209436,
@@ -10865,6 +10852,7 @@
   "6dde94dbf72a0b2f": 1795532495.6789804,
   "6df3ed2671e46e49": 1795712590.0863562,
   "6e025d9a245c9733": 1795597552.0708802,
+  "6e0a31487af374a6": 1796311864.7509887,
   "6e25ba69faa9b9cb": 1795717855.3622773,
   "6e2a0636509d9cc4": 1795631454.4234602,
   "6e2efce20f5c97f7": 1795114863.5731728,
@@ -11016,7 +11004,6 @@
   "7edac7f8f0cff6bf": 1796096206.5485141,
   "7ef861107236d87d": 1795903293.8235617,
   "7f04c854325ba627": 1796256229.4865363,
-  "7f0b1cbcf7a02639": 1795102261.0800154,
   "7f30eaa6e054cc89": 1795482064.989857,
   "7f3c26e76c7f1e24": 1795840484.9436662,
   "7f6d0e0769788b54": 1795831547.5361028,
@@ -11133,7 +11120,6 @@
   "8c37f44cebdbd06e": 1795311254.9923077,
   "8ce253a3f85cd04a": 1796140990.4752069,
   "8d8108772c83326b": 1795770100.1880677,
-  "8d99fb491011606c": 1795102261.0800154,
   "8dc7d6ff8c879f49": 1796302886.300246,
   "8dea90055a7ab594": 1795356056.5762572,
   "8dec8b0004ca04ed": 1795601077.792611,
@@ -11162,6 +11148,7 @@
   "90981920ded055c2": 1795966733.611824,
   "9098354dea47dae6": 1796079760.4949353,
   "90a69a9044e42e9c": 1795588372.7184331,
+  "90a7ce83764b9c3f": 1796311864.7509887,
   "90ace6a03b715341": 1795864041.3573973,
   "90ae966875c99f69": 1795278653.9636526,
   "90d53573a338782a": 1795959261.9160044,
@@ -11499,6 +11486,7 @@
   "b20ec31ffc8dee06": 1795816864.4488423,
   "b2316dd723f8040b": 1796166092.3262334,
   "b26f8c30aa4b6d2d": 1796133680.873045,
+  "b2710b30cb012001": 1796311919.7994301,
   "b2978e8d01be305d": 1795537910.488209,
   "b2a4ed0e83ef860f": 1795307527.7208495,
   "b2ad58bb5781e0e5": 1796196681.7291992,
@@ -12053,6 +12041,7 @@
   "eadbd6d91ead0af2": 1795312933.294345,
   "eb00c529bd3f736f": 1795708945.1372654,
   "eb0c4ee4c503b1c9": 1796254275.7547245,
+  "eb3194202a6e0ea5": 1796311895.12498,
   "eb75c80d3f05bccf": 1795777351.7163723,
   "eb794a5547005fed": 1795327503.1055524,
   "eb914ac5b3670695": 1795273254.563207,
@@ -13473,12 +13462,12 @@
   "filtered": {
    "/Film": 11,
    "Bloomberg": 13,
-   "Deadline": 5,
+   "Deadline": 6,
    "Decibel": 1,
    "Digital Foundry": 1,
    "IGN": 15,
    "IndieWire": 1,
-   "Insider Gaming": 44,
+   "Insider Gaming": 45,
    "Lambgoat": 1,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 1,
@@ -13511,11 +13500,11 @@
    "Lambgoat": 15,
    "Loudwire": 1,
    "Metal Hammer (Louder)": 11,
-   "Mezha": 26,
+   "Mezha": 27,
    "Neformat": 5,
    "PC Gamer": 11,
    "PlayUA": 5,
-   "Polygon": 19,
+   "Polygon": 20,
    "Product Hunt": 3,
    "Rock Paper Shotgun": 6,
    "The Decoder": 10,
@@ -13526,7 +13515,7 @@
   "translators": {
    "DeepL": 12,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 167,
+   "gemini-flash-lite-latest": 168,
    "gemma-4-26b-a4b-it": 85,
    "gemma-4-31b-it": 61
   },
@@ -13742,11 +13731,6 @@
    4655470,
    "16叠谋杀之谜",
    1795783350.4280343
-  ],
-  "q:2": [
-   0,
-   "",
-   1796139090.4854596
   ],
   "q:2's capri": [
    0,
@@ -13973,11 +13957,6 @@
    "Beautiful Light",
    1793811774.2546442
   ],
-  "q:beholder conductor": [
-   2825530,
-   "Beholder: Conductor",
-   1793719889.3906271
-  ],
   "q:benefit from the large audience dotemu has grown": [
    0,
    "",
@@ -14002,6 +13981,31 @@
    0,
    "",
    1796175119.1554468
+  ],
+  "q:big walk": [
+   1478500,
+   "Big Walk",
+   1796311899.6909623
+  ],
+  "q:big walk officially": [
+   0,
+   "",
+   1796311899.1096406
+  ],
+  "q:big walk officially wins": [
+   0,
+   "",
+   1796311898.4506633
+  ],
+  "q:big walk officially wins its": [
+   0,
+   "",
+   1796311897.8274071
+  ],
+  "q:big walk officially wins its first": [
+   0,
+   "",
+   1796311897.2275689
   ],
   "q:bill": [
    1897470,
@@ -14923,16 +14927,6 @@
    "Hollow Knight: Silksong",
    1795624358.789175
   ],
-  "q:hot pursuit": [
-   0,
-   "",
-   1796139088.9597876
-  ],
-  "q:hot pursuit 2": [
-   0,
-   "",
-   1796139088.501372
-  ],
   "q:hunter wilds'": [
    0,
    "",
@@ -15208,6 +15202,11 @@
    "Micron",
    1793909028.0203238
   ],
+  "q:microsoft xbox": [
+   0,
+   "",
+   1796311894.093214
+  ],
   "q:milki delivery": [
    4259360,
    "Milki Delivery",
@@ -15287,16 +15286,6 @@
    1262540,
    "Need for Speed™",
    1796139088.0380082
-  ],
-  "q:need for speed hot": [
-   0,
-   "",
-   1796139087.5674868
-  ],
-  "q:need for speed hot pursuit": [
-   0,
-   "",
-   1796139087.0966284
   ],
   "q:neosis echoes": [
    5049580,
@@ -15442,6 +15431,26 @@
    2471130,
    "Obsidian",
    1796006252.1092122
+  ],
+  "q:officially wins": [
+   0,
+   "",
+   1796311901.9112048
+  ],
+  "q:officially wins its": [
+   0,
+   "",
+   1796311901.3871105
+  ],
+  "q:officially wins its first": [
+   0,
+   "",
+   1796311900.81987
+  ],
+  "q:officially wins its first game": [
+   0,
+   "",
+   1796311900.287917
   ],
   "q:onimusha way of the sword": [
    2638890,
@@ -15597,16 +15606,6 @@
    578080,
    "PUBG: BATTLEGROUNDS",
    1793826087.257368
-  ],
-  "q:pursuit": [
-   0,
-   "",
-   1796139089.9826574
-  ],
-  "q:pursuit 2": [
-   0,
-   "",
-   1796139089.5096648
   ],
   "q:pve": [
    0,
@@ -16088,6 +16087,21 @@
    "",
    1796142705.2636185
   ],
+  "q:wins its": [
+   0,
+   "",
+   1796311903.6559553
+  ],
+  "q:wins its first": [
+   0,
+   "",
+   1796311903.0967596
+  ],
+  "q:wins its first game": [
+   0,
+   "",
+   1796311902.5941496
+  ],
   "q:wishlist": [
    2135800,
    "Wishlist",
@@ -16177,6 +16191,8 @@
  "tag_hints": {
   "Mezha": [
    "amd",
+   "apple music",
+   "bmw",
    "boe",
    "facebook",
    "google",
@@ -16186,29 +16202,32 @@
    "lg",
    "lockheed martin",
    "meta",
+   "microsoft",
+   "mini",
    "nvidia",
    "ryzen",
-   "youtube",
+   "xbox",
+   "авто",
    "бпла",
    "бізнес",
    "відеодзвінки",
+   "герань-4",
+   "герань-5",
    "залізо",
    "китай",
-   "київ",
+   "консолі",
    "крилаті ракети",
    "новини",
    "оборонка",
-   "платформи",
+   "перехоплювачі",
    "ппо",
    "процесори",
-   "реб",
+   "реактивні безпілотники",
    "софт",
    "соціальні мережі",
    "супутники",
    "сша",
    "технології",
-   "україна",
-   "флеш",
    "чипи",
    "шахед",
    "штучний інтелект",
@@ -16224,18 +16243,6 @@
   1796275931.6744492
  ],
  "titles": [
-  [
-   1796139095.0563827,
-   "Найвище оцінена Need for Speed тепер працює в браузері: як зіграти в Hot Pursuit 2"
-  ],
-  [
-   1796139097.7710476,
-   "Оксфордський словник назвав слово 2026 року"
-  ],
-  [
-   1796139099.8293805,
-   "«Ця епоха позаду»: бос Copilot у Microsoft поховав ручне програмування"
-  ],
   [
    1796140890.6646101,
    "Biggest Rock + Metal Albums Released Each Day in December History"
@@ -16999,21 +17006,17 @@
   [
    1796310673.633021,
    "Review: Rayman Legends Retold: A Beautiful, Fun Alternative to the 2013 Original"
+  ],
+  [
+   1796311895.1249824,
+   "Microsoft спрощує розробку ігор для XBOX: менше бюрократії, швидше тестування та нові інструменти"
+  ],
+  [
+   1796311919.7994316,
+   "Big Walk Officially Wins Its First Game of the Year Award"
   ]
  ],
  "titles_uk": [
-  [
-   1796139095.056384,
-   "Найвище оцінена Need for Speed тепер працює в браузері: як зіграти в Hot Pursuit 2"
-  ],
-  [
-   1796139097.7710488,
-   "Оксфордський словник назвав слово 2026 року"
-  ],
-  [
-   1796139099.8293815,
-   "«Ця епоха позаду»: бос Copilot у Microsoft поховав ручне програмування"
-  ],
   [
    1796140890.6646106,
    "Loudwire опублікував підбірку найкращих рок і метал-альбомів грудня в історії"
@@ -17777,6 +17780,14 @@
   [
    1796310673.6330223,
    "Вийшов анонс Rayman Legends Retold на двигуні Snowdrop"
+  ],
+  [
+   1796311895.124983,
+   "Microsoft спрощує розробку ігор для XBOX: менше бюрократії, швидше тестування та нові інструменти"
+  ],
+  [
+   1796311919.7994325,
+   "Big Walk отримала нагороду Mac Game of the Year на App Store Awards"
   ]
  ],
  "ukrainian": {
@@ -19111,7 +19122,7 @@
     "coming_soon": false,
     "discount": 50,
     "name": "Cronos: The New Dawn",
-    "price": "799,00₴",
+    "price": "699,00₴",
     "release": 1757080603
    },
    "2118370": {
@@ -19875,7 +19886,7 @@
     "discount": 0,
     "name": "Rayman Legends Retold",
     "price": "1 199,00₴",
-    "release": 1796310000
+    "release": null
    },
    "4096780": {
     "coming_soon": true,
@@ -20291,7 +20302,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796308355.009941,
+  "last_check": 1796311929.0137525,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
