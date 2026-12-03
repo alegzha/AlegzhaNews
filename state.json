@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1796322694.0218377
+  }
+ },
  "daily_digest_date": "2026-12-02",
  "freebies": {
   "last_check": 1796319245.3590398,
@@ -36,56 +43,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 18:04 UTC",
+  "at": "2026-12-03 18:31 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795631496.7816541,
-   6961,
-   "💾",
-   "OpenEight",
-   "Product Hunt",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.producthunt.com/products/openeight",
-    "orig": "OpenEight"
-   }
-  ],
-  [
-   1795631499.0308378,
-   6962,
-   "🤖",
-   "DOD Solution інтегрує свою систему автономності AURA AI в канадський дрон Draganfly Flex FPV",
-   "AIN.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://ain.ua/2026/11/24/dod-solution-integruje-svoiu-sistemu-avtonomnosti-aura-ai-v-kanadskii-dron-draganfly-flex-fpv/",
-    "orig": "DOD Solution інтегрує свою систему автономності AURA AI в канадський дрон Draganfly Flex FPV"
-   }
-  ],
-  [
-   1795631500.8889682,
-   6963,
-   "🤖",
-   "OpenAI запатентувала навушники, які розпізнають беззвучне мовлення",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/openai-zapatentuvala-navushnyky-yaki-rozpiznayut-bezzvuchne-movlennya/",
-    "orig": "OpenAI запатентувала навушники, які розпізнають беззвучне мовлення"
-   }
-  ],
   [
    1795633328.4332945,
    6965,
@@ -8753,7 +8721,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Документалка André Is An Idiot претендує на Оскар</b>\n\nДокументальний фільм André Is an Idiot режисера Тоні Бенни розповідає про рекламіста Андре Річчарді, якому діагностували рак товстої кишки 4 стадії. Замість сумувати, він запропонував зняти про це смішне кіно та зафільмувати його боротьбу з хворобою.\n\n🔗 <a href=\"https://deadline.com/2026/12/andre-is-an-idiot-director-tony-benna-interview-1237239114/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/andre-is-an-idiot-director-tony-benna-interview-1237239114/",
     "orig": "Oscar Contender ‘André Is An Idiot’ Documents One-Of-A-Kind Individual Who Responded To Cancer In Funniest Way"
@@ -8767,7 +8734,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Голлівуд вшановує пам&#x27;ять актора Чі Макбрайда</b>\n\nПомер ветеран кіно Чі Макбрайд у віці 65 років. Його колеги, зокрема Браян Фуллер та Аарон Корш, згадали актора як професіонала та талановитого виконавця, який знімався у серіалах Pushing Daisies, Suits та I Will Find You.\n\n🔗 <a href=\"https://deadline.com/2026/12/chi-mcbride-tributes-bryan-fuller-1237238867/\">Deadline</a> · #кіно_і_серіали #Suits",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/chi-mcbride-tributes-bryan-fuller-1237238867/",
     "orig": "Chi McBride Tributes: Bryan Fuller, Harlan Coben, Bow Wow & More Remember “Comedic Genius”"
@@ -9611,11 +9577,44 @@
    "DeepSeek не буде викладати у відкритий доступ свої найпотужніші моделі",
    "ITC.ua",
    {
-    "also": [],
+    "also": [
+     [
+      "Bloomberg",
+      "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
+     ]
+    ],
     "caption": "🤖 <b>DeepSeek не буде викладати у відкритий доступ свої найпотужніші моделі</b>\n\nКитайський ШІ-стартап DeepSeek уперше визначив умови, за яких не публікуватиме свої найпотужніші моделі для вільного завантаження.\n\n🔗 <a href=\"https://highload.tech/uk/deepseek-mozhe-ne-publikuvaty-najpotuzhnishi-modeli-cherez-ryzyky-dlya-bezpeky/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/deepseek-mozhe-ne-publikuvaty-najpotuzhnishi-modeli-cherez-ryzyky-dlya-bezpeky/#new_tab",
     "orig": "DeepSeek не буде викладати у відкритий доступ свої найпотужніші моделі"
+   }
+  ],
+  [
+   1796322708.807868,
+   7706,
+   "🤖",
+   "Cloudflare прискорює перехід на квантово-безпечне шифрування до 2027 року",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Cloudflare прискорює перехід на квантово-безпечне шифрування до 2027 року</b>\n\nНімецьке агентство BSI та урядові структури США закликають терміново перейти на нові методи шифрування через загрози від розвитку ШІ. До ініціативи долучилися дев&#x27;ять технологічних гігантів, а компанія Cloudflare перенесла свої терміни на два роки вперед.\n\n🔗 <a href=\"https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/\">The Decoder</a> · #ШІ #Cloudflare #OpenAI",
+    "kind": "photo",
+    "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+    "orig": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning"
+   }
+  ],
+  [
+   1796322710.91787,
+   7707,
+   "🤖",
+   "Померлий Вел Кілмер повертається в кіно завдяки ШІ: що відомо",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Померлий Вел Кілмер повертається в кіно завдяки ШІ: що відомо</b>\n\nФільм «Глибоко, як у могилі» (As Deep As The Grave), у якому згенерований штучним інтелектом Вел Кілмер грає священника, вийде наступного року. Творці показали новий трихвилинний кліп із цифровою версією актора, який помер у 2025 році.\n\n🔗 <a href=\"https://itc.ua/ua/novini/pomerlyj-vel-kilmer-povertayetsya-v-kino-zavdyaky-shi-shho-vidomo/\">ITC.ua</a> · #ШІ",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/pomerlyj-vel-kilmer-povertayetsya-v-kino-zavdyaky-shi-shho-vidomo/",
+    "orig": "Померлий Вел Кілмер повертається в кіно завдяки ШІ: що відомо"
    }
   ]
  ],
@@ -9641,7 +9640,8 @@
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
    1796239885.2124038,
    1796239887.3488204,
-   1796321038.7481573
+   1796321038.7481573,
+   1796322710.9181445
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1796230968.2289817,
@@ -9650,10 +9650,9 @@
    1796306539.061806
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1796234583.7613587,
-   1796236305.3207111,
    1796241973.170416,
-   1796293898.3733125
+   1796293898.3733125,
+   1796322708.8081472
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10006,7 +10005,6 @@
   "1050842f43548228": 1795222953.556252,
   "105b6899aeca24e1": 1795800658.316236,
   "105bebd4e28775d7": 1795683674.0163376,
-  "107680502cf0baad": 1795113081.8806236,
   "108d78f85bb5f3a7": 1795820477.131936,
   "10d10c6d739006c8": 1795541457.6312466,
   "1113d5784df375f8": 1795970163.5042698,
@@ -10034,6 +10032,7 @@
   "133cdddc2fde138e": 1795237362.1854103,
   "133df0752acd0a06": 1795462323.2517316,
   "136ac611b0e2244f": 1795932051.4115589,
+  "137e08b4221bfbf7": 1796322701.1994793,
   "1384678544a8eeef": 1795219282.8535988,
   "138e316a30c220bf": 1795231890.2785,
   "13b8d5717d999f2b": 1795678279.5631053,
@@ -10232,6 +10231,7 @@
   "299ba0b0b12dcf61": 1795782655.4015517,
   "29b63524e15434ce": 1796104976.6602964,
   "29dda6d437ed0ae8": 1795854865.719605,
+  "29fe6bec1bcac1a8": 1796322710.9181027,
   "2a0e90b18ad43bc1": 1796115687.6340086,
   "2a2082a404a4036f": 1795579298.57564,
   "2a76ff4215bee36e": 1795528522.9765923,
@@ -10389,6 +10389,7 @@
   "3bcce6d74ca02dbd": 1795406479.0217135,
   "3c3eaf69ef8cc48c": 1795809773.1869178,
   "3c4538cc2fc8e617": 1796232676.690883,
+  "3c48e7150dfa6664": 1796322701.1992743,
   "3c6d8a23568e1f90": 1795300262.5494199,
   "3c9f8bb228a616ed": 1795525625.439463,
   "3caec65b4e3f6fb2": 1795656740.362352,
@@ -11582,6 +11583,7 @@
   "bb2d40ecb732e6bd": 1795431653.366561,
   "bb4f50c5261b52d8": 1795494773.6995332,
   "bb68db07521b7237": 1795699878.4680235,
+  "bb8da5cc9848b227": 1796322701.199894,
   "bb988573a231ddcc": 1795908653.9506288,
   "bc050bcffa104576": 1795928479.933142,
   "bc74900855a16042": 1796272291.0110602,
@@ -11609,6 +11611,7 @@
   "be3955091c726be1": 1795710683.475509,
   "be574685bb5549aa": 1795833291.6240194,
   "be583324088adff9": 1795730518.7992013,
+  "be58932a584c66f6": 1796322708.8081024,
   "bea4ea5dd7383d0f": 1795536109.2125697,
   "bec58db863083eac": 1796063487.8553462,
   "bee32c99a193d32a": 1796313688.5399992,
@@ -11790,7 +11793,6 @@
   "cfadbe079abaeb50": 1795978854.8570893,
   "cfb15540310713cf": 1796031074.6116073,
   "d015898eac45c204": 1795392281.080899,
-  "d03548c88b5e2635": 1795113055.7763176,
   "d03babc1f7a2d166": 1796007892.2157323,
   "d06425628a449473": 1796230856.5353746,
   "d0a3a7f662b58965": 1795602779.6824787,
@@ -12099,10 +12101,10 @@
   "ef4107797b4a692f": 1795313025.529045,
   "ef603c5f1251802e": 1795471262.366884,
   "ef8b75daf6fa47dd": 1796031077.5399034,
-  "efeb582a960ece68": 1795113055.7763176,
   "effd0e0495ac7c18": 1795242825.9286497,
   "f00c1d1409cb2f08": 1795415541.1162176,
   "f02107e6f77a121b": 1796292083.2274594,
+  "f05a94c44a9d0d3c": 1796322658.086011,
   "f07f5f7b4a5dbede": 1796002463.2454531,
   "f0a0e56810e6a255": 1795759275.8368833,
   "f0a1241cc631e1d4": 1795734155.7020512,
@@ -12209,7 +12211,6 @@
   "f991dd82d59c081e": 1795175649.8989193,
   "f9a5ea2d1ba92182": 1795388797.4549172,
   "f9afa22ab425a2c2": 1795874844.1613972,
-  "f9cd35fa9fdcba83": 1795113055.7763176,
   "f9e77393cda5951f": 1795575880.6097283,
   "fa25a414c5f6ac86": 1795523729.9227903,
   "fa2dc81a73c6c087": 1795120257.8905454,
@@ -13491,7 +13492,7 @@
    "Rock Paper Shotgun": 1,
    "Stereogum": 2,
    "VGC": 23,
-   "Variety": 14
+   "Variety": 15
   },
   "sources": {
    "/Film": 14,
@@ -13509,7 +13510,7 @@
    "GitHub Trending": 7,
    "Hugging Face": 7,
    "IGN": 9,
-   "ITC.ua": 34,
+   "ITC.ua": 35,
    "IndieWire": 13,
    "Insider Gaming": 8,
    "Lambgoat": 15,
@@ -13522,7 +13523,7 @@
    "Polygon": 20,
    "Product Hunt": 3,
    "Rock Paper Shotgun": 6,
-   "The Decoder": 10,
+   "The Decoder": 11,
    "ThePRP": 9,
    "VGC": 4,
    "Variety": 20
@@ -13530,7 +13531,7 @@
   "translators": {
    "DeepL": 12,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 169,
+   "gemini-flash-lite-latest": 170,
    "gemma-4-26b-a4b-it": 88,
    "gemma-4-31b-it": 63
   },
@@ -14716,11 +14717,6 @@
    4083060,
    "Fragmentary",
    1793876540.636054
-  ],
-  "q:frostpunk 2": [
-   1601580,
-   "Frostpunk 2",
-   1793729160.9197223
   ],
   "q:fun alternative": [
    0,
@@ -16207,24 +16203,11 @@
   ]
  },
  "telegraph": [
-  1796234601.6279485,
   1796265139.2759414,
   1796272290.5416353,
   1796275931.6744492
  ],
  "titles": [
-  [
-   1796149901.7940955,
-   "Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone"
-  ],
-  [
-   1796149904.7038105,
-   "\"Бульбашка здувається\": OpenAI знизила оцінку, щоб залучити інвесторів – але охочих досі немає"
-  ],
-  [
-   1796149907.2286434,
-   "Названо десь українських розробок, які пройшли на глобальний етап хакатону від NASA"
-  ],
   [
    1796153479.4710588,
    "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral"
@@ -16984,21 +16967,17 @@
   [
    1796321038.748112,
    "DeepSeek не буде викладати у відкритий доступ свої найпотужніші моделі"
+  ],
+  [
+   1796322708.8081048,
+   "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning"
+  ],
+  [
+   1796322710.9181046,
+   "Померлий Вел Кілмер повертається в кіно завдяки ШІ: що відомо"
   ]
  ],
  "titles_uk": [
-  [
-   1796149901.7940965,
-   "Огляд Meta Muse Charm: гаджет за $299 кидає виклик смартфону"
-  ],
-  [
-   1796149904.7038121,
-   "\"Бульбашка здувається\": OpenAI знизила оцінку, щоб залучити інвесторів – але охочих досі немає"
-  ],
-  [
-   1796149907.2286441,
-   "Названо десь українських розробок, які пройшли на глобальний етап хакатону від NASA"
-  ],
   [
    1796153479.4710598,
    "Nvidia і SpaceX готують запуск орбітальних AI-систем Kyber Galaxy"
@@ -17758,6 +17737,14 @@
   [
    1796321038.7481124,
    "DeepSeek не буде викладати у відкритий доступ свої найпотужніші моделі"
+  ],
+  [
+   1796322708.8081055,
+   "Cloudflare прискорює перехід на квантово-безпечне шифрування до 2027 року"
+  ],
+  [
+   1796322710.9181054,
+   "Померлий Вел Кілмер повертається в кіно завдяки ШІ: що відомо"
   ]
  ],
  "ukrainian": {
