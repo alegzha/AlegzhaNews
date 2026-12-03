@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → 502 Server Error: Bad Gateway for url: https://www.theprp.com/feed/",
+   "label": "Джерело «ThePRP» не працює",
    "sent": 0,
-   "since": 1796335283.692935
+   "since": 1796337069.1500041
   }
  },
  "daily_digest_date": "2026-12-03",
@@ -43,10 +43,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 22:04 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-03 22:37 UTC",
+  "gemini_error": "",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
+   "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 2
   },
   "used": [
@@ -54,71 +55,6 @@
   ]
  },
  "post_log": [
-  [
-   1795644566.0791569,
-   6971,
-   "🎬",
-   "Режисер Hoppers Даніель Чонг розповів про поєднання хаосу та щирості й натякнув на Ghost Market від Pixar",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/hoppers-interview-daniel-chong-ghost-market-pixar-1237233630/",
-    "orig": "‘Hoppers’ Director Daniel Chong Talks Blending Chaos With Heart; Teases Pixar’s ‘Ghost Market’"
-   }
-  ],
-  [
-   1795644568.5676258,
-   6972,
-   "🤘",
-   "cybermykola презентує новий альбом окопного репу",
-   "Neformat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.neformat.com.ua/news/28496-cybermykola-prezentuie-noviy-albom.html",
-    "orig": "cybermykola презентує новий альбом окопного репу"
-   }
-  ],
-  [
-   1795645884.2777207,
-   6973,
-   "🎬",
-   "Режисерка Twilight Катрин Гардвік прокоментувала роль Роберта Паттінсона у James Bond",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/twilight-director-reaction-robert-pattinson-james-bond-1237233564/",
-    "orig": "‘Twilight’ Director On Robert Pattinson Landing James Bond Role: “I Almost Fell Out Of My Bed”"
-   }
-  ],
-  [
-   1795645889.279527,
-   6974,
-   "🤘",
-   "Помер гітарист гурту Duran Duran Енді Тейлор",
-   "Pitchfork",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://pitchfork.com/story/duran-durans-andy-taylor-dies-at-65/",
-    "orig": "Duran Duran’s Andy Taylor Dies at 65"
-   }
-  ],
-  [
-   1795645893.1629977,
-   6975,
-   "🤘",
-   "I Killed The Prom Queen анонсували два концерти в Австралії",
-   "Lambgoat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://lambgoat.com/news/56071/i-killed-the-prom-queen-announce-pair-of-australia-shows-in-january/",
-    "orig": "I Killed The Prom Queen announce pair of Australia shows in January"
-   }
-  ],
   [
    1795647678.5150907,
    6976,
@@ -8812,7 +8748,6 @@
    "IndieWire",
    {
     "also": [],
-    "caption": "🎬 <b>Перші реакції на Dune: Part Three від Дені Вільнева</b>\n\nУ Лос-Анджелесі відбулася прем&#x27;єра фільму Dune: Part Three режисера Дені Вільнева. Стрічка отримала похвалу за масштабність та візуальний стиль, проте деякі критики розкритикували сюжетні рішення через двадцятирічний часовий стрибок.\n\n🔗 <a href=\"https://www.indiewire.com/news/general-news/dune-part-three-first-reactions-1235232557/\">IndieWire</a> · #кіно_і_серіали #Dune",
     "kind": "photo",
     "link": "https://www.indiewire.com/news/general-news/dune-part-three-first-reactions-1235232557/",
     "orig": "‘Dune: Part Three’ First Reactions: Denis Villeneuve Ends His Trilogy with ‘Awe-Inducing Spectacle’ and a Polarizing Time Jump"
@@ -8826,7 +8761,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Emmay Entertainment та Dashverse створять спільні кіно- та серіальні проєкти з використанням ШІ</b>\n\nПродюсерська компанія Emmay Entertainment та ШІ-компанія Dashverse об&#x27;єдналися для створення гібридних фільмів і серіалів за допомогою технології Manto. Першим проєктом стане науково-фантастичне аніме Ascendance за твором Садни Шанкер, реліз якого заплановано на літо 2027 року.\n\n🔗 <a href=\"https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/\">Deadline</a> · #кіно_і_серіали #EmmayEntertainment #Dashverse",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
     "orig": "Emmay Entertainment Teams With AI Company Dashverse On Film & TV Slate; First Fruit Is Sci-Fi Project ‘Ascendance’"
@@ -8840,7 +8774,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Том Морелло розповів історії про Леммі, Gene Simmons та Nuno Bettencourt</b>\n\nГітарист Том Морелло поділився спогадами про відомих музикантів із власного життя. Він розповів про благодійне шоу за участю Леммі, багаторічну дружбу з Nuno Bettencourt та візит до будинку Gene Simmons.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/tom-morello-my-wild-stories-of-lemmy-nuno-bettencourt-gene-simmons-bruce-springsteen-neil-young-vince-vaughn-joan-baez-jack-black-and-more\">Metal Hammer (Louder)</a> · #музика #TomMorello #Motrhead",
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/tom-morello-my-wild-stories-of-lemmy-nuno-bettencourt-gene-simmons-bruce-springsteen-neil-young-vince-vaughn-joan-baez-jack-black-and-more",
     "orig": "Tom Morello: My wild stories of Lemmy, Gene Simmons, Joan Baez, Jack Black and more"
@@ -9681,6 +9614,48 @@
     "link": "https://lambgoat.com/news/56184/calva-louise-release-new-single-chains-share-music-video/",
     "orig": "Calva Louise release new single \"Chains\", share music video"
    }
+  ],
+  [
+   1796337161.528282,
+   7719,
+   "🎬",
+   "Гленн Клоуз розповіла про роботу з Los Javis над La Bola Negra",
+   "IndieWire",
+   {
+    "also": [],
+    "caption": "🎬 <b>Гленн Клоуз розповіла про роботу з Los Javis над La Bola Negra</b>\n\nАктриса Гленн Клоуз поділилася враженнями від зйомок у La Bola Negra від режисерів Los Javis. Вона зазначила, що роль стала викликом через необхідність розмовляти іспанською мовою. Гленн Клоуз була прихильницею творчості дуету після перегляду їхніх серіалів Veneno та La mesías.\n\n🔗 <a href=\"https://www.indiewire.com/features/interviews/glenn-close-los-javis-la-bola-negra-courage-1235232836/\">IndieWire</a> · #кіно_і_серіали #LaBolaNegra #LosJavis",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/features/interviews/glenn-close-los-javis-la-bola-negra-courage-1235232836/",
+    "orig": "For Glenn Close, Working with Los Javis on ‘La Bola Negra’ Was a Way to ‘Test One’s Courage’"
+   }
+  ],
+  [
+   1796337376.9244735,
+   7720,
+   "🎮",
+   "Вийшов огляд Warhammer 40,000: Dawn of War 4",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>Вийшов огляд Warhammer 40,000: Dawn of War 4</b>\n\nГра Warhammer 40,000: Dawn of War 4 повернулася до витоків серії та стала однією з найкращих стратегій у реальному часі після StarCraft 2. Розробники з King Art Games зосередилися на масштабних і водночас контрольованих битвах, спростивши базові механіки на користь тактичного командування.\n\n🔗 <a href=\"https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review\">IGN</a> · #ігри #Warhammer40000 #DawnOfWar",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review",
+    "orig": "Warhammer 40,000: Dawn of War 4 Review"
+   }
+  ],
+  [
+   1796337461.6707063,
+   7721,
+   "🎬",
+   "Серіал From набрав понад 8 мільярдів хвилин переглядів на Netflix",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Серіал From набрав понад 8 мільярдів хвилин переглядів на Netflix</b>\n\nSci-fi horror серіал From набрав понад 8,2 мільярда хвилин переглядів на Netflix з моменту прем&#x27;єри перших трьох сезонів. За тиждень з 16 по 22 листопада проєкт очолив чарти Nielsen із показником 1,27 мільярда хвилин. Також успішним став хоррор-драма The Body, який набрав 948 мільйонів хвилин переглядів.\n\n🔗 <a href=\"https://deadline.com/2026/12/from-tops-nielsen-the-body-doubles-viewership-netflix-1237240180/\">Deadline</a> · #кіно_і_серіали #From #Netflix",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/from-tops-nielsen-the-body-doubles-viewership-netflix-1237240180/",
+    "orig": "‘From’ Crosses 8B Minutes Viewed Since Netflix Launch As Buzz Grows For ‘The Body’"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9746,10 +9721,10 @@
    1796310571.8859653
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
-   1796200329.805824,
    1796258041.6773083,
    1796261568.7700634,
-   1796281285.771863
+   1796281285.771863,
+   1796337376.9246802
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
    1796223684.051783,
@@ -9804,8 +9779,6 @@
    1793025225.7726166
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1796248928.1526623,
-   1796250796.6345139,
    1796252484.0562236,
    1796252560.2920725,
    1796258132.6808496,
@@ -9815,7 +9788,8 @@
    1796267047.5571287,
    1796267220.6098258,
    1796277689.751082,
-   1796292149.4915755
+   1796292149.4915755,
+   1796337461.6709716
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1796038272.6751416,
@@ -9823,10 +9797,10 @@
    1796113881.0519164
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
-   1796193167.1263518,
    1796256132.8497772,
    1796275932.194154,
-   1796277686.081279
+   1796277686.081279,
+   1796337161.528543
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1795834958.926603,
@@ -10008,6 +9982,7 @@
   "09515f56cf35ae42": 1795658542.318073,
   "099c50043741ce7b": 1795800658.316236,
   "099e18fabdf8ff2a": 1795170655.6016555,
+  "09b79f4367e3596a": 1796337073.7430537,
   "09ca5f9f370d8b4c": 1795136487.66789,
   "0a73471be66eda27": 1796207492.7266936,
   "0a87c87c8a691f79": 1795431685.8027568,
@@ -10044,13 +10019,13 @@
   "0e3685516876c486": 1795422681.5187676,
   "0e58db085018141b": 1796286685.705353,
   "0e69260687f15d6d": 1795892487.6511168,
-  "0e720994b798c32e": 1795127523.8008003,
   "0e9784dc87393c98": 1796140887.1032767,
   "0ea3b9bebfbb75b9": 1796041865.2517836,
   "0ecad89f912d8cda": 1796149876.5227134,
   "0edcc27fbcacc966": 1795811456.59827,
   "0edeaa2560bcd53d": 1795701658.5073392,
   "0ef7872e825f9f2d": 1796230968.2289374,
+  "0f05afeb45d2d13e": 1796337376.924632,
   "0f0bf832e98a78d4": 1795305751.7076674,
   "0f10fb83d31acb41": 1795730514.0988455,
   "0f7161601f2015cf": 1796006341.493423,
@@ -10119,6 +10094,7 @@
   "15e18bf3cb2f0aa7": 1795993553.5069504,
   "15f791af37d54966": 1795300297.0165312,
   "15ffb70a9838e69e": 1795181454.9966192,
+  "160cf893251aa5f6": 1796337461.6709242,
   "1635eda7c996f240": 1795199629.0622354,
   "1649e614cf2fe5dc": 1795177895.0435784,
   "16565a3f5dc091b0": 1795539777.2088153,
@@ -10158,6 +10134,7 @@
   "19c5bf53abe48aee": 1795701658.5073392,
   "19d6be49f0684c34": 1796085053.614583,
   "19d84f6a7af8c00b": 1795435266.6043499,
+  "1a03a8c007f0b3f7": 1796337161.5284908,
   "1a3b47fa6c0e1137": 1795611655.103084,
   "1a856fd734078ba2": 1795208454.5689726,
   "1aaaa9400be155a3": 1795221054.2974577,
@@ -10643,7 +10620,6 @@
   "51a8a7753569718a": 1796041884.6589072,
   "51a8f0d9fdf9afaf": 1795716207.1829097,
   "51c75134c69db3d3": 1796232680.6180756,
-  "51d4e4712c078cbc": 1795127561.2739894,
   "51e6a36d050c7633": 1795807905.0908024,
   "52045c9d2c4af4d0": 1795501919.0042675,
   "521d1ea360cc3de7": 1795426295.2330718,
@@ -10797,7 +10773,6 @@
   "60d2949018781a78": 1795447915.5257704,
   "610862e77a3e4b86": 1795878112.9344876,
   "6130c5e6de9c7afd": 1795701754.1027172,
-  "614017e5a0641d55": 1795126083.9034739,
   "614556e16df9000c": 1795438959.3209436,
   "615b8868a17eb417": 1795768263.6200461,
   "61e0dcfbf732c77a": 1795892457.2814226,
@@ -11134,7 +11109,6 @@
   "8586e6dd4786edf4": 1795179654.744277,
   "858c60290798c024": 1795439342.7439752,
   "8590631235ffd9c4": 1795627854.4684675,
-  "85918bf3877587ac": 1795126079.981354,
   "85a232eb549a241a": 1795752216.289453,
   "85a82101798e12cc": 1795789901.8645377,
   "85b992aee87858e9": 1795627854.4684675,
@@ -11535,7 +11509,6 @@
   "afc46a1829bbc4ae": 1795514567.1513963,
   "afcd7a30fdbd6b10": 1795667543.2810318,
   "afe3bb56ef906b85": 1795500224.045338,
-  "afff48cfbd5a0952": 1795127474.2218285,
   "b010edc1a52374b6": 1795541457.6312466,
   "b0140d723ed4049a": 1795759275.8393552,
   "b01d3683e46e8bfc": 1795879968.4982831,
@@ -13565,7 +13538,7 @@
    "Bloomberg": 33,
    "DOU": 1,
    "DOU Gamedev": 3,
-   "Deadline": 49,
+   "Deadline": 50,
    "Decibel": 1,
    "Digital Foundry": 2,
    "Distorted Sound": 9,
@@ -13573,9 +13546,9 @@
    "GamesIndustry.biz": 12,
    "GitHub Trending": 7,
    "Hugging Face": 7,
-   "IGN": 9,
+   "IGN": 10,
    "ITC.ua": 36,
-   "IndieWire": 13,
+   "IndieWire": 14,
    "Insider Gaming": 8,
    "Lambgoat": 16,
    "Loudwire": 1,
@@ -13595,8 +13568,8 @@
   "translators": {
    "DeepL": 12,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 173,
-   "gemma-4-26b-a4b-it": 94,
+   "gemini-flash-lite-latest": 174,
+   "gemma-4-26b-a4b-it": 96,
    "gemma-4-31b-it": 63
   },
   "week": "2026-W49"
@@ -13737,6 +13710,26 @@
    "Pillars of Eternity II: Deadfire",
    1793880097.5789783
   ],
+  "q:000": [
+   0,
+   "",
+   1796337166.2429376
+  ],
+  "q:000 dawn": [
+   0,
+   "",
+   1796337165.7012563
+  ],
+  "q:000 dawn of war": [
+   0,
+   "",
+   1796337165.191243
+  ],
+  "q:000 dawn of war 4": [
+   0,
+   "",
+   1796337164.6156542
+  ],
   "q:007 first light": [
    3768760,
    "007 First Light",
@@ -13867,6 +13860,11 @@
    "",
    1796211079.8427248
   ],
+  "q:4 review": [
+   0,
+   "",
+   1796337169.5343387
+  ],
   "q:4 the game": [
    0,
    "",
@@ -13881,6 +13879,11 @@
    0,
    "",
    1796313701.514963
+  ],
+  "q:40": [
+   0,
+   "",
+   1796337164.1158614
   ],
   "q:5": [
    0,
@@ -14461,6 +14464,21 @@
    2201320,
    "Date Everything!",
    1793914293.2013562
+  ],
+  "q:dawn of war": [
+   0,
+   "",
+   1796337167.784855
+  ],
+  "q:dawn of war 4": [
+   0,
+   "",
+   1796337167.2505705
+  ],
+  "q:dawn of war 4 review": [
+   0,
+   "",
+   1796337166.7429588
   ],
   "q:deathloop": [
    1252330,
@@ -15552,11 +15570,6 @@
    "",
    1796281276.4693224
   ],
-  "q:others": [
-   3694710,
-   "OTHERS",
-   1793743362.0592418
-  ],
   "q:out now": [
    0,
    "",
@@ -16132,6 +16145,21 @@
    "Walk Hero",
    1796202149.7636957
   ],
+  "q:war 4": [
+   0,
+   "",
+   1796337168.9816341
+  ],
+  "q:war 4 review": [
+   0,
+   "",
+   1796337168.422483
+  ],
+  "q:warhammer 40": [
+   0,
+   "",
+   1796337163.5936897
+  ],
   "q:warlords 4 heroes of etheria": [
    4834780,
    "Warlords IV: Heroes of Etheria",
@@ -16325,22 +16353,6 @@
   1796275931.6744492
  ],
  "titles": [
-  [
-   1796162690.0135128,
-   "Netflix Lands Courtney Cox’s True Crime Thriller ‘Evil Genius’ Following TIFF Premiere"
-  ],
-  [
-   1796164396.3546972,
-   "Michael Caine's Greatest Performance Was In The Best Muppet Movie"
-  ],
-  [
-   1796164400.7694557,
-   "Theotoxin announce new album ‘Liber Quintus – Curse Unfold’"
-  ],
-  [
-   1796164403.2865126,
-   "OGYDA випустили дебютний альбом"
-  ],
   [
    1796166092.3262348,
    "Nathan Lane and Forest Whitaker to Star in The Network’s Fantasy/Adventure Series ‘The Resurrection Club’ (EXCLUSIVE)"
@@ -17112,25 +17124,21 @@
   [
    1796335469.8008416,
    "Calva Louise release new single \"Chains\", share music video"
+  ],
+  [
+   1796337161.5284927,
+   "For Glenn Close, Working with Los Javis on ‘La Bola Negra’ Was a Way to ‘Test One’s Courage’"
+  ],
+  [
+   1796337376.9246337,
+   "Warhammer 40,000: Dawn of War 4 Review"
+  ],
+  [
+   1796337461.670926,
+   "‘From’ Crosses 8B Minutes Viewed Since Netflix Launch As Buzz Grows For ‘The Body’"
   ]
  ],
  "titles_uk": [
-  [
-   1796162690.0135138,
-   "Netflix придбала тру-крайм трилер Evil Genius режисерки Кортні Кокс"
-  ],
-  [
-   1796164396.3546977,
-   "Помер легендарний актор Майкл Кейн"
-  ],
-  [
-   1796164400.7694561,
-   "Theotoxin анонсували новий альбом Liber Quintus – Curse Unfold"
-  ],
-  [
-   1796164403.2865133,
-   "OGYDA випустили дебютний альбом"
-  ],
   [
    1796166092.326236,
    "Нейтан Лейн і Форест Вітакер зіграють у серіалі The Resurrection Club"
@@ -17902,6 +17910,18 @@
   [
    1796335469.8008423,
    "Calva Louise випустили новий сингл Chains та презентували кліп"
+  ],
+  [
+   1796337161.5284936,
+   "Гленн Клоуз розповіла про роботу з Los Javis над La Bola Negra"
+  ],
+  [
+   1796337376.924635,
+   "Вийшов огляд Warhammer 40,000: Dawn of War 4"
+  ],
+  [
+   1796337461.670927,
+   "Серіал From набрав понад 8 мільярдів хвилин переглядів на Netflix"
   ]
  ],
  "ukrainian": {
