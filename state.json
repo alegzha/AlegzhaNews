@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1796270494.7796154
+  }
+ },
  "daily_digest_date": "2026-12-02",
  "freebies": {
   "last_check": 1796267229.7527537,
@@ -35,57 +42,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-03 03:32 UTC",
+  "at": "2026-12-03 04:05 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795577609.8684306,
-   6902,
-   "🎬",
-   "Помер оскароносний художник-постановник All That Jazz Філліп Розенберг",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/philip-rosenberg-dead-oscar-production-designer-1237233057/",
-    "orig": "Philip Rosenberg Dies: Oscar-Winning Production Designer On ‘All That Jazz’ As Well As ‘Network’ & ‘Moonstruck’ Was 91"
-   }
-  ],
-  [
-   1795579313.5805,
-   6903,
-   "🤖",
-   "Бім за чипами для ШІ підніме вон до найкращих показників за майже десятиліття",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/ai-chip-boom-to-see-won-build-on-best-year-in-almost-a-decade",
-    "orig": "AI Chip Boom to See Won Build on Best Year in Almost a Decade"
-   }
-  ],
-  [
-   1795579375.4107413,
-   6904,
-   "🎬",
-   "Рейчел МакАдамс пояснила, чому відмовилася від ролі Pepper Potts у Iron Man",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2325241/why-rachel-mcadams-turned-down-peppers-potts-marvel-iron-man/",
-    "orig": "Why Rachel McAdams Turned Down The Role Of Pepper Potts In Marvel's Iron Man"
-   }
-  ],
   [
    1795581284.9214954,
    6905,
@@ -8761,7 +8729,6 @@
    "VGC",
    {
     "also": [],
-    "caption": "🎮 <b>Xbox Game Pass додає нові ігри та DLC для ігор від Bethesda</b>\n\nУ грудні каталог Xbox Game Pass поповнять Freestyle Football 2, inKonbini та Doki Doki Literature Club Plus. Також до всіх тарифів сервісу додадуть платні DLC для ігор від Bethesda на честь їхнього 40-річчя, зокрема для Starfield, Doom Eternal і Wolfenstein 2.\n\n🔗 <a href=\"https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/\">VGC</a> · #ігри #Xbox #Bethesda",
     "kind": "photo",
     "link": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
     "orig": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games"
@@ -8775,7 +8742,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>Бізнеси тепер зможуть надсилати клієнтам запити на оплату безпосередньо з чату у Viber</b>\n\nRakuten Viber запускає в Україні нову функцію для бізнес-акаунтів, яка дозволяє надсилати клієнтам запити на оплату безпосередньо в чатах. Для цього можна підключити рахунок monobank або LiqPay від &quot;ПриватБанку&quot;.\n\n🔗 <a href=\"https://mezha.ua/news/viber-payments-in-chats-317789/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/viber-payments-in-chats-317789/",
     "orig": "Бізнеси тепер зможуть надсилати клієнтам запити на оплату безпосередньо з чату у Viber"
@@ -9616,6 +9582,34 @@
     "link": "https://www.theprp.com/2026/12/02/news/extermination-dismemberment-organectomy-to-co-headline-u-s-slam-invasion-tour-vomit-forth-necroticgorebeast-booked-to-open/",
     "orig": "Extermination Dismemberment & Organectomy To Co-Headline U.S. ‘Slam Invasion’ Tour, Vomit Forth & NecroticGoreBeast Booked To Open"
    }
+  ],
+  [
+   1796270596.1301954,
+   7642,
+   "🎮",
+   "Працівники Rockstar прокоментували відмову від профспілки",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Працівники Rockstar прокоментували відмову від профспілки</b>\n\nСпівробітники Rockstar проголосували проти приєднання до профспілки IWGB. Багато працівників задоволені умовами праці та висловили розчарування медійними повідомленнями профспілки через побоювання щодо втрати бонусів після релізу GTA 6.\n\n🔗 <a href=\"https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/\">PC Gamer</a> · #ігри #Rockstar #GTA6",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
+    "orig": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging"
+   }
+  ],
+  [
+   1796270749.0256279,
+   7643,
+   "🎬",
+   "Помер актор Чі Макбрайд, відомий за роллю Emerson Cod у Pushing Daisies",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Помер актор Чі Макбрайд, відомий за роллю Emerson Cod у Pushing Daisies</b>\n\nПомер актор Чі Макбрайд у віці 65 років. Він зіграв приватного детектива Emerson Cod у фентезійній драмеді Pushing Daisies від Браяна Фуллера. Його персонаж вважається одним із найкумедніших детективів в історії телебачення.\n\n🔗 <a href=\"https://www.slashfilm.com/2334446/chi-mcbride-pushing-daisies-funniest-tv-detective-ever/\">/Film</a> · #кіно_і_серіали #PushingDaisies",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2334446/chi-mcbride-pushing-daisies-funniest-tv-detective-ever/",
+    "orig": "Chi McBride's Emerson Cod On Pushing Daisies Was TV's Funniest Detective Ever"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9702,10 +9696,10 @@
    1796036476.7062953
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1796182493.9498537,
    1796213048.7561154,
    1796221939.585233,
-   1796225545.70435
+   1796225545.70435,
+   1796270596.1304793
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1796004085.7820272,
@@ -9731,9 +9725,8 @@
    1796218289.559105
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1796184170.8325984,
-   1796184315.3751156,
-   1796265322.4894755
+   1796265322.4894755,
+   1796270749.02587
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1792944099.3403795,
@@ -10198,6 +10191,7 @@
   "24e3e2aa387d830d": 1796141065.0186863,
   "24e7172905dd730e": 1795541488.2751114,
   "24fc0c0d53386287": 1795712454.4846113,
+  "25015c8c08cd3c9b": 1796270596.1304288,
   "25139fd50395e558": 1795620660.2160394,
   "2522113466fe5413": 1795642261.1445022,
   "254a8f3aa9a4e8df": 1795876253.637333,
@@ -10736,6 +10730,7 @@
   "5f4037c695c2f6ac": 1795277275.7717788,
   "5f46e454047f06cc": 1796268758.3895943,
   "5f521b871c88a910": 1795100487.7106519,
+  "5f57c1c5e3c454a2": 1796270749.0258317,
   "5f5ac26759d8219c": 1795170655.6016555,
   "5f6ddbe03969372d": 1795498391.7007651,
   "5f9bd94eef2a9fff": 1795660286.2529893,
@@ -10899,7 +10894,6 @@
   "6e6ec53dc34639b6": 1796016711.5824337,
   "6e998c7ac3649e67": 1795453258.7776709,
   "6eb45063569c42db": 1796045474.5730958,
-  "6ef5cc6bcb35c23b": 1795061027.7438369,
   "6f029833134fe839": 1796023982.0520842,
   "6f17d336aaa0a24e": 1795968123.4935787,
   "6f5a56c5eb3d50a8": 1795516340.3938658,
@@ -11200,7 +11194,6 @@
   "90a69a9044e42e9c": 1795588372.7184331,
   "90ace6a03b715341": 1795864041.3573973,
   "90ae966875c99f69": 1795278653.9636526,
-  "90b9fbaf9f61fe6d": 1795061035.296347,
   "90d53573a338782a": 1795959261.9160044,
   "90d58e351d53b0ea": 1795862266.438245,
   "90e9c1442facc08f": 1795811456.59827,
@@ -13534,7 +13527,7 @@
    "Variety": 12
   },
   "sources": {
-   "/Film": 11,
+   "/Film": 12,
    "AIN.ua": 3,
    "Blabbermouth": 8,
    "Bloomberg": 22,
@@ -13556,7 +13549,7 @@
    "Metal Hammer (Louder)": 9,
    "Mezha": 22,
    "Neformat": 5,
-   "PC Gamer": 10,
+   "PC Gamer": 11,
    "PlayUA": 3,
    "Polygon": 18,
    "Product Hunt": 3,
@@ -13569,8 +13562,8 @@
   "translators": {
    "DeepL": 11,
    "gemini-flash-latest": 4,
-   "gemini-flash-lite-latest": 146,
-   "gemma-4-26b-a4b-it": 74,
+   "gemini-flash-lite-latest": 147,
+   "gemma-4-26b-a4b-it": 75,
    "gemma-4-31b-it": 59
   },
   "week": "2026-W49"
@@ -14281,31 +14274,6 @@
    "Crimson Desert Enhanced",
    1794612688.9451778
   ],
-  "q:critical role": [
-   0,
-   "",
-   1796095888.718576
-  ],
-  "q:critical role brought": [
-   0,
-   "",
-   1796095888.1466281
-  ],
-  "q:critical role brought hololive": [
-   0,
-   "",
-   1796095887.4666922
-  ],
-  "q:critical role brought hololive vtubers": [
-   0,
-   "",
-   1796095886.844096
-  ],
-  "q:critical role brought hololive vtubers into": [
-   0,
-   "",
-   1796095886.3034313
-  ],
   "q:critical role fans": [
    0,
    "",
@@ -14900,31 +14868,6 @@
    0,
    "",
    1796139088.501372
-  ],
-  "q:how critical": [
-   0,
-   "",
-   1796095885.723822
-  ],
-  "q:how critical role": [
-   0,
-   "",
-   1796095885.135457
-  ],
-  "q:how critical role brought": [
-   0,
-   "",
-   1796095884.5276833
-  ],
-  "q:how critical role brought hololive": [
-   0,
-   "",
-   1796095883.9214394
-  ],
-  "q:how critical role brought hololive vtubers": [
-   0,
-   "",
-   1796095883.3726838
   ],
   "q:hunter wilds'": [
    0,
@@ -15766,16 +15709,6 @@
    "",
    1796220182.6353528
   ],
-  "q:role brought hololive vtubers": [
-   0,
-   "",
-   1796095889.952842
-  ],
-  "q:role brought hololive vtubers into": [
-   0,
-   "",
-   1796095889.4091418
-  ],
   "q:role fans": [
    0,
    "",
@@ -16267,19 +16200,20 @@
    "openai",
    "samsung",
    "twitch",
+   "аоз",
    "артилерія",
-   "балістика",
    "безпілотники",
+   "боєприпаси",
    "бпла",
    "гармата",
    "гаубиці",
    "генерал черешня",
    "дрони",
    "кібербезпека",
+   "міноборони",
    "новини",
    "оборонка",
    "перехоплювачі",
-   "ракети",
    "резерв+",
    "складані смартфони",
    "смартфони",
@@ -16299,22 +16233,6 @@
   1796265139.2759414
  ],
  "titles": [
-  [
-   1796096029.6278512,
-   "How Critical Role Brought Hololive VTubers Into the Room for Shattered Legends"
-  ],
-  [
-   1796096206.5485156,
-   "Gotham Film Awards: ‘The Invite’ Takes Best Picture; Four Ties Including Acting Prizes & Director – Full List"
-  ],
-  [
-   1796097792.2654395,
-   "‘The Great British Bake Off,’ ‘Ghosts,’ ‘The 1% Club’ Head to Southeast Asia as BBC Studios Extends Banijay Asia Pact (EXCLUSIVE)"
-  ],
-  [
-   1796097844.2395515,
-   "Vin Diesel & Meadow Walker Pay Tribute To ‘Fast & Furious’ Star Paul Walker 13 Years After His Death"
-  ],
   [
    1796099529.883624,
    "Why James Gunn's Superman-Inspired Horror Movie Brightburn Never Got A Sequel"
@@ -17074,25 +16992,17 @@
   [
    1796268758.3895967,
    "Extermination Dismemberment & Organectomy To Co-Headline U.S. ‘Slam Invasion’ Tour, Vomit Forth & NecroticGoreBeast Booked To Open"
+  ],
+  [
+   1796270596.1304305,
+   "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging"
+  ],
+  [
+   1796270749.0258334,
+   "Chi McBride's Emerson Cod On Pushing Daisies Was TV's Funniest Detective Ever"
   ]
  ],
  "titles_uk": [
-  [
-   1796096029.627852,
-   "Critical Role та hololive показали нових персонажів Shattered Legends"
-  ],
-  [
-   1796096206.5485163,
-   "The Invite став найкращим фільмом на Gotham Film Awards: у чотирьох номінаціях переможці розділили призи"
-  ],
-  [
-   1796097792.2654402,
-   "BBC Studios та Banijay Asia створюють локальні версії популярних шоу в Південно-Східній Азії"
-  ],
-  [
-   1796097844.2395525,
-   "Він Дізель та Медоу Вокер вшанували пам'ять Пола Вокера через 13 років після його смерті"
-  ],
   [
    1796099529.8836253,
    "Чому фільм жахів Brightburn, натхненний Superman, так і не отримав сиквел"
@@ -17852,6 +17762,14 @@
   [
    1796268758.3895972,
    "Extermination Dismemberment та Organectomy очолять тур Slam Invasion у США"
+  ],
+  [
+   1796270596.1304314,
+   "Працівники Rockstar прокоментували відмову від профспілки"
+  ],
+  [
+   1796270749.0258343,
+   "Помер актор Чі Макбрайд, відомий за роллю Emerson Cod у Pushing Daisies"
   ]
  ],
  "ukrainian": {
@@ -20362,7 +20280,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796267229.2822285,
+  "last_check": 1796270757.9062195,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
