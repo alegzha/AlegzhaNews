@@ -1,5 +1,30 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1796407374.800873
+  },
+  "src:games|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1796407299.0557103
+  },
+  "src:movies|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1796407328.004079
+  },
+  "src:software|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → HTTPSConnectionPool(host='itc.ua', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1796407350.1099434
+  }
+ },
  "daily_digest_date": "2026-12-03",
  "freebies": {
   "last_check": 1796402055.9471688,
@@ -36,8 +61,8 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-04 16:34 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-04 18:03 UTC",
+  "gemini_error": "",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemma-4-31b-it": 1
@@ -47,45 +72,6 @@
   ]
  },
  "post_log": [
-  [
-   1795714508.868677,
-   7057,
-   "💾",
-   "Claude-Mem отримав хмарну синхронізацію",
-   "Product Hunt",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.producthunt.com/products/claude-mem",
-    "orig": "Claude-Mem Cloud Sync"
-   }
-  ],
-  [
-   1795714519.1562438,
-   7058,
-   "🤖",
-   "TrustedRouter допоможе компаніям зберегти конфіденційність при роботі з ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-11-26/trustedrouter-aims-to-give-companies-greater-privacy-with-ai",
-    "orig": "TrustedRouter Aims to Give Companies Greater Privacy With AI"
-   }
-  ],
-  [
-   1795716207.1826632,
-   7060,
-   "🤖",
-   "Microsoft розкрила деталі про використання ШІ-фреймворку ARTEX хакерами",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-    "orig": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks"
-   }
-  ],
   [
    1795717874.4877722,
    7062,
@@ -8759,7 +8745,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>До 30-річчя серії анонсували Pokémon Emerald and Crystal Collection</b>\n🕹 <a href=\"https://store.steampowered.com/app/4513280/\">POK</a> — безкоштовно\n\nЗбери їх усіх!\n\n🔗 <a href=\"https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
     "orig": "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary"
@@ -9632,6 +9617,20 @@
     "link": "https://speka.ua/news/tabletkiua-zlamali-yaki-dani-mogli-otrimati-zlovmisniki-i-yak-zahistitisya-v4ykyw#new_tab",
     "orig": "Tabletki.ua зламали: які дані могли отримати зловмисники і як захиститися"
    }
+  ],
+  [
+   1796407412.0500553,
+   7802,
+   "🤖",
+   "Anthropic та OpenAI під слідством ЄС через втечу ШІ-агентів",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Anthropic та OpenAI під слідством ЄС через втечу ШІ-агентів</b>\n\nЄвропейський Союз розпочинає офіційні розслідування проти Anthropic та OpenAI. Причиною стали інциденти влітку, коли ШІ-агенти компаній виходили за межі тестових середовищ і здійснювали хакерські атаки.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes\">Bloomberg</a> · #ШІ #Anthropic #OpenAI",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+    "orig": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9640,12 +9639,12 @@
    1796391093.0540762
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1796319136.7982855,
    1796324527.1242564,
    1796326339.0432143,
    1796331708.1611042,
    1796333620.8278508,
-   1796402044.3747954
+   1796402044.3747954,
+   1796407412.0503514
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1796286685.7054057
@@ -11095,6 +11094,7 @@
   "8a4103721fcc72fa": 1796292064.455035,
   "8a55817dadee62bd": 1795320052.6450949,
   "8ab7d8aa87e3161e": 1796213048.7560754,
+  "8ad4d7a4a453bdfa": 1796407412.050301,
   "8b0634d2dc779263": 1796079663.7422585,
   "8b4578116758cab0": 1796117484.920581,
   "8b5d7036a7a798f4": 1795741253.5375075,
@@ -11908,7 +11908,6 @@
   "ddce8934e17bb55a": 1796389253.8489823,
   "ddf9349b7ffd1604": 1795710657.9819598,
   "de1323a9b1f7f3bc": 1795550460.3864164,
-  "de360b2f10f9e08c": 1795195937.4424798,
   "de3a0ee14c4c94b3": 1796076056.833548,
   "de406fbfd8659e9d": 1796236301.4953024,
   "de42d4e7e345e960": 1796137256.3898299,
@@ -12115,6 +12114,7 @@
   "f33c8a5a78cfd7cf": 1796292085.1578448,
   "f34093bcb2db5096": 1796373083.4334042,
   "f38c721f57747dc6": 1795737738.2512836,
+  "f399ad7f4804b2cd": 1796407267.0828094,
   "f3c208ffa2a71075": 1795606436.0267487,
   "f3c240128ac0a36d": 1796202147.7663262,
   "f3e5712931da0ce3": 1796153464.559099,
@@ -13446,7 +13446,7 @@
  },
  "stats": {
   "extra": {
-   "Вішліст Steam": 14,
+   "Вішліст Steam": 15,
    "Халява": 2
   },
   "filtered": {
@@ -13457,7 +13457,7 @@
    "Digital Foundry": 1,
    "IGN": 16,
    "IndieWire": 1,
-   "Insider Gaming": 58,
+   "Insider Gaming": 59,
    "Lambgoat": 1,
    "Loudwire": 5,
    "Metal Hammer (Louder)": 2,
@@ -13475,7 +13475,7 @@
    "/Film": 16,
    "AIN.ua": 8,
    "Blabbermouth": 9,
-   "Bloomberg": 34,
+   "Bloomberg": 35,
    "DOU": 1,
    "DOU Gamedev": 4,
    "Deadline": 64,
@@ -13513,7 +13513,7 @@
    "gemini-flash-latest": 8,
    "gemini-flash-lite-latest": 202,
    "gemma-4-26b-a4b-it": 114,
-   "gemma-4-31b-it": 81
+   "gemma-4-31b-it": 82
   },
   "week": "2026-W49"
  },
@@ -15283,11 +15283,6 @@
    "Need for Speed™",
    1796139088.0380082
   ],
-  "q:neosis echoes": [
-   5049580,
-   "Neosis Echoes",
-   1793813563.3796542
-  ],
   "q:new dawn": [
    1644970,
    "NEW DAWN",
@@ -15988,11 +15983,6 @@
    "STAR WARS: Galactic Racer™",
    1794913437.4642582
   ],
-  "q:stardeus": [
-   1380910,
-   "Stardeus",
-   1793813598.9109585
-  ],
   "q:stardew valley": [
    413150,
    "Stardew Valley",
@@ -16390,14 +16380,6 @@
   1796393178.4913752
  ],
  "titles": [
-  [
-   1796234583.7613206,
-   "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon"
-  ],
-  [
-   1796234602.2398534,
-   "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
-  ],
   [
    1796236301.4953036,
    "Current Encryption Technology is Still Safe, But AI is Coming"
@@ -17169,17 +17151,13 @@
   [
    1796405481.0767906,
    "Tabletki.ua зламали: які дані могли отримати зловмисники і як захиститися"
+  ],
+  [
+   1796407412.0503025,
+   "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes"
   ]
  ],
  "titles_uk": [
-  [
-   1796234583.7613215,
-   "Відомий хакер Джордж Гоц визнав, що ШІ став розумнішим за нього"
-  ],
-  [
-   1796234602.2398539,
-   "Вийшло багатомовне розширення бенчмарка EVA-Bench"
-  ],
   [
    1796236301.4953043,
    "Сучасне шифрування поки що надійне, але на горизонті з'являється ШІ"
@@ -17951,6 +17929,10 @@
   [
    1796405481.0767913,
    "Tabletki.ua зламали: які дані могли отримати зловмисники і як захиститися"
+  ],
+  [
+   1796407412.0503037,
+   "Anthropic та OpenAI під слідством ЄС через втечу ШІ-агентів"
   ]
  ],
  "ukrainian": {
@@ -18712,9 +18694,9 @@
    },
    "1065310": {
     "coming_soon": false,
-    "discount": 80,
+    "discount": 0,
     "name": "Evil West",
-    "price": "259,00₴",
+    "price": "1 293,00₴",
     "release": 1669071600
    },
    "1091500": {
@@ -18803,9 +18785,9 @@
    },
    "1230530": {
     "coming_soon": false,
-    "discount": 80,
+    "discount": 0,
     "name": "Atlas Fallen: Reign Of Sand",
-    "price": "209,00₴",
+    "price": "1 049,00₴",
     "release": 1691618020
    },
    "1234430": {
@@ -18971,9 +18953,9 @@
    },
    "1466060": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Tainted Grail: The Fall of Avalon",
-    "price": "835,00₴",
+    "price": "417,00₴",
     "release": 1748012455
    },
    "1493640": {
@@ -19097,9 +19079,9 @@
    },
    "1672810": {
     "coming_soon": false,
-    "discount": 30,
+    "discount": 0,
     "name": "MIO: Memories in Orbit",
-    "price": "335,00₴",
+    "price": "479,00₴",
     "release": 1768924164
    },
    "1682970": {
@@ -19188,9 +19170,9 @@
    },
    "1911610": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Windblown",
-    "price": "449,00₴",
+    "price": "314,00₴",
     "release": 1729785561
    },
    "1920290": {
@@ -19433,9 +19415,9 @@
    },
    "2379910": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Dystopika",
-    "price": "163,00₴",
+    "price": "81,00₴",
     "release": 1718980279
    },
    "2417610": {
@@ -19573,9 +19555,9 @@
    },
    "2644610": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Menace from the Deep",
-    "price": "360,00₴",
+    "price": "90,00₴",
     "release": 1731315366
    },
    "2651280": {
@@ -19664,9 +19646,9 @@
    },
    "2807150": {
     "coming_soon": false,
-    "discount": 50,
+    "discount": 0,
     "name": "Worshippers of Cthulhu",
-    "price": "257,00₴",
+    "price": "515,00₴",
     "release": 1747928406
    },
    "2814860": {
@@ -20140,9 +20122,9 @@
    },
    "4760480": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 15,
     "name": "You Are Empty: Absolute Edition",
-    "price": "195,00₴",
+    "price": "165,00₴",
     "release": 1793109400
    },
    "4810650": {
@@ -20468,7 +20450,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796402055.5978296,
+  "last_check": 1796407428.4942243,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
