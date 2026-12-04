@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1796376677.1279814
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-03",
  "freebies": {
   "last_check": 1796376978.4413247,
@@ -43,69 +36,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-04 10:03 UTC",
-  "gemini_error": "",
+  "at": "2026-12-04 10:38 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795687455.3924382,
-   7025,
-   "🎬",
-   "Баз Бамігбой вшанував пам'ять легендарного британського агента Джеремі Конвея за допомогою Гелени Бонем Картер",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/baz-bamigboye-tribute-jeremy-conway-helena-bonham-carter-1237233779/",
-    "orig": "Baz Bamigboye Pays Tribute To Legendary British Agent Jeremy Conway – With Help From Helena Bonham Carter"
-   }
-  ],
-  [
-   1795687502.1823273,
-   7026,
-   "🎮",
-   "Чому фантастичний бойовик Outlander 2008 року заслуговує на увагу",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/outlander-2008-defense-turkey-day/",
-    "orig": "'Alien' Meets 'Vikings' in a 2008 Sci-Fi Spin on Beowulf That Deserves Redemption"
-   }
-  ],
-  [
-   1795689136.1745484,
-   7027,
-   "🎬",
-   "У новій біографії Боба Айгера згадують про його позашлюбний зв'язок із працівницею ABC",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/global/bob-iger-employee-pregnant-new-book-1236958840/",
-    "orig": "Former Disney Boss Bob Iger ‘Got ABC Employee Pregnant’ During Affair, New Book Claims"
-   }
-  ],
-  [
-   1795689138.1095405,
-   7028,
-   "🎬",
-   "Понад 70 робіт і полотно з дому Сталлоне: арткнига до 50-річчя «Роккі»",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/ponad-70-robit-i-polotno-z-domu-stallone-artknyga-do-50-richchya-rokki/",
-    "orig": "Понад 70 робіт і полотно з дому Сталлоне: арткнига до 50-річчя «Роккі»"
-   }
-  ],
   [
    1795690877.6726162,
    7029,
@@ -8828,7 +8770,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>IPO Anthropic принесло Нью-Йорку $60 мільйонів податків за один день</b>\n\nIPO компанії Anthropic принесло бюджету Нью-Йорка $60 мільйонів податків лише за один день. Це свідчить про значне зростання доходів від сектору ШІ.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-03/nyc-s-one-day-60-million-anthropic-haul-shows-ai-revenue-boost\">Bloomberg</a> · #ШІ #Anthropic",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-03/nyc-s-one-day-60-million-anthropic-haul-shows-ai-revenue-boost",
     "orig": "NYC’s One-Day $60 Million Anthropic Haul Shows AI Revenue Boost"
@@ -8842,7 +8783,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Великий дірявий китайський фаєрвол: ШІ менш як за $1 знайшов 34 варіанти обходу</b>\n\nШІ-система CircumVolve знайшла 47 способів обходу блокування інтернет-трафіку в Китаї, Ірані, Пакистані та Казахстані.\n\n🔗 <a href=\"https://itc.ua/ua/novini/velykyj-diryavyj-kytajskyj-fayervol-shi-mensh-yak-za-1-znajshov-34-sposoby-obhodu/\">ITC.ua</a> · #ШІ",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/velykyj-diryavyj-kytajskyj-fayervol-shi-mensh-yak-za-1-znajshov-34-sposoby-obhodu/",
     "orig": "Великий дірявий китайський фаєрвол: ШІ менш як за $1 знайшов 34 варіанти обходу"
@@ -9556,7 +9496,12 @@
    "AdHoc Studio анонсувала Dispatch Season 2 у новому тизері",
    "IGN",
    {
-    "also": [],
+    "also": [
+     [
+      "VGC",
+      "https://www.videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed/"
+     ]
+    ],
     "caption": "🎮 <b>AdHoc Studio анонсувала <a href=\"https://store.steampowered.com/app/2592160/\">Dispatch</a> Season 2 у новому тизері</b>\n🕹 <a href=\"https://store.steampowered.com/app/2592160/\">Dispatch</a> — 480,00₴ (−20%)\n\nРозробники з AdHoc Studio офіційно підтвердили, що другий сезон Dispatch уже в розробці.\n\n🔗 <a href=\"https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video\">IGN</a> · #ігри",
     "kind": "photo",
     "link": "https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
@@ -9687,6 +9632,34 @@
     "kind": "photo",
     "link": "https://github.com/nginx/nginx",
     "orig": "nginx/nginx"
+   }
+  ],
+  [
+   1796380533.964195,
+   7772,
+   "🤘",
+   "Послухайте енергійний кавер-версію пісні «Them Bones» — класики гурту Alice In Chains — у виконанні гурту I Prevail",
+   "Kerrang!",
+   {
+    "also": [],
+    "caption": "🤘 <b>Послухайте енергійний кавер-версію пісні «Them Bones» — класики гурту Alice In Chains — у виконанні гурту I Prevail</b>\n\nМинуло вже чимало часу з тих пір, як гурт I Prevail востаннє виконував кавери, але все це змінюється завдяки їхній інтерпретації хіта гурту Alice In Chains «Them Bones», яка увійшла до розширеного видання альбому «Violent Nature».\n\n🔗 <a href=\"https://www.kerrang.com/check-out-i-prevails-gritty-cover-of-the-alice-in-chains-classic-them-bones-violent-nature-deluxe\">Kerrang!</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.kerrang.com/check-out-i-prevails-gritty-cover-of-the-alice-in-chains-classic-them-bones-violent-nature-deluxe",
+    "orig": "Check out I Prevail’s gritty cover of the Alice In Chains classic Them Bones"
+   }
+  ],
+  [
+   1796380691.547816,
+   7773,
+   "💾",
+   "Вийшов інструмент diagram-design для створення діаграм у брендовому стилі",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Вийшов інструмент diagram-design для створення діаграм у брендовому стилі</b>\n\nРеліз агента diagram-design дає змогу створювати 54 типи діаграм у форматі самодостатніх HTML+SVG файлів відповідно до стилю бренду. Інструмент сумісний із популярними середовищами на кшталт Claude Code, Cursor, GitHub Copilot та Gemini CLI.\n\n🔗 <a href=\"https://github.com/cathrynlavery/diagram-design\">GitHub Trending</a> · #софт #AI",
+    "kind": "photo",
+    "link": "https://github.com/cathrynlavery/diagram-design",
+    "orig": "cathrynlavery/diagram-design"
    }
   ]
  ],
@@ -9870,7 +9843,7 @@
    1796257943.8524158
   ],
   "music|Kerrang!|https://www.kerrang.com/feed.rss": [
-   1795746716.3130453
+   1796380533.9644115
   ],
   "music|Lambgoat|https://feeds.feedburner.com/LambgoatcomNewsHeadlines": [
    1796335469.8008826,
@@ -9930,7 +9903,8 @@
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
    1796297587.864084,
    1796376969.7072842,
-   1796378586.7948916
+   1796378586.7948916,
+   1796380691.548015
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1796295696.8403208,
@@ -10021,9 +9995,9 @@
   "093a690c4514d67d": 1795966340.8450608,
   "09515f56cf35ae42": 1795658542.318073,
   "099c50043741ce7b": 1795800658.316236,
-  "099e18fabdf8ff2a": 1795170655.6016555,
   "09b5d505538b0446": 1796357024.6555831,
   "09b79f4367e3596a": 1796337073.7430537,
+  "0a46ff6e985c3207": 1796380533.9643707,
   "0a73471be66eda27": 1796207492.7266936,
   "0a87c87c8a691f79": 1795431685.8027568,
   "0abe92e79192e5c6": 1796263363.9227896,
@@ -10119,6 +10093,7 @@
   "14e0b84ac0f572f6": 1795991478.0906973,
   "14e4a5e0fe24f6bb": 1795348853.7357323,
   "14f2e264bcdc52eb": 1795496562.898919,
+  "14f321c495182c59": 1796380691.547969,
   "1555ed6bcb1233ac": 1796211252.3048973,
   "156122e505faa292": 1795584817.2838833,
   "156a05f5148430a3": 1795190539.4530833,
@@ -10218,7 +10193,6 @@
   "21cc50589efc95a4": 1795217454.61787,
   "21cf949877d47ad2": 1795500082.9158704,
   "21d11a907889b5d9": 1796203859.23239,
-  "21f601bc14ebefc3": 1795170780.7427707,
   "21f8f23be99dc4df": 1796139058.8542163,
   "220dbc19c6833a5a": 1796319136.7982552,
   "2212b7a5ca8ca798": 1795546859.5531194,
@@ -10769,7 +10743,6 @@
   "5f44611f266a7176": 1796301056.8420289,
   "5f46e454047f06cc": 1796268758.3895943,
   "5f57c1c5e3c454a2": 1796270749.0258317,
-  "5f5ac26759d8219c": 1795170655.6016555,
   "5f6ddbe03969372d": 1795498391.7007651,
   "5f9bd94eef2a9fff": 1795660286.2529893,
   "5f9ef9f8fb7c411e": 1795475261.638023,
@@ -11007,7 +10980,6 @@
   "78ce70916882a055": 1795735975.9785287,
   "78d43e6f010eb15b": 1796079819.5135252,
   "78e64b5cf05f1902": 1796119280.8988621,
-  "78f597b729be2b25": 1795169002.4797568,
   "790e9d3eab70a00b": 1795783527.0606585,
   "7929016311e7cb9b": 1795442690.6077282,
   "7966cc479959a31e": 1795604455.3233364,
@@ -11192,7 +11164,6 @@
   "8e943a6bfbd9ea98": 1796148114.2038088,
   "8e989915fad4d06b": 1795876659.3098805,
   "8e9c1618e600d0e3": 1795372260.5712729,
-  "8ea17a39bd425244": 1795170655.6016555,
   "8ebded71a4dcfe83": 1795595476.3762145,
   "8ed944cc7fd52abd": 1795377033.5558977,
   "8f968cbd1040c37f": 1795359662.99869,
@@ -11398,7 +11369,6 @@
   "a45eb2763adad2b2": 1795874685.5449924,
   "a46ee01e93d57e0e": 1796149854.1390665,
   "a480148929e393c7": 1795354457.7085402,
-  "a4b361ce51683291": 1795170655.6016555,
   "a4cb869d2bc7e7b9": 1795545167.994128,
   "a4d634981ee74ab0": 1796218282.6821053,
   "a4d6a10de55ac5b2": 1796277689.7510386,
@@ -11451,7 +11421,6 @@
   "a95ee396270de058": 1795439291.689348,
   "a965b82787539b43": 1795266083.4118845,
   "a9932fad7b79a45c": 1795851081.6893232,
-  "a9bca652f0af0729": 1795170930.420889,
   "a9d2849b3f821471": 1795680108.818066,
   "a9d5ec2624ddf448": 1795172462.663653,
   "a9ef590bcd7df49b": 1795852854.335666,
@@ -11600,6 +11569,7 @@
   "b7d18751f398d6b4": 1795215687.50089,
   "b83d768fb0cc4aee": 1796022298.6017792,
   "b83e801cd0ec1b5c": 1795746716.313004,
+  "b8458c4ba579bd6e": 1796380288.4598255,
   "b8790ce894d6ab04": 1796324508.7936842,
   "b87f1be5217b8150": 1795712587.7931192,
   "b8a39e2fbd2a1be9": 1795393944.2894952,
@@ -11800,7 +11770,6 @@
   "cb41bfa9f45cf983": 1795235481.3480043,
   "cb43c371fc5e9ca1": 1796088731.8893878,
   "cb497f3be88c9548": 1796295694.929488,
-  "cb8790c72382e7a1": 1795170655.6016555,
   "cb9a99d0b2ee0745": 1795383067.368888,
   "cbbe1f88e60b36ab": 1795741638.5057325,
   "cbd052b6ae6784c2": 1795554066.8746243,
@@ -11905,7 +11874,6 @@
   "d62b2158ae094de7": 1796284883.9825785,
   "d647a40b6d7eb279": 1795356229.0879512,
   "d647b6d39a31a558": 1795698125.754862,
-  "d664b5a459f3111e": 1795169023.4564095,
   "d665eb6ce3160e40": 1795871084.6331117,
   "d6a39078d1cc9667": 1795703669.519334,
   "d6a60d5e8aab8264": 1795606285.7267156,
@@ -12066,7 +12034,6 @@
   "e698730fe9f14d45": 1795399412.237475,
   "e6d9468a0e99bf1d": 1795664106.7748988,
   "e6f20d94fd61eb04": 1795188781.1898336,
-  "e708db835912785c": 1795170655.6016555,
   "e749c86bfe1c4b5a": 1795932070.0707204,
   "e74a7ce90058f41e": 1795456857.6403613,
   "e75ab247d594b500": 1796056378.789042,
@@ -13554,12 +13521,13 @@
    "Distorted Sound": 9,
    "Eurogamer": 9,
    "GamesIndustry.biz": 13,
-   "GitHub Trending": 9,
+   "GitHub Trending": 10,
    "Hugging Face": 8,
    "IGN": 13,
    "ITC.ua": 39,
    "IndieWire": 16,
    "Insider Gaming": 9,
+   "Kerrang!": 1,
    "Lambgoat": 19,
    "Loudwire": 2,
    "Metal Hammer (Louder)": 12,
@@ -13577,9 +13545,9 @@
    "Variety": 23
   },
   "translators": {
-   "DeepL": 13,
+   "DeepL": 15,
    "gemini-flash-latest": 7,
-   "gemini-flash-lite-latest": 192,
+   "gemini-flash-lite-latest": 193,
    "gemma-4-26b-a4b-it": 110,
    "gemma-4-31b-it": 73
   },
@@ -14426,11 +14394,6 @@
    "",
    1796207488.243107
   ],
-  "q:crusader kings": [
-   0,
-   "",
-   1796207487.6498828
-  ],
   "q:crystal collection": [
    0,
    "",
@@ -15096,21 +15059,6 @@
    "",
    1796225484.085096
   ],
-  "q:iberian": [
-   0,
-   "",
-   1796206003.7780335
-  ],
-  "q:iberian soul": [
-   0,
-   "",
-   1796206003.273024
-  ],
-  "q:iberian soul roster": [
-   0,
-   "",
-   1796206002.7774453
-  ],
   "q:iconic": [
    1133520,
    "ICONIC",
@@ -15395,21 +15343,6 @@
    2582320,
    "Mixtape",
    1793919701.005821
-  ],
-  "q:mkoi": [
-   0,
-   "",
-   1796206001.2625136
-  ],
-  "q:mkoi returns": [
-   0,
-   "",
-   1796206000.765961
-  ],
-  "q:mkoi returns to counter strike": [
-   0,
-   "",
-   1796206000.2689874
   ],
   "q:mount blade 2 bannerlord": [
    261550,
@@ -15861,16 +15794,6 @@
    "PUBG: BATTLEGROUNDS",
    1793826087.257368
   ],
-  "q:pve": [
-   0,
-   "",
-   1796205681.4504745
-  ],
-  "q:pve dmz": [
-   0,
-   "",
-   1796205680.867762
-  ],
   "q:queen's domain": [
    1799840,
    "Queen's Domain",
@@ -15961,11 +15884,6 @@
    "Resident Evil Requiem",
    1794614668.9253628
   ],
-  "q:returns to counter strike": [
-   0,
-   "",
-   1796206001.761399
-  ],
   "q:revealed his biggest sci fi secret": [
    0,
    "",
@@ -16050,11 +15968,6 @@
    0,
    "",
    1796220182.6353528
-  ],
-  "q:roster": [
-   0,
-   "",
-   1796206004.8115308
   ],
   "q:rust": [
    252490,
@@ -16190,11 +16103,6 @@
    2836250,
    "Soul Eater",
    1793919713.4234169
-  ],
-  "q:soul roster": [
-   0,
-   "",
-   1796206004.279711
   ],
   "q:stain": [
    4255620,
@@ -16370,11 +16278,6 @@
    3416040,
    "VINCERE",
    1795339882.8050396
-  ],
-  "q:voluntary severance program": [
-   0,
-   "",
-   1796207487.1230123
   ],
   "q:walk hero": [
    1970220,
@@ -16561,57 +16464,37 @@
   "Mezha": [
    "activision",
    "amd",
-   "cybercab",
+   "anthropic",
+   "brave1",
+   "claude",
+   "gta 6",
    "halo",
    "iris-t slm",
-   "microsoft",
-   "nasa",
    "nvidia",
    "playstation",
    "sony",
-   "tesla",
-   "viper",
-   "windows 11",
    "xbox",
-   "авто",
    "безпілотники",
    "бпла",
    "військова допомога",
+   "герань-4",
+   "герань-5",
    "залізо",
    "консолі",
-   "космос",
    "новини",
+   "нрк",
    "німеччина",
    "оборонка",
-   "операційні системи",
    "ппо",
    "ракети",
-   "софт",
    "спецпроєкти",
    "технології",
    "українська зброя",
-   "ігри",
-   "ілон маск"
+   "ігри"
   ]
  },
  "telegraph": [],
  "titles": [
-  [
-   1796205998.2545228,
-   "A PvE DMZ playlist finally arrives in Call of Duty: Modern Warfare 4, meaning you probably won't have to worry about other players"
-  ],
-  [
-   1796206061.1164508,
-   "MKOI Returns to Counter-Strike with Iberian Soul Roster"
-  ],
-  [
-   1796207492.7266958,
-   "Despite seemingly healthy margins, Crusader Kings pub Paradox are trying out quiet layoffs by offering Swedish staff a \"voluntary severance program\""
-  ],
-  [
-   1796207617.05347,
-   "obra/superpowers"
-  ],
   [
    1796209502.5156033,
    "Rayman Legends Retold Is Exactly What We Don’t Want From Remakes"
@@ -17379,25 +17262,17 @@
   [
    1796378586.7948468,
    "nginx/nginx"
+  ],
+  [
+   1796380533.9643722,
+   "Check out I Prevail’s gritty cover of the Alice In Chains classic Them Bones"
+  ],
+  [
+   1796380691.5479712,
+   "cathrynlavery/diagram-design"
   ]
  ],
  "titles_uk": [
-  [
-   1796205998.254524,
-   "У грі Call of Duty: Modern Warfare 4 нарешті з’явився плейлист PvE DMZ, а це означає, що вам, ймовірно, не доведеться турбуватися про інших гравців"
-  ],
-  [
-   1796206061.1164517,
-   "Movistar KOI повертається на професійну сцену Counter-Strike 2"
-  ],
-  [
-   1796207492.7266967,
-   "Paradox Interactive пропонує шведським співробітникам програму добровільного звільнення"
-  ],
-  [
-   1796207617.0534706,
-   "Superpowers додає методологію розробки для ШІ-агентів"
-  ],
   [
    1796209502.5156045,
    "Ubisoft кардинально переосмислила платформер у ремейку Rayman Legends Retold"
@@ -18165,6 +18040,14 @@
   [
    1796378586.7948472,
    "Огляд можливостей та архітектури вебсервера NGINX"
+  ],
+  [
+   1796380533.9643724,
+   "Послухайте енергійний кавер-версію пісні «Them Bones» — класики гурту Alice In Chains — у виконанні гурту I Prevail"
+  ],
+  [
+   1796380691.5479717,
+   "Вийшов інструмент diagram-design для створення діаграм у брендовому стилі"
   ]
  ],
  "ukrainian": {
@@ -20678,7 +20561,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796376978.1917322,
+  "last_check": 1796380699.7368488,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
