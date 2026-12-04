@@ -36,10 +36,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-04 08:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-04 09:06 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
+   "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -47,45 +48,6 @@
   ]
  },
  "post_log": [
-  [
-   1795681956.820085,
-   7020,
-   "🤖",
-   "Акції AI-компаній знову зросли перед святом у США",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-26/ai-trade-rebounds-in-late-buying-ahead-of-us-holiday-video",
-    "orig": "AI Trade Rebounds in Late Buying Ahead of US Holiday"
-   }
-  ],
-  [
-   1795683674.0161233,
-   7021,
-   "🎬",
-   "Джессі Айзенберг пояснив, чому фанати не переслідують його на вулиці",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/dzhessi-ajzenberg-poyasnyv-chomu-fanaty-ne-peresliduyut-jogo-na-vulytsi/",
-    "orig": "Джессі Айзенберг пояснив, чому фанати не переслідують його на вулиці"
-   }
-  ],
-  [
-   1795683733.2420416,
-   7022,
-   "🎬",
-   "Netflix скасував серіал Amsterdam Empire після першого сезону",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/netflix-cancels-amsterdam-empire-famke-janssen-holland-1237233284/",
-    "orig": "Netflix Cancels ‘Amsterdam Empire’ Starring Famke Janssen After One Season"
-   }
-  ],
   [
    1795685567.5802424,
    7023,
@@ -8803,7 +8765,6 @@
    "Hugging Face",
    {
     "also": [],
-    "caption": "🤖 <b>Представили Molmo 3 з підтримкою 3D-розуміння та просторового мислення</b>\n\nMolmo 3 — це сімейство відкритих моделей ШІ, що розуміють 3D-геометрію, відстані до об&#x27;єктів та орієнтацію поверхонь. Моделі версій 4B та 8B перевершують Gemini 4 Argon і GPT-6 Astra у прогнозуванні глибини та лідирують серед відкритих моделей у просторових завданнях. Код, дані та ваги моделей доступні публічно.\n\n🔗 <a href=\"https://huggingface.co/blog/allenai/molmo3\">Hugging Face</a> · #ШІ #Molmo",
     "kind": "photo",
     "link": "https://huggingface.co/blog/allenai/molmo3",
     "orig": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
@@ -8822,7 +8783,6 @@
       "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
      ]
     ],
-    "caption": "🤖 <b>DeepSeek не буде викладати у відкритий доступ свої найпотужніші моделі</b>\n\nКитайський ШІ-стартап DeepSeek уперше визначив умови, за яких не публікуватиме свої найпотужніші моделі для вільного завантаження.\n\n🔗 <a href=\"https://highload.tech/uk/deepseek-mozhe-ne-publikuvaty-najpotuzhnishi-modeli-cherez-ryzyky-dlya-bezpeky/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/deepseek-mozhe-ne-publikuvaty-najpotuzhnishi-modeli-cherez-ryzyky-dlya-bezpeky/#new_tab",
     "orig": "DeepSeek не буде викладати у відкритий доступ свої найпотужніші моделі"
@@ -9663,6 +9623,34 @@
     "link": "https://deadline.com/2026/12/excape-island-banijay-format-acquisition-1237239373/",
     "orig": "‘EXcape Island’: Banijay’s Latest Format Tasks Reunited Reality Exes To Escape A Tropical Paradise"
    }
+  ],
+  [
+   1796375162.8571646,
+   7766,
+   "🎮",
+   "Кадрові зміни за грудень 2026: Філіп Брук став CEO Twin Harbour Interactive",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>Кадрові зміни за грудень 2026: Філіп Брук став CEO Twin Harbour Interactive</b>\n\nСтежити за всіма кадровими змінами в ігровій індустрії бути непросто, тому ми зібрали їх у зручний дайджест\n\n🔗 <a href=\"https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo\">GamesIndustry.biz</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+    "orig": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO"
+   }
+  ],
+  [
+   1796375165.135711,
+   7767,
+   "🎮",
+   "«Коли в тобі ламається художник». Чому митці бойкотують ШІ та чи реально без нього вижити на ринку",
+   "DOU Gamedev",
+   {
+    "also": [],
+    "caption": "🎮 <b>«Коли в тобі ламається художник». Чому митці бойкотують ШІ та чи реально без нього вижити на ринку</b>\n\n«Боюся, що використання ШІ щось у мені „зламає“ як у художниці», — каже Ольга Гищак. Вона хоче й далі розвивати навички, яким присвятила роки, і сама втілювати власні ідеї. Ми поговорили з художниками з геймдеву, які свідомо створюють арт без нейромереж, про те, чому для них так важливо залишити цю роботу за собою.\n\n🔗 <a href=\"https://gamedev.dou.ua/articles/why-game-artists-reject-ai/\">DOU Gamedev</a> · #ігри",
+    "kind": "photo",
+    "link": "https://gamedev.dou.ua/articles/why-game-artists-reject-ai/",
+    "orig": "«Коли в тобі ламається художник». Чому митці бойкотують ШІ та чи реально без нього вижити на ринку"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9710,7 +9698,7 @@
    1795231939.9447293
   ],
   "games|DOU Gamedev|https://gamedev.dou.ua/feed/": [
-   1796202151.9679961
+   1796375165.135962
   ],
   "games|Digital Foundry|https://www.digitalfoundry.net/feed": [
    1796310673.6330616
@@ -9723,10 +9711,9 @@
    1795658542.3181212
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
-   1796227447.7661455,
-   1796288480.5379405,
    1796294029.9586082,
-   1796310571.8859653
+   1796310571.8859653,
+   1796375162.857439
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796337376.9246802,
@@ -10294,7 +10281,6 @@
   "2c64417cf44f1d65": 1796279500.5669303,
   "2c6f658047596935": 1795683733.2422633,
   "2c77b2f3579b69fa": 1796184170.8325517,
-  "2c7b3111701b0646": 1795163851.8185823,
   "2c89dfa08b512d79": 1796023853.2920718,
   "2cc6a645712dcbdb": 1795234121.914571,
   "2cc859a1b887a0a3": 1795779095.589499,
@@ -10392,7 +10378,6 @@
   "37bb853676390dd0": 1795788178.4441357,
   "37ccbd8a97b28a34": 1795199460.213731,
   "37dc1299685130c1": 1795401093.7430434,
-  "381a523e6f789745": 1795165257.754759,
   "38305a0384ac9beb": 1796313661.448702,
   "38563fb6d4c98ff8": 1795853084.2931774,
   "386561240bc43bd6": 1795368653.7654736,
@@ -10818,7 +10803,6 @@
   "662f6f9115e1d615": 1795865487.3481932,
   "66521dc34c806114": 1795818992.935002,
   "66817c28557b9a30": 1796164396.354695,
-  "669e1dc29a1d46b5": 1795165299.7996006,
   "669fdc3299d8ba15": 1795176450.0100064,
   "66ad5e679e065936": 1796086863.3820536,
   "66df6c2ecaa2e6c7": 1795606495.3331037,
@@ -10975,6 +10959,7 @@
   "7736267186e65b9d": 1795501922.8311627,
   "7737098bcc05fdf5": 1795239290.172538,
   "7760cf6673cb485d": 1796193167.126299,
+  "7768fbc7a984cb9a": 1796375162.8573923,
   "77ffabd6320d198a": 1795604478.3365839,
   "781f1b50643d644d": 1795505548.0336213,
   "78417c2a58f5cef0": 1795354267.0035863,
@@ -11704,6 +11689,7 @@
   "c4d9d231669e0fa5": 1795174475.3433554,
   "c4dae2fd0fff5ce8": 1795699880.0543556,
   "c4ea1f0eab49698d": 1795878053.692124,
+  "c51f856918e58c61": 1796375165.135918,
   "c52181365f2c19fa": 1795827855.7330747,
   "c531b21100d43c68": 1795213865.641769,
   "c53680f3a01ff072": 1795444286.8856955,
@@ -11955,7 +11941,6 @@
   "de3a0ee14c4c94b3": 1796076056.833548,
   "de406fbfd8659e9d": 1796236301.4953024,
   "de42d4e7e345e960": 1796137256.3898299,
-  "de50248ee731c2a4": 1795165321.8502262,
   "de592cec7aeebc1a": 1796137256.3898299,
   "de84224b6e908c17": 1795348853.7357323,
   "de9e181917a78859": 1796018486.6663451,
@@ -12744,7 +12729,7 @@
   ],
   "artists_checked": 1796360972.3541176,
   "blocked_until": 1796358792.7292936,
-  "cursor": 221,
+  "cursor": 231,
   "digest_week": "2026-W48",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13524,13 +13509,13 @@
    "Blabbermouth": 9,
    "Bloomberg": 33,
    "DOU": 1,
-   "DOU Gamedev": 3,
+   "DOU Gamedev": 4,
    "Deadline": 63,
    "Decibel": 1,
    "Digital Foundry": 2,
    "Distorted Sound": 9,
    "Eurogamer": 9,
-   "GamesIndustry.biz": 12,
+   "GamesIndustry.biz": 13,
    "GitHub Trending": 7,
    "Hugging Face": 8,
    "IGN": 13,
@@ -13556,9 +13541,9 @@
   "translators": {
    "DeepL": 13,
    "gemini-flash-latest": 7,
-   "gemini-flash-lite-latest": 190,
+   "gemini-flash-lite-latest": 191,
    "gemma-4-26b-a4b-it": 109,
-   "gemma-4-31b-it": 72
+   "gemma-4-31b-it": 73
   },
   "week": "2026-W49"
  },
@@ -14113,6 +14098,11 @@
    "",
    1796293900.4021454
   ],
+  "q:brook": [
+   0,
+   "",
+   1796374886.9458988
+  ],
   "q:build a rocket": [
    0,
    "",
@@ -14478,6 +14468,11 @@
    "DEATHLOOP",
    1793790120.7498162
   ],
+  "q:december 2026": [
+   0,
+   "",
+   1796374883.3947754
+  ],
   "q:delta force": [
    2507950,
    "Delta Force",
@@ -14638,11 +14633,6 @@
    "",
    1796212887.8089218
   ],
-  "q:elfie": [
-   2955180,
-   "Elfie",
-   1793781218.189956
-  ],
   "q:elvis": [
    0,
    "",
@@ -14697,11 +14687,6 @@
    0,
    "",
    1796293902.1726031
-  ],
-  "q:eva": [
-   2621690,
-   "EVA",
-   1793781215.7040942
   ],
   "q:exactly what we": [
    0,
@@ -14958,16 +14943,6 @@
    "Godot Engine",
    1796202080.1663597
   ],
-  "q:godot engine project": [
-   0,
-   "",
-   1796202079.660228
-  ],
-  "q:godot engine project's ai": [
-   0,
-   "",
-   1796202079.1132598
-  ],
   "q:gta 6": [
    0,
    "",
@@ -14988,6 +14963,16 @@
    "",
    1796369516.8525493
   ],
+  "q:harbour": [
+   0,
+   "",
+   1796374885.4087057
+  ],
+  "q:harbour interactive": [
+   0,
+   "",
+   1796374884.9019988
+  ],
   "q:hardware seemingly": [
    0,
    "",
@@ -15007,26 +14992,6 @@
    0,
    "",
    1796225551.5073729
-  ],
-  "q:has a hilariously": [
-   0,
-   "",
-   1796200286.630871
-  ],
-  "q:has a hilariously messed": [
-   0,
-   "",
-   1796200286.0642965
-  ],
-  "q:has a hilariously messed up": [
-   0,
-   "",
-   1796200285.4940748
-  ],
-  "q:has a hilariously messed up parody": [
-   0,
-   "",
-   1796200284.964027
   ],
   "q:haven": [
    983970,
@@ -15052,26 +15017,6 @@
    0,
    "",
    1796223687.3977497
-  ],
-  "q:hilariously messed": [
-   0,
-   "",
-   1796200288.8136263
-  ],
-  "q:hilariously messed up": [
-   0,
-   "",
-   1796200288.2533102
-  ],
-  "q:hilariously messed up parody": [
-   0,
-   "",
-   1796200287.705808
-  ],
-  "q:hilariously messed up parody of gwen": [
-   0,
-   "",
-   1796200287.166871
   ],
   "q:hollow knight silksong": [
    1030300,
@@ -15148,25 +15093,10 @@
    "Infinity Nikki",
    1794979894.094324
   ],
-  "q:invincible": [
+  "q:interactive": [
    0,
    "",
-   1796200284.436459
-  ],
-  "q:invincible vs has": [
-   0,
-   "",
-   1796200283.809138
-  ],
-  "q:invincible vs has a hilariously": [
-   0,
-   "",
-   1796200283.2884705
-  ],
-  "q:invincible vs has a hilariously messed": [
-   0,
-   "",
-   1796200282.7589858
+   1796374885.9408777
   ],
   "q:is exactly": [
    0,
@@ -15768,6 +15698,11 @@
    "",
    1796346122.0902023
   ],
+  "q:philip brook": [
+   0,
+   "",
+   1796374886.4313364
+  ],
   "q:piece by piece": [
    3179050,
    "Piece by Piece",
@@ -15832,11 +15767,6 @@
    0,
    "",
    1796263312.3283958
-  ],
-  "q:project's ai": [
-   0,
-   "",
-   1796202080.6663644
   ],
   "q:proximity": [
    5120160,
@@ -16318,6 +16248,16 @@
    "Tomb Raider Game of the Year",
    1794727882.9234078
   ],
+  "q:twin harbour": [
+   0,
+   "",
+   1796374884.4147437
+  ],
+  "q:twin harbour interactive": [
+   0,
+   "",
+   1796374883.8947618
+  ],
   "q:twitch": [
    0,
    "",
@@ -16561,10 +16501,9 @@
  },
  "tag_hints": {
   "Mezha": [
+   "amd",
    "byd",
    "cybercab",
-   "electronic arts",
-   "marvel's iron man",
    "microsoft",
    "nasa",
    "nvidia",
@@ -16579,6 +16518,7 @@
    "безпілотники",
    "бпла",
    "бізнес",
+   "залізо",
    "консолі",
    "космос",
    "новини",
@@ -16589,20 +16529,11 @@
    "технології",
    "українська зброя",
    "штучний інтелект",
-   "ігри",
    "ілон маск"
   ]
  },
  "telegraph": [],
  "titles": [
-  [
-   1796202147.766328,
-   "GameMaker adopts Godot Engine Project's AI contribution guidelines to \"protect the ongoing stability and maintainability\" of its engine"
-  ],
-  [
-   1796202151.9679558,
-   "Ви не керуєте героєм, але не можете відірватися. Огляд Walk Hero — нової гри від автора українського хіта STONKS-9800"
-  ],
   [
    1796203884.7714572,
    "Пограбувань удвічі менше: поліція США «дякує» GTA 6"
@@ -17370,17 +17301,17 @@
   [
    1796373147.2605116,
    "‘EXcape Island’: Banijay’s Latest Format Tasks Reunited Reality Exes To Escape A Tropical Paradise"
+  ],
+  [
+   1796375162.857394,
+   "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO"
+  ],
+  [
+   1796375165.1359189,
+   "«Коли в тобі ламається художник». Чому митці бойкотують ШІ та чи реально без нього вижити на ринку"
   ]
  ],
  "titles_uk": [
-  [
-   1796202147.766329,
-   "GameMaker переймає правила Godot щодо використання ШІ"
-  ],
-  [
-   1796202151.9679568,
-   "Ви не керуєте героєм, але не можете відірватися. Огляд Walk Hero — нової гри від автора українського хіта STONKS-9800"
-  ],
   [
    1796203884.7714581,
    "Пограбувань удвічі менше: поліція США «дякує» GTA 6"
@@ -18148,6 +18079,14 @@
   [
    1796373147.2605126,
    "Banijay Entertainment придбала права на реаліті-шоу EXcape Island"
+  ],
+  [
+   1796375162.8573947,
+   "Кадрові зміни за грудень 2026: Філіп Брук став CEO Twin Harbour Interactive"
+  ],
+  [
+   1796375165.1359196,
+   "«Коли в тобі ламається художник». Чому митці бойкотують ШІ та чи реально без нього вижити на ринку"
   ]
  ],
  "ukrainian": {
