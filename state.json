@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1796344301.3392687
+  }
+ },
  "daily_digest_date": "2026-12-03",
  "freebies": {
   "last_check": 1796340774.3820062,
@@ -36,12 +43,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-04 00:03 UTC",
-  "gemini_error": "",
+  "at": "2026-12-04 00:35 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1,
+   "gemini-flash-lite-latest": 2,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -49,71 +55,6 @@
   ]
  },
  "post_log": [
-  [
-   1795651499.8479185,
-   6983,
-   "🎬",
-   "Даніель Брукс стала продюсеркою та зіркою фільму If I Go Will They Miss Me",
-   "IndieWire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.indiewire.com/awards/consider-this/danielle-brooks-if-i-go-will-they-miss-me-indie-success-1235231263/",
-    "orig": "Danielle Brooks Shares Insights from the Indie Success of ‘If I Go Will They Miss Me’"
-   }
-  ],
-  [
-   1795651502.3875005,
-   6984,
-   "🤘",
-   "Koroїd випустили мініальбом \"ГoLoD\"",
-   "Neformat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.neformat.com.ua/news/28495-koroyid-vipustili-minialbom-golod.html",
-    "orig": "Koroїd випустили мініальбом \"ГoLoD\""
-   }
-  ],
-  [
-   1795653195.5908647,
-   6985,
-   "🎮",
-   "Культовий науково-фантастичний трилер Рідлі Скотта офіційно зникає з Netflix",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/ridley-scott-alien-leaving-netflix/",
-    "orig": "Ridley Scott’s Sci-Fi Thriller Masterpiece Is Officially Being Removed From Netflix"
-   }
-  ],
-  [
-   1795653275.0316503,
-   6986,
-   "🎬",
-   "Мер Нью-Йорка Зоран Мамдані про перенесення параду Macy’s: «Це єдина інфляція, яку ми підтримуємо в місті»",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/mayor-zohran-mamdani-macys-thanksgiving-day-parade-postponed-1237233704/",
-    "orig": "Mayor Zohran Mamdani Says Famed Balloons Will Soar Again At Rescheduled Macy’s Parade: “It’s The Only Inflation We Support In New York City”"
-   }
-  ],
-  [
-   1795653332.1907976,
-   6987,
-   "🎬",
-   "Суд зупинив передчасне продовження ліцензій ABC через позов проти FCC",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/abc-fcc-trump-first-amendment-lawsuit-1237158218/",
-    "orig": "Judge Sides With ABC In First Amendment Lawsuit Against FCC, Puts Halt To Early License Renewal Proceeding"
-   }
-  ],
   [
    1795654985.065588,
    6988,
@@ -8807,7 +8748,6 @@
    "GamesIndustry.biz",
    {
     "also": [],
-    "caption": "🎮 <b>Ден Гаузер йде з посади CEO Twitch</b>\n\nДен Гаузер залишає посаду генерального директора Twitch після трьох років роботи на чолі компанії. Він залишиться CEO до призначення наступника, після чого планує приділити час іншим захопленням і власним стримам на платформі.\n\n🔗 <a href=\"https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures\">GamesIndustry.biz</a> · #ігри #Twitch",
     "kind": "photo",
     "link": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
     "orig": "Twitch CEO Dan Clancy steps down, wants \"time to explore\" other ventures"
@@ -8821,7 +8761,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Міа Малкова стала амбасадором BC.Game</b>\n\nАктриса дорослих фільмів Міа Малкова приєдналася до BC.Game як амбасадор бренду, про що повідомила компанія\n\n🔗 <a href=\"https://insider-gaming.com/mia-malkova-joins-bc-game-as-ambassador/\">Insider Gaming</a> · #ігри",
     "kind": "photo",
     "link": "https://insider-gaming.com/mia-malkova-joins-bc-game-as-ambassador/",
     "orig": "Mia Malkova Joins BC.Game as Ambassador"
@@ -8844,7 +8783,6 @@
       "https://bsky.app/profile/steamdb.info/post/3n3rn2nwr7b25"
      ]
     ],
-    "caption": "🎮 <b>Кожна друга нова гра в Steam тепер з ШІ: листопад побив рекорд за кількістю релізів</b>\n\nЗа даними SteamDB, у листопаді 2026 року в Steam вийшло 5253 гри. Це найбільша кількість релізів за один місяць в історії платформи. Понад половина новинок — 2790 ігор, або близько 53% — мають позначку про використання генеративного штучного інтелекту.\n\n🔗 <a href=\"https://itc.ua/ua/novini/steam-rekord-reliziv-lystopad-2026-shi/\">ITC.ua</a> · #ігри",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/steam-rekord-reliziv-lystopad-2026-shi/",
     "orig": "Кожна друга нова гра в Steam тепер з ШІ: листопад побив рекорд за кількістю релізів"
@@ -9676,6 +9614,48 @@
     "link": "https://lambgoat.com/news/56189/king-gizzard-the-lizard-wizard-unveil-music-video-for-angel-ahead-on-impending-new-album/",
     "orig": "King Gizzard & The Lizard Wizard unveil music video for \"Angel\" ahead on impending new album"
    }
+  ],
+  [
+   1796344409.5118191,
+   7731,
+   "🎬",
+   "Мекси Лі, Джанет Ян і Домінік Нг стали продюсерами короткометражки The Dream Is a Snail",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Мекси Лі, Джанет Ян і Домінік Нг стали продюсерами короткометражки The Dream Is a Snail</b>\n\nВідомі діячі індустрії долучилися як виконавчі продюсери до стрічки Thiên Ân Nguyễn «The Dream Is a Snail». Це перша в&#x27;єтнамська короткометражка, що змагалася за «Золоту пальмову гілку» у Каннах. Проєкт поєднує абсурдистський гумор і соціальну сатиру.\n\n🔗 <a href=\"https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150/\">Variety</a> · #кіно_і_серіали #Cannes #FirstLightStoryHouse",
+    "kind": "photo",
+    "link": "https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150/",
+    "orig": "Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short ‘The Dream Is a Snail’ as Executive Producers (EXCLUSIVE)"
+   }
+  ],
+  [
+   1796344537.8610632,
+   7732,
+   "🎬",
+   "Що написати на вивісці Fox Village Theatre після відновлення",
+   "IndieWire",
+   {
+    "also": [],
+    "caption": "🎬 <b>Що написати на вивісці Fox Village Theatre після відновлення</b>\n\nДжейсон Рейтман та інші кінотворці пропонують назву «Directors Village». Проте під час зустрічі в мерії прихильники проєкту реставрації за $25 млн закликали нових власників зберегти ім&#x27;я Westwood на вивісці\n\n🔗 <a href=\"https://www.indiewire.com/news/general-news/jason-reitman-fox-village-theatre-marquee-la-1235232983/\">IndieWire</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/news/general-news/jason-reitman-fox-village-theatre-marquee-la-1235232983/",
+    "orig": "What Should the Fox Village Theatre’s Marquee Say When It Lights Up Again?"
+   }
+  ],
+  [
+   1796344545.699879,
+   7733,
+   "🤘",
+   "Вілл Рамос із Lorna Shore зробив татуювання свого обличчя на потилиці",
+   "Lambgoat",
+   {
+    "also": [],
+    "caption": "🤘 <b>Вілл Рамос із Lorna Shore зробив татуювання свого обличчя на потилиці</b>\n\nВокаліст гурту Lorna Shore Вілл Рамос набив повноцінне татуювання власного обличчя на задній частині голови. Музикант поділився кадрами процесу створення цього незвичного малюнка.\n\n🔗 <a href=\"https://lambgoat.com/news/56192/lorna-shores-will-ramos-tattoos-his-own-face-on-the-back-of-his-head/\">Lambgoat</a> · #музика #LornaShore",
+    "kind": "photo",
+    "link": "https://lambgoat.com/news/56192/lorna-shores-will-ramos-tattoos-his-own-face-on-the-back-of-his-head/",
+    "orig": "Lorna Shore’s Will Ramos tattoos his own face on the back of his head"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9820,20 +9800,20 @@
    1796113881.0519164
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
-   1796256132.8497772,
    1796275932.194154,
    1796277686.081279,
    1796337161.528543,
-   1796338882.985049
+   1796338882.985049,
+   1796344537.8613148
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1795834958.926603,
    1795852778.2697992
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1796256229.4865825,
    1796259802.356275,
-   1796283077.920952
+   1796283077.920952,
+   1796344409.5120745
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1796261558.736425,
@@ -9858,10 +9838,10 @@
    1795746716.3130453
   ],
   "music|Lambgoat|https://feeds.feedburner.com/LambgoatcomNewsHeadlines": [
-   1796256281.4913929,
    1796261620.5380056,
    1796335469.8008826,
-   1796342616.8939989
+   1796342616.8939989,
+   1796344545.7001417
   ],
   "music|Loudwire|https://loudwire.com/feed/": [
    1796140890.6646419
@@ -10149,7 +10129,6 @@
   "18c92fa79451a347": 1795705253.6833642,
   "18d292f4dc73f2a7": 1796131888.7593453,
   "18d45944f2a43d01": 1795213943.319856,
-  "1904310879cdb612": 1795134676.9746552,
   "1913dfb7bb07e41b": 1795618855.8470001,
   "1940970bbfa36e92": 1795775478.90651,
   "1955fab886ff1783": 1795876274.4424307,
@@ -10239,7 +10218,6 @@
   "2466dd881ccc5710": 1795768436.387085,
   "247257c36ff4af29": 1795217669.0922933,
   "247c52f44216839a": 1796340772.4750628,
-  "2497e1c3e10ce315": 1795134676.975582,
   "24abf2d3032c32a6": 1795622673.2525027,
   "24c13ce2b311c454": 1796113881.05187,
   "24e3e2aa387d830d": 1796141065.0186863,
@@ -10312,6 +10290,7 @@
   "2c18ca245c06edb6": 1795939261.2782738,
   "2c39ade9f69460be": 1795289139.8354812,
   "2c4b5cfddacd8df1": 1795226488.9156835,
+  "2c5366cb7dc1cb64": 1796344409.512027,
   "2c64417cf44f1d65": 1796279500.5669303,
   "2c6f658047596935": 1795683733.2422633,
   "2c77b2f3579b69fa": 1796184170.8325517,
@@ -10546,7 +10525,6 @@
   "48c46f4790fcd497": 1795842334.95249,
   "48d02bef0b5df30e": 1796259749.1546779,
   "48e9f2543a55a3f4": 1795609864.8297842,
-  "492580dd43b03d52": 1795134923.0482888,
   "493243503d691bad": 1796329924.3057675,
   "497232c38067fa5d": 1795210255.0325866,
   "49b98ed5e3ffec12": 1795347083.0248682,
@@ -10727,13 +10705,11 @@
   "5b41d6aa843de6b5": 1795224729.2704449,
   "5b5a0800f7355a45": 1795874846.561824,
   "5b5a20828fbc407d": 1796171589.3925502,
-  "5b7bcc59db636b58": 1795134919.4814339,
   "5b88563c18b60c8d": 1796223682.8188777,
   "5bdeade716bb34f4": 1796133748.8204458,
   "5be02a8d607595a9": 1795775477.0131304,
   "5c2d5ed7e935ecbf": 1796313698.3358092,
   "5c904ed25558ff85": 1796272328.2116687,
-  "5c9ed0adbe744f64": 1795133038.9434793,
   "5ca1936d6078711e": 1796170035.0863202,
   "5cb4fd3b1a152ec3": 1795795295.1543708,
   "5cb5e3224dc91ef4": 1795662175.7346742,
@@ -10839,7 +10815,6 @@
   "65991fee40d15185": 1795413692.9347937,
   "65ace34438b1e3f2": 1796083340.404211,
   "65b850b71b4fefbf": 1795444288.9766412,
-  "65d029312a902b39": 1795134676.9757698,
   "65fff8e2221069a5": 1795753905.4793603,
   "660174278d83cfee": 1796171453.970679,
   "662f6f9115e1d615": 1795865487.3481932,
@@ -11418,6 +11393,7 @@
   "a5248f6ddd2f8f3b": 1795190456.7331672,
   "a531f934b0cca6fa": 1796283077.9209042,
   "a537bca51434b727": 1795518423.8686233,
+  "a5463f0677246fb5": 1796344537.8612688,
   "a55557fd26f94bcf": 1795383217.9711542,
   "a55b29ee72882823": 1795620739.183902,
   "a587cb1bb70a617f": 1796257943.8523712,
@@ -11587,7 +11563,6 @@
   "b557cf01bc22033d": 1795206572.6487815,
   "b56b0e5ed4d80e74": 1795618855.8470001,
   "b56b4ae5cb560809": 1795500126.9731493,
-  "b58555f0eedbea5b": 1795134763.1663706,
   "b58f2137d4a63c6d": 1795528523.4597027,
   "b5a121b1510c2212": 1795447880.4920895,
   "b5a8ede0676ef635": 1796076090.853268,
@@ -11772,6 +11747,7 @@
   "c7fdee2f8bd4c649": 1795455081.3632355,
   "c8770835e43047be": 1795451466.621939,
   "c88847d9e23d417a": 1795719721.443473,
+  "c88bd9d6cad5b64f": 1796344545.7000954,
   "c892ef9a124633f3": 1795698082.6853788,
   "c89cdc27a83b126b": 1795975067.0979488,
   "c8b0d9625b49d34d": 1796007830.8683047,
@@ -11964,7 +11940,6 @@
   "dbe49b810480df1b": 1796265139.8076549,
   "dc24a4fc90b2bbcd": 1795381256.726381,
   "dc362d4860b5113d": 1795284056.7584941,
-  "dc4913208d86bb83": 1795134676.973493,
   "dc70919b0b7e9b49": 1795242678.538587,
   "dc8067b55e009d2c": 1795626221.9033012,
   "dcd110402d201def": 1795440658.0846477,
@@ -12101,7 +12076,6 @@
   "e9266b4ae5601e98": 1795773721.8895974,
   "e96521a20d580530": 1795403186.7103083,
   "e96f29b738a8fe95": 1795275136.563475,
-  "e9c7b7798ee94ff3": 1795134676.9737735,
   "e9cf515d6be53776": 1795532545.0503173,
   "e9db7b375d6fe075": 1796124685.5943968,
   "ea19693a12bb6c71": 1795486710.6602783,
@@ -13565,9 +13539,9 @@
    "Hugging Face": 7,
    "IGN": 10,
    "ITC.ua": 36,
-   "IndieWire": 15,
+   "IndieWire": 16,
    "Insider Gaming": 9,
-   "Lambgoat": 17,
+   "Lambgoat": 18,
    "Loudwire": 1,
    "Metal Hammer (Louder)": 11,
    "Mezha": 28,
@@ -13580,14 +13554,14 @@
    "The Decoder": 13,
    "ThePRP": 9,
    "VGC": 4,
-   "Variety": 20
+   "Variety": 21
   },
   "translators": {
    "DeepL": 12,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 178,
+   "gemini-flash-lite-latest": 180,
    "gemma-4-26b-a4b-it": 99,
-   "gemma-4-31b-it": 64
+   "gemma-4-31b-it": 65
   },
   "week": "2026-W49"
  },
@@ -13751,31 +13725,6 @@
    3768760,
    "007 First Light",
    1795100491.5252728
-  ],
-  "q:10": [
-   0,
-   "",
-   1796170066.8249595
-  ],
-  "q:10 cozy": [
-   0,
-   "",
-   1796170066.3123028
-  ],
-  "q:10 cozy games": [
-   0,
-   "",
-   1796170065.6532876
-  ],
-  "q:10 cozy games for people": [
-   0,
-   "",
-   1796170065.1335373
-  ],
-  "q:10 cozy games for people who": [
-   0,
-   "",
-   1796170064.533704
   ],
   "q:103 year old": [
    0,
@@ -14412,31 +14361,6 @@
    "County of Fortune",
    1794088874.6381137
   ],
-  "q:cozy": [
-   0,
-   "",
-   1796170069.5453546
-  ],
-  "q:cozy games": [
-   0,
-   "",
-   1796170068.9358628
-  ],
-  "q:cozy games for people": [
-   0,
-   "",
-   1796170068.4323218
-  ],
-  "q:cozy games for people who": [
-   0,
-   "",
-   1796170067.9241476
-  ],
-  "q:cozy games for people who miss": [
-   0,
-   "",
-   1796170067.3383403
-  ],
   "q:cozy gaming": [
    0,
    "",
@@ -14906,16 +14830,6 @@
    0,
    "",
    1796299307.3599334
-  ],
-  "q:games for people who": [
-   0,
-   "",
-   1796170070.8702672
-  ],
-  "q:games for people who miss": [
-   0,
-   "",
-   1796170070.2244105
   ],
   "q:games opens": [
    0,
@@ -16441,30 +16355,6 @@
  ],
  "titles": [
   [
-   1796170035.086322,
-   "Tony Gilroy Blasts Oscars for Ruling ‘Behemoth!’ Ineligible for Best Original Score: ‘Anticreative, Anti-Community’"
-  ],
-  [
-   1796170062.407566,
-   "Watch the ‘I Play Rocky’ Casting Director Break Down the Search for His Sylvester Stallone"
-  ],
-  [
-   1796170213.7300768,
-   "10 Cozy Games for People Who Miss the Nintendo DS Era"
-  ],
-  [
-   1796171589.3925521,
-   "‘Clashing Through the Snow’ Director on Modernizing the Holiday Rom-Com, Those Surprise Celeb Cameos and Why Casting ‘Multi-Generational’ Talent Was So Important"
-  ],
-  [
-   1796171639.5209265,
-   "Nordic Leg Of Meshuggah’s 40th Anniversary Tour To Feature Cult Of Luna & Vildhjarta"
-  ],
-  [
-   1796171710.1105556,
-   "Surprises Galore As Awards-Giving Season Begins; Plus, Personal Memories Of Michael Caine – Notes On The Season"
-  ],
-  [
    1796173426.2956214,
    "DEE SNIDER And RIKI RACHTMAN Debate 'Hair Metal' Label On Their 'The Ball' Podcast"
   ],
@@ -17239,33 +17129,21 @@
   [
    1796342616.8939443,
    "King Gizzard & The Lizard Wizard unveil music video for \"Angel\" ahead on impending new album"
+  ],
+  [
+   1796344409.5120296,
+   "Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short ‘The Dream Is a Snail’ as Executive Producers (EXCLUSIVE)"
+  ],
+  [
+   1796344537.8612707,
+   "What Should the Fox Village Theatre’s Marquee Say When It Lights Up Again?"
+  ],
+  [
+   1796344545.7000973,
+   "Lorna Shore’s Will Ramos tattoos his own face on the back of his head"
   ]
  ],
  "titles_uk": [
-  [
-   1796170035.0863233,
-   "Тоні Гілрой розкритикував «Оскар» за рішення не допускати Behemoth! до номінації «Найкраща оригінальна музика»"
-  ],
-  [
-   1796170062.4075673,
-   "Дивіться, як кастинг-директор шукав актора на роль Sylvester Stallone у фільмі I Play Rocky"
-  ],
-  [
-   1796170213.7300777,
-   "10 затишних ігор для тих, хто сумує за епохою Nintendo DS"
-  ],
-  [
-   1796171589.3925533,
-   "Режисерка Clashing Through the Snow розповіла про модернізацію різдвяної романтичної комедії"
-  ],
-  [
-   1796171639.5209272,
-   "Meshuggah анонсували північну частину туру до 40-річчя разом із Cult Of Luna та Vildhjarta"
-  ],
-  [
-   1796171710.1105566,
-   "Gotham Awards оголосили найкращий фільм та акторські нагороди"
-  ],
   [
    1796173426.295622,
    "Ді Снайдер та Рікі Рахтман обговорили термін «hair metal» у подкасті «The Ball»"
@@ -18041,6 +17919,18 @@
   [
    1796342616.8939457,
    "King Gizzard & The Lizard Wizard випустили кліп на трек \"Angel\""
+  ],
+  [
+   1796344409.512031,
+   "Мекси Лі, Джанет Ян і Домінік Нг стали продюсерами короткометражки The Dream Is a Snail"
+  ],
+  [
+   1796344537.8612716,
+   "Що написати на вивісці Fox Village Theatre після відновлення"
+  ],
+  [
+   1796344545.700098,
+   "Вілл Рамос із Lorna Shore зробив татуювання свого обличчя на потилиці"
   ]
  ],
  "ukrainian": {
