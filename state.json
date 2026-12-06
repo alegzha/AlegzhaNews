@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|AIN.ua|https://ain.ua/feed/": {
+   "detail": "https://ain.ua/feed/ → 502 Server Error: Bad Gateway for url: https://ain.ua/feed/",
+   "label": "Джерело «AIN.ua» не працює",
+   "sent": 0,
+   "since": 1796576478.9603353
+  },
+  "src:software|AIN.ua|https://ain.ua/feed/": {
+   "detail": "https://ain.ua/feed/ → 502 Server Error: Bad Gateway for url: https://ain.ua/feed/",
+   "label": "Джерело «AIN.ua» не працює",
+   "sent": 0,
+   "since": 1796576477.7067866
+  }
+ },
  "daily_digest_date": "2026-12-05",
  "freebies": {
   "last_check": 1796574930.9237125,
@@ -36,30 +49,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-06 16:35 UTC",
+  "at": "2026-12-06 17:06 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemma-4-31b-it": 2
+   "gemini-flash-latest": 1,
+   "gemma-4-26b-a4b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795885407.176615,
-   7234,
-   "🎮",
-   "Makoto Koji анонсувала пазл The Botanist and the Translator",
-   "Rock Paper Shotgun",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
-    "orig": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet"
-   }
-  ],
   [
    1795887134.7797172,
    7235,
@@ -8698,7 +8699,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Помер композитор Лоренс Розенталь</b>\n\nУ віці 100 років помер номінант на премію «Оскар» і володар семи премій «Еммі», композитор Лоренс Розенталь. Він написав музику до таких стрічок, як Clash of the Titans та Man of La Mancha, і продовжував працювати до останнього тижня життя.\n\n🔗 <a href=\"https://deadline.com/2026/12/laurence-rosenthal-dies-oscar-nominated-composer-1237241736/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/laurence-rosenthal-dies-oscar-nominated-composer-1237241736/",
     "orig": "Laurence Rosenthal Dies: Oscar-Nominated Composer Of ‘Clash of the Titans’ & ‘Man of La Mancha’ Was 100"
@@ -8712,7 +8712,6 @@
    "Loudwire",
    {
     "also": [],
-    "caption": "🤘 <b>Вокаліст Lorna Shore розіграв фанів і показав нове татуювання на голові</b>\n\nВілл Рамос, фронтмен гурту Lorna Shore, розіграв фанів, натякнувши на татуювання на обличчі. Насправді музикант зробив масштабну роботу на шкірі голови та шиї, яка охоплює майже весь череп. Новий принт став результатом співпраці з тату-майстром Пітером Морганом.\n\n🔗 <a href=\"https://loudwire.com/lorna-shore-will-ramos-prank-actual-new-head-tattoo/\">Loudwire</a> · #музика #LornaShore",
     "kind": "photo",
     "link": "https://loudwire.com/lorna-shore-will-ramos-prank-actual-new-head-tattoo/",
     "orig": "Lorna Shore Singer Cops to Prank, Reveals Actual New Head Tattoo"
@@ -8726,7 +8725,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Розробники GTA 6 назвали найскладнішими спокійні місії</b>\n\nРозробники зазначили, що спокійні та ненасильницькі місії у GTA 6 було найскладніше створювати, проте саме вони стали їхніми улюбленими\n\n🔗 <a href=\"https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/\">Insider Gaming</a> · #ігри",
     "kind": "photo",
     "link": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
     "orig": "GTA 6 Developers: Quiet Missions Were Hardest to Make"
@@ -9370,7 +9368,12 @@
    "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року",
    "Mezha",
    {
-    "also": [],
+    "also": [
+     [
+      "PlayUA",
+      "https://playua.net/bethesda-zaprosyla-shanuvalnyka-z-onkologichnym-zahvoryuvannyam-protestuvaty-the-elder-scrolls-vi/"
+     ]
+    ],
     "caption": "🎮 <b>Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року</b>\n\nBethesda виконала бажання шанувальника Skyrim під ніком kingvince1512, який бореться із саркомою Юїнга, запросивши його зіграти у ще не анонсовану The Elder Scrolls VI: Sentinel. Раніше гравець написав на Reddit, що побоюється не дожити до виходу гри.\n\n🔗 <a href=\"https://mezha.ua/news/bethesda-zaprosila-hvorogo-na-rak-fanata-viprobuvati-the-elder-scrolls-vi-317971/\">Mezha</a> · #ігри",
     "kind": "photo",
     "link": "https://mezha.ua/news/bethesda-zaprosila-hvorogo-na-rak-fanata-viprobuvati-the-elder-scrolls-vi-317971/",
@@ -9558,6 +9561,48 @@
     "link": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
     "orig": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest"
    }
+  ],
+  [
+   1796576568.9022398,
+   7969,
+   "🤖",
+   "Anthropic: користувачі Claude масово зверталися до ШІ за порадами щодо виборів",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Anthropic: користувачі Claude масово зверталися до ШІ за порадами щодо виборів</b>\n\nЗа даними Anthropic, на виборах 2026 року близько 10% діалогів американців у Claude.ai торкалися політики. Через брак уваги медіа люди частіше просили ШІ допомогти визначитися з кандидатами на місцевих і судових перегонах (до 73%), ніж у виборах до Сенату (11%). Також компанія заблокувала сотні акаунтів за спроби створення фейків.\n\n🔗 <a href=\"https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/\">The Decoder</a> · #ШІ #Anthropic #Claude",
+    "kind": "photo",
+    "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+    "orig": "Less news coverage pushed Claude users to seek more voting guidance"
+   }
+  ],
+  [
+   1796576649.2823553,
+   7970,
+   "🎮",
+   "GTA 6 дозволяє гравцям зазнавати невдач без повернення до чекпоїнтів",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>GTA 6 дозволяє гравцям зазнавати невдач без повернення до чекпоїнтів</b>\n\nУ Grand Theft Auto 6 помилки під час виконання місій не завжди змушують гравця повертатися до чекпоїнта. Замість перезавантаження гра пропонує унікальні катсцени та альтернативні сценарії, як-от смерть напарника чи змінені фінали розділів. Це дозволяє відчути реальні наслідки своїх дій.\n\n🔗 <a href=\"https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/\">Polygon</a> · #ігри #GTA6",
+    "kind": "photo",
+    "link": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
+    "orig": "GTA 6 Proves More Games Need to Embrace Failure"
+   }
+  ],
+  [
+   1796576784.847185,
+   7971,
+   "🎮",
+   "Режисер Crusader Kings 3 вважає, що проблема нового DLC не в ШІ, а в поганому сценарії",
+   "Rock Paper Shotgun",
+   {
+    "also": [],
+    "caption": "🎮 <b>Режисер <a href=\"https://store.steampowered.com/app/1158310/\">Crusader Kings 3</a> вважає, що проблема нового DLC не в ШІ, а в поганому сценарії</b>\n🕹 <a href=\"https://store.steampowered.com/app/1158310/\">Crusader Kings III</a> — 1 349,00₴\n\nВиявляти використання ШІ в розробці ігор — сумне задоволення. У випадку з Crusader Kings 3 та її новим DLC Silk &amp; Silver користувачі Steam засипали гру негативними відгуками, звинувачуючи розробників у використанні ШІ для написання текстів\n\n🔗 <a href=\"https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written\">Rock Paper Shotgun</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+    "orig": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9590,10 +9635,10 @@
    1796493683.583415
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1796488487.1054497,
    1796499089.5418077,
    1796501052.4801404,
-   1796506277.55583
+   1796506277.55583,
+   1796576568.9024885
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -9650,16 +9695,15 @@
    1796542325.637907
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1796488410.8729427,
    1796511729.7969937,
    1796528022.1075375,
    1796531643.981827,
    1796540622.8751175,
-   1796569418.5577834
+   1796569418.5577834,
+   1796576649.2826138
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
-   1796338976.972963,
-   1796394859.9047232
+   1796576784.8474424
   ],
   "games|SteamDB|https://bsky.app/profile/steamdb.info/rss": [
    1795968319.1319335
@@ -10040,6 +10084,7 @@
   "1cb9c82278b0824f": 1796511877.169858,
   "1cd8dfc764d0cbb9": 1795469482.2771633,
   "1d0e42a135a4e2a0": 1795665680.9957948,
+  "1d1cf238b47d5aab": 1796576479.841623,
   "1d590972ae007a80": 1795552267.2988262,
   "1d97168f0e057644": 1796002275.8186507,
   "1da4e539b8545365": 1796430954.4207952,
@@ -10081,6 +10126,7 @@
   "220dbc19c6833a5a": 1796319136.7982552,
   "2212b7a5ca8ca798": 1795546859.5531194,
   "224153bef573131c": 1795447856.9534128,
+  "226417eba59cb5d8": 1796576649.2825675,
   "229b0679b456b4d4": 1795788055.0449126,
   "22dc156cbb84f529": 1795412195.7701335,
   "22dff3a4c5957ae6": 1795512683.1281984,
@@ -10557,6 +10603,7 @@
   "59a21098568062ce": 1795800719.3191867,
   "59db95497983ae04": 1795797055.9880111,
   "59dd9b6d7530d938": 1795916127.9269023,
+  "59f79a1f0c17df3c": 1796576568.9024422,
   "5a166844d0c5aa08": 1796036472.7265308,
   "5a209f7d99b81d5c": 1796261568.7700126,
   "5a2c65c03a8380ac": 1796130149.6518292,
@@ -11823,6 +11870,7 @@
   "e68d45db2782da58": 1796423485.0857923,
   "e69568f7b4b4694e": 1796218282.316876,
   "e698730fe9f14d45": 1795399412.237475,
+  "e6b9dc6fc96048bb": 1796576784.847399,
   "e6d9468a0e99bf1d": 1795664106.7748988,
   "e735efc416de5494": 1796441692.4505227,
   "e749c86bfe1c4b5a": 1795932070.0707204,
@@ -11913,7 +11961,6 @@
   "f10eeea6a2217826": 1795672921.892586,
   "f15c678ed7b3d97f": 1796288472.0586424,
   "f174e59f0f20249b": 1796142668.673408,
-  "f1802df8f8de1a9b": 1795366860.0415857,
   "f1863cbdda884dd4": 1795437081.875038,
   "f1969f92451b33ad": 1796090587.750154,
   "f1ac93a34e86aba8": 1796182493.9498105,
@@ -13305,20 +13352,20 @@
    "PC Gamer": 22,
    "Pitchfork": 3,
    "PlayUA": 11,
-   "Polygon": 37,
+   "Polygon": 38,
    "Product Hunt": 4,
-   "Rock Paper Shotgun": 8,
+   "Rock Paper Shotgun": 9,
    "Stereogum": 1,
-   "The Decoder": 21,
+   "The Decoder": 22,
    "ThePRP": 13,
    "VGC": 5,
    "Variety": 33
   },
   "translators": {
    "DeepL": 22,
-   "gemini-flash-latest": 43,
+   "gemini-flash-latest": 44,
    "gemini-flash-lite-latest": 250,
-   "gemma-4-26b-a4b-it": 160,
+   "gemma-4-26b-a4b-it": 162,
    "gemma-4-31b-it": 116
   },
   "week": "2026-W49"
@@ -13618,6 +13665,26 @@
    0,
    "",
    1796427253.4943156
+  ],
+  "q:6 proves": [
+   0,
+   "",
+   1796576574.405968
+  ],
+  "q:6 proves more": [
+   0,
+   "",
+   1796576573.9249582
+  ],
+  "q:6 proves more games": [
+   0,
+   "",
+   1796576573.3601086
+  ],
+  "q:6 proves more games need": [
+   0,
+   "",
+   1796576572.9012508
   ],
   "q:6 snow": [
    0,
@@ -14128,11 +14195,6 @@
    1903340,
    "Clair Obscur: Expedition 33",
    1795069878.7627897
-  ],
-  "q:clank": [
-   1722870,
-   "Clank!",
-   1793982689.6435225
   ],
   "q:clockwork revolution": [
    2439280,
@@ -14798,6 +14860,26 @@
    0,
    "",
    1796427251.99804
+  ],
+  "q:gta 6 proves": [
+   0,
+   "",
+   1796576572.4224472
+  ],
+  "q:gta 6 proves more": [
+   0,
+   "",
+   1796576571.946504
+  ],
+  "q:gta 6 proves more games": [
+   0,
+   "",
+   1796576571.4901128
+  ],
+  "q:gta 6 proves more games need": [
+   0,
+   "",
+   1796576571.0428526
   ],
   "q:gta 6 snow": [
    0,
@@ -15549,6 +15631,26 @@
    "",
    1796488281.9713588
   ],
+  "q:proves more": [
+   0,
+   "",
+   1796576576.4180355
+  ],
+  "q:proves more games": [
+   0,
+   "",
+   1796576575.9030075
+  ],
+  "q:proves more games need": [
+   0,
+   "",
+   1796576575.4462488
+  ],
+  "q:proves more games need to embrace": [
+   0,
+   "",
+   1796576574.941291
+  ],
   "q:proximity": [
    5120160,
    "Proximity",
@@ -16197,14 +16299,6 @@
  ],
  "titles": [
   [
-   1796403683.9455748,
-   "Друге життя RTX 20 та 30: новий мод забезпечує до 15% вищий FPS й плавніший рейтрейсинг"
-  ],
-  [
-   1796403686.1096945,
-   "Chrome з березня 2027 року позначатиме деякі сайти як ненадійні – ось чому"
-  ],
-  [
    1796405481.0767906,
    "Tabletki.ua зламали: які дані могли отримати зловмисники і як захиститися"
   ],
@@ -16843,17 +16937,21 @@
   [
    1796574921.5730333,
    "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest"
+  ],
+  [
+   1796576568.9024446,
+   "Less news coverage pushed Claude users to seek more voting guidance"
+  ],
+  [
+   1796576649.2825694,
+   "GTA 6 Proves More Games Need to Embrace Failure"
+  ],
+  [
+   1796576784.8474007,
+   "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written"
   ]
  ],
  "titles_uk": [
-  [
-   1796403683.9455757,
-   "Друге життя RTX 20 та 30: новий мод забезпечує до 15% вищий FPS й плавніший рейтрейсинг"
-  ],
-  [
-   1796403686.1096954,
-   "Chrome з березня 2027 року позначатиме деякі сайти як ненадійні – ось чому"
-  ],
   [
    1796405481.0767913,
    "Tabletki.ua зламали: які дані могли отримати зловмисники і як захиститися"
@@ -17493,6 +17591,18 @@
   [
    1796574921.5730338,
    "Tar Trek — найстрашніша та найрозумніша частина Subnautica 2 на сьогодні"
+  ],
+  [
+   1796576568.9024453,
+   "Anthropic: користувачі Claude масово зверталися до ШІ за порадами щодо виборів"
+  ],
+  [
+   1796576649.2825701,
+   "GTA 6 дозволяє гравцям зазнавати невдач без повернення до чекпоїнтів"
+  ],
+  [
+   1796576784.8474014,
+   "Режисер Crusader Kings 3 вважає, що проблема нового DLC не в ШІ, а в поганому сценарії"
   ]
  ],
  "ukrainian": {
