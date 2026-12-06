@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1796562077.67091
+  }
+ },
  "daily_digest_date": "2026-12-05",
  "freebies": {
   "last_check": 1796560520.5426958,
@@ -36,56 +43,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-06 12:35 UTC",
-  "gemini_error": "",
+  "at": "2026-12-06 13:06 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemini-flash-lite-latest": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795870970.8954644,
-   7222,
-   "🎮",
-   "XL Games може закритися через низькі продажі ArcheAge Chronicles",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-    "orig": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales"
-   }
-  ],
-  [
-   1795871084.6329138,
-   7223,
-   "🎬",
-   "Dune: Part Three встановить рекорд касових зборів для франшизи",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/",
-    "orig": "Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)"
-   }
-  ],
-  [
-   1795871088.1487954,
-   7224,
-   "🤖",
-   "Walmart використовує ШІ для святкового шопінгу",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
-    "orig": "Walmart Leans on Value and AI for Holidays"
-   }
-  ],
   [
    1795872671.2975838,
    7225,
@@ -8672,7 +8641,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>FBI попереджає про автоматизацію хакерських атак за допомогою ШІ</b>\n\nFBI попередило, що кіберзлочинці дедалі частіше застосовують штучний інтелект для атак на урядові установи та приватні компанії США. Технологія дає змогу сканувати вразливості систем і викрадати конфіденційні дані на швидкостях, недосяжних для людей-операторів.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets\">Bloomberg</a> · #ШІ #FBI",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
     "orig": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets"
@@ -8686,7 +8654,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Microsoft та китайські університети розробили Freehand для керування ШІ-агентами</b>\n\nДослідники з Microsoft та кількох китайських університетів створили Freehand — інструмент для ШІ-агентів, який залишає майже всі рішення за мовною моделлю. На кшталт OpenAI Codex, Claude Code та Gemini CLI, Freehand забезпечує роботу навколо моделі: надсилає контекст, виконує команди та повертає результати.\n\n🔗 <a href=\"https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/\">The Decoder</a> · #ШІ #Microsoft #Freehand",
     "kind": "photo",
     "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
     "orig": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
@@ -9527,6 +9494,34 @@
     "link": "https://github.com/andrewyng/openworker",
     "orig": "andrewyng/openworker"
    }
+  ],
+  [
+   1796562089.1770446,
+   7955,
+   "🎮",
+   "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎮 <b>Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року</b>\n\nBethesda виконала бажання шанувальника Skyrim під ніком kingvince1512, який бореться із саркомою Юїнга, запросивши його зіграти у ще не анонсовану The Elder Scrolls VI: Sentinel. Раніше гравець написав на Reddit, що побоюється не дожити до виходу гри.\n\n🔗 <a href=\"https://mezha.ua/news/bethesda-zaprosila-hvorogo-na-rak-fanata-viprobuvati-the-elder-scrolls-vi-317971/\">Mezha</a> · #ігри",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/bethesda-zaprosila-hvorogo-na-rak-fanata-viprobuvati-the-elder-scrolls-vi-317971/",
+    "orig": "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року"
+   }
+  ],
+  [
+   1796562403.5563426,
+   7956,
+   "💾",
+   "jundot/omlx",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>jundot/omlx</b>\n\nСервер інференції LLM із безперервною обробкою пакетів та кешуванням на SSD для Apple Silicon — керування здійснюється з панелі меню macOS https://omlx.ai oMLX LLM inference, оптимізований для вашого Mac. Безперервна обробка пакетів та багаторівневе кешування «ключ-значення», керування якими здійснюється безпосередньо з панелі меню.\n\n🔗 <a href=\"https://github.com/jundot/omlx\">GitHub Trending</a> · #софт",
+    "kind": "photo",
+    "link": "https://github.com/jundot/omlx",
+    "orig": "jundot/omlx"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9606,7 +9601,7 @@
    1796542317.1800504
   ],
   "games|Mezha|https://mezha.ua/feed/": [
-   1796427247.861246
+   1796562089.177291
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1796475696.9492664,
@@ -9763,7 +9758,8 @@
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
    1796556776.9938855,
    1796558875.1725981,
-   1796560511.5379527
+   1796560511.5379527,
+   1796562403.5565844
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1796403683.9456203,
@@ -10213,7 +10209,6 @@
   "3675d2778d7131ab": 1795453326.574476,
   "368f52b5a642ab61": 1796113879.0765784,
   "368fd405854cb976": 1795561283.8743033,
-  "36b1ddf679a70e80": 1795352462.940814,
   "36bad40fdc692787": 1796234483.1757858,
   "36bf6f585562d1e8": 1796085253.1669428,
   "36d70c5c0f59789e": 1796101357.7644157,
@@ -11154,6 +11149,7 @@
   "a2edd38c7c7d7719": 1796331708.1610568,
   "a2fa55b58da357c7": 1796516100.8416069,
   "a2ff68c2886ccca4": 1795467655.2872617,
+  "a30369a1d2546e51": 1796562403.556539,
   "a30bc69fa350593c": 1795624255.2613497,
   "a3364076c95eaa81": 1796230971.993242,
   "a33da2d0e9f4f515": 1796256132.8497248,
@@ -11291,7 +11287,6 @@
   "b01d3683e46e8bfc": 1795879968.4982831,
   "b034acdb11e7e218": 1796027474.8650491,
   "b0495668c6c61441": 1796250655.7599945,
-  "b05a51106132a1fa": 1795352480.8464117,
   "b07052648e86a831": 1795757873.3108397,
   "b070544312346c32": 1796045454.9569457,
   "b0838da76a6a729c": 1795444268.4054976,
@@ -11589,6 +11584,7 @@
   "ced9de0f3a452ec6": 1796425323.2221344,
   "cef75ee809029881": 1795388453.5383751,
   "ceff93acf5d97033": 1795575693.4458952,
+  "cf20be74c10c58d5": 1796562089.1772451,
   "cf268a0d6307d5db": 1795892484.5336354,
   "cf3199da968b76f9": 1796052653.7319016,
   "cf5e048892227a4c": 1796058262.4045796,
@@ -11758,7 +11754,6 @@
   "e1dd17305ede8a3a": 1796148061.061062,
   "e201b10857df1e58": 1795950179.4260194,
   "e23077f18bededf8": 1796176899.658069,
-  "e28450a2909d63ed": 1795352482.973587,
   "e28cdbf8367fe00f": 1795449710.450662,
   "e28ec65b2ffdf256": 1795534314.709962,
   "e2bc5fbae27adc32": 1796140858.431913,
@@ -13269,7 +13264,7 @@
    "Eurogamer": 11,
    "GameSpot": 3,
    "GamesIndustry.biz": 13,
-   "GitHub Trending": 18,
+   "GitHub Trending": 19,
    "Hugging Face": 9,
    "IGN": 19,
    "ITC.ua": 44,
@@ -13279,7 +13274,7 @@
    "Lambgoat": 27,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 18,
-   "Mezha": 38,
+   "Mezha": 39,
    "Neformat": 9,
    "PC Gamer": 20,
    "Pitchfork": 3,
@@ -13294,9 +13289,9 @@
    "Variety": 33
   },
   "translators": {
-   "DeepL": 21,
+   "DeepL": 22,
    "gemini-flash-latest": 42,
-   "gemini-flash-lite-latest": 241,
+   "gemini-flash-lite-latest": 242,
    "gemma-4-26b-a4b-it": 159,
    "gemma-4-31b-it": 110
   },
@@ -13847,6 +13842,26 @@
    1339790,
    "Battleground",
    1795690883.7033238
+  ],
+  "q:bethesda skyrim": [
+   0,
+   "",
+   1796562084.7577164
+  ],
+  "q:bethesda skyrim the elder": [
+   0,
+   "",
+   1796562084.303037
+  ],
+  "q:bethesda skyrim the elder scrolls": [
+   0,
+   "",
+   1796562083.8508694
+  ],
+  "q:bethesda skyrim the elder scrolls 6": [
+   0,
+   "",
+   1796562083.3722851
   ],
   "q:big walk": [
    1478500,
@@ -14482,6 +14497,21 @@
    0,
    "",
    1796542324.114099
+  ],
+  "q:elder": [
+   0,
+   "",
+   1796562088.072939
+  ],
+  "q:elder scrolls": [
+   0,
+   "",
+   1796562087.611353
+  ],
+  "q:elder scrolls 6": [
+   0,
+   "",
+   1796562087.1391342
   ],
   "q:embargo": [
    4760650,
@@ -15523,26 +15553,6 @@
    "PowerWash Simulator 2",
    1796263313.3391378
   ],
-  "q:preorders for refurbished": [
-   0,
-   "",
-   1796387491.98859
-  ],
-  "q:preorders for refurbished ps5": [
-   0,
-   "",
-   1796387491.4774466
-  ],
-  "q:preorders for refurbished ps5 consoles": [
-   0,
-   "",
-   1796387490.9461594
-  ],
-  "q:preorders for refurbished ps5 consoles is": [
-   0,
-   "",
-   1796387490.4479473
-  ],
   "q:prequel": [
    0,
    "",
@@ -15748,30 +15758,15 @@
    "Satisfactory",
    1795006904.4954493
   ],
+  "q:scrolls 6": [
+   0,
+   "",
+   1796562088.5724125
+  ],
   "q:season 1": [
    0,
    "",
    1796396520.87622
-  ],
-  "q:selling preorders": [
-   0,
-   "",
-   1796387489.8518944
-  ],
-  "q:selling preorders for refurbished": [
-   0,
-   "",
-   1796387489.3458924
-  ],
-  "q:selling preorders for refurbished ps5": [
-   0,
-   "",
-   1796387488.854434
-  ],
-  "q:selling preorders for refurbished ps5 consoles": [
-   0,
-   "",
-   1796387488.360957
   ],
   "q:senua": [
    3676410,
@@ -15818,6 +15813,26 @@
    "skate.",
    1795568497.5190318
   ],
+  "q:skyrim": [
+   0,
+   "",
+   1796562086.687157
+  ],
+  "q:skyrim the elder": [
+   0,
+   "",
+   1796562086.135843
+  ],
+  "q:skyrim the elder scrolls": [
+   0,
+   "",
+   1796562085.6856866
+  ],
+  "q:skyrim the elder scrolls 6": [
+   0,
+   "",
+   1796562085.2113807
+  ],
   "q:slay the spire 2": [
    2868840,
    "Slay the Spire 2",
@@ -15847,26 +15862,6 @@
    4825960,
    "Songs of the Past",
    1794223983.8362014
-  ],
-  "q:sony selling": [
-   0,
-   "",
-   1796387487.8439896
-  ],
-  "q:sony selling preorders": [
-   0,
-   "",
-   1796387487.3006182
-  ],
-  "q:sony selling preorders for refurbished": [
-   0,
-   "",
-   1796387486.7958527
-  ],
-  "q:sony selling preorders for refurbished ps5": [
-   0,
-   "",
-   1796387486.289984
   ],
   "q:soulslike fps'": [
    0,
@@ -16288,14 +16283,6 @@
   1796531643.630502
  ],
  "titles": [
-  [
-   1796389443.8070443,
-   "Why Ray Gunn Actress Scarlett Johansson Keeps Coming Back To The Film Noir Genre [Exclusive]"
-  ],
-  [
-   1796389564.75992,
-   "zhouxiaoka/autoclip"
-  ],
   [
    1796391090.6460025,
    "Escape from Tarkov’s ‘End of Wipe’ Event Has Started"
@@ -16943,17 +16930,17 @@
   [
    1796560511.5379074,
    "andrewyng/openworker"
+  ],
+  [
+   1796562089.1772468,
+   "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року"
+  ],
+  [
+   1796562403.5565412,
+   "jundot/omlx"
   ]
  ],
  "titles_uk": [
-  [
-   1796389443.8070455,
-   "Чому зірка Ray Gunn Скарлетт Йоганссон постійно повертається до нуару"
-  ],
-  [
-   1796389564.7599208,
-   "AutoClip — відкрита альтернатива OpusClip для створення коротких відео за допомогою ШІ"
-  ],
   [
    1796391090.6460032,
    "В Escape from Tarkov стартував івент напередодні вайпу"
@@ -17601,6 +17588,14 @@
   [
    1796560511.5379083,
    "Вийшов OpenWorker — десктопний ШІ-застосунок для повсякденних завдань"
+  ],
+  [
+   1796562089.1772475,
+   "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року"
+  ],
+  [
+   1796562403.5565422,
+   "jundot/omlx"
   ]
  ],
  "ukrainian": {
