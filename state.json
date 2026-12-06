@@ -1,16 +1,10 @@
 {
  "alerts": {
-  "src:ai|AIN.ua|https://ain.ua/feed/": {
-   "detail": "https://ain.ua/feed/ → 502 Server Error: Bad Gateway for url: https://ain.ua/feed/",
-   "label": "Джерело «AIN.ua» не працює",
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
    "sent": 0,
-   "since": 1796576478.9603353
-  },
-  "src:software|AIN.ua|https://ain.ua/feed/": {
-   "detail": "https://ain.ua/feed/ → 502 Server Error: Bad Gateway for url: https://ain.ua/feed/",
-   "label": "Джерело «AIN.ua» не працює",
-   "sent": 0,
-   "since": 1796576477.7067866
+   "since": 1796578291.810831
   }
  },
  "daily_digest_date": "2026-12-05",
@@ -49,12 +43,12 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-06 17:06 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-06 17:32 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1,
-   "gemma-4-26b-a4b-it": 2
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
@@ -8743,7 +8737,6 @@
       "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/"
      ]
     ],
-    "caption": "🎬 <b>Вийшов трейлер Vought Rising — нового спіноффу The Boys</b>\n▶️ <a href=\"https://youtu.be/TAGL8r0Ywic\">Дивитися трейлер</a>\n\nВийшов перший трейлер спіноффу The Boys під назвою Vought Rising, реліз якого заплановано на 2027 рік на Prime Video. Події розгортатимуться у 1950-х роках і розповідатимуть про початок епохи супергероїв під керівництвом Vought Industries. У головних ролях знімаються Дженсен Еклс та Ая Кеш.\n\n🔗 <a href=\"https://www.slashfilm.com/2337141/vought-rising-trailer-the-boys-spin-off-series/\">/Film</a> · #кіно_і_серіали #TheBoys #VoughtRising",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2337141/vought-rising-trailer-the-boys-spin-off-series/",
     "orig": "Vought Rising Trailer: The New Boys Spin-Off Is A Blast From The Past"
@@ -9603,6 +9596,20 @@
     "link": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
     "orig": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written"
    }
+  ],
+  [
+   1796578322.649833,
+   7972,
+   "🤖",
+   "Apple обговорює App Store для ШІ-агентів та шукає заміну TechWoven",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Apple обговорює App Store для ШІ-агентів та шукає заміну TechWoven</b>\n\nКомпанія розглядає можливість створення магазину додатків для ШІ-агентів\n\n🔗 <a href=\"https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement\">Bloomberg</a> · #ШІ",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+    "orig": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9611,12 +9618,12 @@
    1796391093.0540762
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1796490440.212788,
    1796494188.010099,
    1796500917.0236425,
    1796502739.580718,
    1796538767.4727185,
-   1796553162.6525471
+   1796553162.6525471,
+   1796578322.6500738
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1796286685.7054057
@@ -10289,6 +10296,7 @@
   "351f55b3aac70cae": 1796034881.8395576,
   "35284cd9e91b9afb": 1795783349.4949317,
   "352ea413af77e2ad": 1795925003.7528384,
+  "3559c9813965f946": 1796578322.6500294,
   "357491184ec7272a": 1796333474.6561198,
   "35c83faef8b12ffb": 1796464851.9398441,
   "3645bad92b3632eb": 1795629654.2516186,
@@ -10315,7 +10323,6 @@
   "38305a0384ac9beb": 1796313661.448702,
   "38550bb5adb897e2": 1796554855.1249075,
   "38563fb6d4c98ff8": 1795853084.2931774,
-  "386561240bc43bd6": 1795368653.7654736,
   "386b6e80f824ec87": 1795678255.585426,
   "3890b5d9e4b38079": 1796494188.0100572,
   "389dfd4f13e63a97": 1795465853.2477036,
@@ -10640,6 +10647,7 @@
   "5e14022ea07f2194": 1795665828.7783484,
   "5e23b7ef4579917a": 1796394657.1785426,
   "5e2e444dc6477db8": 1795396210.292601,
+  "5e57fa109e66610d": 1796578332.8575761,
   "5e5ff05ab050f1e0": 1795768263.6200461,
   "5e62baf62de3191d": 1795939562.8563619,
   "5e6ae8f093eb6df5": 1795771855.9844167,
@@ -10647,7 +10655,6 @@
   "5e8a11b05a4d6519": 1795962854.994488,
   "5ec50e342e51ead1": 1795658701.063867,
   "5ed0a4b6c4b422a7": 1796485080.0842688,
-  "5ed11d3d1b74d85d": 1795368676.5579333,
   "5ed35f473f04b1a0": 1796401860.93881,
   "5f0352c6187de080": 1796452310.2706125,
   "5f26da3d7046dff4": 1796193356.8297427,
@@ -11021,7 +11028,6 @@
   "89b3a7c4337805c7": 1796187783.7782297,
   "89c3b18c3b9557b3": 1796043675.5983472,
   "8a1bb4ae4df18370": 1795435266.6043499,
-  "8a3a3a3a8dcf3370": 1795368653.7654736,
   "8a4103721fcc72fa": 1796292064.455035,
   "8ab7d8aa87e3161e": 1796213048.7560754,
   "8ad4d7a4a453bdfa": 1796407412.050301,
@@ -11388,7 +11394,6 @@
   "b2f5737097e82503": 1795777306.8244064,
   "b30965c35706c201": 1795539658.0331025,
   "b31b147d4981b519": 1796052653.7319016,
-  "b31b7c1cc48f5bcf": 1795368653.7654736,
   "b31f1256cdf26ff0": 1795705329.5482368,
   "b338100939ceb359": 1795781304.9077017,
   "b347ef78595ec00c": 1796315535.0325224,
@@ -13327,7 +13332,7 @@
    "/Film": 23,
    "AIN.ua": 8,
    "Blabbermouth": 15,
-   "Bloomberg": 46,
+   "Bloomberg": 47,
    "DOU": 1,
    "DOU Gamedev": 4,
    "Deadline": 89,
@@ -13364,9 +13369,9 @@
   "translators": {
    "DeepL": 22,
    "gemini-flash-latest": 44,
-   "gemini-flash-lite-latest": 250,
+   "gemini-flash-lite-latest": 251,
    "gemma-4-26b-a4b-it": 162,
-   "gemma-4-31b-it": 116
+   "gemma-4-31b-it": 117
   },
   "week": "2026-W49"
  },
@@ -13900,6 +13905,16 @@
    0,
    "",
    1796486787.6738272
+  ],
+  "q:battle for the grid suddenly": [
+   0,
+   "",
+   1796578327.1559303
+  ],
+  "q:battle for the grid suddenly delisting": [
+   0,
+   "",
+   1796578326.5274644
   ],
   "q:battleground": [
    1339790,
@@ -14826,6 +14841,31 @@
    "",
    1796486788.2193155
   ],
+  "q:grid suddenly": [
+   0,
+   "",
+   1796578330.2712936
+  ],
+  "q:grid suddenly delisting": [
+   0,
+   "",
+   1796578329.6608133
+  ],
+  "q:grid suddenly delisting across": [
+   0,
+   "",
+   1796578329.0947032
+  ],
+  "q:grid suddenly delisting across all": [
+   0,
+   "",
+   1796578328.345856
+  ],
+  "q:grid suddenly delisting across all platforms": [
+   0,
+   "",
+   1796578327.7088754
+  ],
   "q:gta 6": [
    0,
    "",
@@ -15581,6 +15621,11 @@
    "",
    1796486787.0924606
   ],
+  "q:power rangers battle": [
+   0,
+   "",
+   1796578324.8158038
+  ],
   "q:powerwash simulator 2": [
    2968420,
    "PowerWash Simulator 2",
@@ -15685,6 +15730,16 @@
    0,
    "",
    1796459520.0620358
+  ],
+  "q:rangers battle": [
+   0,
+   "",
+   1796578325.9890988
+  ],
+  "q:rangers battle for the grid": [
+   0,
+   "",
+   1796578325.4371622
   ],
   "q:rayman legends retold": [
    4084710,
@@ -15960,6 +16015,16 @@
    1962700,
    "Subnautica 2",
    1795906975.705471
+  ],
+  "q:suddenly delisting across all": [
+   0,
+   "",
+   1796578331.324637
+  ],
+  "q:suddenly delisting across all platforms": [
+   0,
+   "",
+   1796578330.8142014
   ],
   "q:sunder": [
    4702440,
@@ -16298,10 +16363,6 @@
   1796567619.2484121
  ],
  "titles": [
-  [
-   1796405481.0767906,
-   "Tabletki.ua зламали: які дані могли отримати зловмисники і як захиститися"
-  ],
   [
    1796407412.0503025,
    "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes"
@@ -16949,13 +17010,13 @@
   [
    1796576784.8474007,
    "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written"
+  ],
+  [
+   1796578322.6500306,
+   "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement"
   ]
  ],
  "titles_uk": [
-  [
-   1796405481.0767913,
-   "Tabletki.ua зламали: які дані могли отримати зловмисники і як захиститися"
-  ],
   [
    1796407412.0503037,
    "Anthropic та OpenAI під слідством ЄС через втечу ШІ-агентів"
@@ -17603,6 +17664,10 @@
   [
    1796576784.8474014,
    "Режисер Crusader Kings 3 вважає, що проблема нового DLC не в ШІ, а в поганому сценарії"
+  ],
+  [
+   1796578322.6500316,
+   "Apple обговорює App Store для ШІ-агентів та шукає заміну TechWoven"
   ]
  ],
  "ukrainian": {
