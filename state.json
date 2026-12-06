@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1796562077.67091
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-05",
  "freebies": {
   "last_check": 1796560520.5426958,
@@ -43,31 +36,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-06 13:06 UTC",
+  "at": "2026-12-06 13:36 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 3,
+   "gemma-4-31b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795872671.2975838,
-   7225,
-   "🎬",
-   "«Бійцівський клуб» навіть не в десятці: найкращі фільми Бреда Пітта",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/bijtsivskyj-klub-najkrashhi-filmy-breda-pitta/",
-    "orig": "«Бійцівський клуб» навіть не в десятці: найкращі фільми Бреда Пітта"
-   }
-  ],
   [
    1795874685.5447948,
    7226,
@@ -8667,7 +8647,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>Очільник MI6 закликає створити кризову лінію зв&#x27;язку з Китаєм через небезпеку ШІ</b>\n\nГлава британської розвідки MI6 виступив за створення спеціальних гарячих ліній між країнами Заходу та Китаєм. Прямий зв&#x27;язок необхідний для подолання безпрецедентних загроз і викликів, спричинених стрімким розвитком штучного інтелекту.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger\">Bloomberg</a> · #ШІ #MI6",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
     "orig": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’"
@@ -8681,7 +8660,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>OpenAI та Anthropic знайшли вразливості в інтернет-криптографії за допомогою ШІ</b>\n\nДослідники OpenAI та Anthropic за допомогою неанонсованих моделей ШІ виявили математичні слабкі місця в інтернет-криптографії. Через це компанії прискорили перехід на стандарти NIST до першої половини 2027 року та посилили безпеку своїх найпотужніших систем.\n\n🔗 <a href=\"https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/\">The Decoder</a> · #ШІ #OpenAI #Anthropic",
     "kind": "photo",
     "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
     "orig": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
@@ -8695,7 +8673,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Режисер італійського хорору The Spiral прокоментував майбутній американський ремейк</b>\n\nРежисер італійського гіта The Spiral Паоло Стріпполі розповів, що писав психологічний трилер зі страху втрати контролю. Нещодавно права на англомовний ремейк виборола студія New Line, проте сам постановник не братиме участі у виробництві, оскільки хоче побачити нову адаптацію просто як глядач.\n\n🔗 <a href=\"https://deadline.com/2026/12/the-spiral-paolo-strippoli-interview-oscars-1237241050/\">Deadline</a> · #кіно_і_серіали #TheSpiral #NewLine",
     "kind": "text",
     "link": "https://deadline.com/2026/12/the-spiral-paolo-strippoli-interview-oscars-1237241050/",
     "orig": "‘The Spiral’s Paolo Strippoli Talks “Writing Out Of Fear” & Weighs In On U.S. Remake Of His Italian Horror Hit – Contenders International"
@@ -9522,6 +9499,48 @@
     "link": "https://github.com/jundot/omlx",
     "orig": "jundot/omlx"
    }
+  ],
+  [
+   1796564110.9744275,
+   7957,
+   "🎬",
+   "Що таке та як працюють енергетичні щити у світі Star Trek",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Що таке та як працюють енергетичні щити у світі Star Trek</b>\n\nЯк насправді працюють дефлекторні щити у Star Trek\n\n🔗 <a href=\"https://www.slashfilm.com/2332275/star-trek-deflector-shields-explained/\">/Film</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2332275/star-trek-deflector-shields-explained/",
+    "orig": "Shields Up! How Do Shields Work On Star Trek?"
+   }
+  ],
+  [
+   1796564187.556374,
+   7958,
+   "🎮",
+   "Творець Tabletop Simulator заперечив використання ШІ в оновленні 2.0",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Творець <a href=\"https://store.steampowered.com/app/286160/\">Tabletop Simulator</a> заперечив використання ШІ в оновленні 2.0</b>\n🕹 <a href=\"https://store.steampowered.com/app/286160/\">Tabletop Simulator</a> — 415,00₴\n\nBerserk Games випустили публічну бету Tabletop Simulator 2.0 з новим інтерфейсом та підтримкою 16 гравців. Розробник Джейсон Генрі запевнив, що в грі немає ШІ-асетів, а підозри спільноти могли виникнути через нову функцію підтримки ШІ-помічників для створення модів.\n\n🔗 <a href=\"https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/\">PC Gamer</a> · #ігри #TabletopSimulator #BerserkGames",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+    "orig": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community"
+   }
+  ],
+  [
+   1796564192.1828399,
+   7959,
+   "💾",
+   "Infisical — платформа для керування секретами та доступом",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Infisical — платформа для керування секретами та доступом</b>\n\nInfisical є платформою безпеки з відкритим кодом для керування секретами, сертифікатами, криптографічними ключами та доступом ШІ-агентів. Вона дозволяє централізувати конфігурації, запобігати витокам у коді та захищати інфраструктуру за допомогою політик доступу.\n\n🔗 <a href=\"https://github.com/Infisical/infisical\">GitHub Trending</a> · #софт #Infisical",
+    "kind": "photo",
+    "link": "https://github.com/Infisical/infisical",
+    "orig": "Infisical/infisical"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9604,10 +9623,10 @@
    1796562089.177291
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1796475696.9492664,
    1796486861.8167317,
    1796522576.3607612,
-   1796529814.8915877
+   1796529814.8915877,
+   1796564187.5566018
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1796488489.9083824,
@@ -9632,12 +9651,11 @@
    1796396518.3205862
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1796475717.3059773,
-   1796477553.5713844,
    1796510067.7307935,
    1796511877.1699026,
    1796513572.6028016,
-   1796515452.4443595
+   1796515452.4443595,
+   1796564110.9746695
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1792944099.3403795,
@@ -9759,7 +9777,8 @@
    1796556776.9938855,
    1796558875.1725981,
    1796560511.5379527,
-   1796562403.5565844
+   1796562403.5565844,
+   1796564192.1831014
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1796403683.9456203,
@@ -10219,7 +10238,6 @@
   "3727abba0bd546d0": 1796137256.3898299,
   "373933b98e861ae1": 1795503820.319386,
   "3750e254f64e7a96": 1795764737.463999,
-  "377a2cbff027c518": 1795354267.0035863,
   "3795745779329dde": 1795791705.8640451,
   "37b26bec29e9e04e": 1796461332.7514677,
   "37b5c9ba93266751": 1795633328.4335182,
@@ -10789,7 +10807,6 @@
   "7768fbc7a984cb9a": 1796375162.8573923,
   "77ffabd6320d198a": 1795604478.3365839,
   "781f1b50643d644d": 1795505548.0336213,
-  "78417c2a58f5cef0": 1795354267.0035863,
   "7859779b21b12d56": 1795989760.261608,
   "787657c8fa784dc2": 1795917683.463554,
   "7879f54a4d055c7e": 1796162481.2954245,
@@ -10973,7 +10990,6 @@
   "8f6d8b1efd374805": 1796535078.0974514,
   "8f968cbd1040c37f": 1795359662.99869,
   "8fa563e9a43cbc5f": 1796439820.2974315,
-  "8fd07b14c788e875": 1795354267.0035863,
   "902275cd9697edca": 1795365075.237887,
   "902ba8925574cd2f": 1795634649.746373,
   "902f7c19265441ea": 1795615427.6747346,
@@ -11001,6 +11017,7 @@
   "9273dee187e93379": 1795914461.3008442,
   "9278d7fd5956e1ea": 1796360478.3982582,
   "92bf2e5e725eaac4": 1796016654.1390433,
+  "92e0964da356b3e6": 1796564110.9746268,
   "92eb9aa81c6b7178": 1796396382.615599,
   "9322efca757acfdd": 1796214680.1703556,
   "935f7d0695998845": 1795482102.0037186,
@@ -11064,7 +11081,6 @@
   "99fcbceb9f32edd2": 1796320858.130845,
   "9a0b3347678cb0aa": 1796206061.116449,
   "9a13978a62b50e78": 1795919582.8960474,
-  "9a572ea83323a0d4": 1795354506.2575781,
   "9a64b97fa837903b": 1795563251.3867362,
   "9a69c102a9943f2f": 1796522576.3607192,
   "9a6c41ca2647e6f6": 1795681880.7412865,
@@ -11149,6 +11165,7 @@
   "a2edd38c7c7d7719": 1796331708.1610568,
   "a2fa55b58da357c7": 1796516100.8416069,
   "a2ff68c2886ccca4": 1795467655.2872617,
+  "a2ffbb8ee2f3d0e5": 1796563852.4769068,
   "a30369a1d2546e51": 1796562403.556539,
   "a30bc69fa350593c": 1795624255.2613497,
   "a3364076c95eaa81": 1796230971.993242,
@@ -11164,7 +11181,6 @@
   "a43fd01e23c59d49": 1795365052.7700858,
   "a45eb2763adad2b2": 1795874685.5449924,
   "a46ee01e93d57e0e": 1796149854.1390665,
-  "a480148929e393c7": 1795354457.7085402,
   "a4cb869d2bc7e7b9": 1795545167.994128,
   "a4d634981ee74ab0": 1796218282.6821053,
   "a4d6a10de55ac5b2": 1796277689.7510386,
@@ -11631,6 +11647,7 @@
   "d3f71e6613cf00a5": 1795768438.6536357,
   "d3fb7e69dd335b3a": 1796239885.2123566,
   "d40e706bf27bf8c9": 1795512915.3471665,
+  "d41cb98c070c8b1b": 1796564192.1830552,
   "d41e67748dedbbd9": 1796139058.8542163,
   "d430d5bc895beb6c": 1795403139.135301,
   "d44f577a0f99aa09": 1796515514.657681,
@@ -11836,6 +11853,7 @@
   "eb0c4ee4c503b1c9": 1796254275.7547245,
   "eb3194202a6e0ea5": 1796311895.12498,
   "eb75c80d3f05bccf": 1795777351.7163723,
+  "eb9ff7bb3fe70efa": 1796564187.5565598,
   "ebbeb11c79c47863": 1795596409.4693563,
   "ebe66e19cb62cf64": 1795743085.2598617,
   "ec1c1aa1f7836a40": 1796556653.9887512,
@@ -13242,7 +13260,7 @@
    "Metal Injection": 1,
    "PC Gamer": 21,
    "Pitchfork": 1,
-   "Polygon": 61,
+   "Polygon": 62,
    "Revolver": 2,
    "Rock Paper Shotgun": 1,
    "Stereogum": 2,
@@ -13251,7 +13269,7 @@
    "Variety": 23
   },
   "sources": {
-   "/Film": 22,
+   "/Film": 23,
    "AIN.ua": 8,
    "Blabbermouth": 15,
    "Bloomberg": 46,
@@ -13264,7 +13282,7 @@
    "Eurogamer": 11,
    "GameSpot": 3,
    "GamesIndustry.biz": 13,
-   "GitHub Trending": 19,
+   "GitHub Trending": 20,
    "Hugging Face": 9,
    "IGN": 19,
    "ITC.ua": 44,
@@ -13276,7 +13294,7 @@
    "Metal Hammer (Louder)": 18,
    "Mezha": 39,
    "Neformat": 9,
-   "PC Gamer": 20,
+   "PC Gamer": 21,
    "Pitchfork": 3,
    "PlayUA": 11,
    "Polygon": 36,
@@ -13291,9 +13309,9 @@
   "translators": {
    "DeepL": 22,
    "gemini-flash-latest": 42,
-   "gemini-flash-lite-latest": 242,
+   "gemini-flash-lite-latest": 245,
    "gemma-4-26b-a4b-it": 159,
-   "gemma-4-31b-it": 110
+   "gemma-4-31b-it": 111
   },
   "week": "2026-W49"
  },
@@ -13477,6 +13495,11 @@
    0,
    "",
    1796441482.389455
+  ],
+  "q:2 0": [
+   0,
+   "",
+   1796564114.176156
   ],
   "q:2 effie": [
    0,
@@ -15928,6 +15951,11 @@
    "Super Meat Boy",
    1794760187.5127454
   ],
+  "q:tabletop simulator": [
+   286160,
+   "Tabletop Simulator",
+   1796564113.5744703
+  ],
   "q:tanuki pon's summer": [
    3218570,
    "TANUKI: Pon's Summer",
@@ -16228,6 +16256,11 @@
    "",
    1796396407.0781603
   ],
+  "q:zero ai assets": [
+   0,
+   "",
+   1796564113.0396411
+  ],
   "q:zero parades": [
    2863680,
    "ZERO PARADES: Director's Cut",
@@ -16283,14 +16316,6 @@
   1796531643.630502
  ],
  "titles": [
-  [
-   1796391090.6460025,
-   "Escape from Tarkov’s ‘End of Wipe’ Event Has Started"
-  ],
-  [
-   1796391093.0540416,
-   "В Австралії створили шрифт, який захищає тексти від зчитування ШІ: як це працює"
-  ],
   [
    1796393051.9678457,
    "Music Industry Moves: BMAC, Jimmy Jam & Terry Lewis and ASCAP Announce Fifth Annual Music Maker Grant; Dolly Parton Estate Unveils New Creative Team"
@@ -16938,17 +16963,21 @@
   [
    1796562403.5565412,
    "jundot/omlx"
+  ],
+  [
+   1796564110.974629,
+   "Shields Up! How Do Shields Work On Star Trek?"
+  ],
+  [
+   1796564187.5565615,
+   "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community"
+  ],
+  [
+   1796564192.1830566,
+   "Infisical/infisical"
   ]
  ],
  "titles_uk": [
-  [
-   1796391090.6460032,
-   "В Escape from Tarkov стартував івент напередодні вайпу"
-  ],
-  [
-   1796391093.0540423,
-   "В Австралії створили шрифт, який захищає тексти від зчитування ШІ: як це працює"
-  ],
   [
    1796393051.9678464,
    "BMAC, Jimmy Jam & Terry Lewis та ASCAP запускають п'ятий щорічний грант Music Maker"
@@ -17596,6 +17625,18 @@
   [
    1796562403.5565422,
    "jundot/omlx"
+  ],
+  [
+   1796564110.9746299,
+   "Що таке та як працюють енергетичні щити у світі Star Trek"
+  ],
+  [
+   1796564187.5565622,
+   "Творець Tabletop Simulator заперечив використання ШІ в оновленні 2.0"
+  ],
+  [
+   1796564192.1830573,
+   "Infisical — платформа для керування секретами та доступом"
   ]
  ],
  "ukrainian": {
@@ -20126,7 +20167,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796560520.1905034,
+  "last_check": 1796564200.7939026,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
