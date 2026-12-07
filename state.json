@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": {
+   "detail": "https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss → HTTPSConnectionPool(host='www.bloomberg.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Bloomberg» не працює",
+   "sent": 0,
+   "since": 1796630488.115299
+  }
+ },
  "daily_digest_date": "2026-12-06",
  "freebies": {
   "last_check": 1796628683.8043017,
@@ -36,56 +43,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-07 07:31 UTC",
+  "at": "2026-12-07 08:03 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795937642.4399934,
-   7284,
-   "🎬",
-   "Єдиний традиційний вестерн із Шоном Коннері — забутий провал 60-х",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2325736/sean-connery-60s-western-movie-flop-shalako/",
-    "orig": "Sean Connery's Only Traditional Western Movie Was This Forgotten '60s Flop"
-   }
-  ],
-  [
-   1795937652.090899,
-   7285,
-   "🎮",
-   "PUBG: Battlegrounds отримає режим 5 на 5 у стилі Counter-Strike 2",
-   "PlayUA",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://playua.net/pubg-battlegrounds-otrymaye-rezhym-5-na-5-u-styli-counter-strike-2/",
-    "orig": "PUBG: Battlegrounds отримає режим 5 на 5 у стилі Counter-Strike 2"
-   }
-  ],
-  [
-   1795937988.170521,
-   7286,
-   "🎮",
-   "Фанати Minecraft запропонували масштабне оновлення пустель",
-   "PlayUA",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://playua.net/fanaty-minecraft-zaproponuvaly-masshtabne-onovlennya-pustel/",
-    "orig": "Фанати Minecraft запропонували масштабне оновлення пустель"
-   }
-  ],
   [
    1795939562.8561847,
    7287,
@@ -8793,7 +8761,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Культова JRPG, яка змінила все, незабаром залишить Xbox Game Pass</b>\n🕹 <a href=\"https://store.steampowered.com/app/557880/\">Say Goodbye</a> — безкоштовно\n\nВерсія Pixel Remaster оригінальної Final Fantasy від Square Enix залишить підписковий сервіс Microsoft наприкінці грудня.\n\n🔗 <a href=\"https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/",
     "orig": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass"
@@ -8807,7 +8774,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Представлено icm-architect для структурування робочих просторів ШІ-агентів</b>\n\nicm-architect — це навичка, яка перетворює процеси чи ідеї на структурований робочий простір ICM. Вона замінює код оркестрації ієрархією папок і markdown-файлів, що сумісно з Codex, Gemini CLI, Claude Code, Cursor та GitHub Copilot. Система є незалежною від конкретного вендора.\n\n🔗 <a href=\"https://github.com/RinDig/icm-architect\">GitHub Trending</a> · #софт #IcmArchitect",
     "kind": "photo",
     "link": "https://github.com/RinDig/icm-architect",
     "orig": "RinDig/icm-architect"
@@ -8821,7 +8787,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Unsloth випустив десктопний застосунок для локальних моделей ШІ</b>\n\nUnsloth випустив десктопний застосунок для роботи з локальними моделями ШІ, що підтримує Windows, Linux, macOS та GPU від NVIDIA, AMD й Intel. Інструмент дозволяє підключати Claude Code, Codex та інших агентів до локальних моделей. Також доступні версії Unsloth Studio та Unsloth Core.\n\n🔗 <a href=\"https://github.com/unslothai/unsloth\">GitHub Trending</a> · #софт #Unsloth",
     "kind": "photo",
     "link": "https://github.com/unslothai/unsloth",
     "orig": "unslothai/unsloth"
@@ -9643,6 +9608,48 @@
     "link": "https://www.polygon.com/gi-joe-movie-casting-danny-mcbride/",
     "orig": "The GI Joe Movie Reboot Officially Casts Its Duke"
    }
+  ],
+  [
+   1796630509.8536527,
+   8026,
+   "🎬",
+   "Приквел \"Хлопаків\" із Солдатиком: серіал Vought Rising отримав перший трейлер і дату виходу",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎬 <b>Приквел &quot;Хлопаків&quot; із Солдатиком: серіал Vought Rising отримав перший трейлер і дату виходу</b>\n\nСтримінговий сервіс Prime Video від Amazon показав перший трейлер і оголосив дату виходу серіалу Vought Rising – приквелу &quot;Хлопаків&quot; / The Boys, який розповість про становлення однойменної корпорації.\n\n🔗 <a href=\"https://mezha.ua/news/the-boys-prequel-gets-trailer-317982/\">Mezha</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/the-boys-prequel-gets-trailer-317982/",
+    "orig": "Приквел \"Хлопаків\" із Солдатиком: серіал Vought Rising отримав перший трейлер і дату виходу"
+   }
+  ],
+  [
+   1796630624.911674,
+   8027,
+   "🎬",
+   "Skydance та Mediawan об'єдналися для виробництва серіалів у всьому світі",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Skydance та Mediawan об&#x27;єдналися для виробництва серіалів у всьому світі</b>\n\nSkydance, що належить Paramount та Warner Bros., та Mediawan уклали п&#x27;ятирічну угоду про спільне виробництво серіалів у Європі, Великій Британії, Мексиці та Австралії. Проєкти створюватимуться за участю місцевих талантів і виходитимуть на глобальний ринок, зокрема на платформах Skydance.\n\n🔗 <a href=\"https://deadline.com/2026/12/skydance-mediawan-international-tv-production-pact-1237242359/\">Deadline</a> · #кіно_і_серіали #Skydance #Mediawan",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/skydance-mediawan-international-tv-production-pact-1237242359/",
+    "orig": "Skydance & Mediawan Strike International TV Production Pact"
+   }
+  ],
+  [
+   1796630626.8715906,
+   8028,
+   "🎬",
+   "«Люта нічка 2» провалила старт, а «Голодні ігри» втретє на вершині",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎬 <b>«Люта нічка 2» провалила старт, а «Голодні ігри» втретє на вершині</b>\n\nПриквел «Голодні ігри: Світанок перед Жнивами» третій вікенд поспіль очолює прокат Північної Америки, зібравши $21,7 млн у 3 592 кінотеатрах. Єдина велика прем’єра тижня, різдвяний бойовик Universal «Люта нічка 2» з Девідом Гарбором у ролі Санти, стартувала лише третьою з $7,5 млн у 3 025 кінотеатрах. Перша частина у 2022 році заробила на старті $13,4 млн.\n\n🔗 <a href=\"https://itc.ua/ua/novini/kasovi-zbory-lyuta-nichka-2-provalyla-start-golodni-igry-502-mln/\">ITC.ua</a> · #кіно_і_серіали",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/kasovi-zbory-lyuta-nichka-2-provalyla-start-golodni-igry-502-mln/",
+    "orig": "«Люта нічка 2» провалила старт, а «Голодні ігри» втретє на вершині"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9768,10 +9775,11 @@
    1796610756.7309215,
    1796614331.6457465,
    1796618140.0511308,
-   1796621509.6219728
+   1796621509.6219728,
+   1796630624.9119287
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
-   1796385682.840773
+   1796630626.87184
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
    1796540559.1266375,
@@ -9781,8 +9789,8 @@
    1796621505.496983
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
-   1796483057.894259,
-   1796545921.6727607
+   1796545921.6727607,
+   1796630509.8539066
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
    1796594617.5647247,
@@ -9931,7 +9939,6 @@
   "044076a2abaa59c8": 1795510854.5541842,
   "0454ffd1b2ccd1f4": 1795552267.2988262,
   "046000b4ffdc36e9": 1795611655.103084,
-  "04623ce635725e68": 1795420853.9785311,
   "048ffcf002dfe381": 1795880148.3622699,
   "049840941be75241": 1795865487.3490756,
   "04a3999e8b22eb98": 1795809656.078847,
@@ -10544,6 +10551,7 @@
   "4f5caf079dcea2f5": 1796302884.3052206,
   "4f891d7f2fd0bd53": 1795476710.513124,
   "4f8f2f3fcc9d55a9": 1796538767.472676,
+  "4f9803ec1b6c26b0": 1796630509.8538609,
   "4f9b7092323afdc5": 1796083344.6757243,
   "4fb3c1cf35395149": 1796391093.0540395,
   "4fcda807ed94c5b1": 1795609864.8297842,
@@ -10957,7 +10965,6 @@
   "7d6256fdaf550a7d": 1796358689.967999,
   "7d9b843b1c65e2ff": 1795689138.1097498,
   "7d9fb16fe51dfeff": 1795510888.5961578,
-  "7dce10bc603fd485": 1795420874.9038956,
   "7de41dadaff680d4": 1796617876.9163194,
   "7df4e6385d76e336": 1795644111.7770052,
   "7df7eb40ff3989fa": 1795530859.7195933,
@@ -11368,6 +11375,7 @@
   "ae72f0bbaf862129": 1795656732.4233477,
   "ae8b0fac155edf4f": 1796376656.3311357,
   "aeaf20371a55fe81": 1795856453.8850458,
+  "aeb3c9e3ee425625": 1796630624.9118848,
   "aebe84e4de26bcea": 1796097844.2395494,
   "aed11f172472e61c": 1796099606.7805653,
   "aedb4c15bd239f6d": 1795634649.746373,
@@ -12105,6 +12113,7 @@
   "fcf93d5bc4e98eaa": 1795561593.4130266,
   "fd5f7d1686569b39": 1795503766.352804,
   "fd6674155794df3f": 1796049223.8918326,
+  "fd6bbc762f5cc3c5": 1796630626.8717976,
   "fd7f247577954b43": 1796148061.061062,
   "fd93b6eaa2afa7db": 1795678280.261984,
   "fd97a6d57c43f0ea": 1796385878.4189942,
@@ -12577,7 +12586,7 @@
   ],
   "artists_checked": 1796623493.3209238,
   "blocked_until": 1796623490.7160017,
-  "cursor": 112,
+  "cursor": 122,
   "digest_week": "2026-W49",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13340,15 +13349,15 @@
    "/Film": 5,
    "Blabbermouth": 4,
    "Bloomberg": 3,
-   "Deadline": 7,
+   "Deadline": 8,
    "Distorted Sound": 1,
    "IGN": 1,
-   "ITC.ua": 1,
+   "ITC.ua": 2,
    "IndieWire": 4,
    "Insider Gaming": 1,
    "Lambgoat": 1,
    "Metal Hammer (Louder)": 3,
-   "Mezha": 1,
+   "Mezha": 2,
    "PC Gamer": 2,
    "Pitchfork": 1,
    "Polygon": 4,
@@ -13359,7 +13368,7 @@
    "DeepL": 1,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 18,
-   "gemma-4-26b-a4b-it": 19,
+   "gemma-4-26b-a4b-it": 20,
    "gemma-4-31b-it": 12
   },
   "week": "2026-W50"
@@ -15120,31 +15129,6 @@
    "",
    1796596683.2655983
   ],
-  "q:iron man": [
-   0,
-   "",
-   1796455886.7318182
-  ],
-  "q:iron man was": [
-   0,
-   "",
-   1796455886.2432775
-  ],
-  "q:iron man was reportedly": [
-   0,
-   "",
-   1796455885.7277086
-  ],
-  "q:iron man was reportedly removed": [
-   0,
-   "",
-   1796455885.0529535
-  ],
-  "q:iron man was reportedly removed from": [
-   0,
-   "",
-   1796455884.5371826
-  ],
   "q:is still": [
    0,
    "",
@@ -15305,16 +15289,6 @@
    "Mama",
    1794697290.0377424
   ],
-  "q:man was reportedly removed": [
-   0,
-   "",
-   1796455887.7319684
-  ],
-  "q:man was reportedly removed from": [
-   0,
-   "",
-   1796455887.2329133
-  ],
   "q:maniac": [
    1482380,
    "Maniac",
@@ -15334,31 +15308,6 @@
    2767030,
    "Marvel Rivals",
    1795440684.98752
-  ],
-  "q:marvel's iron": [
-   0,
-   "",
-   1796455883.961725
-  ],
-  "q:marvel's iron man": [
-   0,
-   "",
-   1796455883.4703155
-  ],
-  "q:marvel's iron man was": [
-   0,
-   "",
-   1796455882.9823117
-  ],
-  "q:marvel's iron man was reportedly": [
-   0,
-   "",
-   1796455882.4854937
-  ],
-  "q:marvel's iron man was reportedly removed": [
-   0,
-   "",
-   1796455881.9924433
   ],
   "q:mass effect": [
    1328670,
@@ -16399,30 +16348,36 @@
  "tag_hints": {
   "Mezha": [
    "5g",
-   "fortnite",
+   "amazon prime video",
    "mercedes-benz",
    "nikon",
    "nvidia",
+   "the boys",
    "the witcher",
+   "vought rising",
+   "war&sanctions",
    "авто",
-   "авіація",
    "безпілотники",
    "бпла",
    "відьмак",
    "війна",
+   "гур",
    "залізо",
    "зброя",
    "київстар",
-   "літаки",
+   "кіно",
    "мобільний зв'язок",
    "новини",
    "оборонка",
+   "перехоплювачі",
    "ракета",
    "розвіддрон",
    "росія",
+   "серіали",
    "сша",
    "україна",
    "фотокамери",
+   "хлопаки",
    "чатботи",
    "чипи",
    "штучний інтелект",
@@ -16436,22 +16391,6 @@
   1796612595.1926246
  ],
  "titles": [
-  [
-   1796455931.4455543,
-   "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak"
-  ],
-  [
-   1796455938.5940332,
-   "‘Dune: Part Three’ Crashes the Oscar Race as ‘I Play Rocky,’ Sophie Okonedo, and Antonio Banderas Surge in This Week’s Awards"
-  ],
-  [
-   1796457652.312403,
-   "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series"
-  ],
-  [
-   1796457725.6960626,
-   "You Can Now Watch an Adrianne Lenker Concert Film on YouTube"
-  ],
   [
    1796459514.8873763,
    "Teenage Joans announce new album ‘Haunt Me Heaven’"
@@ -17087,25 +17026,21 @@
   [
    1796628682.2199202,
    "The GI Joe Movie Reboot Officially Casts Its Duke"
+  ],
+  [
+   1796630509.8538632,
+   "Приквел \"Хлопаків\" із Солдатиком: серіал Vought Rising отримав перший трейлер і дату виходу"
+  ],
+  [
+   1796630624.9118867,
+   "Skydance & Mediawan Strike International TV Production Pact"
+  ],
+  [
+   1796630626.8717997,
+   "«Люта нічка 2» провалила старт, а «Голодні ігри» втретє на вершині"
   ]
  ],
  "titles_uk": [
-  [
-   1796455931.445555,
-   "Трейлер Marvel's Iron Man прибрали з The Game Awards через злив геймплею"
-  ],
-  [
-   1796455938.594034,
-   "Dune: Part Three увірвалася в гонку за Оскар"
-  ],
-  [
-   1796457652.3124037,
-   "Кортні Кокс зіграє серійну вбивцю Доротею Пуенте в новому серіалі Netflix"
-  ],
-  [
-   1796457725.6960633,
-   "Едріанн Ленкер виклала концертний фільм Live at Revolution Hall на YouTube"
-  ],
   [
    1796459514.8873773,
    "Teenage Joans анонсували альбом Haunt Me Heaven і випустили сингл Formaldehyde"
@@ -17741,6 +17676,18 @@
   [
    1796628682.2199209,
    "Бредлі Купер зіграє Дюка в новому перезапуску G.I. Joe"
+  ],
+  [
+   1796630509.853864,
+   "Приквел \"Хлопаків\" із Солдатиком: серіал Vought Rising отримав перший трейлер і дату виходу"
+  ],
+  [
+   1796630624.911888,
+   "Skydance та Mediawan об'єдналися для виробництва серіалів у всьому світі"
+  ],
+  [
+   1796630626.871801,
+   "«Люта нічка 2» провалила старт, а «Голодні ігри» втретє на вершині"
   ]
  ],
  "ukrainian": {
@@ -18464,7 +18411,7 @@
   "last_check": 1796619990.7078843,
   "with_uk": 102
  },
- "weekly_releases_week": "2026-W49",
+ "weekly_releases_week": "2026-W50",
  "wishlist": {
   "apps": {
    "1016800": {
@@ -20274,7 +20221,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796627007.4752927,
+  "last_check": 1796630636.1777592,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
