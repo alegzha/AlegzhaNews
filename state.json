@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|AIN.ua|https://ain.ua/feed/": {
-   "detail": "https://ain.ua/feed/ → 502 Server Error: Bad Gateway for url: https://ain.ua/feed/",
-   "label": "Джерело «AIN.ua» не працює",
-   "sent": 0,
-   "since": 1796655685.0468102
-  },
-  "src:software|AIN.ua|https://ain.ua/feed/": {
-   "detail": "https://ain.ua/feed/ → 502 Server Error: Bad Gateway for url: https://ain.ua/feed/",
-   "label": "Джерело «AIN.ua» не працює",
-   "sent": 0,
-   "since": 1796655683.9080033
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-06",
  "freebies": {
   "last_check": 1796651277.5387254,
@@ -49,10 +36,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-07 15:02 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-07 15:33 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
+   "gemma-4-26b-a4b-it": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -60,19 +48,6 @@
   ]
  },
  "post_log": [
-  [
-   1795966340.8448076,
-   7299,
-   "🤖",
-   "Філософ Томас Нагель назвав ідею свідомості ШІ «просто смішною»",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-    "orig": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\""
-   }
-  ],
   [
    1795966733.6116188,
    7300,
@@ -9045,7 +9020,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Josephine та Cameron Winter лідирують у прокаті незалежного кіно</b>\n\nФільми Josephine та Cameron Winter демонструють успіх у незалежному прокаті, збираючи $410k та $144.6k за вікенд відповідно. Стрічка Minotaur режисера Андрія Зв&#x27;ягінцева також показує стабільні результати. Більшість цих стрічок мають високі рейтинги на Rotten Tomatoes та Letterboxd.\n\n🔗 <a href=\"https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962/\">Deadline</a> · #кіно_і_серіали #Josephine #Minotaur",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962/",
     "orig": "Indies Flex With ‘Josephine’, ‘Minotaur’, ‘Cameron Winter’ Concert Film — Specialty Box Office"
@@ -9059,7 +9033,6 @@
    "Pitchfork",
    {
     "also": [],
-    "caption": "🤘 <b>Дональд Трамп помилував Billie Holiday та Anuel AA</b>\n\nДональд Трамп помилував джазову легенду Billie Holiday та репера Anuel AA. Holiday звільнили від звинувачення у володінні героїном у 1947 році, а Anuel AA — від звинувачення у володінні зброєю у 2016 році. Ці рішення увійшли до списку з понад 60 актів помилування, підписаних президентом.\n\n🔗 <a href=\"https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/\">Pitchfork</a> · #музика #BillieHoliday #AnuelAA",
     "kind": "photo",
     "link": "https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/",
     "orig": "Billie Holiday and Anuel AA Pardoned by Donald Trump"
@@ -9895,6 +9868,34 @@
     "link": "https://mezha.ua/news/europe-google-workspace-alternative-318004/",
     "orig": "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace"
    }
+  ],
+  [
+   1796657542.7460732,
+   8061,
+   "🎮",
+   "Понад 200 ігрових студій закрилися за останні чотири роки",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>Понад 200 ігрових студій закрилися за останні чотири роки</b>\n\nЗа останні чотири роки закрилися понад 200 ігрових студій, 89% яких розташовані в Північній Америці та Європі. Амір Сатват зазначає, що це призвело до втрати величезного обсягу колективного досвіду та інституційних знань. Прогноз щодо кількості звільнень у галузі на 2026 рік зрос до 14 666 осіб.\n\n🔗 <a href=\"https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe\">GamesIndustry.biz</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+    "orig": "More than 200 game studios have closed in the past four years, with 89% in North America and Europe"
+   }
+  ],
+  [
+   1796657622.7924132,
+   8062,
+   "🎮",
+   "Atlus офіційно розглядає можливість випуску ремейків Persona 1 та 2",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Atlus офіційно розглядає можливість випуску ремейків Persona 1 та 2</b>\n\nПродюсер Persona Кадзухіса Вада повідомив, що компанія розглядає створення ремейків Persona 1 та 2\n\n🔗 <a href=\"https://www.polygon.com/persona-1-2-remakes-being-discussed-atlus-rpg/\">Polygon</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.polygon.com/persona-1-2-remakes-being-discussed-atlus-rpg/",
+    "orig": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9952,7 +9953,8 @@
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
    1796634636.9426033,
-   1796635931.9218829
+   1796635931.9218829,
+   1796657542.7463205
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796543409.2516217,
@@ -9983,12 +9985,12 @@
    1796542325.637907
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1796569418.5577834,
    1796576649.2826138,
    1796599956.0616438,
    1796616180.2880628,
    1796619845.6533756,
-   1796628682.219973
+   1796628682.219973,
+   1796657622.7926672
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1796576784.8474424,
@@ -10420,7 +10422,6 @@
   "21f8f23be99dc4df": 1796139058.8542163,
   "220dbc19c6833a5a": 1796319136.7982552,
   "2212b7a5ca8ca798": 1795546859.5531194,
-  "224153bef573131c": 1795447856.9534128,
   "226417eba59cb5d8": 1796576649.2825675,
   "229b0679b456b4d4": 1795788055.0449126,
   "22dff3a4c5957ae6": 1795512683.1281984,
@@ -10671,7 +10672,6 @@
   "406e49c4aa8441e0": 1796063465.8253171,
   "40741d174a973026": 1795471262.366884,
   "4082e0afb02b10c6": 1796103135.1622796,
-  "40c4cd20ddc07752": 1795447880.4919152,
   "40d03ad0c0ff797e": 1796360455.1441374,
   "4118b96ec7833746": 1796448789.1320333,
   "41224f0192363b30": 1795573925.672122,
@@ -10956,6 +10956,7 @@
   "5f6ddbe03969372d": 1795498391.7007651,
   "5f9bd94eef2a9fff": 1795660286.2529893,
   "5f9ef9f8fb7c411e": 1795475261.638023,
+  "5f9f59468c9ad725": 1796657453.9172704,
   "5fb9f29673f72523": 1796254405.2570453,
   "5fdb2c9e7694e917": 1796202151.967954,
   "6050e49b898a20fa": 1796371400.599255,
@@ -10966,7 +10967,6 @@
   "60b76622194bc6de": 1795953841.2913601,
   "60bf22133061e795": 1795559454.9732094,
   "60d17730cbd8d5f2": 1795615269.537142,
-  "60d2949018781a78": 1795447915.5257704,
   "610862e77a3e4b86": 1795878112.9344876,
   "6113d2f35cfb7b6d": 1796603091.5660024,
   "6130c5e6de9c7afd": 1795701754.1027172,
@@ -10975,7 +10975,6 @@
   "61c3ad9b0f24bc34": 1796338976.9729187,
   "61e0dcfbf732c77a": 1795892457.2814226,
   "61f92e427f4e2b90": 1795563280.1808105,
-  "6223596b9a405c8d": 1795447880.4920008,
   "622a06fa28d80911": 1796230965.0424724,
   "6270b53602c2400b": 1796494113.43367,
   "628e80037dae79cf": 1796438097.6400352,
@@ -11021,6 +11020,7 @@
   "66ad5e679e065936": 1796086863.3820536,
   "66df6c2ecaa2e6c7": 1795606495.3331037,
   "66e6edd422b823af": 1795789857.112927,
+  "671cd8fd9c9e9468": 1796657542.7462769,
   "67222783d9397902": 1796142749.22615,
   "6722511d274005a0": 1795537857.1621616,
   "673d65ca90b8e145": 1796193054.3150043,
@@ -11039,6 +11039,7 @@
   "6930ea00d41bb71c": 1796329856.5217667,
   "693a2ab5565f246d": 1795829625.9210372,
   "694827791f107f75": 1796594617.564674,
+  "694e9cdd9d489f16": 1796657453.9172704,
   "69880170675ea5d5": 1796520682.134259,
   "69974830916cc8db": 1796531643.981782,
   "69a1ae371a310261": 1796054548.807831,
@@ -11387,6 +11388,7 @@
   "9481c9bad7bc5229": 1796144636.38206,
   "94ac02285f048a68": 1796459609.299296,
   "94f9770292342480": 1795989764.3289394,
+  "94fa55cead1c9576": 1796657622.7926214,
   "954d64c937fffbe0": 1796382130.9316025,
   "955b896e1e84ba7d": 1796049054.9443967,
   "956bcbf9c2374f82": 1796259682.519516,
@@ -11408,7 +11410,6 @@
   "96f1d43fcaceff5d": 1796500917.0235958,
   "9706c9c6bb79e458": 1795977077.3813238,
   "9709dc0dd7049ede": 1796490060.665636,
-  "9758340b805fb767": 1795447900.4924324,
   "97731e6dbc437772": 1795721474.903365,
   "97d8d2c641910ab0": 1796148061.061062,
   "97db8b829f4fe70c": 1796171453.970679,
@@ -11590,7 +11591,6 @@
   "ab914a3b5b28636a": 1796614296.3004982,
   "ab9b732906a2a205": 1796267047.5570815,
   "ab9e7e06188ee61c": 1795737944.7094223,
-  "abc2720388f3885f": 1795446274.17735,
   "abd0bf73a2d762f9": 1795807862.2583442,
   "abda385ea58ff1c0": 1795766455.5131557,
   "abe5ba764caceada": 1796083284.5176528,
@@ -11695,7 +11695,6 @@
   "b56b0e5ed4d80e74": 1795618855.8470001,
   "b56b4ae5cb560809": 1795500126.9731493,
   "b58f2137d4a63c6d": 1795528523.4597027,
-  "b5a121b1510c2212": 1795447880.4920895,
   "b5a8ede0676ef635": 1796076090.853268,
   "b5bb3790a27d4fe5": 1795620660.2160394,
   "b5bdf62d3db546a6": 1795818890.8546443,
@@ -11973,7 +11972,6 @@
   "d35696cae444fa1c": 1796403683.9455729,
   "d35dac3592cbd90f": 1796281285.7718184,
   "d3601d3d1e7813a3": 1795689136.1747546,
-  "d37fa77188fe3ab5": 1795446326.900088,
   "d3955933d240d402": 1795626244.9893937,
   "d3d3dc546997bd37": 1796389253.8489823,
   "d3f383993af5d8c6": 1796279459.3592298,
@@ -12062,7 +12060,6 @@
   "dd55fc59e200019b": 1795800658.316236,
   "dd851624bab35d27": 1796383882.8675697,
   "dd8f1762c1ac21dc": 1795536070.620261,
-  "dd97f68e98002cea": 1795447856.9534128,
   "dda40bb9b00f475b": 1796551251.610959,
   "ddce8934e17bb55a": 1796389253.8489823,
   "ddf9349b7ffd1604": 1795710657.9819598,
@@ -13572,9 +13569,10 @@
    "Вішліст Steam": 1
   },
   "filtered": {
-   "/Film": 3,
+   "/Film": 4,
    "Bloomberg": 3,
    "Deadline": 3,
+   "IGN": 1,
    "IndieWire": 1,
    "Insider Gaming": 4,
    "Polygon": 6,
@@ -13590,7 +13588,7 @@
    "Distorted Sound": 1,
    "Eurogamer": 1,
    "GameSpot": 1,
-   "GamesIndustry.biz": 2,
+   "GamesIndustry.biz": 3,
    "GitHub Trending": 3,
    "IGN": 1,
    "ITC.ua": 9,
@@ -13603,7 +13601,7 @@
    "Mezha": 7,
    "PC Gamer": 2,
    "Pitchfork": 2,
-   "Polygon": 4,
+   "Polygon": 5,
    "The Decoder": 1,
    "ThePRP": 1,
    "VGC": 2,
@@ -13613,8 +13611,8 @@
    "DeepL": 7,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 29,
-   "gemma-4-26b-a4b-it": 26,
-   "gemma-4-31b-it": 15
+   "gemma-4-26b-a4b-it": 27,
+   "gemma-4-31b-it": 16
   },
   "week": "2026-W50"
  },
@@ -13759,10 +13757,35 @@
    "007 First Light",
    1795100491.5252728
   ],
+  "q:1": [
+   0,
+   "",
+   1796657548.981522
+  ],
   "q:1 7": [
    0,
    "",
    1796529772.6001256
+  ],
+  "q:1 and 2": [
+   0,
+   "",
+   1796657548.4499238
+  ],
+  "q:1 and 2 remakes": [
+   0,
+   "",
+   1796657547.908049
+  ],
+  "q:1 and 2 remakes are": [
+   0,
+   "",
+   1796657547.3903184
+  ],
+  "q:1 and 2 remakes are officially": [
+   0,
+   "",
+   1796657546.887791
   ],
   "q:10": [
    0,
@@ -13818,6 +13841,26 @@
    0,
    "",
    1796542322.1425993
+  ],
+  "q:2 remakes": [
+   0,
+   "",
+   1796657550.55199
+  ],
+  "q:2 remakes are": [
+   0,
+   "",
+   1796657550.0367057
+  ],
+  "q:2 remakes are officially": [
+   0,
+   "",
+   1796657549.526689
+  ],
+  "q:200": [
+   0,
+   "",
+   1796657475.7142735
   ],
   "q:2022": [
    1807750,
@@ -13944,6 +13987,26 @@
    "",
    1796619674.6890116
   ],
+  "q:89": [
+   0,
+   "",
+   1796657477.7439945
+  ],
+  "q:89 in north": [
+   0,
+   "",
+   1796657477.2238681
+  ],
+  "q:89 in north america": [
+   0,
+   "",
+   1796657476.728511
+  ],
+  "q:89 in north america and europe": [
+   0,
+   "",
+   1796657476.2228434
+  ],
   "q:99": [
    0,
    "",
@@ -13993,6 +14056,11 @@
    3165340,
    "All Will Rise",
    1795874486.2193863
+  ],
+  "q:america and europe": [
+   0,
+   "",
+   1796657479.3476663
   ],
   "q:another 99": [
    0,
@@ -15734,6 +15802,16 @@
    "No Man's Sky",
    1795919537.5518806
   ],
+  "q:north america": [
+   0,
+   "",
+   1796657478.7620919
+  ],
+  "q:north america and europe": [
+   0,
+   "",
+   1796657478.242903
+  ],
   "q:north shore": [
    3810210,
    "North Shore",
@@ -15828,6 +15906,26 @@
    0,
    "",
    1796619752.5105774
+  ],
+  "q:persona 1": [
+   0,
+   "",
+   1796657546.3870656
+  ],
+  "q:persona 1 and 2": [
+   0,
+   "",
+   1796657545.8540168
+  ],
+  "q:persona 1 and 2 remakes": [
+   0,
+   "",
+   1796657545.355589
+  ],
+  "q:persona 1 and 2 remakes are": [
+   0,
+   "",
+   1796657544.782848
   ],
   "q:piece by piece": [
    3179050,
@@ -16692,32 +16790,34 @@
  },
  "tag_hints": {
   "Mezha": [
+   "binance",
+   "bitcoin",
+   "farsight vision",
    "google workspace",
    "meta",
    "meta muse",
    "microsoft",
    "middle strike",
-   "rakuten viber",
    "spacex",
    "taf industries",
    "tesla",
    "uklon",
-   "viber",
    "windows 11",
    "блоги",
    "бпла",
    "бізнес",
-   "генштаб",
-   "зрк",
-   "месенджери",
+   "криптовалюта",
+   "криптовалюти",
+   "кібербезпека",
+   "наземні дрони",
    "новини",
+   "нрк",
    "оборонка",
    "програмування",
    "реб",
-   "сили оборони",
+   "симулятори",
    "софт",
    "ударні безпілотники",
-   "україна",
    "штучний інтелект",
    "єс"
   ]
@@ -16727,10 +16827,6 @@
   1796612595.1926246
  ],
  "titles": [
-  [
-   1796483057.8942137,
-   "Зак Снайдер спільно з Netflix випустить серіал-приквел \"300 спартанців\""
-  ],
   [
    1796484859.8093247,
    "Feature: Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online"
@@ -17446,13 +17542,17 @@
   [
    1796655774.1965966,
    "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace"
+  ],
+  [
+   1796657542.746278,
+   "More than 200 game studios have closed in the past four years, with 89% in North America and Europe"
+  ],
+  [
+   1796657622.7926233,
+   "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says"
   ]
  ],
  "titles_uk": [
-  [
-   1796483057.8942144,
-   "Зак Снайдер спільно з Netflix випустить серіал-приквел \"300 спартанців\""
-  ],
   [
    1796484859.8093252,
    "Головна зміна у відкритому світі Grand Theft Auto 6 та її вплив на GTA 6 Online"
@@ -18168,6 +18268,14 @@
   [
    1796655774.1965976,
    "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace"
+  ],
+  [
+   1796657542.746279,
+   "Понад 200 ігрових студій закрилися за останні чотири роки"
+  ],
+  [
+   1796657622.7926242,
+   "Atlus офіційно розглядає можливість випуску ремейків Persona 1 та 2"
   ]
  ],
  "ukrainian": {
@@ -20694,7 +20802,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796653925.427713,
+  "last_check": 1796657631.5804396,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
