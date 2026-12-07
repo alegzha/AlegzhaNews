@@ -36,11 +36,12 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-07 12:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-07 13:08 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 2
   },
   "used": [
    "Gemini"
@@ -8902,7 +8903,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Містер Т зіграв головну роль у недооціненому детективному серіалі T and T</b>\n\nМістер Т зіграв у детективному серіалі T and T, де його персонаж T.S. Turner — боксер і приватний детектив. Разом із юристкою Емі Тейлер він допомагає пересічним людям боротися зі злочинцями. Шоу у стилі екшн-пригод вийшло наприкінці 80-х і зараз доступне для безкоштовного перегляду.\n\n🔗 <a href=\"https://www.slashfilm.com/2335067/the-a-team-mr-t-detective-series-t-and-t-streaming-free-tubi/\">/Film</a> · #кіно_і_серіали #TandT",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2335067/the-a-team-mr-t-detective-series-t-and-t-streaming-free-tubi/",
     "orig": "After The A-Team, Mr. T Starred In An Underrated Detective Series That's Streaming For Free"
@@ -8916,7 +8916,6 @@
    "IndieWire",
    {
     "also": [],
-    "caption": "🎬 <b>&quot;I See Buildings Fall Like Lightning&quot; здобув головну нагороду British Independent Film Awards</b>\n\nФільм &quot;I See Buildings Fall Like Lightning&quot; став найкращим британським незалежним фільмом року на British Independent Film Awards. Стрічка Кліо Барнард отримала загалом п&#x27;ять нагород, зокрема за найкращу режисуру. Також серед переможців опинилися &quot;Savage House&quot; та &quot;Tender Loving Care&quot;.\n\n🔗 <a href=\"https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556/\">IndieWire</a> · #кіно_і_серіали #ISeeBuildingsFallLikeLightning",
     "kind": "photo",
     "link": "https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556/",
     "orig": "‘I See Buildings Fall Like Lightning’ Wins Top Prize at British Independent Film Awards"
@@ -9752,6 +9751,34 @@
     "link": "https://github.com/ArnasDon/wacrm",
     "orig": "ArnasDon/wacrm"
    }
+  ],
+  [
+   1796648714.005023,
+   8048,
+   "🎮",
+   "Режисер розповів, що камео Ugly Sonic у фільмі Chip ‘n Dale додали без дозволу Sega та Paramount",
+   "VGC",
+   {
+    "also": [],
+    "caption": "🎮 <b>Режисер розповів, що камео Ugly Sonic у фільмі Chip ‘n Dale додали без дозволу Sega та Paramount</b>\n\nЮристи Disney доклали максимум зусиль, щоб захистити жарт за допомогою законів про пародії\n\n🔗 <a href=\"https://www.videogameschronicle.com/news/the-ugly-sonic-cameo-in-the-chip-n-dale-movie-was-added-without-permission-from-sega-or-paramount-director-says/\">VGC</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.videogameschronicle.com/news/the-ugly-sonic-cameo-in-the-chip-n-dale-movie-was-added-without-permission-from-sega-or-paramount-director-says/",
+    "orig": "The ‘Ugly Sonic’ cameo in the Chip ‘n Dale movie was added without permission from Sega or Paramount, director says"
+   }
+  ],
+  [
+   1796648878.3278484,
+   8049,
+   "💾",
+   "Представлено Decepticon — автономного ШІ-агента для професійного Red Teaming",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Представлено Decepticon — автономного ШІ-агента для професійного Red Teaming</b>\n\nDecepticon — це автономний ШІ-агент, що виконує реалістичні ланцюжки атак: від розвідки та експлуатації до підвищення привілеїв і C2. Наразі інструмент доступний як OSS CLI/TUI через Docker Compose, а також готується порт на Rust та десктопний застосунок. Проєкт позиціонується як «офісивна вакцина» проти загроз, створених ШІ.\n\n🔗 <a href=\"https://github.com/BitterSecurity/Decepticon\">GitHub Trending</a> · #софт #Decepticon",
+    "kind": "text",
+    "link": "https://github.com/BitterSecurity/Decepticon",
+    "orig": "BitterSecurity/Decepticon"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9859,7 +9886,8 @@
   ],
   "games|VGC|https://www.videogameschronicle.com/feed/": [
    1796589302.4474554,
-   1796640041.2320473
+   1796640041.2320473,
+   1796648714.00528
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1796564110.9746695,
@@ -9981,8 +10009,6 @@
    1794843085.3208008
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1796560511.5379527,
-   1796562403.5565844,
    1796564192.1831014,
    1796565852.7330818,
    1796567619.6190841,
@@ -9990,7 +10016,8 @@
    1796571132.949694,
    1796572933.7552702,
    1796645174.409493,
-   1796646731.627733
+   1796646731.627733,
+   1796648878.3281097
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1796632277.2516105,
@@ -10104,7 +10131,6 @@
   "0d3b4e8fb91544a6": 1795865466.082557,
   "0d4d9a0bd6afe18a": 1796205998.254521,
   "0d708b1db97a09b5": 1796432459.2644608,
-  "0d71725ec9ed69e1": 1795438867.2648482,
   "0d88a9a1e2c9d972": 1796137256.3898299,
   "0dac05e8004a62d8": 1795910617.6777802,
   "0df4960c5fd762de": 1796162690.0135098,
@@ -10218,7 +10244,6 @@
   "1b2c0a4407c2332b": 1796360960.2417648,
   "1b4447010b6b8444": 1795780858.4662924,
   "1ba60539fbbef9c8": 1795539658.0331025,
-  "1bd43c78cb5b86ab": 1795439203.5490227,
   "1bd4b25cd4b75bff": 1796214658.2229302,
   "1bd8c0aece1128ff": 1795780858.4662924,
   "1be2dbcfbd13a8d7": 1795937988.1707208,
@@ -10374,6 +10399,7 @@
   "2d0b8d952d92b7ef": 1796529814.8915405,
   "2d1b3420bf7c3bb5": 1795800658.316236,
   "2d98638d02f86225": 1796214744.8362489,
+  "2d9879309b26a839": 1796648458.0119321,
   "2d98fc8ae4e738ff": 1795732388.9681032,
   "2d99a0a1f86c29e4": 1795483901.7627103,
   "2d9a2b8d557e732f": 1795530751.7774193,
@@ -10585,6 +10611,7 @@
   "484be33331d7f28d": 1795489396.8073578,
   "48c46f4790fcd497": 1795842334.95249,
   "48d02bef0b5df30e": 1796259749.1546779,
+  "48e2323d9000979b": 1796648878.3280642,
   "48e9f2543a55a3f4": 1795609864.8297842,
   "493243503d691bad": 1796329924.3057675,
   "49e88e7fa1bc3231": 1796002275.8190372,
@@ -10630,7 +10657,6 @@
   "4d3c850fb8e3704f": 1795577483.8299608,
   "4d41e70658ad4fda": 1795523467.6205294,
   "4d437422489f52f7": 1795744144.6732347,
-  "4d49a7c8d58176a1": 1795438886.0333269,
   "4d4a3cc1aa9a054b": 1796248926.4674387,
   "4d5799a289711b4c": 1796641286.1286173,
   "4d5f1d728371ecff": 1796142688.7112489,
@@ -10826,7 +10852,6 @@
   "6113d2f35cfb7b6d": 1796603091.5660024,
   "6130c5e6de9c7afd": 1795701754.1027172,
   "614017e5a0641d55": 1796338979.3354683,
-  "614556e16df9000c": 1795438959.3209436,
   "615b8868a17eb417": 1795768263.6200461,
   "61c3ad9b0f24bc34": 1796338976.9729187,
   "61e0dcfbf732c77a": 1795892457.2814226,
@@ -11162,6 +11187,7 @@
   "887c6c6a85b653f6": 1795582858.5659506,
   "889bd7d914875a1d": 1796151659.4904857,
   "88c2cbe30e2d88df": 1795644568.5677361,
+  "88ea05ed7838c435": 1796648714.0052345,
   "897a3c9064f9fedd": 1795604455.3233364,
   "899c02e66b256f9c": 1795608056.6101136,
   "89b3a7c4337805c7": 1796187783.7782297,
@@ -11420,7 +11446,6 @@
   "a897d922d7c22147": 1796601770.9094183,
   "a8ab8e7d0f8daf3a": 1795647786.1251743,
   "a8eb76d2be35b3a7": 1796283081.9897234,
-  "a944b9f822a68e6c": 1795439203.5490227,
   "a954ab7249f96e24": 1795489362.1304307,
   "a954fe171207fa5c": 1795692662.141096,
   "a95ee396270de058": 1795439291.689348,
@@ -12021,7 +12046,6 @@
   "e883604e0f58befb": 1796457570.2065442,
   "e897f8baa5e3cf52": 1796513575.7727044,
   "e8a793d46f685bd8": 1795509354.2348194,
-  "e8a83a65ab647dcd": 1795438887.3733988,
   "e8a8f8a3ceaddee5": 1796279497.4517357,
   "e8cc69031dd44dfc": 1796499091.4741561,
   "e8d12699751208ed": 1795595930.5961425,
@@ -13435,7 +13459,7 @@
    "Deadline": 2,
    "IndieWire": 1,
    "Insider Gaming": 4,
-   "Polygon": 5,
+   "Polygon": 6,
    "VGC": 8,
    "Variety": 4
   },
@@ -13448,7 +13472,7 @@
    "Distorted Sound": 1,
    "Eurogamer": 1,
    "GamesIndustry.biz": 2,
-   "GitHub Trending": 2,
+   "GitHub Trending": 3,
    "IGN": 1,
    "ITC.ua": 8,
    "IndieWire": 4,
@@ -13461,15 +13485,15 @@
    "Polygon": 4,
    "The Decoder": 1,
    "ThePRP": 1,
-   "VGC": 1,
+   "VGC": 2,
    "Variety": 5
   },
   "translators": {
    "DeepL": 7,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 26,
-   "gemma-4-26b-a4b-it": 24,
-   "gemma-4-31b-it": 12
+   "gemma-4-26b-a4b-it": 25,
+   "gemma-4-31b-it": 14
   },
   "week": "2026-W50"
  },
@@ -14393,6 +14417,11 @@
    0,
    "",
    1796531549.1497192
+  ],
+  "q:dale": [
+   0,
+   "",
+   1796648491.890855
   ],
   "q:dark souls": [
    570940,
@@ -16209,6 +16238,11 @@
    "Songs of the Past",
    1794223983.8362014
   ],
+  "q:sonic'": [
+   0,
+   "",
+   1796648491.3759327
+  ],
   "q:speed legends": [
    0,
    "",
@@ -16388,6 +16422,16 @@
    0,
    "",
    1796574676.6902926
+  ],
+  "q:ugly sonic": [
+   0,
+   "",
+   1796648490.2952943
+  ],
+  "q:ugly sonic'": [
+   0,
+   "",
+   1796648490.7979949
   ],
   "q:uk employment": [
    0,
@@ -16587,14 +16631,15 @@
  },
  "tag_hints": {
   "Mezha": [
-   "apple",
    "intel",
    "lg",
+   "rakuten viber",
    "rheinmetall",
    "samsung",
    "spider-man",
    "tesla",
    "ugreen",
+   "viber",
    "бпла",
    "бізнес",
    "дрони",
@@ -16602,6 +16647,7 @@
    "залізо",
    "кібератаки",
    "кіно",
+   "месенджери",
    "новини",
    "оборонка",
    "озброєння",
@@ -16610,7 +16656,6 @@
    "санкції",
    "світовий опк",
    "сили оборони",
-   "софт",
    "технології",
    "україна",
    "укроборонпром",
@@ -16624,14 +16669,6 @@
   1796612595.1926246
  ],
  "titles": [
-  [
-   1796475696.9492261,
-   "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'"
-  ],
-  [
-   1796475717.3059359,
-   "Chi McBride Played A Legendary Marvel Character More Than Any Other Actor"
-  ],
   [
    1796477553.5713415,
    "Brad Bird's Ray Gunn Feels Like A Throwback To A Classic Bruce Willis Sci-Fi Movie"
@@ -17319,17 +17356,17 @@
   [
    1796646731.6276886,
    "ArnasDon/wacrm"
+  ],
+  [
+   1796648714.0052354,
+   "The ‘Ugly Sonic’ cameo in the Chip ‘n Dale movie was added without permission from Sega or Paramount, director says"
+  ],
+  [
+   1796648878.3280659,
+   "BitterSecurity/Decepticon"
   ]
  ],
  "titles_uk": [
-  [
-   1796475696.9492273,
-   "Геймдиректор Crusader Kings 3 зізнався у використанні ШІ для DLC Silk & Silver"
-  ],
-  [
-   1796475717.3059368,
-   "Помер Чі Макбрайд — рекордсмен за кількістю появ у ролі Nick Fury"
-  ],
   [
    1796477553.571342,
    "Анімаційний нуар Ray Gunn Бреда Берда наслідує культовий The Fifth Element"
@@ -18017,6 +18054,14 @@
   [
    1796646731.6276891,
    "Представлено wacrm — безкоштовну open-source CRM для WhatsApp"
+  ],
+  [
+   1796648714.0052361,
+   "Режисер розповів, що камео Ugly Sonic у фільмі Chip ‘n Dale додали без дозволу Sega та Paramount"
+  ],
+  [
+   1796648878.3280668,
+   "Представлено Decepticon — автономного ШІ-агента для професійного Red Teaming"
   ]
  ],
  "ukrainian": {
@@ -20550,7 +20595,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796645183.0186207,
+  "last_check": 1796648887.1703026,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
