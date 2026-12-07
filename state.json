@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|AIN.ua|https://ain.ua/feed/": {
+   "detail": "https://ain.ua/feed/ → 502 Server Error: Bad Gateway for url: https://ain.ua/feed/",
+   "label": "Джерело «AIN.ua» не працює",
+   "sent": 0,
+   "since": 1796655685.0468102
+  },
+  "src:software|AIN.ua|https://ain.ua/feed/": {
+   "detail": "https://ain.ua/feed/ → 502 Server Error: Bad Gateway for url: https://ain.ua/feed/",
+   "label": "Джерело «AIN.ua» не працює",
+   "sent": 0,
+   "since": 1796655683.9080033
+  }
+ },
  "daily_digest_date": "2026-12-06",
  "freebies": {
   "last_check": 1796651277.5387254,
@@ -36,30 +49,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-07 14:32 UTC",
+  "at": "2026-12-07 15:02 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1795962854.9941616,
-   7298,
-   "🎬",
-   "Роджер Еберт захистив фільм-катастрофу Роланда Еммеріха, яку розгромили критики",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2327024/roger-ebert-roland-emmerich-disaster-movie-2012-defense/",
-    "orig": "Roger Ebert Defended A Roland Emmerich Disaster Movie That Most Critics Despised"
-   }
-  ],
   [
    1795966340.8448076,
    7299,
@@ -9019,7 +9019,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Джим Бекус зіграв у маловідомому ремейку Miracle on 34th Street</b>\n\nЗірка Gilligan&#x27;s Island Джим Бекус зіграв керівника Macy&#x27;s у четвертому ремейку Miracle on 34th Street, що вийшов у 1973 році. Це одна з багатьох адаптацій класичної різдвяної історії, оригінал якої з&#x27;явився на екранах у 1947 році.\n\n🔗 <a href=\"https://www.slashfilm.com/2334636/gilligans-island-jim-backus-miracle-on-13th-street-remake/\">/Film</a> · #кіно_і_серіали #MiracleOn34thStreet",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2334636/gilligans-island-jim-backus-miracle-on-13th-street-remake/",
     "orig": "After Gilligan's Island, Jim Backus Starred In The Least Well-Known Remake Of Miracle On 34th Street"
@@ -9033,7 +9032,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Джеймс Ган зняв жорстокий R-rated фільм Super ще до роботи з Marvel та DC</b>\n\nДо створення блокбастерів Джеймс Ган зняв похмуру стрічку Super (2011) про чоловіка з психічним розладом, який вирішив стати месником Crimson Bolt. У головних ролях знялися Рейн Вілсон, Елліот Пейдж та Лів Тайлер.\n\n🔗 <a href=\"https://www.slashfilm.com/2334958/james-gunn-marvel-dc-director-r-rated-superhero-movie-rainn-wilson-super/\">/Film</a> · #кіно_і_серіали #JamesGunn #Super",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2334958/james-gunn-marvel-dc-director-r-rated-superhero-movie-rainn-wilson-super/",
     "orig": "Before Marvel And DC, James Gunn Made This R-Rated Superhero Movie With Rainn Wilson"
@@ -9869,6 +9867,34 @@
     "link": "https://www.loudersound.com/bands-artists/shudder-to-think-to-release-first-new-album-in-30-years",
     "orig": "Shudder To Think to release first new album in 30 years"
    }
+  ],
+  [
+   1796655772.1513329,
+   8059,
+   "🎮",
+   "Epic Games не відмовиться від використання ШІ у Fortnite попри критику",
+   "GameSpot",
+   {
+    "also": [],
+    "caption": "🎮 <b>Epic Games не відмовиться від використання ШІ у Fortnite попри критику</b>\n\nГендиректор Epic Games Тім Свіні спростував чутки про зміну курсу компанії щодо використання ШІ у розробці ігор. Заява пролунала на тлі зростаючого невдоволення спільноти. Водночас 5 грудня Fortnite встановив новий рекорд за кількістю гравців онлайн.\n\n🔗 <a href=\"https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/\">GameSpot</a> · #ігри #Fortnite #EpicGames",
+    "kind": "photo",
+    "link": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
+    "orig": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers"
+   }
+  ],
+  [
+   1796655774.196431,
+   8060,
+   "💾",
+   "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace</b>\n\nКоаліція SuperStack із 70 європейських організацій анонсувала розробку відкритої альтернативи Google Workspace. Платформа, як очікується, запропонує 14 інструментів для роботи з документами, поштою та календарем і вже отримала €32 млн грантового фінансування за підтримки Єврокомісії.\n\n🔗 <a href=\"https://mezha.ua/news/europe-google-workspace-alternative-318004/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/europe-google-workspace-alternative-318004/",
+    "orig": "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9922,8 +9948,7 @@
    1796643274.3760881
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
-   1796461332.7515125,
-   1796497522.292584
+   1796655772.1515522
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
    1796634636.9426033,
@@ -10120,7 +10145,8 @@
   "software|Mezha|https://mezha.ua/feed/": [
    1796650285.6402974,
    1796652095.687422,
-   1796653878.3524523
+   1796653878.3524523,
+   1796655774.1966429
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1796545919.7781446
@@ -10217,6 +10243,7 @@
   "0be96b793e1c0ed6": 1795757808.0461628,
   "0bf7f4ab40c1b5e8": 1796106695.3979802,
   "0c42689a89204186": 1796221939.5851853,
+  "0c94216719ff0320": 1796655772.1515067,
   "0c9c960ec335c453": 1796076086.7002144,
   "0c9debc59f86e8b7": 1796178906.629523,
   "0ca06b9fa16c5227": 1796243504.2785685,
@@ -10529,7 +10556,6 @@
   "3106617a6fc02aa8": 1795557658.0006702,
   "316bbb6a0f2d972c": 1795563279.4888499,
   "319b01967e903bab": 1796482854.7215474,
-  "32235f172d729791": 1795446085.3304698,
   "322a2a165247827d": 1795627854.4684675,
   "323e3acbc8289e7e": 1795701748.133174,
   "3252f1396319a9c6": 1796423824.9827795,
@@ -10561,7 +10587,6 @@
   "357491184ec7272a": 1796333474.6561198,
   "35c83faef8b12ffb": 1796464851.9398441,
   "3645bad92b3632eb": 1795629654.2516186,
-  "364bbf18f56a5319": 1795446085.3307185,
   "3667b3166ef29b37": 1796497253.5647697,
   "3675d2778d7131ab": 1795453326.574476,
   "368f52b5a642ab61": 1796113879.0765784,
@@ -10723,7 +10748,6 @@
   "4add7210a14f4121": 1795905054.4919455,
   "4aeb3e776c096259": 1795793501.3001397,
   "4aed9ba8c7edd687": 1796623275.9996607,
-  "4b089d5d2423e746": 1795446056.8912985,
   "4b0a6120fa9663e4": 1795970002.2822733,
   "4b0af1f7cb153b89": 1796218292.1143203,
   "4b1c9272580c6f46": 1795626060.0451415,
@@ -12076,6 +12100,7 @@
   "e1dd17305ede8a3a": 1796148061.061062,
   "e201b10857df1e58": 1795950179.4260194,
   "e23077f18bededf8": 1796176899.658069,
+  "e256378a87b0a3af": 1796655659.2654045,
   "e28cdbf8367fe00f": 1795449710.450662,
   "e28ec65b2ffdf256": 1795534314.709962,
   "e2bc5fbae27adc32": 1796140858.431913,
@@ -12110,6 +12135,7 @@
   "e59b2c97487b4908": 1796295656.5954409,
   "e5a272389580e1d0": 1796261620.53795,
   "e5aa96e6b4d848bf": 1796297481.4307163,
+  "e5ce0c335c868760": 1796655774.196595,
   "e5d3425361e0a47d": 1796349858.1020222,
   "e5e62f9fea42ad4c": 1796261558.7363725,
   "e649e965c2d3b9aa": 1795998845.4369667,
@@ -13547,7 +13573,7 @@
   },
   "filtered": {
    "/Film": 3,
-   "Bloomberg": 2,
+   "Bloomberg": 3,
    "Deadline": 3,
    "IndieWire": 1,
    "Insider Gaming": 4,
@@ -13563,6 +13589,7 @@
    "Deadline": 9,
    "Distorted Sound": 1,
    "Eurogamer": 1,
+   "GameSpot": 1,
    "GamesIndustry.biz": 2,
    "GitHub Trending": 3,
    "IGN": 1,
@@ -13573,7 +13600,7 @@
    "Lambgoat": 1,
    "Loudwire": 1,
    "Metal Hammer (Louder)": 4,
-   "Mezha": 6,
+   "Mezha": 7,
    "PC Gamer": 2,
    "Pitchfork": 2,
    "Polygon": 4,
@@ -13587,7 +13614,7 @@
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 29,
    "gemma-4-26b-a4b-it": 26,
-   "gemma-4-31b-it": 14
+   "gemma-4-31b-it": 15
   },
   "week": "2026-W50"
  },
@@ -14207,6 +14234,26 @@
    "",
    1796543320.9342418
   ],
+  "q:boss doubles": [
+   0,
+   "",
+   1796655690.6991992
+  ],
+  "q:boss doubles down": [
+   0,
+   "",
+   1796655690.213467
+  ],
+  "q:boss doubles down on ai": [
+   0,
+   "",
+   1796655689.7286937
+  ],
+  "q:boss doubles down on ai use": [
+   0,
+   "",
+   1796655689.256942
+  ],
   "q:boys prequel": [
    0,
    "",
@@ -14552,6 +14599,11 @@
    "Dota 2",
    1794810782.140999
   ],
+  "q:doubles down on ai use": [
+   0,
+   "",
+   1796655691.2526445
+  ],
   "q:dragon age inquisition": [
    1222690,
    "Dragon Age™ Inquisition",
@@ -14701,6 +14753,21 @@
    0,
    "",
    1796634499.1387289
+  ],
+  "q:epic games boss": [
+   0,
+   "",
+   1796655686.8731446
+  ],
+  "q:epic games boss doubles": [
+   0,
+   "",
+   1796655686.3959427
+  ],
+  "q:epic games boss doubles down": [
+   0,
+   "",
+   1796655685.9217322
   ],
   "q:exodus": [
    3230960,
@@ -14891,6 +14958,26 @@
    208730,
    "Game of Thrones",
    1796022252.6059515
+  ],
+  "q:games boss": [
+   0,
+   "",
+   1796655688.783831
+  ],
+  "q:games boss doubles": [
+   0,
+   "",
+   1796655688.2963052
+  ],
+  "q:games boss doubles down": [
+   0,
+   "",
+   1796655687.8206787
+  ],
+  "q:games boss doubles down on ai": [
+   0,
+   "",
+   1796655687.3491876
   ],
   "q:games gathering": [
    0,
@@ -15726,31 +15813,6 @@
    0,
    "",
    1796531545.8871226
-  ],
-  "q:pants reveals": [
-   0,
-   "",
-   1796481080.1641123
-  ],
-  "q:pants reveals why": [
-   0,
-   "",
-   1796481079.669149
-  ],
-  "q:pants reveals why he": [
-   0,
-   "",
-   1796481079.1505368
-  ],
-  "q:pants reveals why he originally": [
-   0,
-   "",
-   1796481078.6565344
-  ],
-  "q:pants reveals why he originally turned": [
-   0,
-   "",
-   1796481078.1549802
   ],
   "q:penguin colony": [
    3695930,
@@ -16630,10 +16692,11 @@
  },
  "tag_hints": {
   "Mezha": [
-   "lg",
+   "google workspace",
    "meta",
    "meta muse",
    "microsoft",
+   "middle strike",
    "rakuten viber",
    "spacex",
    "taf industries",
@@ -16646,36 +16709,24 @@
    "бізнес",
    "генштаб",
    "зрк",
-   "кібератаки",
    "месенджери",
    "новини",
    "оборонка",
-   "озброєння",
-   "опк",
    "програмування",
    "реб",
-   "росія",
-   "санкції",
    "сили оборони",
    "софт",
+   "ударні безпілотники",
    "україна",
-   "штучний інтелект"
+   "штучний інтелект",
+   "єс"
   ]
  },
  "telegraph": [
-  1796567619.2484121,
   1796609044.1975462,
   1796612595.1926246
  ],
  "titles": [
-  [
-   1796481236.7173815,
-   "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'"
-  ],
-  [
-   1796481403.7482336,
-   "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More"
-  ],
   [
    1796483057.8942137,
    "Зак Снайдер спільно з Netflix випустить серіал-приквел \"300 спартанців\""
@@ -17387,17 +17438,17 @@
   [
    1796653914.6696732,
    "Shudder To Think to release first new album in 30 years"
+  ],
+  [
+   1796655772.151509,
+   "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers"
+  ],
+  [
+   1796655774.1965966,
+   "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace"
   ]
  ],
  "titles_uk": [
-  [
-   1796481236.7173824,
-   "Джо Панталіано розповів, чому спочатку відмовився від Violent Night 2"
-  ],
-  [
-   1796481403.7482343,
-   "Гленн Клоз і Джон Малкович обговорили фільм Dangerous Liaisons у межах проєкту Actors on Actors"
-  ],
   [
    1796483057.8942144,
    "Зак Снайдер спільно з Netflix випустить серіал-приквел \"300 спартанців\""
@@ -18109,6 +18160,14 @@
   [
    1796653914.6696742,
    "Shudder To Think випустять перший новий альбом за 30 років"
+  ],
+  [
+   1796655772.1515098,
+   "Epic Games не відмовиться від використання ШІ у Fortnite попри критику"
+  ],
+  [
+   1796655774.1965976,
+   "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace"
   ]
  ],
  "ukrainian": {
