@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|IGN|https://www.ign.com/rss/articles/feed?tags=games": {
+   "detail": "https://www.ign.com/rss/articles/feed?tags=games\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
+   "label": "Джерело «IGN» не працює",
+   "sent": 0,
+   "since": 1796698871.1690357
+  },
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1796698899.189583
+  }
+ },
  "daily_digest_date": "2026-12-07",
  "freebies": {
-  "last_check": 1796690201.789668,
+  "last_check": 1796699074.7109973,
   "seen": {
    "3426": 1793288201.2109208,
    "3716": 1792306888.9735367,
@@ -38,79 +51,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-08 02:32 UTC",
+  "at": "2026-12-08 03:04 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemma-4-31b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796006249.4419985,
-   7340,
-   "🤘",
-   "Барабанщик MAYHEM Ян Аксель 'Hellhammer' Бломберг розповів про кар'єру та інновації в бласт-біті",
-   "Blabbermouth",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://blabbermouth.net/news/mayhem-drummer-jan-axel-hellhammer-blomberg-reflects-on-genre-shaping-career-and-pioneering-blast-beat-innovations",
-    "orig": "MAYHEM Drummer JAN AXEL 'HELLHAMMER' BLOMBERG Reflects On Genre-Shaping Career And Pioneering Blast Beat Innovations"
-   }
-  ],
-  [
-   1796006341.4932027,
-   7341,
-   "🎮",
-   "Obsidian розроблятиме нову Fallout замість сиквела Avowed",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-    "orig": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'"
-   }
-  ],
-  [
-   1796006344.1556892,
-   7342,
-   "🎮",
-   "Чесна прогулянка (PP Studio)",
-   "PlayUA",
-   {
-    "also": [
-     [
-      "ThePRP",
-      "https://www.theprp.com/2026/11/29/news/far-less-have-been-in-the-studio-demoing-new-material/"
-     ],
-     [
-      "VGC",
-      "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://playua.net/chesna-progulyanka-pp-studio/",
-    "orig": "Чесна прогулянка (PP Studio)"
-   }
-  ],
-  [
-   1796007830.868056,
-   7343,
-   "🎬",
-   "Керрі Кун прокоментувала напружені сцену вечері у серіалі The Gilded Age",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/the-gilded-age-presidents-dinner-carrie-coon-interview-1237233799/",
-    "orig": "‘The Gilded Age’s Carrie Coon Breaks Down “Delicious” President’s Dinner Scenes Opposite Christine Baranski: “Bertha Took Her Eye Off The Ball”"
-   }
-  ],
   [
    1796007892.2155185,
    7344,
@@ -9100,7 +9051,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>jesdga95/basalt</b>\n\nЛокальний механізм інференції, оптимізований для NVIDIA Blackwellhttps://basalt.jgulfo.com. Basalt — це локальний механізм інференції для великих мовних моделей: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 та GLM-5.3-Flash.\n\n🔗 <a href=\"https://github.com/jesdga95/basalt\">GitHub Trending</a> · #софт",
     "kind": "photo",
     "link": "https://github.com/jesdga95/basalt",
     "orig": "jesdga95/basalt"
@@ -9114,7 +9064,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🎮 <b>Ігровий рік за три хвилини: вийшов хайп-трейлер The Game Awards 2026</b>\n\nВедучий і організатор The Game Awards Джефф Кіллі опублікував традиційний хайп-трейлер церемонії. Цьогорічний ролик він присвятив темі сім’ї та любові. Шоу відбудеться 10 грудня о 19:30 за східним часом США — в Україні це 11 грудня о 02:30.\n\n🔗 <a href=\"https://itc.ua/ua/novini/the-game-awards-2026-hajp-trejler-dzheff-killi/\">ITC.ua</a> · #ігри",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/the-game-awards-2026-hajp-trejler-dzheff-killi/",
     "orig": "Ігровий рік за три хвилини: вийшов хайп-трейлер The Game Awards 2026"
@@ -9950,6 +9899,34 @@
     "link": "https://deadline.com/2026/12/chris-hemsworth-pivotal-speech-avengers-doomsday-1237243797/",
     "orig": "Chris Hemsworth Teases “Pivotal” Speech In ‘Avengers: Doomsday’ Was “Written The Day Before” It Was Filmed"
    }
+  ],
+  [
+   1796699026.7779176,
+   8112,
+   "🎬",
+   "Дональд Трамп заявив, що його адміністрація врятувала Kennedy Center від руйнування",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Дональд Трамп заявив, що його адміністрація врятувала Kennedy Center від руйнування</b>\n\nДональд Трамп відвідав церемонію Kennedy Center Honors, яка цього року пройшла в Capital One Arena через ремонт головної будівлі. Президент стверджує, що Kennedy Center був у жахливому стані, і його адміністрація має отримати визнання за порятунок закладу.\n\n🔗 <a href=\"https://deadline.com/2026/12/trump-kennedy-center-closure-3-1237243782/\">Deadline</a> · #кіно_і_серіали #KennedyCenter",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/trump-kennedy-center-closure-3-1237243782/",
+    "orig": "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It"
+   }
+  ],
+  [
+   1796699072.7054734,
+   8113,
+   "🎬",
+   "Марайя Кері, Джон Ледженд та Лейні Вілсон виступлять на Super Bowl LXI",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Марайя Кері, Джон Ледженд та Лейні Вілсон виступлять на Super Bowl LXI</b>\n\nМарайя Кері виконає національний гімн на Super Bowl LXI, що відбудеться 14 лютого 2027 року на SoFi Stadium. Також перед грою виступлять Джон Ледженд та Лейні Вілсон, а хедлайнером Halftime Show стане Джей-Зі.\n\n🔗 <a href=\"https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/\">Variety</a> · #кіно_і_серіали #SuperBowl",
+    "kind": "photo",
+    "link": "https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/",
+    "orig": "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10075,7 +10052,6 @@
    1793025225.7726166
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1796610756.7309215,
    1796614331.6457465,
    1796618140.0511308,
    1796621509.6219728,
@@ -10088,7 +10064,8 @@
    1796690047.889617,
    1796695595.5707614,
    1796697119.3315291,
-   1796697126.7552185
+   1796697126.7552185,
+   1796699026.7781723
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1796630626.87184
@@ -10103,9 +10080,8 @@
    1796630509.8539066
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1796609044.6709387,
-   1796612595.720834,
-   1796684565.3781846
+   1796684565.3781846,
+   1796699072.705635
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1796623275.9997237,
@@ -10793,7 +10769,6 @@
   "480ee55127bcb11d": 1795690853.9511383,
   "4832ebc3cee63870": 1795865487.97704,
   "483ca27ccd2d676a": 1796301056.8420289,
-  "484be33331d7f28d": 1795489396.8073578,
   "48c46f4790fcd497": 1795842334.95249,
   "48d02bef0b5df30e": 1796259749.1546779,
   "48e2323d9000979b": 1796648878.3280642,
@@ -10911,7 +10886,6 @@
   "542472c50f5c2286": 1796220232.6702454,
   "5468bcce840467cc": 1795782696.401175,
   "54ac1df635883fc8": 1796695595.5707223,
-  "54b03a299e7e4e7e": 1795487529.6466672,
   "54c18695cf76db75": 1796295656.5954409,
   "54c9c7e073776ccd": 1796618000.5757842,
   "54d182e8288316dc": 1796357155.938992,
@@ -11211,6 +11185,7 @@
   "7530704d8de02fc2": 1795654985.065796,
   "753904fe2cf94d4e": 1796635854.3695993,
   "754c104e05ab77cb": 1796533314.2053154,
+  "75ca9b3e489c31cb": 1796699072.7055938,
   "762a6f6642da3f46": 1795581428.7121198,
   "76310de56c8ac62e": 1795609879.9105468,
   "7651b8c6c555147f": 1796288634.2480078,
@@ -11627,7 +11602,6 @@
   "a8e5b92515eb48b6": 1796689910.4691963,
   "a8eb76d2be35b3a7": 1796283081.9897234,
   "a92c7f35e54eeda2": 1796697119.3314824,
-  "a954ab7249f96e24": 1795489362.1304307,
   "a954fe171207fa5c": 1795692662.141096,
   "a97087c8f97f4c54": 1796659444.513762,
   "a970e6e35111471d": 1796524357.5800447,
@@ -12026,6 +12000,7 @@
   "d2ac848889566721": 1796646688.7762256,
   "d2b43976e57e8460": 1795620660.2160394,
   "d2f81d06847845de": 1796117484.3844879,
+  "d3268ac8f2f6c9d4": 1796699026.7781208,
   "d32b6ca6034911bf": 1796142690.8315432,
   "d32f734a4c660d06": 1795525257.4294307,
   "d34febd9b84ae6fc": 1796000461.9335203,
@@ -13636,7 +13611,7 @@
    "Bloomberg": 6,
    "DOU": 1,
    "DOU Gamedev": 1,
-   "Deadline": 17,
+   "Deadline": 18,
    "Distorted Sound": 1,
    "Eurogamer": 1,
    "GameSpot": 2,
@@ -13660,14 +13635,14 @@
    "The Decoder": 4,
    "ThePRP": 2,
    "VGC": 2,
-   "Variety": 7
+   "Variety": 8
   },
   "translators": {
    "DeepL": 9,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 38,
    "gemma-4-26b-a4b-it": 29,
-   "gemma-4-31b-it": 40
+   "gemma-4-31b-it": 42
   },
   "week": "2026-W50"
  },
@@ -16675,22 +16650,6 @@
  ],
  "titles": [
   [
-   1796524357.5800471,
-   "‘Road House 2’ Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal’s Bloody, Shirtless Return — CCXP Brazil"
-  ],
-  [
-   1796524361.279649,
-   "Katseye Accepts Variety’s Hitmakers Group of the Year Award: ‘We Hope People See Themselves in Us’"
-  ],
-  [
-   1796526119.8196528,
-   "Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”"
-  ],
-  [
-   1796526183.9570417,
-   "Knoll announce 2027 North American headlining tour in support of 'Doth Appear'"
-  ],
-  [
    1796528022.107489,
    "All new sprites in Fortnite Infinite Season 1"
   ],
@@ -17397,25 +17356,17 @@
   [
    1796697126.7551737,
    "Chris Hemsworth Teases “Pivotal” Speech In ‘Avengers: Doomsday’ Was “Written The Day Before” It Was Filmed"
+  ],
+  [
+   1796699026.7781224,
+   "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It"
+  ],
+  [
+   1796699072.7055957,
+   "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform"
   ]
  ],
  "titles_uk": [
-  [
-   1796524357.5800476,
-   "Road House 2 вийде 31 березня: Prime Video показали перший кадр із фільму"
-  ],
-  [
-   1796524361.27965,
-   "Гурт Katseye отримав нагороду Group of the Year від Variety"
-  ],
-  [
-   1796526119.8196537,
-   "Меґан Маккейн вибачилася перед Саванною Ґатрі за критику її танців на параді"
-  ],
-  [
-   1796526183.9570422,
-   "Knoll анонсували північноамериканський тур на підтримку альбому Doth Appear"
-  ],
   [
    1796528022.1074898,
    "У Fortnite Infinite Season 1 з'явилися нові спрайти"
@@ -18123,6 +18074,14 @@
   [
    1796697126.7551742,
    "Кріс Гемсворт розповів про важливу промову Тора у фільмі Avengers: Doomsday"
+  ],
+  [
+   1796699026.7781234,
+   "Дональд Трамп заявив, що його адміністрація врятувала Kennedy Center від руйнування"
+  ],
+  [
+   1796699072.7055962,
+   "Марайя Кері, Джон Ледженд та Лейні Вілсон виступлять на Super Bowl LXI"
   ]
  ],
  "ukrainian": {
