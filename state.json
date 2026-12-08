@@ -5,6 +5,12 @@
    "label": "Джерело «IGN» не працює",
    "sent": 0,
    "since": 1796698871.1690357
+  },
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1796733082.5804925
   }
  },
  "daily_digest_date": "2026-12-07",
@@ -45,45 +51,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-08 12:06 UTC",
+  "at": "2026-12-08 12:40 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796041963.3534095,
-   7382,
-   "🎬",
-   "Драма Black Coffee отримала світову прем'єру на фестивалі JAFF",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/festivals/reza-rahadian-blind-farmer-jogja-netpac-black-coffee-1236960776/",
-    "orig": "Reza Rahadian Plays Blind Farmer in Gayo Drama ‘Black Coffee,’ Premiering at Jogja-Netpac Asian Film Festival"
-   }
-  ],
-  [
-   1796041965.4715388,
-   7383,
-   "🎬",
-   "«Пам'ятаю жах першого дня»: Джуді Денч про роль M у фільмах про Бонда",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/dzhudi-dench-persha-zhinka-m-dzhejms-bond/",
-    "orig": "«Пам'ятаю жах першого дня»: Джуді Денч про роль M у фільмах про Бонда"
-   }
-  ],
   [
    1796043675.5981252,
    7384,
@@ -9051,7 +9030,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Шоуранер Marshals прокоментував можливий кросовер із Dutton Ranch</b>\n📖 <a href=\"https://telegra.ph/SHouraner-Marshals-prokomentuvav-mozhlivij-krosover-іz-Dutton-Ranch-12-07\">Читати повністю українською</a>\n\nШоуранер серіалу Marshals Спенсер Гаднут поділився позитивними новинами щодо потенційного кросоверу з Dutton Ranch. Завдяки робочим зв&#x27;язкам із новим шоуранером Dutton Ranch Бенджаміном Кавелом імовірність об&#x27;єднання історій зросла, хоча офіційних обіцянок ще немає.\n\n🔗 <a href=\"https://www.slashfilm.com/2338778/marshals-showrunner-dutton-ranch-crossover-update/\">/Film</a> · #кіно_і_серіали #Marshals #DuttonRanch",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2338778/marshals-showrunner-dutton-ranch-crossover-update/",
     "orig": "Marshals Showrunner Gives An Encouraging Update On A Dutton Ranch Crossover"
@@ -9065,7 +9043,6 @@
    "Neformat",
    {
     "also": [],
-    "caption": "🤘 <b>Український проєкт Слухалище представив новий функціонал</b>\n\nНещодавно український медіапроєкт Слухалище, який слугує для відстеження зв&#x27;язків між музичними релізами і їхньої оцінки, розширив свої функції й покращив оформлення. &quot;[Слухалище] змінилося до невпіз\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28516-ukrayinskiy-proiekt-sluhalishche-predstaviv-noviy-funkcional.html\">Neformat</a> · #музика",
     "kind": "photo",
     "link": "https://www.neformat.com.ua/news/28516-ukrayinskiy-proiekt-sluhalishche-predstaviv-noviy-funkcional.html",
     "orig": "Український проєкт Слухалище представив новий функціонал"
@@ -9744,6 +9721,10 @@
      [
       "VGC",
       "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/"
+     ],
+     [
+      "Eurogamer",
+      "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
      ]
     ],
     "caption": "🎮 <b>Розробниця створила застосунок, який перетворює побутові справи на місії з GTA 6</b>\n\nРозробниця Джесс Їнь (Jess Yin) створила безкоштовний вебзастосунок GTA 6 Missions, який дозволяє надсилати друзям, партнерам і колегам завдання в стилі Grand Theft Auto 6. Ідея виникла завдяки необов’язковим місіям із першого розділу гри, а першим користувачем застосунку став хлопець розробниці, який захоплюється GTA 6.\n\n🔗 <a href=\"https://playua.net/rozrobnyczya-stvoryla-zastosunok-yakyj-peretvoryuye-pobutovi-spravy-na-misiyi-z-gta-6/\">PlayUA</a> · #ігри",
@@ -9938,6 +9919,34 @@
     "link": "https://github.com/helm/helm",
     "orig": "helm/helm"
    }
+  ],
+  [
+   1796733218.1490047,
+   8150,
+   "🎮",
+   "Витекли скріншоти ремейку Star Wars: Knights of the Old Republic",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Витекли скріншоти ремейку Star Wars: Knights of the Old Republic</b>\n\nУ мережі з&#x27;явилися зображення ремейку Star Wars: Knights of the Old Republic, які ймовірно датуються 2022–2023 роками. На скріншотах видно локацію Tatooine та персонажів Bastila Shan і HK-47. Очікується, що проєкт, який зараз розробляє Saber, можуть офіційно представити на The Game Awards.\n\n🔗 <a href=\"https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr\">Eurogamer</a> · #ігри #StarWars #KOTOR",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+    "orig": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal"
+   }
+  ],
+  [
+   1796733608.037555,
+   8151,
+   "💾",
+   "рувнет/руфло",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>рувнет/руфло</b>\n\n🌊 Оригінальний набір інструментів для агентів. Розгортайте інтелектуальні багатокористувацькі рої, координуйте автономні робочі процеси та створюйте діалогові системи штучного інтелекту. Має адаптивну пам&#x27;ять, самонавчальний інтелект, функцію федерації, інтеграцію з векторним RAG, а також вбудовану підтримку Claude Code / Codex / Hermes та багато іншого. Інтегрований https://cognitum.one/ruPro — мета-фреймворк агентів для Claude Code та Codex.\n\n🔗 <a href=\"https://github.com/ruvnet/ruflo\">GitHub Trending</a> · #софт",
+    "kind": "photo",
+    "link": "https://github.com/ruvnet/ruflo",
+    "orig": "ruvnet/ruflo"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9992,9 +10001,9 @@
    1796484859.809367
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1796643274.3760881,
    1796722511.2026837,
-   1796724427.7735717
+   1796724427.7735717,
+   1796733218.1492462
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796655772.1515522,
@@ -10169,9 +10178,9 @@
    1794843085.3208008
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1796646731.627733,
    1796648878.3281097,
-   1796731591.6085567
+   1796731591.6085567,
+   1796733608.0378206
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1796637687.6643374,
@@ -10234,6 +10243,7 @@
   "04c6c51b286dc80e": 1796419856.2862535,
   "0536221f3b262ef7": 1796011277.7103207,
   "05494bc35a43ae5c": 1796724427.7735298,
+  "05602e6fd8a75eaf": 1796733096.8317688,
   "0561c2bc5b0ea154": 1796475696.9492247,
   "05ddcce7d2a0dfd3": 1796348031.396166,
   "061012d64fe8b243": 1795707254.9491234,
@@ -10813,7 +10823,6 @@
   "4d388f1692929f45": 1796176896.2179065,
   "4d3bede07ba218f6": 1796130060.0608952,
   "4d3c850fb8e3704f": 1795577483.8299608,
-  "4d41e70658ad4fda": 1795523467.6205294,
   "4d437422489f52f7": 1795744144.6732347,
   "4d4a3cc1aa9a054b": 1796248926.4674387,
   "4d5799a289711b4c": 1796641286.1286173,
@@ -10997,6 +11006,7 @@
   "6050e49b898a20fa": 1796371400.599255,
   "607796d1452507c5": 1796317257.383743,
   "607be02153229428": 1795786267.8966155,
+  "6082e5a745191ae7": 1796733060.1934762,
   "6096cc3a83ecce40": 1796290348.72406,
   "60a22808c7630418": 1796526119.8196511,
   "60b76622194bc6de": 1795953841.2913601,
@@ -11111,7 +11121,6 @@
   "6c8132120270ccc7": 1795744011.1653557,
   "6c8f9e8d9bef2c10": 1795566994.7255425,
   "6cb7e1c2dced9dd0": 1796083284.1051188,
-  "6cdd853641561ba5": 1795523467.6205294,
   "6ce7be0116134dae": 1795798881.6570687,
   "6d24546ced1d8205": 1796247054.131115,
   "6d5d814b11634b80": 1795541457.6312466,
@@ -11195,6 +11204,7 @@
   "77249644fe3d74ab": 1796428899.4632602,
   "7760cf6673cb485d": 1796193167.126299,
   "7768fbc7a984cb9a": 1796375162.8573923,
+  "778722c08aa30051": 1796733218.149203,
   "77ffabd6320d198a": 1795604478.3365839,
   "7859779b21b12d56": 1795989760.261608,
   "787657c8fa784dc2": 1795917683.463554,
@@ -11823,6 +11833,7 @@
   "c24299f317089a2c": 1796106735.7065947,
   "c261706ac4047d32": 1796200335.367766,
   "c27bae7c5cc3217e": 1796688052.766058,
+  "c289dc3d991e222b": 1796733608.0377784,
   "c294bc984b25e0ad": 1795818681.2754402,
   "c29652d77a55eed2": 1796432545.1266315,
   "c2a47e92fa0b4662": 1796373147.2605095,
@@ -11830,7 +11841,6 @@
   "c2d183e99e69510c": 1796214658.2229302,
   "c2f5005031b00446": 1796662888.6799972,
   "c31014bf7018fa37": 1795678434.7684593,
-  "c338051ec03391c1": 1795523467.6205294,
   "c350246391b0336d": 1796725999.1214626,
   "c373318807d2ee6d": 1796207456.0861268,
   "c383529ba34a6faf": 1796661075.983197,
@@ -11872,7 +11882,6 @@
   "c685158dff676eaa": 1795945104.5835266,
   "c6b4b3f93cc67501": 1796077914.8999448,
   "c6c3fd96ee7df46c": 1796216499.8006134,
-  "c6c58a4336b80ac1": 1795523668.3617456,
   "c6c6bca55a426e5e": 1795530656.5277925,
   "c6d5b968eeee2972": 1796479342.882415,
   "c6ede29b23656c6d": 1796139095.0563815,
@@ -12022,6 +12031,7 @@
   "d665eb6ce3160e40": 1795871084.6331117,
   "d6a39078d1cc9667": 1795703669.519334,
   "d6a60d5e8aab8264": 1795606285.7267156,
+  "d6aaa2ff1f4db8f2": 1796733096.8313317,
   "d6d5a6533f4f4f18": 1795824076.074516,
   "d6dc9003ffb0bf85": 1795634709.3431008,
   "d6fc5fe4cfc79574": 1795647734.3701913,
@@ -12265,6 +12275,7 @@
   "f32c97f0989344e8": 1796328055.938683,
   "f33c8a5a78cfd7cf": 1796292085.1578448,
   "f34093bcb2db5096": 1796373083.4334042,
+  "f369f1cff0483035": 1796733060.1934762,
   "f37c8d3979801734": 1796727738.5375428,
   "f38c721f57747dc6": 1795737738.2512836,
   "f399ad7f4804b2cd": 1796407267.0828094,
@@ -12327,7 +12338,6 @@
   "f991dd82d59c081e": 1796389564.7599175,
   "f9afa22ab425a2c2": 1795874844.1613972,
   "f9e77393cda5951f": 1795575880.6097283,
-  "fa25a414c5f6ac86": 1795523729.9227903,
   "fa6228e453a93fd5": 1795816920.296877,
   "fa71c25e587f9807": 1796036476.7062507,
   "fa9644a46a852f01": 1796508521.0004318,
@@ -12822,9 +12832,9 @@
    "6jdXkhI59ngreTw9GwoKNv",
    "0A7d0PJxaLO7CGI94ht6PX"
   ],
-  "artists_checked": 1796711584.1739938,
+  "artists_checked": 1796733620.2008336,
   "blocked_until": 1796709953.3748744,
-  "cursor": 284,
+  "cursor": 294,
   "digest_week": "2026-W49",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13581,11 +13591,11 @@
   },
   "filtered": {
    "/Film": 4,
-   "Bloomberg": 11,
+   "Bloomberg": 12,
    "Deadline": 3,
    "IGN": 1,
    "IndieWire": 1,
-   "Insider Gaming": 9,
+   "Insider Gaming": 10,
    "PC Gamer": 2,
    "Polygon": 13,
    "Stereogum": 1,
@@ -13601,10 +13611,10 @@
    "DOU Gamedev": 2,
    "Deadline": 23,
    "Distorted Sound": 1,
-   "Eurogamer": 3,
+   "Eurogamer": 4,
    "GameSpot": 2,
    "GamesIndustry.biz": 4,
-   "GitHub Trending": 4,
+   "GitHub Trending": 5,
    "IGN": 1,
    "ITC.ua": 16,
    "IndieWire": 5,
@@ -13627,11 +13637,11 @@
    "Variety": 11
   },
   "translators": {
-   "DeepL": 11,
+   "DeepL": 13,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 46,
    "gemma-4-26b-a4b-it": 33,
-   "gemma-4-31b-it": 62
+   "gemma-4-31b-it": 63
   },
   "week": "2026-W50"
  },
@@ -13910,11 +13920,6 @@
    0,
    "",
    1796619749.5276723
-  ],
-  "q:6": [
-   0,
-   "",
-   1796560276.5200417
   ],
   "q:6 is": [
    0,
@@ -15061,11 +15066,6 @@
    "",
    1796578327.7088754
   ],
-  "q:gta 6": [
-   0,
-   "",
-   1796560275.9766161
-  ],
   "q:gta 6 is": [
    0,
    "",
@@ -15321,10 +15321,30 @@
    "",
    1796643076.7680135
   ],
+  "q:kotor": [
+   0,
+   "",
+   1796733100.5548854
+  ],
   "q:kyiv": [
    0,
    "",
    1796637685.1772294
+  ],
+  "q:leaked star": [
+   0,
+   "",
+   1796733098.471033
+  ],
+  "q:leaked star wars": [
+   0,
+   "",
+   1796733097.9504678
+  ],
+  "q:leaked star wars kotor": [
+   0,
+   "",
+   1796733097.4006805
   ],
   "q:legends": [
    0,
@@ -16126,10 +16146,20 @@
    "Stain",
    1794744078.2340708
   ],
+  "q:star wars": [
+   0,
+   "",
+   1796733099.5055768
+  ],
   "q:star wars galactic racer": [
    4078430,
    "STAR WARS: Galactic Racer™",
    1794913437.4642582
+  ],
+  "q:star wars kotor": [
+   0,
+   "",
+   1796733098.9754436
   ],
   "q:stardew valley": [
    413150,
@@ -16391,6 +16421,11 @@
    "Warlords IV: Heroes of Etheria",
    1795393882.5479772
   ],
+  "q:wars kotor": [
+   0,
+   "",
+   1796733100.0452123
+  ],
   "q:who's aller": [
    5615070,
    "Who's Aller",
@@ -16491,12 +16526,12 @@
    "openai",
    "osint",
    "saab",
+   "spacexai",
    "suno",
-   "tesla",
+   "the new york times",
    "vyriy",
    "аоз",
    "балістика",
-   "бізнес",
    "герань-5",
    "державні послуги",
    "криптографія",
@@ -16515,6 +16550,7 @@
    "реактивні безпілотники",
    "сили оборони",
    "софт",
+   "суд",
    "сша",
    "технології",
    "україна",
@@ -16529,18 +16565,6 @@
   1796682684.5210593
  ],
  "titles": [
-  [
-   1796558875.1725535,
-   "bitcoin/bitcoin"
-  ],
-  [
-   1796560413.2588086,
-   "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever"
-  ],
-  [
-   1796560511.5379074,
-   "andrewyng/openworker"
-  ],
   [
    1796562089.1772468,
    "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року"
@@ -17288,21 +17312,17 @@
   [
    1796731591.6084993,
    "helm/helm"
+  ],
+  [
+   1796733218.149204,
+   "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal"
+  ],
+  [
+   1796733608.0377803,
+   "ruvnet/ruflo"
   ]
  ],
  "titles_uk": [
-  [
-   1796558875.1725543,
-   "біткойн/біткойн"
-  ],
-  [
-   1796560413.2588093,
-   "Минуле Rockstar допомагає зрозуміти сучасний стан GTA 6"
-  ],
-  [
-   1796560511.5379083,
-   "Вийшов OpenWorker — десктопний ШІ-застосунок для повсякденних завдань"
-  ],
   [
    1796562089.1772475,
    "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року"
@@ -18050,6 +18070,14 @@
   [
    1796731591.6085002,
    "Helm — інструмент для керування застосунками у Kubernetes"
+  ],
+  [
+   1796733218.149205,
+   "Витекли скріншоти ремейку Star Wars: Knights of the Old Republic"
+  ],
+  [
+   1796733608.0377812,
+   "рувнет/руфло"
   ]
  ],
  "ukrainian": {
@@ -20583,7 +20611,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796729982.7025707,
+  "last_check": 1796733616.830872,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
