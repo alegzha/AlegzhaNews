@@ -5,12 +5,6 @@
    "label": "Джерело «IGN» не працює",
    "sent": 0,
    "since": 1796698871.1690357
-  },
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1796733082.5804925
   }
  },
  "daily_digest_date": "2026-12-07",
@@ -51,31 +45,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-08 12:40 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-08 13:03 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
+   "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796043675.5981252,
-   7384,
-   "🤖",
-   "Розробник попросив Claude Code позбавити його залежності від Claude Code",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/rozrobnyk-poprosyv-claude-code-pozbavyty-jogo-zalezhnosti-vid-claude-code/#new_tab",
-    "orig": "Розробник попросив Claude Code позбавити його залежності від Claude Code"
-   }
-  ],
   [
    1796045647.7386973,
    7385,
@@ -9056,7 +9037,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Bayway, Peacemaker FL та Cholera приєдналися до складу Cle Mosh V</b>\n\nCle Mosh оприлюднили основну частину складу учасників івенту 2027 року. Захід відбудеться 27 лютого в Beachland Ballroom &amp; Tavern. До складу увійшли No Cure, Bayway, Cholera, xEight-Sixedx, Peacemaker FL, Tracheotomy та інші.\n\n🔗 <a href=\"https://lambgoat.com/news/56240/bayway-peacemaker-fl-cholera-and-more-added-to-cle-mosh-v-line-up/\">Lambgoat</a> · #музика #CleMosh",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56240/bayway-peacemaker-fl-cholera-and-more-added-to-cle-mosh-v-line-up/",
     "orig": "Bayway, Peacemaker FL, Cholera and more added to Cle Mosh V line up"
@@ -9070,7 +9050,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Lionsgate розглядає можливості злиття та поглинання на тлі зростання вартості акцій</b>\n\nВіцеголова Lionsgate Майкл Бернс заявив, що рада директорів зосереджена на підвищенні вартості компанії для акціонерів на тлі чуток про продаж. Компанія спирається на бібліотеку з 20 000 тайтлів та успіх фільму Hunger Games: Sunrise on the Reaping, який зібрав понад $500 млн.\n\n🔗 <a href=\"https://deadline.com/2026/12/lionsagate-board-very-focused-shareholder-value-ma-1237243601/\">Deadline</a> · #кіно_і_серіали #Lionsgate",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/lionsagate-board-very-focused-shareholder-value-ma-1237243601/",
     "orig": "Lionsgate Board “Very Focused On Shareholder Value” Says Vice Chair Amid M&A Speculation"
@@ -9947,6 +9926,34 @@
     "link": "https://github.com/ruvnet/ruflo",
     "orig": "ruvnet/ruflo"
    }
+  ],
+  [
+   1796734963.600936,
+   8152,
+   "🎮",
+   "Стопмоушн-шедевр Wildwood від студії Laika вийде на фізичних носіях",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Стопмоушн-шедевр Wildwood від студії <a href=\"https://store.steampowered.com/app/1604180/\">Laika</a> вийде на фізичних носіях</b>\n🕹 <a href=\"https://store.steampowered.com/app/1604180/\">Laika</a> — 23,00₴ (−12%)\n\nФентезійний анімаційний фільм Wildwood отримає реліз на DVD та Blu-ray з купою бонусів\n\n🔗 <a href=\"https://www.polygon.com/wildwood-laika-home-release-digital-4k-blu-ray/\">Polygon</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.polygon.com/wildwood-laika-home-release-digital-4k-blu-ray/",
+    "orig": "Laika's Stop-Motion Fantasy Masterpiece Wildwood Is Coming Home"
+   }
+  ],
+  [
+   1796735024.6043255,
+   8153,
+   "💾",
+   "Prettier: універсальний форматувальник коду для розробників",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Prettier: універсальний форматувальник коду для розробників</b>\n\nPrettier — це інструмент для автоматичного форматування коду, що підтримує JavaScript, TypeScript, CSS, HTML та інші мови. Він забезпечує єдиний стиль проєкту, враховуючи максимальну довжину рядка. Інструмент можна інтегрувати в редактори, pre-commit хуки або CI-середовища.\n\n🔗 <a href=\"https://github.com/prettier/prettier\">GitHub Trending</a> · #софт #Prettier",
+    "kind": "photo",
+    "link": "https://github.com/prettier/prettier",
+    "orig": "prettier/prettier"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10042,7 +10049,8 @@
   "games|Polygon|https://www.polygon.com/feed/": [
    1796657622.7926672,
    1796690192.2674925,
-   1796725936.447024
+   1796725936.447024,
+   1796734963.6012275
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1796664692.0030704,
@@ -10180,7 +10188,8 @@
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
    1796648878.3281097,
    1796731591.6085567,
-   1796733608.0378206
+   1796733608.0378206,
+   1796735024.6045763
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1796637687.6643374,
@@ -10269,6 +10278,7 @@
   "086830b90d410961": 1795887134.7799466,
   "08c99115e4d644da": 1796220180.6462185,
   "08e27e371a122c9e": 1796635854.3695993,
+  "08f81eed8945d5cb": 1796734858.747385,
   "093a690c4514d67d": 1795966340.8450608,
   "09515f56cf35ae42": 1795658542.318073,
   "09529605d4caf55d": 1796481054.2038808,
@@ -10896,6 +10906,7 @@
   "54c9c7e073776ccd": 1796618000.5757842,
   "54d182e8288316dc": 1796357155.938992,
   "54eb9d37b5402d6a": 1796441509.9989264,
+  "54ed93a58581016c": 1796734858.747385,
   "55129f524b1ef4be": 1795579375.410961,
   "5528ee5e5368e2b2": 1795701658.5073392,
   "55318baf98a2ce75": 1796186081.2771275,
@@ -11291,7 +11302,6 @@
   "8127c456c7653a1c": 1795795260.3677266,
   "813170f1649a3c1b": 1796545921.6727188,
   "81954b06968994f6": 1796645174.4094496,
-  "81c31db20896c476": 1795525302.446185,
   "81e4802469bff319": 1796662859.6804097,
   "81ec587dedb95dfc": 1795723281.9637222,
   "81ecfa5874cda62e": 1795797055.9880111,
@@ -11300,6 +11310,7 @@
   "821365a87a80db52": 1796000618.4649343,
   "821e8404a0419ce6": 1796488254.9000409,
   "8235e478c1448373": 1796140858.431913,
+  "826a13c8090acb8d": 1796735024.604532,
   "829e7faa556d8e65": 1796308256.9049537,
   "82b4f3ad552c798a": 1796342610.7048826,
   "83401ded27a4dcdd": 1795530656.5277925,
@@ -11339,7 +11350,6 @@
   "878ae0ba612daf4f": 1796265322.4894269,
   "87aa0cc38861de60": 1796124654.142907,
   "87d4ad0d7b0df620": 1795784859.6061444,
-  "87dc78f71437aa18": 1795525302.4460568,
   "87e04fc02f810cab": 1795550460.3864164,
   "881d3e7fb47f723c": 1795717876.4776251,
   "886dd72da5f3ab1e": 1796477553.5713396,
@@ -11383,6 +11393,7 @@
   "8f23a90b30793a58": 1796601827.2459092,
   "8f6d8b1efd374805": 1796535078.0974514,
   "8fa563e9a43cbc5f": 1796439820.2974315,
+  "8fedab23097aadf4": 1796734858.747385,
   "902ba8925574cd2f": 1795634649.746373,
   "902f7c19265441ea": 1795615427.6747346,
   "9080296097697050": 1795710657.9819598,
@@ -11477,7 +11488,6 @@
   "9a8aadcafa6f1358": 1795647678.5153317,
   "9a8d28de3ed44b71": 1795807880.3188071,
   "9a945af4bff676bc": 1795564695.9914355,
-  "9aa1209dc6e5ebf1": 1795525257.4294307,
   "9ad854b42f57a142": 1795928456.1283524,
   "9b3c14bc10916b68": 1796490442.288478,
   "9ba0a0c1af066740": 1796202055.3218534,
@@ -11575,7 +11585,6 @@
   "a64d2cdc626bdb75": 1795781628.345783,
   "a66f31ac98bca7df": 1796691655.72901,
   "a67bb8d2a6b42350": 1796565852.7330365,
-  "a699673b46b01ad5": 1795525257.4294307,
   "a69d6fb775df60d3": 1796362254.6325197,
   "a6ed350cfb10090e": 1796335469.80084,
   "a6f02915503914ce": 1795566946.5903964,
@@ -12000,7 +12009,6 @@
   "d2f81d06847845de": 1796117484.3844879,
   "d3268ac8f2f6c9d4": 1796699026.7781208,
   "d32b6ca6034911bf": 1796142690.8315432,
-  "d32f734a4c660d06": 1795525257.4294307,
   "d34febd9b84ae6fc": 1796000461.9335203,
   "d35696cae444fa1c": 1796403683.9455729,
   "d35dac3592cbd90f": 1796281285.7718184,
@@ -12230,6 +12238,7 @@
   "ee3443a0cd0d9acf": 1796670058.8303936,
   "ee3c5098d9fb7564": 1796425290.0274124,
   "ee7584cfaa7f7cbf": 1796274198.9551516,
+  "ee9cd59d570df428": 1796734963.6011817,
   "eeb26789898c8643": 1795537857.1621616,
   "eec092766819fb60": 1796032890.9156523,
   "eecdb436ae6e5c04": 1795573921.8886733,
@@ -12834,7 +12843,7 @@
   ],
   "artists_checked": 1796733620.2008336,
   "blocked_until": 1796709953.3748744,
-  "cursor": 294,
+  "cursor": 304,
   "digest_week": "2026-W49",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13590,9 +13599,9 @@
    "Халява": 2
   },
   "filtered": {
-   "/Film": 4,
+   "/Film": 6,
    "Bloomberg": 12,
-   "Deadline": 3,
+   "Deadline": 4,
    "IGN": 1,
    "IndieWire": 1,
    "Insider Gaming": 10,
@@ -13614,7 +13623,7 @@
    "Eurogamer": 4,
    "GameSpot": 2,
    "GamesIndustry.biz": 4,
-   "GitHub Trending": 5,
+   "GitHub Trending": 6,
    "IGN": 1,
    "ITC.ua": 16,
    "IndieWire": 5,
@@ -13628,7 +13637,7 @@
    "PC Gamer": 5,
    "Pitchfork": 3,
    "PlayUA": 1,
-   "Polygon": 7,
+   "Polygon": 8,
    "Product Hunt": 1,
    "Rock Paper Shotgun": 2,
    "The Decoder": 5,
@@ -13639,9 +13648,9 @@
   "translators": {
    "DeepL": 13,
    "gemini-flash-latest": 1,
-   "gemini-flash-lite-latest": 46,
+   "gemini-flash-lite-latest": 47,
    "gemma-4-26b-a4b-it": 33,
-   "gemma-4-31b-it": 63
+   "gemma-4-31b-it": 64
   },
   "week": "2026-W50"
  },
@@ -14340,11 +14349,6 @@
    0,
    "",
    1796655689.256942
-  ],
-  "q:bulkhead": [
-   1467670,
-   "Bulkhead",
-   1794142879.5635712
   ],
   "q:call of duty": [
    1938090,
@@ -15331,6 +15335,36 @@
    "",
    1796637685.1772294
   ],
+  "q:laika": [
+   1604180,
+   "Laika",
+   1796734883.030866
+  ],
+  "q:laika's stop motion": [
+   0,
+   "",
+   1796734882.4204705
+  ],
+  "q:laika's stop motion fantasy": [
+   0,
+   "",
+   1796734881.909131
+  ],
+  "q:laika's stop motion fantasy masterpiece": [
+   0,
+   "",
+   1796734881.3846784
+  ],
+  "q:laika's stop motion fantasy masterpiece wildwood": [
+   0,
+   "",
+   1796734880.8287482
+  ],
+  "q:laika's stop motion fantasy masterpiece wildwood is": [
+   0,
+   "",
+   1796734880.2895691
+  ],
   "q:leaked star": [
    0,
    "",
@@ -16196,6 +16230,36 @@
    "",
    1796607080.808254
   ],
+  "q:stop motion": [
+   0,
+   "",
+   1796734886.2945561
+  ],
+  "q:stop motion fantasy": [
+   0,
+   "",
+   1796734885.7221282
+  ],
+  "q:stop motion fantasy masterpiece": [
+   0,
+   "",
+   1796734885.2002223
+  ],
+  "q:stop motion fantasy masterpiece wildwood": [
+   0,
+   "",
+   1796734884.6962576
+  ],
+  "q:stop motion fantasy masterpiece wildwood is": [
+   0,
+   "",
+   1796734884.131683
+  ],
+  "q:stop motion fantasy masterpiece wildwood is coming": [
+   0,
+   "",
+   1796734883.6025975
+  ],
   "q:stranger than heaven": [
    4260840,
    "STRANGER THAN HEAVEN",
@@ -16523,17 +16587,17 @@
    "anthropic",
    "brave1",
    "lego",
+   "microsoft",
+   "nvidia",
    "openai",
-   "osint",
    "saab",
    "spacexai",
    "suno",
    "the new york times",
    "vyriy",
+   "xbox",
    "аоз",
-   "балістика",
    "герань-5",
-   "державні послуги",
    "криптографія",
    "кібератака",
    "кібербезпека",
@@ -16543,32 +16607,22 @@
    "оборонка",
    "оборонні закупівлі",
    "опк",
-   "паливо",
    "перехоплювачі",
    "ппо",
-   "ракети",
    "реактивні безпілотники",
-   "сили оборони",
    "софт",
    "суд",
    "сша",
    "технології",
-   "україна",
    "хакери",
-   "цифрові послуги",
-   "цифровізація",
    "штучний інтелект",
-   "іскандер"
+   "ігри"
   ]
  },
  "telegraph": [
   1796682684.5210593
  ],
  "titles": [
-  [
-   1796562089.1772468,
-   "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року"
-  ],
   [
    1796562403.5565412,
    "jundot/omlx"
@@ -17320,13 +17374,17 @@
   [
    1796733608.0377803,
    "ruvnet/ruflo"
+  ],
+  [
+   1796734963.6011837,
+   "Laika's Stop-Motion Fantasy Masterpiece Wildwood Is Coming Home"
+  ],
+  [
+   1796735024.6045337,
+   "prettier/prettier"
   ]
  ],
  "titles_uk": [
-  [
-   1796562089.1772475,
-   "Bethesda запросила хворого на рак фаната Skyrim випробувати The Elder Scrolls VI, яка очікується 2029 року"
-  ],
   [
    1796562403.5565422,
    "jundot/omlx"
@@ -18078,6 +18136,14 @@
   [
    1796733608.0377812,
    "рувнет/руфло"
+  ],
+  [
+   1796734963.6011848,
+   "Стопмоушн-шедевр Wildwood від студії Laika вийде на фізичних носіях"
+  ],
+  [
+   1796735024.6045349,
+   "Prettier: універсальний форматувальник коду для розробників"
   ]
  ],
  "ukrainian": {
