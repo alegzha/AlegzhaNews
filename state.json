@@ -5,6 +5,12 @@
    "label": "Джерело «IGN» не працює",
    "sent": 0,
    "since": 1796698871.1690357
+  },
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1796724081.4937592
   }
  },
  "daily_digest_date": "2026-12-07",
@@ -45,43 +51,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-08 09:35 UTC",
-  "gemini_error": "",
+  "at": "2026-12-08 10:07 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemma-4-31b-it": 2
+   "gemma-4-31b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796032890.9154491,
-   7372,
-   "💾",
-   "Google може пом'якшити правила Play Store щодо публікації домашніх адрес розробників",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/google-play-store-dev-rules-317700/",
-    "orig": "Google може пом'якшити правила Play Store щодо публікації домашніх адрес розробників"
-   }
-  ],
-  [
-   1796032893.1201134,
-   7373,
-   "💾",
-   "Безплатна альтернатива Photoshop працює на Windows, macOS, Linux та у браузері",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/patchy-bezplatna-alternatyva-photoshop-psd-98-7/",
-    "orig": "Безплатна альтернатива Photoshop працює на Windows, macOS, Linux та у браузері"
-   }
-  ],
   [
    1796034695.910466,
    7374,
@@ -9045,7 +9026,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Моделям штучного інтелекту дали по $5000 на бізнес: прибутку ніхто не побачив</b>\n\nДослідники з Andon Labs дали трьом провідним LLM-моделям реальні гроші й попросили за три дні заробити якомога більше, запустивши власний бізнес. Жоден із 15 бізнесів не вийшов у прибуток, а перше місце посіла модель, яка майже нічого не робила.\n\n🔗 <a href=\"https://highload.tech/uk/shi-modelyam-daly-po-5000-na-biznes-peremogla-ta-shho-majzhe-nichogo-ne-robyla/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/shi-modelyam-daly-po-5000-na-biznes-peremogla-ta-shho-majzhe-nichogo-ne-robyla/#new_tab",
     "orig": "Моделям штучного інтелекту дали по $5000 на бізнес: прибутку ніхто не побачив"
@@ -9059,7 +9039,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Даріо Амодеї пояснив, як уповільнити ШІ в усьому світі — навіть у Китаї</b>\n\nCEO Anthropic Даріо Амодеї описав, як, на його думку, можна уповільнити розвиток штучний інтелект в усьому світі, включно з Китаєм.\n\n🔗 <a href=\"https://highload.tech/uk/dario-amodeyi-poyasnyv-yak-upovilnyty-shi-v-usomu-sviti-navit-u-kytayi/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/dario-amodeyi-poyasnyv-yak-upovilnyty-shi-v-usomu-sviti-navit-u-kytayi/#new_tab",
     "orig": "Даріо Амодеї пояснив, як уповільнити ШІ в усьому світі — навіть у Китаї"
@@ -9073,7 +9052,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>Applied Digital та TeraWulf готують мільярдні облігації для інфраструктури ШІ</b>\n\nРозробники дата-центрів Applied Digital і TeraWulf повертаються на ринок високодохідних облігацій. Це завершує двомісячну засушу випусків цінних паперів, пов&#x27;язаних із розбудовою інфраструктури штучного інтелекту.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf\">Bloomberg</a> · #ШІ #AppliedDigital #TeraWulf",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf",
     "orig": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf"
@@ -9910,11 +9888,54 @@
     "link": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
     "orig": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack"
    }
+  ],
+  [
+   1796724086.9602406,
+   8139,
+   "🎮",
+   "Найуспішніша українська інді-гра 2026 року",
+   "DOU Gamedev",
+   {
+    "also": [],
+    "caption": "🎮 <b>Найуспішніша українська інді-гра 2026 року</b>\n\nПривіт, спільното! В грудні ми традиційно підбиваємо підсумки і визначаємо головну українську інді-гру гру року. Цього разу ми вирішили не проводити голосування і пішли іншим шляхом. Щоб визначити найуспішнішу гру від наших розробників, ми порівняли кількість проданих копій у тайтлів, що вийшли в 2026-му. Результат ви можете побачити на інфографіці нижче.\n\n🔗 <a href=\"https://gamedev.dou.ua/articles/best-selling-ukrainian-indie-games-2026/\">DOU Gamedev</a> · #ігри",
+    "kind": "photo",
+    "link": "https://gamedev.dou.ua/articles/best-selling-ukrainian-indie-games-2026/",
+    "orig": "Найуспішніша українська інді-гра 2026 року"
+   }
+  ],
+  [
+   1796724427.7733037,
+   8140,
+   "🎮",
+   "Onimusha: Way of the Sword продалася тиражем понад 2 мільйони копій, попри ігнорування на The Game Awards",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/2638890/\">Onimusha: Way of the Sword</a> продалася тиражем понад 2 мільйони копій, попри ігнорування на The Game Awards</b>\n🕹 <a href=\"https://store.steampowered.com/app/2638890/\">Onimusha: Way of the Sword</a> — 1 839,00₴ (−20%)\n\nСхоже, у Capcom з’явився ще один великий хіт: вчора ввечері видавництво оголосило, що цьогорічна пригодницька екшн-гра в стилі самураїв «Onimusha: Way of the Sword» подолала позначку у два мільйони проданих копій. Загальний обсяг продажів серії «Onimusha» за весь час її існування перевищив 10 мільйонів копій.\n\n🔗 <a href=\"https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales\">Eurogamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+    "orig": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales"
+   }
+  ],
+  [
+   1796724430.0111034,
+   8141,
+   "🤖",
+   "NVIDIA, OpenAI, Microsoft та Notion обʼєднаються для розвитку ШІ-агентів",
+   "AIN.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>NVIDIA, OpenAI, Microsoft та Notion обʼєднаються для розвитку ШІ-агентів</b>\n\nКомпанії хочуть створити спільні стандарти, які дозволять ШІ-агентам обмінюватися даними та використовувати інформацію з різних сервісів.\n\n🔗 <a href=\"https://ain.ua/2026/12/08/nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv/\">AIN.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://ain.ua/2026/12/08/nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv/",
+    "orig": "NVIDIA, OpenAI, Microsoft та Notion обʼєднаються для розвитку ШІ-агентів"
+   }
   ]
  ],
  "posted_by_source": {
   "ai|AIN.ua|https://ain.ua/feed/": [
-   1796662886.4870715
+   1796662886.4870715,
+   1796724430.0113668
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1796659537.3136683,
@@ -9957,14 +9978,15 @@
    1795231939.9447293
   ],
   "games|DOU Gamedev|https://gamedev.dou.ua/feed/": [
-   1796637685.7879877
+   1796724086.960502
   ],
   "games|Digital Foundry|https://www.digitalfoundry.net/feed": [
    1796484859.809367
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
    1796643274.3760881,
-   1796722511.2026837
+   1796722511.2026837,
+   1796724427.7735717
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796655772.1515522,
@@ -10216,6 +10238,7 @@
   "04a3999e8b22eb98": 1795809656.078847,
   "04c6c51b286dc80e": 1796419856.2862535,
   "0536221f3b262ef7": 1796011277.7103207,
+  "05494bc35a43ae5c": 1796724427.7735298,
   "0561c2bc5b0ea154": 1796475696.9492247,
   "05ddcce7d2a0dfd3": 1796348031.396166,
   "061012d64fe8b243": 1795707254.9491234,
@@ -10685,7 +10708,6 @@
   "4006d10608100a50": 1796614260.2743967,
   "402be7f3a2b494a1": 1796025965.1834612,
   "402d255d632ed657": 1795685567.5804667,
-  "4036c2341b20c41b": 1795512956.6042411,
   "405378eba472320d": 1796412654.1656137,
   "406e49c4aa8441e0": 1796063465.8253171,
   "4082e0afb02b10c6": 1796103135.1622796,
@@ -10693,6 +10715,7 @@
   "4118b96ec7833746": 1796448789.1320333,
   "41224f0192363b30": 1795573925.672122,
   "412f52aabd441c50": 1795665775.7838078,
+  "41466bc60056f4e5": 1796724058.9034905,
   "414c29ba4691857b": 1796196688.1424131,
   "4154a0770a40ce98": 1796310571.885922,
   "415ddde1deda642d": 1796398262.627073,
@@ -10995,6 +11018,7 @@
   "622a06fa28d80911": 1796230965.0424724,
   "6270b53602c2400b": 1796494113.43367,
   "628e80037dae79cf": 1796438097.6400352,
+  "62b33b26c727070a": 1796724430.0113263,
   "62c0a6c5dbe1126d": 1795699859.506409,
   "62c867806fd8cb40": 1796292149.4915266,
   "62e491574525e6c0": 1795660400.2269342,
@@ -11453,7 +11477,6 @@
   "9aa1209dc6e5ebf1": 1795525257.4294307,
   "9ad854b42f57a142": 1795928456.1283524,
   "9b3c14bc10916b68": 1796490442.288478,
-  "9b836c155ddd7fdb": 1795514569.1766186,
   "9ba0a0c1af066740": 1796202055.3218534,
   "9ba1fb9d96511d0e": 1796538735.3836074,
   "9ba2456713ad74ad": 1796488487.1053834,
@@ -11645,7 +11668,6 @@
   "af8e2fd4911ca960": 1795755675.8787036,
   "af986bee840b85e9": 1796124674.617468,
   "af9e0c440a2dfac5": 1796092383.341693,
-  "afc46a1829bbc4ae": 1795514567.1513963,
   "afcd7a30fdbd6b10": 1795667543.2810318,
   "afd425e0d3f1a5ac": 1796358683.680248,
   "b010edc1a52374b6": 1795541457.6312466,
@@ -11930,6 +11952,7 @@
   "cdb4babb41337207": 1796596254.5217898,
   "cde1f56dfdfa9321": 1795721475.7203763,
   "cde22cffeac53d6e": 1796086863.3820536,
+  "cde64c27968683d6": 1796724086.9604578,
   "cde9ea4625624606": 1796598052.2213717,
   "ce05cb1b502b883b": 1796045647.7389069,
   "ce09f2d86df3cc59": 1796335350.1638782,
@@ -11988,7 +12011,6 @@
   "d3f383993af5d8c6": 1796279459.3592298,
   "d3f71e6613cf00a5": 1795768438.6536357,
   "d3fb7e69dd335b3a": 1796239885.2123566,
-  "d40e706bf27bf8c9": 1795512915.3471665,
   "d41cb98c070c8b1b": 1796564192.1830552,
   "d41e67748dedbbd9": 1796139058.8542163,
   "d4215a8aa93bd392": 1796625080.5644739,
@@ -12810,7 +12832,7 @@
   ],
   "artists_checked": 1796711584.1739938,
   "blocked_until": 1796709953.3748744,
-  "cursor": 234,
+  "cursor": 244,
   "digest_week": "2026-W49",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13571,7 +13593,7 @@
    "Deadline": 3,
    "IGN": 1,
    "IndieWire": 1,
-   "Insider Gaming": 8,
+   "Insider Gaming": 9,
    "PC Gamer": 2,
    "Polygon": 13,
    "Stereogum": 1,
@@ -13580,14 +13602,14 @@
   },
   "sources": {
    "/Film": 8,
-   "AIN.ua": 2,
+   "AIN.ua": 3,
    "Blabbermouth": 5,
    "Bloomberg": 9,
    "DOU": 1,
-   "DOU Gamedev": 1,
+   "DOU Gamedev": 2,
    "Deadline": 23,
    "Distorted Sound": 1,
-   "Eurogamer": 2,
+   "Eurogamer": 3,
    "GameSpot": 2,
    "GamesIndustry.biz": 3,
    "GitHub Trending": 3,
@@ -13613,11 +13635,11 @@
    "Variety": 11
   },
   "translators": {
-   "DeepL": 9,
+   "DeepL": 10,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 44,
    "gemma-4-26b-a4b-it": 31,
-   "gemma-4-31b-it": 55
+   "gemma-4-31b-it": 56
   },
   "week": "2026-W50"
  },
@@ -13811,6 +13833,11 @@
    0,
    "",
    1796569278.9512355
+  ],
+  "q:2": [
+   0,
+   "",
+   1796724089.157151
   ],
   "q:2 0": [
    0,
@@ -16290,32 +16317,35 @@
  },
  "tag_hints": {
   "Mezha": [
+   "3d-друк",
    "android",
    "google",
    "huawei",
    "huawei watch fit 5",
    "huawei watch fit 5 pro",
    "iris-t",
+   "lego",
    "nasa",
    "osint",
    "pixel 6",
    "pixel 6 pro",
-   "reddit",
    "rheinmetall",
    "tesla",
-   "tiktok",
+   "аоз",
    "балістика",
    "бізнес",
    "біткоїн",
    "державні послуги",
-   "дональд трамп",
    "зрк",
    "космос",
    "криптовалюти",
+   "міноборони",
    "новини",
    "німеччина",
    "оборонка",
+   "оборонні закупівлі",
    "огляди",
+   "опк",
    "паливо",
    "ппо",
    "ракети",
@@ -16324,8 +16354,7 @@
    "смартгодинники",
    "смартфони",
    "софт",
-   "соціальні мережі",
-   "сша",
+   "технології",
    "україна",
    "цифрові послуги",
    "цифровізація",
@@ -17064,6 +17093,18 @@
   [
    1796722511.2026432,
    "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack"
+  ],
+  [
+   1796724086.96046,
+   "Найуспішніша українська інді-гра 2026 року"
+  ],
+  [
+   1796724427.7735317,
+   "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales"
+  ],
+  [
+   1796724430.0113282,
+   "NVIDIA, OpenAI, Microsoft та Notion обʼєднаються для розвитку ШІ-агентів"
   ]
  ],
  "titles_uk": [
@@ -17794,6 +17835,18 @@
   [
    1796722511.2026439,
    "Valve вимкнула онлайн-кооператив у Portal 2 через загрозу RCE-атак"
+  ],
+  [
+   1796724086.9604611,
+   "Найуспішніша українська інді-гра 2026 року"
+  ],
+  [
+   1796724427.7735324,
+   "Onimusha: Way of the Sword продалася тиражем понад 2 мільйони копій, попри ігнорування на The Game Awards"
+  ],
+  [
+   1796724430.011329,
+   "NVIDIA, OpenAI, Microsoft та Notion обʼєднаються для розвитку ШІ-агентів"
   ]
  ],
  "ukrainian": {
@@ -20326,7 +20379,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796720578.777163,
+  "last_check": 1796724439.0852113,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
