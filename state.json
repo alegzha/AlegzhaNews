@@ -45,56 +45,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-08 03:32 UTC",
-  "gemini_error": "",
+  "at": "2026-12-08 04:04 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemma-4-31b-it": 2
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796009717.1328406,
-   7346,
-   "🎬",
-   "Зірки The Gilded Age Керрі Кун та Морган Спектор обговорили провальну президентську вечерю",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517/",
-    "orig": "‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’"
-   }
-  ],
-  [
-   1796011296.7506552,
-   7347,
-   "🤘",
-   "Void Sector Zero випустили новий сингл Ammutseba",
-   "Distorted Sound",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://distortedsoundmag.com/void-sector-zero-release-new-song-ammutseba/",
-    "orig": "Void Sector Zero release new song ‘Ammutseba’"
-   }
-  ],
-  [
-   1796011390.6463308,
-   7348,
-   "🎬",
-   "Конфлікт між Aaron Rodgers та Mike McCarthy триває другий тиждень",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/11/aaron-rodgers-mike-mccarthy-steelers-media-storm-1237235011/",
-    "orig": "Aaron Rodgers-Steelers Media Storm Enters Second Week, Shows Little Sign Of Slowing Down"
-   }
-  ],
   [
    1796013120.7846158,
    7349,
@@ -9071,7 +9033,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Представлено Decepticon — автономного ШІ-агента для професійного Red Teaming</b>\n\nDecepticon — це автономний ШІ-агент, що виконує реалістичні ланцюжки атак: від розвідки та експлуатації до підвищення привілеїв і C2. Наразі інструмент доступний як OSS CLI/TUI через Docker Compose, а також готується порт на Rust та десктопний застосунок. Проєкт позиціонується як «офісивна вакцина» проти загроз, створених ШІ.\n\n🔗 <a href=\"https://github.com/BitterSecurity/Decepticon\">GitHub Trending</a> · #софт #Decepticon",
     "kind": "text",
     "link": "https://github.com/BitterSecurity/Decepticon",
     "orig": "BitterSecurity/Decepticon"
@@ -9085,7 +9046,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>Windows 11 нарешті показуватиме, яка саме програма не дає вам видалити папку</b>\n\nMicrosoft випустила нову експериментальну збірку Windows 11 для інсайдерів. Вона додає оновлене вікно помилки, яке показуватиме, у якій програмі використовується папка, яку користувач намагається видалити або перемістити.\n\n🔗 <a href=\"https://mezha.ua/news/windows-11-new-file-explorer-error-shows-which-app-uses-folder-317995/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/windows-11-new-file-explorer-error-shows-which-app-uses-folder-317995/",
     "orig": "Windows 11 нарешті показуватиме, яка саме програма не дає вам видалити папку"
@@ -9892,7 +9852,12 @@
    "Марайя Кері, Джон Ледженд та Лейні Вілсон виступлять на Super Bowl LXI",
    "Variety",
    {
-    "also": [],
+    "also": [
+     [
+      "Deadline",
+      "https://deadline.com/2026/12/super-bowl-lxi-mariah-carey-national-anthem-lainey-wilson-john-legend-1237243873/"
+     ]
+    ],
     "caption": "🎬 <b>Марайя Кері, Джон Ледженд та Лейні Вілсон виступлять на Super Bowl LXI</b>\n\nМарайя Кері виконає національний гімн на Super Bowl LXI, що відбудеться 14 лютого 2027 року на SoFi Stadium. Також перед грою виступлять Джон Ледженд та Лейні Вілсон, а хедлайнером Halftime Show стане Джей-Зі.\n\n🔗 <a href=\"https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/\">Variety</a> · #кіно_і_серіали #SuperBowl",
     "kind": "photo",
     "link": "https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/",
@@ -9926,6 +9891,34 @@
     "link": "https://www.theprp.com/2026/12/07/news/elder-take-part-in-amoeba-musics-whats-in-my-bag/",
     "orig": "Elder Take Part In Amoeba Music’s ‘What’s In My Bag?’"
    }
+  ],
+  [
+   1796702538.345688,
+   8116,
+   "🤖",
+   "ШІ та квантові обчислення ставлять під загрозу світові секрети",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>ШІ та квантові обчислення ставлять під загрозу світові секрети</b>\n\nПрориви в галузі ШІ та квантових обчислень прискорили потреби у посиленні кібербезпеки. Шпигуни та банкіри вже намагаються терміново оновити методи шифрування, щоб захистити конфіденційні дані.\n\n🔗 <a href=\"https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets\">Bloomberg</a> · #ШІ #AI",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+    "orig": "AI Quantum Computing Discoveries Presents Threats to World’s Secrets"
+   }
+  ],
+  [
+   1796702697.4283245,
+   8117,
+   "🎬",
+   "Адам Маккей: серіал про Джеффрі Епштейна відхилили всі студії та стрімінги",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Адам Маккей: серіал про Джеффрі Епштейна відхилили всі студії та стрімінги</b>\n\nРежисер розповів, що його мінісеріал про Джеффрі Епштейна не прийняла жодна студія чи мережа, попри участь Лаури Дерн. Маккей пояснив це «мінним полем» тем, яких творці мають уникати, щоб отримати фінансування в Голлівуді\n\n🔗 <a href=\"https://variety.com/2026/tv/news/adam-mckay-jeffrey-epstein-series-rejected-every-studio-1236968421/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/adam-mckay-jeffrey-epstein-series-rejected-every-studio-1236968421/",
+    "orig": "Adam McKay Says His Jeffrey Epstein TV Series Was Rejected By ‘Every Single’ Studio, Streamer and Network: ‘There Is a Minefield of Subjects In Hollywood You Have to Avoid’"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9933,12 +9926,11 @@
    1796662886.4870715
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1796603004.2608612,
-   1796603091.566048,
    1796626998.4667933,
    1796659537.3136683,
    1796666507.8916757,
-   1796670101.3709366
+   1796670101.3709366,
+   1796702538.3459451
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1796672065.8067572
@@ -10080,7 +10072,8 @@
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
    1796684565.3781846,
-   1796699072.705635
+   1796699072.705635,
+   1796702697.428588
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1796623275.9997237,
@@ -10827,7 +10820,6 @@
   "4dfd5e706a596714": 1795644053.8169515,
   "4e26a6d1af50c7ed": 1795662139.3334186,
   "4e30dbd0f45e192c": 1796166186.305109,
-  "4e62dacbd08721ad": 1795493058.9517937,
   "4e76f6d45e7401d7": 1796664692.003026,
   "4e98a00ce3c4904c": 1796261474.9928474,
   "4efffa2eb80042ff": 1795831355.5669696,
@@ -11073,6 +11065,7 @@
   "6825155c5b247d9c": 1796013078.5526316,
   "683d8acb240b7b74": 1796056284.4267848,
   "685979783bfabae4": 1795788055.0449126,
+  "6886daa0edef5e30": 1796702538.3458955,
   "68a4115b43c2a3fa": 1796313661.448702,
   "68af6d030c7640b0": 1795539658.0331025,
   "68bd9a8a16a27c1d": 1795849349.9553025,
@@ -11143,6 +11136,7 @@
   "6f5a56c5eb3d50a8": 1795516340.3938658,
   "6f5f54f36a136673": 1796652095.6873782,
   "6f88fe373aa98c80": 1795748813.159107,
+  "6fba263337e228da": 1796702487.7822177,
   "6fd7633b5b287c19": 1796041965.4717007,
   "6feb2b512423366b": 1796086863.3820536,
   "700292e601cf1088": 1796087052.0877535,
@@ -11321,6 +11315,7 @@
   "85b992aee87858e9": 1795627854.4684675,
   "85eb8166d44f27b4": 1796599956.0615983,
   "85ec9859863aba24": 1796023980.1372008,
+  "85feca5e1e295356": 1796702697.428537,
   "8610bb7ceb6af7bf": 1796252484.0561771,
   "862dac7b6ee85ea8": 1796221854.474036,
   "8641459370bcb21c": 1796038272.6750944,
@@ -12354,7 +12349,6 @@
   "fbdbffd48361afd9": 1796419977.5200086,
   "fbfc6cadeb90b464": 1795618855.8470001,
   "fc04bbc2837c7d96": 1795586502.721334,
-  "fc2446978d2e49a8": 1795492885.2579532,
   "fc33743fbd7776ef": 1795764683.4223917,
   "fc501ed49657fca1": 1795559454.9732094,
   "fc75cdc54f380e95": 1795674703.3111424,
@@ -13609,7 +13603,7 @@
    "/Film": 8,
    "AIN.ua": 1,
    "Blabbermouth": 4,
-   "Bloomberg": 6,
+   "Bloomberg": 7,
    "DOU": 1,
    "DOU Gamedev": 1,
    "Deadline": 18,
@@ -13636,14 +13630,14 @@
    "The Decoder": 4,
    "ThePRP": 3,
    "VGC": 2,
-   "Variety": 8
+   "Variety": 9
   },
   "translators": {
    "DeepL": 9,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 38,
-   "gemma-4-26b-a4b-it": 29,
-   "gemma-4-31b-it": 44
+   "gemma-4-26b-a4b-it": 30,
+   "gemma-4-31b-it": 45
   },
   "week": "2026-W50"
  },
@@ -14318,31 +14312,6 @@
    "",
    1796655689.256942
   ],
-  "q:breaks world": [
-   0,
-   "",
-   1796529686.2824414
-  ],
-  "q:breaks world record": [
-   0,
-   "",
-   1796529685.76661
-  ],
-  "q:breaks world record after": [
-   0,
-   "",
-   1796529685.2871692
-  ],
-  "q:breaks world record after more": [
-   0,
-   "",
-   1796529684.7955637
-  ],
-  "q:breaks world record after more than": [
-   0,
-   "",
-   1796529684.317651
-  ],
   "q:bulkhead": [
    1467670,
    "Bulkhead",
@@ -14897,31 +14866,6 @@
    0,
    "",
    1796569278.3462403
-  ],
-  "q:fortnite breaks": [
-   0,
-   "",
-   1796529683.7279801
-  ],
-  "q:fortnite breaks world": [
-   0,
-   "",
-   1796529683.2229762
-  ],
-  "q:fortnite breaks world record": [
-   0,
-   "",
-   1796529682.7478926
-  ],
-  "q:fortnite breaks world record after": [
-   0,
-   "",
-   1796529682.2710807
-  ],
-  "q:fortnite breaks world record after more": [
-   0,
-   "",
-   1796529681.7937207
   ],
   "q:fortnite infinite officially": [
    0,
@@ -16513,16 +16457,6 @@
    "",
    1796639477.543892
   ],
-  "q:world record after more than": [
-   0,
-   "",
-   1796529687.2489624
-  ],
-  "q:world record after more than 19": [
-   0,
-   "",
-   1796529686.7665813
-  ],
   "q:wuthering waves": [
    3513350,
    "Wuthering Waves",
@@ -16614,22 +16548,6 @@
   1796682684.5210593
  ],
  "titles": [
-  [
-   1796528022.107489,
-   "All new sprites in Fortnite Infinite Season 1"
-  ],
-  [
-   1796528114.6988254,
-   "Suge Knight Thinks ‘Tupac Tapes’ Interview Would Have Made Hip-Hop “Way Better Today” If Released In 1996"
-  ],
-  [
-   1796529770.6052487,
-   "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert"
-  ],
-  [
-   1796529814.8915424,
-   "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route"
-  ],
   [
    1796531643.9817839,
    "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet"
@@ -17337,25 +17255,17 @@
   [
    1796700749.0286088,
    "Elder Take Part In Amoeba Music’s ‘What’s In My Bag?’"
+  ],
+  [
+   1796702538.3458972,
+   "AI Quantum Computing Discoveries Presents Threats to World’s Secrets"
+  ],
+  [
+   1796702697.4285386,
+   "Adam McKay Says His Jeffrey Epstein TV Series Was Rejected By ‘Every Single’ Studio, Streamer and Network: ‘There Is a Minefield of Subjects In Hollywood You Have to Avoid’"
   ]
  ],
  "titles_uk": [
-  [
-   1796528022.1074898,
-   "У Fortnite Infinite Season 1 з'явилися нові спрайти"
-  ],
-  [
-   1796528114.6988263,
-   "Судж Найт: The Tupac Tapes могли б змінити хіп-хоп, якби вийшли у 1996 році"
-  ],
-  [
-   1796529770.6052496,
-   "Fortnite встановив світовий рекорд: концерт Дрейка зібрав понад 19 мільйонів гравців"
-  ],
-  [
-   1796529814.8915434,
-   "Оновлення 1.7 у Stardew Valley може розширити корпоративний шлях JojaMart"
-  ],
   [
    1796531643.9817843,
    "Blizzard розкрила деталі про нового героя Overwatch — детектива Hudson"
@@ -18063,6 +17973,14 @@
   [
    1796700749.0286093,
    "Elder взяли участь у випуску Amoeba Music «What’s In My Bag?»"
+  ],
+  [
+   1796702538.3458982,
+   "ШІ та квантові обчислення ставлять під загрозу світові секрети"
+  ],
+  [
+   1796702697.4285393,
+   "Адам Маккей: серіал про Джеффрі Епштейна відхилили всі студії та стрімінги"
   ]
  ],
  "ukrainian": {
