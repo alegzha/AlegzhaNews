@@ -31,7 +31,9 @@ categories:
         lang: uk
         include_tags: ["Ігри"]          # з Mezha беремо лише статті з тегом «Ігри»
       - name: IGN
-        url: https://www.ign.com/rss/articles/feed?tags=games
+        url: https://feeds.feedburner.com/ign/games-all
+        alt_urls:
+          - https://www.ign.com/rss/v2/articles/feed
       - name: Insider Gaming
         url: https://insider-gaming.com/feed/
         alt_urls:
