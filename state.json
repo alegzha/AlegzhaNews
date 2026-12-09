@@ -1,15 +1,8 @@
 {
- "alerts": {
-  "src:games|Polygon|https://www.polygon.com/feed/": {
-   "detail": "https://www.polygon.com/feed/ → ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\nhttps://www.polygon.com/rss/index.xml → ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "label": "Джерело «Polygon» не працює",
-   "sent": 0,
-   "since": 1796851863.775415
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-09",
  "freebies": {
-  "last_check": 1796846552.5177522,
+  "last_check": 1796853919.6681292,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -46,61 +39,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-09 21:03 UTC",
-  "gemini_error": "",
+  "at": "2026-12-09 22:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemma-4-31b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796162481.295192,
-   7508,
-   "💾",
-   "В ESET виявили Android-шкідник, який транслює екран смартфона без відома власника і розпізнає поля для паролів на 25 мовах",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/eset-viyavila-android-troyan-yakiy-tayemno-translyuye-ekran-smartfona-317769/",
-    "orig": "В ESET виявили Android-шкідник, який транслює екран смартфона без відома власника і розпізнає поля для паролів на 25 мовах"
-   }
-  ],
-  [
-   1796162624.0700114,
-   7509,
-   "🎬",
-   "Callback із Джастіном Г. Міном претендує на «Оскар»",
-   "IndieWire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.indiewire.com/features/interviews/watch-gay-oscar-qualifying-short-callback-1235231970/",
-    "orig": "Justin H. Min Stars in the Gay Dark Comedy Short ‘Callback,’ Now in the Oscar Race and Streaming Online"
-   }
-  ],
-  [
-   1796162690.0132732,
-   7510,
-   "🎬",
-   "Netflix придбала тру-крайм трилер Evil Genius режисерки Кортні Кокс",
-   "Deadline",
-   {
-    "also": [
-     [
-      "IndieWire",
-      "https://www.indiewire.com/news/festivals/fall-festival-movies-sold-so-far-babies-ink-elsinore-1235213179/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/netflix-courtney-cox-evil-genius-1237237420/",
-    "orig": "Netflix Lands Courtney Cox’s True Crime Thriller ‘Evil Genius’ Following TIFF Premiere"
-   }
-  ],
   [
    1796164396.3545089,
    7511,
@@ -9266,7 +9215,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Кредитори Technicolor повертають кіностудіям оригінальні матеріали культових фільмів</b>\n\nКредитори компанії Technicolor уклали угоду про повернення студіям та авторам матеріалів для постпродакшну таких фільмів, як Casablanca, Titanic, Avatar та The Lord of the Rings. Спеціальний портал дозволяє правовласникам безплатно забрати свої історичні активи зі сховищ.\n\n🔗 <a href=\"https://deadline.com/2026/12/avatar-apocalypse-now-black-panther-titanic-masters-technicolor-creditors-1237245088/\">Deadline</a> · #кіно_і_серіали #Titanic #Avatar",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/avatar-apocalypse-now-black-panther-titanic-masters-technicolor-creditors-1237245088/",
     "orig": "Hollywood History In Motion: Technicolor Creditors Offering ‘Casablanca,’ ‘Apocalypse Now,’ Black Panther’ & ‘Titanic’ Masters & More For Claimants"
@@ -9280,7 +9228,6 @@
    "IndieWire",
    {
     "also": [],
-    "caption": "🎬 <b>Як Elsinore відтворив сцену National Theatre для вистави з Ендрю Скоттом у ролі Hamlet</b>\n\nХудожниця-постановник Хелен Скотт розповіла IndieWire про створення 3D-головоломки, щоб оживити постановку Hamlet 1989 року в Elsinore\n\n🔗 <a href=\"https://www.indiewire.com/features/craft/elsinore-national-theatre-production-design-1235233476/\">IndieWire</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://www.indiewire.com/features/craft/elsinore-national-theatre-production-design-1235233476/",
     "orig": "How ‘Elsinore’ Built a National Theatre Stage for Andrew Scott to Play Hamlet"
@@ -10116,6 +10063,39 @@
     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "orig": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
    }
+  ],
+  [
+   1796853845.6778827,
+   8293,
+   "🎬",
+   "Рецензія на Dune: Part Three: епічна «спецієва опера» Дені Вільньова завершується весело, але розчаровує",
+   "IndieWire",
+   {
+    "also": [
+     [
+      "Deadline",
+      "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/"
+     ]
+    ],
+    "caption": "🎬 <b>Рецензія на Dune: Part Three: епічна «спецієва опера» Дені Вільньова завершується весело, але розчаровує</b>\n\nPaul Atreides втрачає орієнтири у фільмі про пограбування, який вдало спрощує першоджерело, але водночас пояснює, чому вся трилогія не виправдала очікувань\n\n🔗 <a href=\"https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249/\">IndieWire</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249/",
+    "orig": "‘Dune: Part Three’ Review: Denis Villeneuve’s Epic Spice Opera Ends with a Fun but Frustrating Whimper"
+   }
+  ],
+  [
+   1796853910.4952247,
+   8294,
+   "🤘",
+   "Проєкт Matricaria in tabula дебютував з мініальбомом \"Стадії\"",
+   "Neformat",
+   {
+    "also": [],
+    "caption": "🤘 <b>Проєкт Matricaria in tabula дебютував з мініальбомом &quot;Стадії&quot;</b>\n\nУ рамках сольного проєкту Matricaria in tabula музикант Ілля Кравець випустив мініальбом &quot;Стадії&quot; за підтримки лейбла ELP records. За звучанням реліз тяжіє до DSBM і post-black metal, поєд\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28518-proiekt-matricaria-in-tabula-debyutuvav-z-minialbomom-stadiyi.html\">Neformat</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.neformat.com.ua/news/28518-proiekt-matricaria-in-tabula-debyutuvav-z-minialbomom-stadiyi.html",
+    "orig": "Проєкт Matricaria in tabula дебютував з мініальбомом \"Стадії\""
+   }
   ]
  ],
  "posted_by_source": {
@@ -10265,7 +10245,8 @@
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
    1796778124.4529188,
-   1796796301.7701259
+   1796796301.7701259,
+   1796853845.6781492
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1796770874.2769284,
@@ -10322,9 +10303,9 @@
    1793223099.157012
   ],
   "music|Neformat|https://www.neformat.com.ua/": [
-   1796767495.7664266,
    1796774627.6550782,
-   1796776337.761808
+   1796776337.761808,
+   1796853910.49553
   ],
   "music|Pitchfork|https://pitchfork.com/feed/feed-news/rss": [
    1796651275.6727884,
@@ -10508,6 +10489,7 @@
   "0f7161601f2015cf": 1796006341.493423,
   "0f9bbc307b8e8a52": 1796830607.1330402,
   "0f9fd32071a342e2": 1795736216.2258751,
+  "0fbadbcc5ed8156f": 1796853845.6780984,
   "0fc93d83ff35c9f1": 1796169662.279067,
   "1022be7fd49b7400": 1796245321.2667682,
   "103320ddd958ad76": 1796275973.200897,
@@ -10609,7 +10591,6 @@
   "1c1f930c99fb2826": 1796119370.24878,
   "1c41d77c96fb0a32": 1795667619.7963402,
   "1c4d1b71c780f254": 1796592849.6290689,
-  "1c739680fbd8cdbf": 1795644053.8169515,
   "1c779bb9913303ca": 1796394859.904677,
   "1c9d47a9794512b7": 1796567619.6190505,
   "1ca64caab289bc6d": 1796499089.5417614,
@@ -11010,7 +10991,6 @@
   "4ddc14ffebb221b3": 1795748752.3505816,
   "4de6cc97439973bf": 1795824128.9415674,
   "4de81feb916c87e5": 1795761132.0762043,
-  "4dfd5e706a596714": 1795644053.8169515,
   "4e05881edf6e6d00": 1796799693.4950795,
   "4e2207eccfd431ee": 1796745820.3001113,
   "4e26a6d1af50c7ed": 1795662139.3334186,
@@ -11432,7 +11412,6 @@
   "7d9b843b1c65e2ff": 1795689138.1097498,
   "7dbc48e3401e126a": 1796681022.309515,
   "7de41dadaff680d4": 1796617876.9163194,
-  "7df4e6385d76e336": 1795644111.7770052,
   "7dfbdc2255b5e9bc": 1796225481.0226855,
   "7dfbe2aec2a3842a": 1795698083.1127138,
   "7e1e7b518569cecc": 1796423456.807133,
@@ -11552,7 +11531,6 @@
   "8d8108772c83326b": 1795770100.1880677,
   "8dc57d91add8d4e1": 1796360455.1441374,
   "8dc7d6ff8c879f49": 1796302886.300246,
-  "8e00c31561545e02": 1795642333.248093,
   "8e0b80c397f60258": 1795664560.2934,
   "8e380b5cae089031": 1796225457.5918927,
   "8e5f91549d5030ab": 1796758280.6150174,
@@ -11878,6 +11856,7 @@
   "b2fe4b61de6eebc3": 1796619845.653332,
   "b31b147d4981b519": 1796052653.7319016,
   "b31f1256cdf26ff0": 1795705329.5482368,
+  "b3353cde5d7fcf6c": 1796853907.237724,
   "b338100939ceb359": 1795781304.9077017,
   "b347ef78595ec00c": 1796315535.0325224,
   "b3711b6c35cfd591": 1795968220.809769,
@@ -11957,6 +11936,7 @@
   "bca476fd34631d9d": 1796556776.9938352,
   "bccb5a2792f6cc3c": 1796461334.7158785,
   "bccfbaecd5b9f670": 1796484859.8093228,
+  "bcf1a84fc0462b3f": 1796853910.4954805,
   "bd0886bfe5db68f9": 1795791655.2151365,
   "bd1821fd6676aa54": 1796639747.8776877,
   "bd1bf12829bde43d": 1796681059.8620837,
@@ -13793,14 +13773,14 @@
    "Hugging Face": 3,
    "IGN": 2,
    "ITC.ua": 30,
-   "IndieWire": 7,
+   "IndieWire": 8,
    "Insider Gaming": 10,
    "Kerrang!": 1,
    "Lambgoat": 9,
    "Loudwire": 1,
    "Metal Hammer (Louder)": 12,
    "Mezha": 23,
-   "Neformat": 6,
+   "Neformat": 7,
    "PC Gamer": 8,
    "Pitchfork": 3,
    "PlayUA": 2,
@@ -13817,7 +13797,7 @@
    "gemini-flash-latest": 10,
    "gemini-flash-lite-latest": 66,
    "gemma-4-26b-a4b-it": 41,
-   "gemma-4-31b-it": 127
+   "gemma-4-31b-it": 129
   },
   "week": "2026-W50"
  },
@@ -16471,18 +16451,6 @@
  ],
  "titles": [
   [
-   1796680887.681983,
-   "Telema випустили кліп на сингл «Етика хижака»"
-  ],
-  [
-   1796681022.309517,
-   "Acid Bath announce Spring Michigan show with King Woman, Temple Of Void and more"
-  ],
-  [
-   1796681059.8620853,
-   "Silverstein announce Summer 2027 European tour"
-  ],
-  [
    1796682684.84704,
    "Marshals Showrunner Gives An Encouraging Update On A Dutton Ranch Crossover"
   ],
@@ -17269,21 +17237,17 @@
   [
    1796850227.36397,
    "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+  ],
+  [
+   1796853845.6780999,
+   "‘Dune: Part Three’ Review: Denis Villeneuve’s Epic Spice Opera Ends with a Fun but Frustrating Whimper"
+  ],
+  [
+   1796853910.4954822,
+   "Проєкт Matricaria in tabula дебютував з мініальбомом \"Стадії\""
   ]
  ],
  "titles_uk": [
-  [
-   1796680887.681984,
-   "Telema випустили кліп на сингл «Етика хижака»"
-  ],
-  [
-   1796681022.3095179,
-   "Acid Bath анонсували весняний концерт у Мічигані разом із King Woman та Temple Of Void"
-  ],
-  [
-   1796681059.8620858,
-   "Silverstein анонсували європейський тур на літо 2027 року"
-  ],
   [
    1796682684.8470407,
    "Шоуранер Marshals прокоментував можливий кросовер із Dutton Ranch"
@@ -18071,6 +18035,14 @@
   [
    1796850227.3639712,
    "Dharma-AI протестували Lenovo ThinkStation PGX з чипом NVIDIA GB10"
+  ],
+  [
+   1796853845.6781018,
+   "Рецензія на Dune: Part Three: епічна «спецієва опера» Дені Вільньова завершується весело, але розчаровує"
+  ],
+  [
+   1796853910.495483,
+   "Проєкт Matricaria in tabula дебютував з мініальбомом \"Стадії\""
   ]
  ],
  "ukrainian": {
@@ -20615,7 +20587,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796850236.0608037,
+  "last_check": 1796853919.5287614,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
