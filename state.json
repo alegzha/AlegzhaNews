@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|Polygon|https://www.polygon.com/feed/": {
+   "detail": "https://www.polygon.com/feed/ → ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\nhttps://www.polygon.com/rss/index.xml → ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "label": "Джерело «Polygon» не працює",
+   "sent": 0,
+   "since": 1796851863.775415
+  }
+ },
  "daily_digest_date": "2026-12-09",
  "freebies": {
   "last_check": 1796846552.5177522,
@@ -10664,7 +10671,6 @@
   "24e3e2aa387d830d": 1796141065.0186863,
   "24fc0c0d53386287": 1795712454.4846113,
   "25015c8c08cd3c9b": 1796270596.1304288,
-  "2522113466fe5413": 1795642261.1445022,
   "253346d74752fa9e": 1796398287.7048728,
   "254a8f3aa9a4e8df": 1795876253.637333,
   "25a07b1c7ad59d2c": 1795779056.4356866,
@@ -12437,7 +12443,6 @@
   "f2ba7587d9483915": 1796212887.3346848,
   "f2d4370ba5d7341c": 1796238338.2422905,
   "f2e2612f9f22d94e": 1796713286.5757148,
-  "f2f08b026dce8b99": 1795642261.1445022,
   "f2f4098b2ec0b8ce": 1795915872.9842534,
   "f306a6f0b61a467e": 1796504452.7100775,
   "f32c97f0989344e8": 1796328055.938683,
@@ -16431,22 +16436,20 @@
  "tag_hints": {
   "Mezha": [
    "apple",
+   "apple vision pro",
    "chatgpt",
    "gemini",
    "google",
    "iphone",
-   "kodak",
    "mirage 2000",
    "motorola",
    "openai",
-   "spotify",
+   "youtube",
    "авіація",
    "балістика",
    "боєприпаси",
-   "бізнес",
    "винищувачі",
    "відео",
-   "кібератаки",
    "кіно",
    "новини",
    "оборонка",
@@ -16454,7 +16457,6 @@
    "розробка",
    "смартфони",
    "софт",
-   "технології",
    "трейлери",
    "україна",
    "франція",
