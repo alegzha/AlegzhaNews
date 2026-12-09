@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1796826679.8739076
+  },
+  "src:software|Bloomberg|https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss": {
+   "detail": "https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
+   "label": "Джерело «Bloomberg» не працює",
+   "sent": 0,
+   "since": 1796826682.355947
+  }
+ },
  "daily_digest_date": "2026-12-08",
  "freebies": {
   "last_check": 1796825024.9376464,
@@ -38,7 +51,7 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-09 14:03 UTC",
+  "at": "2026-12-09 14:35 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
@@ -9181,7 +9194,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Справу продюсера Scrubs Еріка Вайнберга щодо сексуальних злочинів передали до суду присяжних</b>\n\nСправа продюсера Scrubs Еріка Вайнберга, якого звинувачують у 23 сексуальних злочинах, нарешті передана до суду присяжних. Якщо його визнають винним, йому загрожує довічне ув&#x27;язнення. Захист стверджує, що всі контакти були добровільними, тоді як обвинувачення заперечує це.\n\n🔗 <a href=\"https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/\">Deadline</a> · #кіно_і_серіали #Scrubs",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/",
     "orig": "‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial Goes To Jury; Faces Life Behind Bars If Found Guilty"
@@ -9195,7 +9207,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Nvidia позивають у суді через повторне призначення Дженсена Хуанга CEO</b>\n\nАкціонер Роб Дженніс подав позов проти Nvidia та Дженсена Хуанга через його повернення на посаду CEO невдовзі після відставки. Причиною звільнення був зв&#x27;язок Хуанга з Еліс Хуанг, яку вважають агентом китайської розвідки. Позивач стверджує, що рада директорів проігнорувала ризики для нацбезпеки США та діяла під тиском Дональда Трампа.\n\n🔗 <a href=\"https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/\">PC Gamer</a> · #ігри #Nvidia",
     "kind": "photo",
     "link": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
     "orig": "Nvidia is being sued for rehiring Jensen Huang as CEO"
@@ -10036,6 +10047,34 @@
     "link": "https://github.com/mksglu/context-mode",
     "orig": "mksglu/context-mode"
    }
+  ],
+  [
+   1796826747.7652302,
+   8264,
+   "🎮",
+   "Sony припинить виробництво фізичних дисків для PlayStation у 2028 році",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>Sony припинить виробництво фізичних дисків для PlayStation у 2028 році</b>\n\nSony встановила дедлайн для замовлення дисків для нових ігор до 1 грудня 2027 року, після чого фізичне виробництво припиниться. Компанія пояснює це переходом користувачів на цифрові носії, проте запропонує варіант із кодом у коробці. Розробники та представники Iam8bit і PM Studios висловили розчарування через загрозу збереженню ігор.\n\n🔗 <a href=\"https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games\">GamesIndustry.biz</a> · #ігри #Sony #PlayStation",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+    "orig": "Sony issues deadline for publishers to order discs for new PlayStation games"
+   }
+  ],
+  [
+   1796826922.1202786,
+   8265,
+   "💾",
+   "Вийшов локальний AI-інструмент locally-uncensored v3.1.6",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Вийшов локальний AI-інструмент locally-uncensored v3.1.6</b>\n\nРеліз оновлення v3.1.6 для локальної ШІ-студії locally-uncensored додав підтримку моделей Qwen 4 та виправив встановлення моделі зображень на Mac. Застосунок поєднує чат, генерацію зображень і відео, а також агент для кодування на вашому ПК без потреби у Docker.\n\n🔗 <a href=\"https://github.com/PurpleDoubleD/locally-uncensored\">GitHub Trending</a> · #софт #AI",
+    "kind": "photo",
+    "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "orig": "PurpleDoubleD/locally-uncensored"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10099,9 +10138,9 @@
    1796751260.347611
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
-   1796729894.2168434,
    1796742165.909117,
-   1796805470.8680396
+   1796805470.8680396,
+   1796826747.765465
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
    1796797954.6182082
@@ -10274,7 +10313,6 @@
    1794843085.3208008
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1796740421.2050626,
    1796742291.6424735,
    1796744150.9645426,
    1796745820.3001568,
@@ -10282,7 +10320,8 @@
    1796819676.771948,
    1796821355.9514558,
    1796823343.1552022,
-   1796825015.2251105
+   1796825015.2251105,
+   1796826922.1205049
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1796736688.6808195,
@@ -10303,6 +10342,7 @@
   "007341931ad5a18f": 1796603627.6889856,
   "009cc934e5c147a4": 1796443346.1033034,
   "00a6e9594966e5f7": 1796574653.2131767,
+  "00bd9b477b9dab7d": 1796826922.1204534,
   "00c06aae5a247a06": 1795710727.4164388,
   "00c8fb00a9fa68ff": 1795645889.279715,
   "010343c7d92430c0": 1795669286.2717159,
@@ -10601,7 +10641,6 @@
   "25bbbf9dd4df008b": 1796795763.718822,
   "25f49afe1849678f": 1795687253.9996643,
   "25ff0d7ae200df80": 1796677355.3033068,
-  "260c73494527473d": 1795615515.6560812,
   "26124ff4aaacb65a": 1796823343.1551573,
   "26189f1476516a05": 1796682684.8470383,
   "261ee2957be1b785": 1796776277.9766858,
@@ -10810,6 +10849,7 @@
   "3f9219a2ed4783a8": 1795969853.7698855,
   "3f99f45eabcbd392": 1795633258.3978205,
   "3fb2a65184671418": 1795815053.1218767,
+  "3fcf8f4726f6497a": 1796826747.7654128,
   "3ff7ef0877f7a670": 1796275932.1941073,
   "4006d10608100a50": 1796614260.2743967,
   "402be7f3a2b494a1": 1796025965.1834612,
@@ -11484,7 +11524,6 @@
   "8fc2392aaabd2756": 1796744114.4852161,
   "8fedab23097aadf4": 1796734858.747385,
   "902ba8925574cd2f": 1795634649.746373,
-  "902f7c19265441ea": 1795615427.6747346,
   "9080296097697050": 1795710657.9819598,
   "90981920ded055c2": 1795966733.611824,
   "9098354dea47dae6": 1796079760.4949353,
@@ -12299,6 +12338,7 @@
   "eb761367cc91fa81": 1796731388.6862535,
   "eb9ff7bb3fe70efa": 1796564187.5565598,
   "ebe66e19cb62cf64": 1795743085.2598617,
+  "ebeb586a2e53537b": 1796826684.7854528,
   "ec1c1aa1f7836a40": 1796556653.9887512,
   "ec3b0081bbf6e450": 1796214658.2229302,
   "ec92a40cebb290e6": 1796065255.7573802,
@@ -12928,7 +12968,7 @@
   ],
   "artists_checked": 1796816002.04258,
   "blocked_until": 1796814273.0409055,
-  "cursor": 33,
+  "cursor": 43,
   "digest_week": "2026-W49",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13709,8 +13749,8 @@
    "Distorted Sound": 3,
    "Eurogamer": 4,
    "GameSpot": 3,
-   "GamesIndustry.biz": 6,
-   "GitHub Trending": 17,
+   "GamesIndustry.biz": 7,
+   "GitHub Trending": 18,
    "Hugging Face": 1,
    "IGN": 2,
    "ITC.ua": 24,
@@ -13736,9 +13776,9 @@
   "translators": {
    "DeepL": 19,
    "gemini-flash-latest": 10,
-   "gemini-flash-lite-latest": 62,
+   "gemini-flash-lite-latest": 63,
    "gemma-4-26b-a4b-it": 40,
-   "gemma-4-31b-it": 115
+   "gemma-4-31b-it": 116
   },
   "week": "2026-W50"
  },
@@ -16173,11 +16213,6 @@
    "Tabletop Simulator",
    1796564113.5744703
   ],
-  "q:tanuki pon's summer": [
-   3218570,
-   "TANUKI: Pon's Summer",
-   1794232937.79644
-  ],
   "q:teasing": [
    0,
    "",
@@ -16474,14 +16509,6 @@
   1796825014.3030925
  ],
  "titles": [
-  [
-   1796653878.3524003,
-   "Софт з'їв світ. Тепер він помирає з голоду"
-  ],
-  [
-   1796653914.6696732,
-   "Shudder To Think to release first new album in 30 years"
-  ],
   [
    1796655772.151509,
    "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers"
@@ -17261,17 +17288,17 @@
   [
    1796825015.2250636,
    "mksglu/context-mode"
+  ],
+  [
+   1796826747.7654152,
+   "Sony issues deadline for publishers to order discs for new PlayStation games"
+  ],
+  [
+   1796826922.120456,
+   "PurpleDoubleD/locally-uncensored"
   ]
  ],
  "titles_uk": [
-  [
-   1796653878.3524015,
-   "Софт з'їв світ. Тепер він помирає з голоду"
-  ],
-  [
-   1796653914.6696742,
-   "Shudder To Think випустять перший новий альбом за 30 років"
-  ],
   [
    1796655772.1515098,
    "Epic Games не відмовиться від використання ШІ у Fortnite попри критику"
@@ -18051,6 +18078,14 @@
   [
    1796825015.2250655,
    "З'явився безкоштовний локальний плагін Context Mode для 11 кодинг-агентів"
+  ],
+  [
+   1796826747.765416,
+   "Sony припинить виробництво фізичних дисків для PlayStation у 2028 році"
+  ],
+  [
+   1796826922.1204567,
+   "Вийшов локальний AI-інструмент locally-uncensored v3.1.6"
   ]
  ],
  "ukrainian": {
