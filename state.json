@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1796826679.8739076
-  },
-  "src:software|Bloomberg|https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss": {
-   "detail": "https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
-   "label": "Джерело «Bloomberg» не працює",
-   "sent": 0,
-   "since": 1796826682.355947
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-08",
  "freebies": {
   "last_check": 1796825024.9376464,
@@ -51,44 +38,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-09 14:35 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-09 15:06 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796137321.3317962,
-   7486,
-   "🎮",
-   "Створення найамбітнішої та найзаслуженіше задизлайканої кампанії Call of Duty",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/call-of-duty/the-making-of-infinite-warfare-call-of-dutys-most-daring-and-downvoted-campaign-i-think-that-the-folks-at-infinity-ward-probably-thought-i-was-a-little-crazy-when-i-came-in/",
-    "orig": "The making of Infinite Warfare, Call of Duty's most daring and downvoted campaign: 'I think that the folks at Infinity Ward probably thought I was a little crazy when I came in'"
-   }
-  ],
-  [
-   1796137423.769627,
-   7487,
-   "🎮",
-   "Nintendo оголосила дату виходу Kirby and the World Beyond",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/kirby-and-the-world-beyond-nintendo-switch-2-release-date-announced/",
-    "orig": "Kirby and the World Beyond Officially Gets a Release Date From Nintendo"
-   }
-  ],
   [
    1796139095.0561552,
    7488,
@@ -9220,7 +9182,6 @@
    "Neformat",
    {
     "also": [],
-    "caption": "🤘 <b>Гурт Corrupticide випустив дебютне демо</b>\n\nКиївський метал-гурт представив свій дебютний реліз — демо &quot;WRECKFACE&#x27;26&quot;. Робота вийшла 17 жовтня на лейблі Deepswarming Bloodmagic. Музика Corrupticide поєднує елементи thrash metal, sludge та deat\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28493-gurt-corrupticide-vipustiv-debyutne-demo.html\">Neformat</a> · #музика",
     "kind": "photo",
     "link": "https://www.neformat.com.ua/news/28493-gurt-corrupticide-vipustiv-debyutne-demo.html",
     "orig": "Гурт Corrupticide випустив дебютне демо"
@@ -9234,7 +9195,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Coyote Vs. Acme вийде на стрімінгу Paramount+ 18 грудня</b>\n\nГібридний анімаційний фільм Coyote Vs. Acme вийде на Paramount+ уже 18 грудня після успішного кінопрокату зі зборами у $124 млн. Стрічка режисера Дейва Гріна, яку Warner Bros. раніше зняла з релізу, нещодавно отримала номінацію на «Золотий глобус» як найкращий повнометражний анімаційний фільм.\n\n🔗 <a href=\"https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/\">Deadline</a> · #кіно_і_серіали #CoyoteVsAcme #ParamountPlus",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
     "orig": "‘Coyote Vs. Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom"
@@ -10075,6 +10035,34 @@
     "link": "https://github.com/PurpleDoubleD/locally-uncensored",
     "orig": "PurpleDoubleD/locally-uncensored"
    }
+  ],
+  [
+   1796828760.6302469,
+   8266,
+   "🎮",
+   "Наймасштабніший турнір Magic у форматі Pauper продовжує бити рекорди",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Наймасштабніший турнір Magic у форматі Pauper продовжує бити рекорди</b>\n\nОстанній турнір «Paupergeddon» зібрав понад 1 200 гравців, перевершивши за кількістю учасників чемпіонат з формату «Vintage», що проходив одночасно, та продемонструвавши зростання популярності формату «Pauper» у грі «Magic».\n\n🔗 <a href=\"https://www.polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results/\">Polygon</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results/",
+    "orig": "Magic's Biggest Pauper Event Keeps Breaking Records"
+   }
+  ],
+  [
+   1796828805.7340524,
+   8267,
+   "💾",
+   "LangBot допомагає створювати ШІ-ботів для месенджерів",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>LangBot допомагає створювати ШІ-ботів для месенджерів</b>\n\nLangBot — це open-source платформа для створення ШІ-ботів у месенджерах. Вона підключає великі мовні моделі до Telegram, Discord, Slack та WeChat. Інструмент підтримує інтеграцію з DeepSeek, Dify, n8n та сумісний із кодинг-агентами на кшталт Claude Code й Cursor.\n\n🔗 <a href=\"https://github.com/langbot-app/LangBot\">GitHub Trending</a> · #софт #LangBot",
+    "kind": "photo",
+    "link": "https://github.com/langbot-app/LangBot",
+    "orig": "langbot-app/LangBot"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10175,12 +10163,12 @@
    1796740288.513215
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1796738499.480001,
    1796745786.576197,
    1796747548.0955508,
    1796812462.3689542,
    1796821304.9250948,
-   1796823187.651569
+   1796823187.651569,
+   1796828760.630563
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1796751299.8558145,
@@ -10313,7 +10301,6 @@
    1794843085.3208008
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1796742291.6424735,
    1796744150.9645426,
    1796745820.3001568,
    1796747561.9174194,
@@ -10321,7 +10308,8 @@
    1796821355.9514558,
    1796823343.1552022,
    1796825015.2251105,
-   1796826922.1205049
+   1796826922.1205049,
+   1796828805.734324
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1796736688.6808195,
@@ -10399,7 +10387,6 @@
   "06b96ab8c759e254": 1796340768.4692912,
   "06c06cf8f23def0a": 1796036453.8954287,
   "06e963772d71e116": 1796628682.2199183,
-  "07527e261ff6ef81": 1795618956.136207,
   "0785878c4653d893": 1796101258.6613348,
   "078aa0695adc631e": 1796158857.9309564,
   "07ce8735924a4961": 1796007661.6688015,
@@ -10442,7 +10429,6 @@
   "0cbec05b3dfd74b3": 1796635931.921849,
   "0cd41fa204c143da": 1796810652.5565717,
   "0cfdebf01985bbfe": 1796670101.370889,
-  "0d326992d138e908": 1795618958.7922657,
   "0d3b4e8fb91544a6": 1795865466.082557,
   "0d49665e267d6472": 1796752881.657582,
   "0d4d9a0bd6afe18a": 1796205998.254521,
@@ -10540,7 +10526,6 @@
   "1892b127ca8ef8d1": 1796234602.2398515,
   "18c92fa79451a347": 1795705253.6833642,
   "18d292f4dc73f2a7": 1796131888.7593453,
-  "1913dfb7bb07e41b": 1795618855.8470001,
   "1940970bbfa36e92": 1795775478.90651,
   "194ec7c18d00bee5": 1796770874.2768822,
   "1955fab886ff1783": 1795876274.4424307,
@@ -10654,6 +10639,7 @@
   "26e7babb641463a0": 1796140858.431913,
   "2740d77c8d35b53e": 1795737873.7790158,
   "2749d460911f018d": 1795655039.1444461,
+  "27841687e7bcb41c": 1796828805.734259,
   "27b22805b56e061e": 1796121054.8629394,
   "280892f4637cd23c": 1796605797.0006201,
   "2820b67210a98c89": 1796175126.4106383,
@@ -10871,6 +10857,7 @@
   "41cd94cc041eeab5": 1796760061.684406,
   "41ecb2ee21aa8551": 1795845676.4531631,
   "4202d90dffd8dcb1": 1796693517.7979238,
+  "4217fe6055b0ed8c": 1796828458.2609634,
   "422cc386062dd368": 1796346328.7477171,
   "427c7ac9ac8a997e": 1796149901.794094,
   "42d2a60bf4fd8aa4": 1795681956.8202906,
@@ -10994,7 +10981,6 @@
   "5016cd22062fa6b2": 1795631496.7819285,
   "50316c0943009f62": 1796304667.6216412,
   "5032a5d00ee60620": 1796589055.3830798,
-  "508ca360badf49f3": 1795618855.8470001,
   "508fed90c4c940a3": 1796393178.9300473,
   "50e3970c89ef50e3": 1796806878.7542663,
   "510b3396ef62740b": 1795907023.3875637,
@@ -11072,7 +11058,6 @@
   "58c5925ab40c9fa0": 1796472096.561645,
   "58e0a24cf4683c43": 1795624356.7313986,
   "590f875c6cb5442a": 1796236259.2430966,
-  "591986f133c1bed0": 1795618855.8470001,
   "59285571b3fe25fa": 1796265372.0311615,
   "59353a3560d59063": 1796211147.3099484,
   "595111f0a8364d8c": 1796029279.9744334,
@@ -11193,6 +11178,7 @@
   "65833f23e5301909": 1796214747.0480921,
   "65a8af26b32e3f59": 1796517362.8287022,
   "65ace34438b1e3f2": 1796083340.404211,
+  "65b6039e51610081": 1796828458.2609634,
   "65bafebf74150d09": 1796448726.3025517,
   "65fff8e2221069a5": 1795753905.4793603,
   "660174278d83cfee": 1796171453.970679,
@@ -11348,6 +11334,7 @@
   "78c1baf4d97f55fa": 1796808657.0623143,
   "78ce70916882a055": 1795735975.9785287,
   "78d43e6f010eb15b": 1796079819.5135252,
+  "78deac6d16e15d71": 1796828760.630516,
   "78e64b5cf05f1902": 1796119280.8988621,
   "790e9d3eab70a00b": 1795783527.0606585,
   "79670af658dc6fa2": 1796608879.628239,
@@ -11750,7 +11737,6 @@
   "aaae9a633aacd18e": 1796792555.5803566,
   "aac7accecd32d60f": 1795962655.7834086,
   "aae2e9cb3a6079a5": 1796716916.189568,
-  "aaf592fe25aeb117": 1795618855.8470001,
   "aafe96da93afb818": 1796736988.4753187,
   "ab51b1e014790d18": 1796439787.725596,
   "ab5a3bd9f7e4db9b": 1796607128.0501423,
@@ -11859,11 +11845,11 @@
   "b52945ede72e32f0": 1796776335.4421775,
   "b54a087ab0b53d3f": 1795910735.7115223,
   "b55491e62333e42c": 1796488410.8728938,
-  "b56b0e5ed4d80e74": 1795618855.8470001,
   "b5a8ede0676ef635": 1796076090.853268,
   "b5b617d839538bb4": 1796796402.1911793,
   "b5bb3790a27d4fe5": 1795620660.2160394,
   "b5bdf62d3db546a6": 1795818890.8546443,
+  "b5be8c8d1b786c08": 1796828458.2609634,
   "b5ef90f783097740": 1795820514.60231,
   "b615716f3bb2674f": 1796760148.9126072,
   "b615a4440f650e73": 1796122886.758791,
@@ -12126,7 +12112,6 @@
   "d2471ead7a45b4d2": 1796517282.145285,
   "d278da857f3bacfe": 1795870853.9486477,
   "d287a1dfc5b694e9": 1796187780.2874703,
-  "d296c7abf457a6d2": 1795618885.3987021,
   "d2ac373c69f45b03": 1796704256.9017835,
   "d2ac848889566721": 1796646688.7762256,
   "d2b43976e57e8460": 1795620660.2160394,
@@ -12183,7 +12168,6 @@
   "d93da51b7f7c8382": 1796574653.2131767,
   "d942c420ebfdb4a4": 1796743879.6363156,
   "d95810ec9a62a13e": 1796754674.4385083,
-  "d977689feae866ed": 1795618855.8470001,
   "d98baa9ef4b6a14c": 1796706229.6122823,
   "d9a2b1084c8a7136": 1796022248.9170778,
   "d9a8a3f7e8f61eef": 1796729480.1128469,
@@ -12255,6 +12239,7 @@
   "e1b8e2ab2274444e": 1796405455.3906581,
   "e1c7a91593a4c4be": 1796528114.6988235,
   "e1dd17305ede8a3a": 1796148061.061062,
+  "e1f06fbd9455abf7": 1796828458.2609634,
   "e201b10857df1e58": 1795950179.4260194,
   "e23077f18bededf8": 1796176899.658069,
   "e256378a87b0a3af": 1796655659.2654045,
@@ -12308,7 +12293,6 @@
   "e791bfaa06509419": 1796268700.4949381,
   "e7bfb02882470183": 1796567570.5721462,
   "e800804fb61601e4": 1796047006.8792505,
-  "e80a089effb34585": 1795618880.805241,
   "e824939d1ce039e9": 1796755409.5842667,
   "e83aa26980666e83": 1796168027.8682966,
   "e8465498af08901a": 1796342574.6027975,
@@ -12406,7 +12390,6 @@
   "f2e2612f9f22d94e": 1796713286.5757148,
   "f2f08b026dce8b99": 1795642261.1445022,
   "f2f4098b2ec0b8ce": 1795915872.9842534,
-  "f2fc0791b2639df1": 1795618855.8470001,
   "f306a6f0b61a467e": 1796504452.7100775,
   "f32c97f0989344e8": 1796328055.938683,
   "f33c8a5a78cfd7cf": 1796292085.1578448,
@@ -12485,7 +12468,6 @@
   "fbc794e75188c07c": 1796254276.1545613,
   "fbdbffd48361afd9": 1796419977.5200086,
   "fbf5f595872085c1": 1796765455.1464887,
-  "fbfc6cadeb90b464": 1795618855.8470001,
   "fc33743fbd7776ef": 1795764683.4223917,
   "fc75cdc54f380e95": 1795674703.3111424,
   "fcc9ca5a464e3470": 1796036478.679974,
@@ -12968,7 +12950,7 @@
   ],
   "artists_checked": 1796816002.04258,
   "blocked_until": 1796814273.0409055,
-  "cursor": 43,
+  "cursor": 53,
   "digest_week": "2026-W49",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13730,7 +13712,7 @@
    "Eurogamer": 1,
    "IGN": 4,
    "IndieWire": 2,
-   "Insider Gaming": 23,
+   "Insider Gaming": 27,
    "Loudwire": 1,
    "PC Gamer": 2,
    "Polygon": 29,
@@ -13750,7 +13732,7 @@
    "Eurogamer": 4,
    "GameSpot": 3,
    "GamesIndustry.biz": 7,
-   "GitHub Trending": 18,
+   "GitHub Trending": 19,
    "Hugging Face": 1,
    "IGN": 2,
    "ITC.ua": 24,
@@ -13765,7 +13747,7 @@
    "PC Gamer": 8,
    "Pitchfork": 3,
    "PlayUA": 2,
-   "Polygon": 14,
+   "Polygon": 15,
    "Product Hunt": 1,
    "Rock Paper Shotgun": 6,
    "The Decoder": 7,
@@ -13774,11 +13756,11 @@
    "Variety": 16
   },
   "translators": {
-   "DeepL": 19,
+   "DeepL": 21,
    "gemini-flash-latest": 10,
-   "gemini-flash-lite-latest": 63,
+   "gemini-flash-lite-latest": 64,
    "gemma-4-26b-a4b-it": 40,
-   "gemma-4-31b-it": 116
+   "gemma-4-31b-it": 117
   },
   "week": "2026-W50"
  },
@@ -14407,6 +14389,31 @@
    0,
    "",
    1796725886.7418618
+  ],
+  "q:biggest pauper": [
+   0,
+   "",
+   1796828484.549386
+  ],
+  "q:biggest pauper event": [
+   0,
+   "",
+   1796828484.0345073
+  ],
+  "q:biggest pauper event keeps": [
+   0,
+   "",
+   1796828483.5394337
+  ],
+  "q:biggest pauper event keeps breaking": [
+   0,
+   "",
+   1796828483.0381157
+  ],
+  "q:biggest pauper event keeps breaking records": [
+   0,
+   "",
+   1796828482.543359
   ],
   "q:black forest": [
    523070,
@@ -15393,6 +15400,26 @@
    "",
    1796725884.1405213
   ],
+  "q:magic's biggest pauper": [
+   0,
+   "",
+   1796828481.9600446
+  ],
+  "q:magic's biggest pauper event": [
+   0,
+   "",
+   1796828481.432881
+  ],
+  "q:magic's biggest pauper event keeps": [
+   0,
+   "",
+   1796828480.934831
+  ],
+  "q:magic's biggest pauper event keeps breaking": [
+   0,
+   "",
+   1796828480.4259188
+  ],
   "q:major 2026 playoffs pick'ems predictions": [
    0,
    "",
@@ -15612,6 +15639,21 @@
    0,
    "",
    1796742093.8418188
+  ],
+  "q:pauper event keeps": [
+   0,
+   "",
+   1796828486.0756073
+  ],
+  "q:pauper event keeps breaking": [
+   0,
+   "",
+   1796828485.581148
+  ],
+  "q:pauper event keeps breaking records": [
+   0,
+   "",
+   1796828485.0435297
   ],
   "q:penguin colony": [
    3695930,
@@ -16510,14 +16552,6 @@
  ],
  "titles": [
   [
-   1796655772.151509,
-   "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers"
-  ],
-  [
-   1796655774.1965966,
-   "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace"
-  ],
-  [
    1796657542.746278,
    "More than 200 game studios have closed in the past four years, with 89% in North America and Europe"
   ],
@@ -17296,17 +17330,17 @@
   [
    1796826922.120456,
    "PurpleDoubleD/locally-uncensored"
+  ],
+  [
+   1796828760.6305175,
+   "Magic's Biggest Pauper Event Keeps Breaking Records"
+  ],
+  [
+   1796828805.7342603,
+   "langbot-app/LangBot"
   ]
  ],
  "titles_uk": [
-  [
-   1796655772.1515098,
-   "Epic Games не відмовиться від використання ШІ у Fortnite попри критику"
-  ],
-  [
-   1796655774.1965976,
-   "70 організацій з Європи об’єднались для розробки опенсорс-альтернативи Google Workspace"
-  ],
   [
    1796657542.746279,
    "Понад 200 ігрових студій закрилися за останні чотири роки"
@@ -18086,6 +18120,14 @@
   [
    1796826922.1204567,
    "Вийшов локальний AI-інструмент locally-uncensored v3.1.6"
+  ],
+  [
+   1796828760.6305184,
+   "Наймасштабніший турнір Magic у форматі Pauper продовжує бити рекорди"
+  ],
+  [
+   1796828805.7342615,
+   "LangBot допомагає створювати ШІ-ботів для месенджерів"
   ]
  ],
  "ukrainian": {
@@ -20626,7 +20668,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796825024.515271,
+  "last_check": 1796828814.3970077,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
