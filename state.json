@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
-   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Kerrang!» не працює",
-   "sent": 0,
-   "since": 1796878872.7838454
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-09",
  "freebies": {
   "last_check": 1796877590.605947,
@@ -48,44 +41,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-10 05:04 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-10 05:33 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemma-4-31b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796189544.4800909,
-   7546,
-   "🤘",
-   "Children Of Bodom не планують записувати нову музику без Алексі Лайхо",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/news/children-of-bodom-rule-out-new-music-without-alexi-laiho-2026",
-    "orig": "Children Of Bodom rule out new music without late frontman Alexi Laiho, despite recent reunion"
-   }
-  ],
-  [
-   1796189572.3322222,
-   7547,
-   "🤘",
-   "Вокаліст Yes Джон Девісон вшанував пам'ять Джона Лоджа з The Moody Blues",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/bands-artists/yes-jon-davison-tribute-moody-blues-john-lodge",
-    "orig": "Yes’ Jon Davison on returning to bass in memory of Moody Blues’ John Lodge, his father-in-law"
-   }
-  ],
   [
    1796191279.0895355,
    7548,
@@ -9238,7 +9204,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Наймасштабніший турнір Magic у форматі Pauper продовжує бити рекорди</b>\n\nОстанній турнір «Paupergeddon» зібрав понад 1 200 гравців, перевершивши за кількістю учасників чемпіонат з формату «Vintage», що проходив одночасно, та продемонструвавши зростання популярності формату «Pauper» у грі «Magic».\n\n🔗 <a href=\"https://www.polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results/",
     "orig": "Magic's Biggest Pauper Event Keeps Breaking Records"
@@ -9252,7 +9217,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>LangBot допомагає створювати ШІ-ботів для месенджерів</b>\n\nLangBot — це open-source платформа для створення ШІ-ботів у месенджерах. Вона підключає великі мовні моделі до Telegram, Discord, Slack та WeChat. Інструмент підтримує інтеграцію з DeepSeek, Dify, n8n та сумісний із кодинг-агентами на кшталт Claude Code й Cursor.\n\n🔗 <a href=\"https://github.com/langbot-app/LangBot\">GitHub Trending</a> · #софт #LangBot",
     "kind": "photo",
     "link": "https://github.com/langbot-app/LangBot",
     "orig": "langbot-app/LangBot"
@@ -9550,7 +9514,12 @@
    "Anthropic випустила посібник по впровадженню ШІ-агентів у бізнес",
    "ITC.ua",
    {
-    "also": [],
+    "also": [
+     [
+      "Bloomberg",
+      "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations"
+     ]
+    ],
     "caption": "🤖 <b>Anthropic випустила посібник по впровадженню ШІ-агентів у бізнес</b>\n\nКомпанія Anthropic опублікувала детальний посібник про те, як компанії можуть довести ШІ-агента від ідеї до промислової експлуатації.\n\n🔗 <a href=\"https://highload.tech/uk/anthropic-vypustyla-posibnyk-iz-vprovadzhennya-shi-ahentiv-u-biznes/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/anthropic-vypustyla-posibnyk-iz-vprovadzhennya-shi-ahentiv-u-biznes/#new_tab",
@@ -10098,6 +10067,34 @@
     "link": "https://www.loudersound.com/bands-artists/queen-budapest-brian-may-roger-taylor-interview",
     "orig": "Queen: Making history behind the Iron Curtain, and the final shows with Freddie Mercury"
    }
+  ],
+  [
+   1796880757.9460566,
+   8331,
+   "🤘",
+   "Bring Me The Horizon та Sega Bodega випустили трек PROTOTYPE для Sonic The Hedgehog 4",
+   "ThePRP",
+   {
+    "also": [],
+    "caption": "⭐ 🤘 <b>Bring Me The Horizon та Sega Bodega випустили трек PROTOTYPE для Sonic The Hedgehog 4</b>\n🎧 Слухати: <a href=\"https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20%26%20Sega%20Bodega%20PROTOTYPE\">Spotify</a> · <a href=\"https://music.youtube.com/search?q=Bring%20Me%20The%20Horizon%20%26%20Sega%20Bodega%20PROTOTYPE\">YouTube Music</a>\n\nБританський гурт Bring Me The Horizon разом із діджеєм Sega Bodega представили нову пісню PROTOTYPE. Трек написаний для четвертої частини кіноадаптації Sonic The Hedgehog, прем&#x27;єра якої запланована на 19 березня.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/09/news/bring-me-the-horizon-sega-bodega-debut-new-track-prototype-for-sonic-the-hedgehog-4/\">ThePRP</a> · #музика #BringMeTheHorizon #SonicTheHedgehog",
+    "kind": "photo",
+    "link": "https://www.theprp.com/2026/12/09/news/bring-me-the-horizon-sega-bodega-debut-new-track-prototype-for-sonic-the-hedgehog-4/",
+    "orig": "Bring Me The Horizon & Sega Bodega Debut New Track “PROTOTYPE” For ‘Sonic The Hedgehog 4’"
+   }
+  ],
+  [
+   1796880829.136894,
+   8332,
+   "🤘",
+   "Sol Invicto поповнили склад учасниками Will Haven та With A Vengeance",
+   "ThePRP",
+   {
+    "also": [],
+    "caption": "🤘 <b>Sol Invicto поповнили склад учасниками Will Haven та With A Vengeance</b>\n\nДо гурту Sol Invicto приєдналися басист Адрієн Контрерас із Will Haven та гітарист Ксандер Реймонд Чарльз із With A Vengeance. Колектив готує кілька нових проєктів, зокрема перший том альбому Vault Of Shadows, який вийде на стрімінгах 18 грудня.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/09/news/sol-invicto-deftones-etc-welcome-will-haven-with-a-vengeance-members-to-their-lineup/\">ThePRP</a> · #музика #SolInvicto",
+    "kind": "photo",
+    "link": "https://www.theprp.com/2026/12/09/news/sol-invicto-deftones-etc-welcome-will-haven-with-a-vengeance-members-to-their-lineup/",
+    "orig": "Sol Invicto (Deftones, Etc.) Welcome Will Haven & With A Vengeance Members To Their Lineup"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10320,8 +10317,8 @@
    1796454218.6215124
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
-   1796693517.79796,
-   1796700749.0286717
+   1796880758.3843699,
+   1796880829.1371615
   ],
   "software|AIN.ua|https://ain.ua/feed/": [
    1796817696.352831
@@ -10602,6 +10599,7 @@
   "1da4e539b8545365": 1796430954.4207952,
   "1db6f1cb09bbbdac": 1795998469.5699933,
   "1e01a451196fac47": 1796164400.7694528,
+  "1e1b2c1f2e46f043": 1796880829.137117,
   "1e2056fc90499fc5": 1796740421.205017,
   "1e7fb100a6b4ec02": 1796861085.0020618,
   "1e874fd7ac65feb2": 1796209314.4694734,
@@ -10840,6 +10838,7 @@
   "3a7e6e08c98e839a": 1795826121.3970587,
   "3a8053a45b00673f": 1796459514.8873749,
   "3aa83a1e0060c539": 1796137256.3898299,
+  "3ad12c811db25fac": 1796880758.3843105,
   "3ade1228f75e6a6f": 1796248924.0978765,
   "3b1b50b3f0a33966": 1796013120.7848132,
   "3b55b961a777f70d": 1796720569.9895062,
@@ -11607,6 +11606,7 @@
   "9706c9c6bb79e458": 1795977077.3813238,
   "9709dc0dd7049ede": 1796490060.665636,
   "97304d085f6678a1": 1796871722.3291564,
+  "975de5cd7006e6e6": 1796880671.4492736,
   "97731e6dbc437772": 1795721474.903365,
   "97d8d2c641910ab0": 1796148061.061062,
   "97db8b829f4fe70c": 1796171453.970679,
@@ -12069,7 +12069,6 @@
   "c977d8c32f9fd33f": 1796128316.2002938,
   "c97c094e003597e3": 1795842094.5620127,
   "c99210420aef6704": 1796297537.3114529,
-  "c9985973c018563c": 1795671132.8848176,
   "c9c49e41790e6606": 1796583688.8547812,
   "c9f8fdc0fab225e8": 1796729973.8965993,
   "ca3e5da8b220b6b4": 1796355152.1811748,
@@ -12536,7 +12535,6 @@
   "ff506e855d38b93a": 1796651275.6727355,
   "ff532b3da484946c": 1796239884.819281,
   "ff5951a88fdd23d3": 1796306541.7277098,
-  "ff5e1732826841b2": 1795671054.2848847,
   "ff5e3e51a3ff2250": 1796387457.0652864,
   "ff792edd5676326c": 1795797055.9880111,
   "ff7fdf61d2bb8ec3": 1796218257.1864674,
@@ -13793,7 +13791,7 @@
    "Product Hunt": 1,
    "Rock Paper Shotgun": 6,
    "The Decoder": 10,
-   "ThePRP": 3,
+   "ThePRP": 5,
    "VGC": 5,
    "Variety": 20
   },
@@ -13802,7 +13800,7 @@
    "gemini-flash-latest": 14,
    "gemini-flash-lite-latest": 72,
    "gemma-4-26b-a4b-it": 45,
-   "gemma-4-31b-it": 149
+   "gemma-4-31b-it": 151
   },
   "week": "2026-W50"
  },
@@ -16415,10 +16413,6 @@
  ],
  "titles": [
   [
-   1796707888.2470584,
-   "Hannah Waddingham Praises ‘Ted Lasso’ Writers Room For “Wonderful Twist” That Challenged Rebecca In Season 4 — Golden Globe Reactions"
-  ],
-  [
    1796709708.3295162,
    "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video"
   ],
@@ -17213,13 +17207,17 @@
   [
    1796879080.8421357,
    "Queen: Making history behind the Iron Curtain, and the final shows with Freddie Mercury"
+  ],
+  [
+   1796880758.3843133,
+   "Bring Me The Horizon & Sega Bodega Debut New Track “PROTOTYPE” For ‘Sonic The Hedgehog 4’"
+  ],
+  [
+   1796880829.1371186,
+   "Sol Invicto (Deftones, Etc.) Welcome Will Haven & With A Vengeance Members To Their Lineup"
   ]
  ],
  "titles_uk": [
-  [
-   1796707888.247059,
-   "Ганна Веддінгем прокоментувала номінацію на «Золотий глобус» за Ted Lasso"
-  ],
   [
    1796709708.3295171,
    "FKA twigs стала головною прикрасою кліпу Don Toliver «Vogue»"
@@ -18015,6 +18013,14 @@
   [
    1796879080.8421364,
    "Queen: творення історії за залізною завісою та останні шоу з Фредді Меркюрі"
+  ],
+  [
+   1796880758.3843174,
+   "Bring Me The Horizon та Sega Bodega випустили трек PROTOTYPE для Sonic The Hedgehog 4"
+  ],
+  [
+   1796880829.137119,
+   "Sol Invicto поповнили склад учасниками Will Haven та With A Vengeance"
   ]
  ],
  "ukrainian": {
