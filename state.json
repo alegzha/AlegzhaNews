@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
+   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Kerrang!» не працює",
+   "sent": 0,
+   "since": 1796878872.7838454
+  }
+ },
  "daily_digest_date": "2026-12-09",
  "freebies": {
   "last_check": 1796877590.605947,
@@ -41,43 +48,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-10 04:39 UTC",
+  "at": "2026-12-10 05:04 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 4
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796187780.287332,
-   7544,
-   "🎬",
-   "Фільм The Further Mis-Adventures of Cliff Booth зібрав $4.1 мільйона у прокат",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/",
-    "orig": "The Box Office Mis-Adventures Of ‘Cliff Booth’: Behind $4M+ Opening & Netflix’s Theatrical Prospects With Michael De Luca & Pam Abdy"
-   }
-  ],
-  [
-   1796187783.7781096,
-   7545,
-   "🎬",
-   "South Park повертається на HBO Max після закриття судового позову",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/",
-    "orig": "‘South Park’ Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped"
-   }
-  ],
   [
    1796189544.4800909,
    7546,
@@ -9230,7 +9212,6 @@
    "GamesIndustry.biz",
    {
     "also": [],
-    "caption": "🎮 <b>Sony припинить виробництво фізичних дисків для PlayStation у 2028 році</b>\n\nSony встановила дедлайн для замовлення дисків для нових ігор до 1 грудня 2027 року, після чого фізичне виробництво припиниться. Компанія пояснює це переходом користувачів на цифрові носії, проте запропонує варіант із кодом у коробці. Розробники та представники Iam8bit і PM Studios висловили розчарування через загрозу збереженню ігор.\n\n🔗 <a href=\"https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games\">GamesIndustry.biz</a> · #ігри #Sony #PlayStation",
     "kind": "photo",
     "link": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
     "orig": "Sony issues deadline for publishers to order discs for new PlayStation games"
@@ -9244,7 +9225,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Вийшов локальний AI-інструмент locally-uncensored v3.1.6</b>\n\nРеліз оновлення v3.1.6 для локальної ШІ-студії locally-uncensored додав підтримку моделей Qwen 4 та виправив встановлення моделі зображень на Mac. Застосунок поєднує чат, генерацію зображень і відео, а також агент для кодування на вашому ПК без потреби у Docker.\n\n🔗 <a href=\"https://github.com/PurpleDoubleD/locally-uncensored\">GitHub Trending</a> · #софт #AI",
     "kind": "photo",
     "link": "https://github.com/PurpleDoubleD/locally-uncensored",
     "orig": "PurpleDoubleD/locally-uncensored"
@@ -10090,6 +10070,34 @@
     "link": "https://deadline.com/2026/12/2027-sundance-film-festival-documentary-lineup-1237246381/",
     "orig": "Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletubbies"
    }
+  ],
+  [
+   1796878937.4036946,
+   8329,
+   "🤘",
+   "Bleed From Within анонсували перший фестиваль Bleed Fest",
+   "Distorted Sound",
+   {
+    "also": [],
+    "caption": "🤘 <b>Bleed From Within анонсували перший фестиваль Bleed Fest</b>\n\nГурт Bleed From Within організовує власний опен-ейр метал-фестиваль Bleed Fest, який відбудеться 24 липня 2027 року в Глазго. Окрім хедлайнерів, у складі учасників візьмуть участь Malevolence, Dying Wish, Conjurer, Vower та Gun Ghaol. Захід розрахований на 5 000 глядачів, а продаж квитків розпочнеться 11 грудня.\n\n🔗 <a href=\"https://distortedsoundmag.com/bleed-from-within-announce-inaugural-bleed-fest/\">Distorted Sound</a> · #музика #BleedFromWithin",
+    "kind": "photo",
+    "link": "https://distortedsoundmag.com/bleed-from-within-announce-inaugural-bleed-fest/",
+    "orig": "Bleed From Within announce inaugural Bleed Fest"
+   }
+  ],
+  [
+   1796879080.8419104,
+   8330,
+   "🤘",
+   "Queen: творення історії за залізною завісою та останні шоу з Фредді Меркюрі",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Queen: творення історії за залізною завісою та останні шоу з Фредді Меркюрі</b>\n\nБраян Мею та Роджер Тейлор згадують одне з останніх шоу Queen — історичний виступ угорською залізною завісою\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/queen-budapest-brian-may-roger-taylor-interview\">Metal Hammer (Louder)</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/queen-budapest-brian-may-roger-taylor-interview",
+    "orig": "Queen: Making history behind the Iron Curtain, and the final shows with Freddie Mercury"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10271,7 +10279,8 @@
   "music|Distorted Sound|https://distortedsoundmag.com/feed/": [
    1796795712.863724,
    1796860938.872172,
-   1796864508.638024
+   1796864508.638024,
+   1796878937.403983
   ],
   "music|Kerrang!|https://www.kerrang.com/feed.rss": [
    1796651179.2041593
@@ -10286,9 +10295,9 @@
    1796650311.6801887
   ],
   "music|Metal Hammer (Louder)|https://www.loudersound.com/feeds/all": [
-   1796792553.5127277,
    1796794313.0472937,
-   1796871722.3292015
+   1796871722.3292015,
+   1796879080.8421826
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1795244826.8845444
@@ -10360,7 +10369,6 @@
   "00a6e9594966e5f7": 1796574653.2131767,
   "00bd9b477b9dab7d": 1796826922.1204534,
   "00c06aae5a247a06": 1795710727.4164388,
-  "010343c7d92430c0": 1795669286.2717159,
   "018b99d7b3a28845": 1796049075.9156451,
   "01a73ee85cd7bcd9": 1795980652.585292,
   "01bac253ca4eda52": 1796522473.8507593,
@@ -10609,6 +10617,7 @@
   "1faf10aa475a92dc": 1795716058.1032677,
   "1fb256ce62b78d40": 1796209575.4558165,
   "1fc79a8e8da0e9f8": 1796873556.0391755,
+  "1fc7c6d516e28b56": 1796879080.8421335,
   "1fcb4e1a90fcf0f1": 1796666510.0293446,
   "2023aaef09710b24": 1796277686.081235,
   "2046f5e50fafe44a": 1796207617.0534685,
@@ -10663,6 +10672,7 @@
   "26e7babb641463a0": 1796140858.431913,
   "2740d77c8d35b53e": 1795737873.7790158,
   "27841687e7bcb41c": 1796828805.734259,
+  "2793495315aa2809": 1796878879.002673,
   "27b22805b56e061e": 1796121054.8629394,
   "280892f4637cd23c": 1796605797.0006201,
   "281268967b231c2a": 1796863137.9624486,
@@ -11191,7 +11201,6 @@
   "64752ff012a88f94": 1796355208.2781527,
   "6487877270d845e5": 1796137256.3898299,
   "64ad9f7c32bc5cc1": 1796256281.4913497,
-  "64ae9c8d3089c5fe": 1795669253.3576543,
   "64bafefeab6f3fda": 1795782655.4015517,
   "64c2ce54a91e644a": 1795714519.1564684,
   "64c5cccfcb0a90f9": 1796518913.1056077,
@@ -11606,7 +11615,6 @@
   "981366de325e87fa": 1795921622.5048144,
   "9860902d88ab8e6d": 1796036472.7269673,
   "9866b5e7a60968da": 1796139058.8542163,
-  "990977071bf0f6eb": 1795669406.7986114,
   "990a7e9ac24534dc": 1796043654.3353293,
   "9913a47d42d4670c": 1795730516.492572,
   "992a0836f1b0412c": 1796227447.7660997,
@@ -11697,6 +11705,7 @@
   "a3992a976394f65e": 1796218257.1864674,
   "a3b8c68c8b61c087": 1796254256.5942314,
   "a3bf1296204a36f0": 1796310673.6330194,
+  "a3ce6460991df4f7": 1796878937.4039316,
   "a3fda445c4432c9e": 1796844677.5697746,
   "a439838e8c932501": 1795843949.1277351,
   "a45eb2763adad2b2": 1795874685.5449924,
@@ -13761,7 +13770,7 @@
    "DOU": 3,
    "DOU Gamedev": 3,
    "Deadline": 48,
-   "Distorted Sound": 5,
+   "Distorted Sound": 6,
    "Eurogamer": 4,
    "GameSpot": 3,
    "GamesIndustry.biz": 7,
@@ -13774,7 +13783,7 @@
    "Kerrang!": 1,
    "Lambgoat": 13,
    "Loudwire": 1,
-   "Metal Hammer (Louder)": 13,
+   "Metal Hammer (Louder)": 14,
    "Mezha": 24,
    "Neformat": 9,
    "PC Gamer": 9,
@@ -13791,9 +13800,9 @@
   "translators": {
    "DeepL": 28,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 71,
+   "gemini-flash-lite-latest": 72,
    "gemma-4-26b-a4b-it": 45,
-   "gemma-4-31b-it": 148
+   "gemma-4-31b-it": 149
   },
   "week": "2026-W50"
  },
@@ -16406,14 +16415,6 @@
  ],
  "titles": [
   [
-   1796706211.44946,
-   "Journey keyboard player Jonathan Cain decides he’s not leaving the band"
-  ],
-  [
-   1796706229.612284,
-   "Kate O’Flynn Explains How Christmas Came Early With Golden Globe Nominations For Her Roles In ‘Widow’s Bay’ And ‘Tender Loving Care’"
-  ],
-  [
    1796707888.2470584,
    "Hannah Waddingham Praises ‘Ted Lasso’ Writers Room For “Wonderful Twist” That Challenged Rebecca In Season 4 — Golden Globe Reactions"
   ],
@@ -17204,17 +17205,17 @@
   [
    1796877581.7647226,
    "Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletubbies"
+  ],
+  [
+   1796878937.4039335,
+   "Bleed From Within announce inaugural Bleed Fest"
+  ],
+  [
+   1796879080.8421357,
+   "Queen: Making history behind the Iron Curtain, and the final shows with Freddie Mercury"
   ]
  ],
  "titles_uk": [
-  [
-   1796706211.449461,
-   "Клавішник Journey Джонатан Кейн передумав йти з гурту"
-  ],
-  [
-   1796706229.612285,
-   "Кейт О’Флінн отримала дві номінації на Golden Globes"
-  ],
   [
    1796707888.247059,
    "Ганна Веддінгем прокоментувала номінацію на «Золотий глобус» за Ted Lasso"
@@ -18006,6 +18007,14 @@
   [
    1796877581.7647233,
    "Sundance покаже документалки про Julie Andrews, Calvin Klein та Teletubbies"
+  ],
+  [
+   1796878937.4039352,
+   "Bleed From Within анонсували перший фестиваль Bleed Fest"
+  ],
+  [
+   1796879080.8421364,
+   "Queen: творення історії за залізною завісою та останні шоу з Фредді Меркюрі"
   ]
  ],
  "ukrainian": {
