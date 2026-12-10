@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
+   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Kerrang!» не працює",
+   "sent": 0,
+   "since": 1796911275.5008993
+  }
+ },
  "daily_digest_date": "2026-12-09",
  "freebies": {
   "last_check": 1796909543.590935,
@@ -41,11 +48,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-10 13:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-10 14:04 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
@@ -9241,7 +9248,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>Американці стали значно гірше ставитися до ШІ, як показує нове опитування</b>\n\nСтавлення американців до штучного інтелекту помітно погіршилося протягом року. Про це свідчать результати опитування дослідницького центру Pew, яке показало зростання занепокоєння щодо впливу цієї технології на довкілля та освіту.\n\n🔗 <a href=\"https://mezha.ua/news/stavlennya-amerikanciv-do-shi-znachno-pogirshilos-opituvannya-pew-318099/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/stavlennya-amerikanciv-do-shi-znachno-pogirshilos-opituvannya-pew-318099/",
     "orig": "Американці стали значно гірше ставитися до ШІ, як показує нове опитування"
@@ -10091,6 +10097,20 @@
     "link": "https://oboronka.mezha.ua/general-chereshnya-spivpracyuvatime-z-datashapesai-318120/",
     "orig": "\"Генерал Черешня\" розроблятиме технології протидії дронам з американцями"
    }
+  ],
+  [
+   1796911371.7385015,
+   8365,
+   "🎮",
+   "Tencent інвестує ще €448 млн в Ubisoft заради більшого контролю над Vantage Studios",
+   "Rock Paper Shotgun",
+   {
+    "also": [],
+    "caption": "🎮 <b>Tencent інвестує ще €448 млн в Ubisoft заради більшого контролю над Vantage Studios</b>\n🕹 <a href=\"https://store.steampowered.com/app/13520/\">Far Cry®</a> — 150,00₴\n\nГігантська ігрова компанія Tencent влила ще €448 млн у меншу за масштабом Ubisoft. З цієї суми €350 млн підуть на підтримку Vantage Studios — дочірньої компанії, яку вони створили торік для роботи над серіями Assassin&#x27;s Creed, Rainbow Six та Far Cry.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios\">Rock Paper Shotgun</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
+    "orig": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10196,10 +10216,7 @@
    1796900673.2766345
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
-   1796751299.8558145,
-   1796767333.7178543,
-   1796770918.110616,
-   1796819519.7487288
+   1796911371.7387671
   ],
   "games|SteamDB|https://bsky.app/profile/steamdb.info/rss": [
    1795968319.1319335
@@ -10475,7 +10492,6 @@
   "0eb42b11f32f1936": 1796817660.758108,
   "0ecad89f912d8cda": 1796149876.5227134,
   "0edcc27fbcacc966": 1795811456.59827,
-  "0edeaa2560bcd53d": 1795701658.5073392,
   "0ee3e636633e2e13": 1796902337.0506206,
   "0ef7872e825f9f2d": 1796230968.2289374,
   "0f004c6ae5093749": 1796362337.1241841,
@@ -10568,7 +10584,6 @@
   "199c5b46725fc20d": 1796522453.4245553,
   "19aa287ca84a7d1a": 1796513628.9976344,
   "19b1cb8ab07b2d8a": 1796835669.3484952,
-  "19c5bf53abe48aee": 1795701658.5073392,
   "19d6be49f0684c34": 1796085053.614583,
   "19e7482d4692d51d": 1796682691.6613944,
   "19f61640c263808a": 1796772654.1680071,
@@ -10762,7 +10777,6 @@
   "30bbaf228ea8b4f8": 1796643270.9283752,
   "3171e715c8ffbdaa": 1796711478.7539184,
   "319b01967e903bab": 1796482854.7215474,
-  "323e3acbc8289e7e": 1795701748.133174,
   "325043ce4a6919c2": 1796860940.8960285,
   "3252f1396319a9c6": 1796423824.9827795,
   "32717e1e07f2d2a1": 1796785342.876668,
@@ -10856,6 +10870,7 @@
   "3cf91b97eae4f72f": 1796664654.0223231,
   "3d056f72c7d37360": 1796443340.803215,
   "3d0626c77a5ac997": 1796789012.42543,
+  "3d11ad9fcdc16faa": 1796911432.6743402,
   "3d3fe644468419b9": 1796497522.2925386,
   "3d60ed7fe7b8c344": 1795840275.0588522,
   "3d9c80c9a70970fb": 1796358626.426123,
@@ -10977,6 +10992,7 @@
   "4bd1b6ee96eb60e1": 1795845858.3874109,
   "4c993b5f6fba8536": 1795890676.4351318,
   "4c9d75c0c3040321": 1796483057.8942118,
+  "4cb5a9b6db33fe4e": 1796911256.4548666,
   "4cb8a3baf7b74952": 1796619978.8314176,
   "4cc23f93f0a4db81": 1796148225.2269347,
   "4cc886911f1b9442": 1795800684.9607544,
@@ -11057,7 +11073,6 @@
   "54d182e8288316dc": 1796357155.938992,
   "54eb9d37b5402d6a": 1796441509.9989264,
   "54ed93a58581016c": 1796734858.747385,
-  "5528ee5e5368e2b2": 1795701658.5073392,
   "55318baf98a2ce75": 1796186081.2771275,
   "5532d1b7e4c16407": 1796387457.0652864,
   "5534ce8f4e6bd29b": 1796695471.5999823,
@@ -11170,7 +11185,6 @@
   "610862e77a3e4b86": 1795878112.9344876,
   "6113d2f35cfb7b6d": 1796603091.5660024,
   "612895449b6ff48e": 1796873635.5288959,
-  "6130c5e6de9c7afd": 1795701754.1027172,
   "614017e5a0641d55": 1796338979.3354683,
   "61499953af80ece0": 1796778124.4528692,
   "615b8868a17eb417": 1795768263.6200461,
@@ -11305,6 +11319,7 @@
   "703283777ae74af5": 1795825959.1814833,
   "7045dc064f66441f": 1795763169.1756117,
   "707db29bd397cbd4": 1795712454.4846113,
+  "708eb09d9126a88b": 1796911371.738724,
   "70b969774c10d555": 1795741331.8485715,
   "70c044a41d74e0ef": 1796191279.089696,
   "70d14483c316d26e": 1796148061.061062,
@@ -11910,7 +11925,6 @@
   "ba0ece0bfd1c7689": 1796877441.144635,
   "ba17fe03a32eafc8": 1795782655.4015517,
   "ba24364777aad6a2": 1796046969.670824,
-  "ba68af57f5cc314e": 1795701658.5073392,
   "ba824cedf75ef57d": 1796763660.1372802,
   "ba92d9edb418a843": 1796752856.4392302,
   "ba9aa3ec9b51e1a4": 1795998680.8932412,
@@ -12328,7 +12342,6 @@
   "e897f8baa5e3cf52": 1796513575.7727044,
   "e8a8f8a3ceaddee5": 1796279497.4517357,
   "e8cc69031dd44dfc": 1796499091.4741561,
-  "e8d18ef94ecf8502": 1795700004.7805758,
   "e902ce80b386581d": 1796779856.7417705,
   "e90c1f3062d6e65d": 1796248860.8027291,
   "e91276a0fe25333f": 1796299407.897254,
@@ -12454,6 +12467,7 @@
   "f6537be6e0b0dbd6": 1796763735.0205705,
   "f664246722d654fe": 1796243506.764875,
   "f668f4e3fc1323e6": 1796817693.1165204,
+  "f6828bc8ef36afe6": 1796911256.4548666,
   "f69699f3d38fbc76": 1795834956.9098666,
   "f6bbf1eeff18d41b": 1796481403.748231,
   "f6df0f1b7f335ebf": 1796002341.8810384,
@@ -12500,6 +12514,7 @@
   "fbc794e75188c07c": 1796254276.1545613,
   "fbdbffd48361afd9": 1796419977.5200086,
   "fbf5f595872085c1": 1796765455.1464887,
+  "fc32ad8664481207": 1796911256.4548666,
   "fc33743fbd7776ef": 1795764683.4223917,
   "fcc2f8f399decdd4": 1796900673.2765877,
   "fcc9ca5a464e3470": 1796036478.679974,
@@ -12982,7 +12997,7 @@
   ],
   "artists_checked": 1796904342.5650456,
   "blocked_until": 1796902461.447218,
-  "cursor": 114,
+  "cursor": 124,
   "digest_week": "2026-W49",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13740,7 +13755,7 @@
   "filtered": {
    "/Film": 13,
    "Bloomberg": 17,
-   "Deadline": 17,
+   "Deadline": 18,
    "Eurogamer": 1,
    "GameSpot": 1,
    "GamesIndustry.biz": 1,
@@ -13752,8 +13767,8 @@
    "Polygon": 35,
    "Stereogum": 1,
    "The Decoder": 1,
-   "VGC": 27,
-   "Variety": 18
+   "VGC": 28,
+   "Variety": 19
   },
   "sources": {
    "/Film": 11,
@@ -13784,7 +13799,7 @@
    "PlayUA": 3,
    "Polygon": 18,
    "Product Hunt": 1,
-   "Rock Paper Shotgun": 6,
+   "Rock Paper Shotgun": 7,
    "The Decoder": 11,
    "ThePRP": 5,
    "VGC": 7,
@@ -13793,7 +13808,7 @@
   "translators": {
    "DeepL": 29,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 84,
+   "gemini-flash-lite-latest": 86,
    "gemma-4-26b-a4b-it": 52,
    "gemma-4-31b-it": 159
   },
@@ -14050,6 +14065,11 @@
    "",
    1796751192.173957
   ],
+  "q:448": [
+   0,
+   "",
+   1796911286.4413874
+  ],
   "q:6": [
    0,
    "",
@@ -14105,6 +14125,16 @@
    "",
    1796815971.772544
   ],
+  "q:ai based": [
+   0,
+   "",
+   1796911375.3035133
+  ],
+  "q:ai based tools": [
+   0,
+   "",
+   1796911373.732218
+  ],
   "q:alien isolation 2": [
    4665290,
    "Alien: Isolation 2",
@@ -14150,26 +14180,6 @@
    "",
    1796833884.835821
   ],
-  "q:anniversary event": [
-   0,
-   "",
-   1796738484.0111637
-  ],
-  "q:anniversary event expands": [
-   0,
-   "",
-   1796738483.4900925
-  ],
-  "q:anniversary event expands on its": [
-   0,
-   "",
-   1796738482.993067
-  ],
-  "q:anniversary event expands on its story": [
-   0,
-   "",
-   1796738482.493889
-  ],
   "q:appears on storefronts": [
    0,
    "",
@@ -14214,6 +14224,16 @@
    2275750,
    "Ascendance",
    1794396682.6738393
+  ],
+  "q:assassin": [
+   0,
+   "",
+   1796911287.587885
+  ],
+  "q:assassin's creed": [
+   0,
+   "",
+   1796911287.023574
   ],
   "q:assassin's creed black flag resynced": [
    3751950,
@@ -14545,6 +14565,11 @@
    "",
    1796815882.851832
   ],
+  "q:creed": [
+   0,
+   "",
+   1796911288.2000015
+  ],
   "q:crimson desert": [
    3321460,
    "Crimson Desert Enhanced",
@@ -14790,16 +14815,6 @@
    "",
    1796742090.6793697
   ],
-  "q:event expands on its": [
-   0,
-   "",
-   1796738485.0308435
-  ],
-  "q:event expands on its story": [
-   0,
-   "",
-   1796738484.5184207
-  ],
   "q:exodus": [
    3230960,
    "EXODUS",
@@ -14834,6 +14849,21 @@
    0,
    "",
    1796835693.6192105
+  ],
+  "q:far cry": [
+   13520,
+   "Far Cry®",
+   1796911289.9029868
+  ],
+  "q:far cry and rainbow": [
+   0,
+   "",
+   1796911289.2724345
+  ],
+  "q:far cry and rainbow six": [
+   0,
+   "",
+   1796911288.712113
   ],
   "q:fighting ex layer": [
    871200,
@@ -14939,11 +14969,6 @@
    3347400,
    "GIRLS' FRONTLINE 2: EXILIUM",
    1796738479.7404068
-  ],
-  "q:girls' frontline 2 exilium's second": [
-   0,
-   "",
-   1796738479.2020407
   ],
   "q:glagstone": [
    4198840,
@@ -15184,6 +15209,11 @@
    0,
    "",
    1796797889.8369625
+  ],
+  "q:is created by people for people": [
+   0,
+   "",
+   1796911374.2334573
   ],
   "q:jensen": [
    0,
@@ -15615,6 +15645,11 @@
    "",
    1796832086.4525895
   ],
+  "q:projekt red": [
+   0,
+   "",
+   1796911374.7440367
+  ],
   "q:prologue go wayback": [
    2943740,
    "Prologue: Go Wayback!",
@@ -15639,6 +15674,16 @@
    0,
    "",
    1796904332.824374
+  ],
+  "q:rainbow": [
+   0,
+   "",
+   1796911290.9829817
+  ],
+  "q:rainbow six": [
+   0,
+   "",
+   1796911290.4037564
   ],
   "q:rayman legends retold": [
    4084710,
@@ -15915,26 +15960,6 @@
    "",
    1796900574.5104926
   ],
-  "q:second anniversary": [
-   0,
-   "",
-   1796738481.8738637
-  ],
-  "q:second anniversary event": [
-   0,
-   "",
-   1796738481.3713844
-  ],
-  "q:second anniversary event expands": [
-   0,
-   "",
-   1796738480.8411827
-  ],
-  "q:second anniversary event expands on its": [
-   0,
-   "",
-   1796738480.30492
-  ],
   "q:senua": [
    3676410,
    "Senua",
@@ -16115,6 +16140,11 @@
    "STRANGER THAN HEAVEN",
    1795822342.216258
   ],
+  "q:studios": [
+   0,
+   "",
+   1796911292.5159352
+  ],
   "q:subnautica 2": [
    1962700,
    "Subnautica 2",
@@ -16275,6 +16305,16 @@
    "Vampire Survivors",
    1795255752.0298913
   ],
+  "q:vantage": [
+   0,
+   "",
+   1796911291.9667916
+  ],
+  "q:vantage studios": [
+   0,
+   "",
+   1796911291.473494
+  ],
   "q:vincere": [
    3416040,
    "VINCERE",
@@ -16405,31 +16445,28 @@
   "Mezha": [
    "anthropic",
    "claude",
-   "hyundai",
-   "hyundai santa fe",
+   "fire point",
    "microsoft",
+   "middle strike",
    "steam",
    "авто",
-   "блоги",
    "військова техніка",
    "генерал черешня",
    "дрони",
    "евакуація",
    "зроблено в україні",
-   "крилаті ракети",
+   "китай",
    "кібербезпека",
    "наземні дрони",
    "нато",
-   "нептун",
    "новини",
    "нрк",
    "оборонка",
    "перехоплювачі",
-   "р-360 «нептун»",
-   "ракети",
    "сили оборони",
    "софт",
    "технології",
+   "ударні безпілотники",
    "україна",
    "штучний інтелект",
    "європарламент",
@@ -16445,18 +16482,6 @@
   1796900672.6291118
  ],
  "titles": [
-  [
-   1796736988.4753208,
-   "fluxcd/flux2"
-  ],
-  [
-   1796738499.479957,
-   "Girls’ Frontline 2: Exilium's Second Anniversary Event Expands On Its Story In Ways Beyond Your Wildest Imagination"
-  ],
-  [
-   1796738540.5895636,
-   "rohitg00/ai-engineering-from-scratch"
-  ],
   [
    1796740288.5131762,
    "Gothic 2 Classic несподівано вийшла на iPhone та iPad"
@@ -17248,21 +17273,13 @@
   [
    1796909541.700916,
    "\"Генерал Черешня\" розроблятиме технології протидії дронам з американцями"
+  ],
+  [
+   1796911371.7387257,
+   "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios"
   ]
  ],
  "titles_uk": [
-  [
-   1796736988.4753215,
-   "fluxcd/flux2"
-  ],
-  [
-   1796738499.4799578,
-   "Girls’ Frontline 2: Exilium святкує другу річницю масштабним оновленням"
-  ],
-  [
-   1796738540.589564,
-   "ai-engineering-from-scratch: безкоштовний відкритий курс із розробки ШІ з нуля"
-  ],
   [
    1796740288.5131772,
    "Gothic 2 Classic несподівано вийшла на iPhone та iPad"
@@ -18054,6 +18071,10 @@
   [
    1796909541.7009165,
    "\"Генерал Черешня\" розроблятиме технології протидії дронам з американцями"
+  ],
+  [
+   1796911371.7387266,
+   "Tencent інвестує ще €448 млн в Ubisoft заради більшого контролю над Vantage Studios"
   ]
  ],
  "ukrainian": {
@@ -20601,7 +20622,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796906140.902908,
+  "last_check": 1796911439.8195963,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
