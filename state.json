@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1796900480.7997518
+  }
+ },
  "daily_digest_date": "2026-12-09",
  "freebies": {
   "last_check": 1796895153.019729,
@@ -41,30 +48,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-10 10:33 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-10 11:04 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796207617.0532472,
-   7567,
-   "💾",
-   "Superpowers додає методологію розробки для ШІ-агентів",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/obra/superpowers",
-    "orig": "obra/superpowers"
-   }
-  ],
   [
    1796209502.5153382,
    7568,
@@ -9213,7 +9209,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>ЦРУ вперше передає секретні дані про ШІ Китаю приватним компаніям США</b>\n\nЦРУ створило підрозділ для передачі секретної розвідки щодо досліджень ШІ в Китаї провідним американським розробникам LLM, зокрема OpenAI, Google та Meta. Мета ініціативи — зберегти технологічну перевагу США задля національної безпеки. Раніше передача іноземних торгових секретів приватним компаніям була заборонена.\n\n🔗 <a href=\"https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/\">The Decoder</a> · #ШІ #OpenAI #CIA",
     "kind": "photo",
     "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
     "orig": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time"
@@ -9232,7 +9227,6 @@
       "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations"
      ]
     ],
-    "caption": "🤖 <b>Anthropic випустила посібник по впровадженню ШІ-агентів у бізнес</b>\n\nКомпанія Anthropic опублікувала детальний посібник про те, як компанії можуть довести ШІ-агента від ідеї до промислової експлуатації.\n\n🔗 <a href=\"https://highload.tech/uk/anthropic-vypustyla-posibnyk-iz-vprovadzhennya-shi-ahentiv-u-biznes/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/anthropic-vypustyla-posibnyk-iz-vprovadzhennya-shi-ahentiv-u-biznes/#new_tab",
     "orig": "Anthropic випустила посібник по впровадженню ШІ-агентів у бізнес"
@@ -9246,7 +9240,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>ШІ принесе користь «економіці догляду» на $648 млрд</b>\n\nЕрін Харклес Мур із Pivotal Ventures заявила, що ШІ допоможе розвинути «економіку догляду» вартістю $648 млрд. Ця тема була обговорена разом із Зейнеп Явуз-Віллсон із General Catalyst у програмі Bloomberg Deals під час конференції Women, Money &amp; Power у Лондоні.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-09/-648b-care-economy-to-benefit-from-ai-harkless-moore-video\">Bloomberg</a> · #ШІ #Bloomberg",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/videos/2026-12-09/-648b-care-economy-to-benefit-from-ai-harkless-moore-video",
     "orig": "$648B ‘Care Economy’ To Benefit From AI: Harkless Moore"
@@ -10073,6 +10066,48 @@
     "link": "https://mezha.ua/news/chatgpt-noticed-a-stroke-318113/",
     "orig": "Чоловік звернувся до ChatGPT по допомогу з комп'ютером, а чатбот помітив у нього ознаки інсульту"
    }
+  ],
+  [
+   1796900489.0124655,
+   8352,
+   "🎮",
+   "\"Твін Пікс\" отримає детективну RPG із Дейлом Купером у головній ролі",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎮 <b>&quot;Твін Пікс&quot; отримає детективну RPG із Дейлом Купером у головній ролі</b>\n\n&quot;Твін Пікс&quot; повернеться у форматі детективної RPG із Дейлом Купером у головній ролі. Гравці розслідуватимуть убивство Лори Палмер, досліджуватимуть знайомі локації та виживатимуть у сюрреалістичних кошмарах Чорного Вігвама.\n\n🔗 <a href=\"https://mezha.ua/news/twin-peaks-the-game-318109/\">Mezha</a> · #ігри",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/twin-peaks-the-game-318109/",
+    "orig": "\"Твін Пікс\" отримає детективну RPG із Дейлом Купером у головній ролі"
+   }
+  ],
+  [
+   1796900566.8829458,
+   8353,
+   "💾",
+   "Amazon планує випустити низку мобільних пристроїв для Alexa Agent із 2027 року",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "💾 <b>Amazon планує випустити низку мобільних пристроїв для Alexa Agent із 2027 року</b>\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027\">Bloomberg</a> · #софт",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+    "orig": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027"
+   }
+  ],
+  [
+   1796900673.2763448,
+   8354,
+   "🎮",
+   "The Lord of the Rings: The Rings of Power отримає 4-й сезон",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>The Lord of the Rings: The Rings of Power отримає 4-й сезон</b>\n📖 <a href=\"https://telegra.ph/The-Lord-of-the-Rings-The-Rings-of-Power-otrimaye-4-j-sezon-12-10\">Читати повністю українською</a>\n\nPrime Video оголосив про підготовку до виробництва 4-го сезону The Lord of the Rings: The Rings of Power. Третій сезон став найпопулярнішим проєктом сервісу, зібравши 33 мільйони глядачів за перші 12 днів. Сюжет зосередиться на спробах Sauron розбестити короля Pharazôn у Númenor.\n\n🔗 <a href=\"https://www.polygon.com/lotr-rings-of-power-season-4-release-date-plot/\">Polygon</a> · #ігри #TheRingsOfPower",
+    "kind": "photo",
+    "link": "https://www.polygon.com/lotr-rings-of-power-season-4-release-date-plot/",
+    "orig": "Lord of the Rings: The Rings of Power Season 7 Confirmed? Release Date, Plot, and Everything You Need to Know"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10160,8 +10195,8 @@
    1796815969.824435
   ],
   "games|Mezha|https://mezha.ua/feed/": [
-   1796806874.2324004,
-   1796830278.3136797
+   1796830278.3136797,
+   1796900489.012722
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1796875372.2971616,
@@ -10172,12 +10207,12 @@
    1796889683.0566685
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1796812462.3689542,
    1796821304.9250948,
    1796823187.651569,
    1796828760.630563,
    1796834187.8971007,
-   1796835849.305694
+   1796835849.305694,
+   1796900673.2766345
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1796751299.8558145,
@@ -10302,8 +10337,7 @@
    1796817696.352831
   ],
   "software|Bloomberg|https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss": [
-   1796317401.781881,
-   1796319230.2340016
+   1796900566.8832068
   ],
   "software|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1796868514.503354
@@ -10863,6 +10897,7 @@
   "405378eba472320d": 1796412654.1656137,
   "406e49c4aa8441e0": 1796063465.8253171,
   "4082e0afb02b10c6": 1796103135.1622796,
+  "4098de5f961160ac": 1796900489.0126758,
   "40d03ad0c0ff797e": 1796360455.1441374,
   "4118b96ec7833746": 1796448789.1320333,
   "4128d3fda8ce36c5": 1796886359.591795,
@@ -10919,7 +10954,6 @@
   "47bbab191160a203": 1796126481.220777,
   "47c3357710a3916b": 1796614331.6456976,
   "47c426d96f6a757d": 1795809656.078847,
-  "480ee55127bcb11d": 1795690853.9511383,
   "4832ebc3cee63870": 1795865487.97704,
   "483ca27ccd2d676a": 1796301056.8420289,
   "48c46f4790fcd497": 1795842334.95249,
@@ -11022,7 +11056,6 @@
   "52ed35975aced833": 1796823066.6209416,
   "52f5762544bb3dd0": 1796824877.7624407,
   "531ca50cd7ba81d5": 1796402046.7815793,
-  "536acfb6c695239e": 1795690877.6728508,
   "5377ba4b908fb8f9": 1795788055.0449126,
   "5378ea9ba537ab90": 1796137423.7698293,
   "5389ae0f36ce18af": 1795822338.349943,
@@ -11237,7 +11270,6 @@
   "69d4f211fa2ac688": 1796569279.3821092,
   "6a403cc6b617fce0": 1795775532.160985,
   "6a761dfe8ca130c5": 1795696423.7026067,
-  "6ab5dc6e0c2942f4": 1795690913.6110363,
   "6adb0ac7b2529aa3": 1796510399.5170763,
   "6ae263a7fa0db44f": 1796333620.827813,
   "6ae5ce4e3c2627cd": 1796038259.5680647,
@@ -11284,7 +11316,6 @@
   "6fd7633b5b287c19": 1796041965.4717007,
   "6feb2b512423366b": 1796086863.3820536,
   "700292e601cf1088": 1796087052.0877535,
-  "700e2bb142445657": 1795690853.9511383,
   "700f7703df403e48": 1796333454.1977885,
   "7026c4cb7bcf89a5": 1795969874.1457117,
   "703283777ae74af5": 1795825959.1814833,
@@ -11524,6 +11555,7 @@
   "8fedab23097aadf4": 1796734858.747385,
   "90118da8456fcb96": 1796895091.2782161,
   "9080296097697050": 1795710657.9819598,
+  "9090090876c278db": 1796900566.8831627,
   "90981920ded055c2": 1795966733.611824,
   "9098354dea47dae6": 1796079760.4949353,
   "90a0f07257f96355": 1796313661.448702,
@@ -11545,6 +11577,7 @@
   "92702c4087c7fa47": 1795932070.070043,
   "9273dee187e93379": 1795914461.3008442,
   "9278d7fd5956e1ea": 1796360478.3982582,
+  "92b2d83410ebf4ce": 1796900487.277725,
   "92bf2e5e725eaac4": 1796016654.1390433,
   "92e0964da356b3e6": 1796564110.9746268,
   "92eb9aa81c6b7178": 1796396382.615599,
@@ -12323,6 +12356,7 @@
   "e94a06a798aa9aac": 1796742069.4661865,
   "e94fed86d0348bb9": 1796600154.973931,
   "e966a4c29cad318e": 1796808684.4693298,
+  "e96e6d8009097f32": 1796900458.5815754,
   "e9d723295abda931": 1796454139.576547,
   "e9db7b375d6fe075": 1796124685.5943968,
   "ea048167b6ab2f12": 1796805470.8679888,
@@ -12486,6 +12520,7 @@
   "fbdbffd48361afd9": 1796419977.5200086,
   "fbf5f595872085c1": 1796765455.1464887,
   "fc33743fbd7776ef": 1795764683.4223917,
+  "fcc2f8f399decdd4": 1796900673.2765877,
   "fcc9ca5a464e3470": 1796036478.679974,
   "fccc5fda76d15d91": 1796601772.945514,
   "fceced78fbf66c48": 1796122858.0822434,
@@ -13729,7 +13764,7 @@
    "GameSpot": 1,
    "IGN": 16,
    "IndieWire": 3,
-   "Insider Gaming": 29,
+   "Insider Gaming": 30,
    "Loudwire": 1,
    "PC Gamer": 5,
    "Polygon": 34,
@@ -13742,7 +13777,7 @@
    "/Film": 11,
    "AIN.ua": 7,
    "Blabbermouth": 7,
-   "Bloomberg": 22,
+   "Bloomberg": 23,
    "DOU": 3,
    "DOU Gamedev": 4,
    "Deadline": 50,
@@ -13760,12 +13795,12 @@
    "Lambgoat": 13,
    "Loudwire": 1,
    "Metal Hammer (Louder)": 14,
-   "Mezha": 27,
+   "Mezha": 28,
    "Neformat": 9,
    "PC Gamer": 11,
    "Pitchfork": 4,
    "PlayUA": 3,
-   "Polygon": 17,
+   "Polygon": 18,
    "Product Hunt": 1,
    "Rock Paper Shotgun": 6,
    "The Decoder": 10,
@@ -13776,9 +13811,9 @@
   "translators": {
    "DeepL": 29,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 78,
-   "gemma-4-26b-a4b-it": 48,
-   "gemma-4-31b-it": 156
+   "gemini-flash-lite-latest": 79,
+   "gemma-4-26b-a4b-it": 49,
+   "gemma-4-31b-it": 157
   },
   "week": "2026-W50"
  },
@@ -14323,31 +14358,6 @@
    "Big Walk",
    1796311899.6909623
   ],
-  "q:biggest commander": [
-   0,
-   "",
-   1796725888.7915614
-  ],
-  "q:biggest commander podcast": [
-   0,
-   "",
-   1796725888.2674627
-  ],
-  "q:biggest commander podcast just": [
-   0,
-   "",
-   1796725887.7640092
-  ],
-  "q:biggest commander podcast just cut": [
-   0,
-   "",
-   1796725887.23744
-  ],
-  "q:biggest commander podcast just cut ties": [
-   0,
-   "",
-   1796725886.7418618
-  ],
   "q:biggest pauper": [
    0,
    "",
@@ -14492,16 +14502,6 @@
    4814480,
    "Columbine",
    1795532499.9640963
-  ],
-  "q:commander podcast just cut ties": [
-   0,
-   "",
-   1796725889.7451339
-  ],
-  "q:commander podcast just cut ties with": [
-   0,
-   "",
-   1796725889.2667298
   ],
   "q:counter strike": [
    10,
@@ -14847,11 +14847,6 @@
    4131420,
    "Forager: Kingdoms",
    1796581936.2300262
-  ],
-  "q:fortnight old": [
-   0,
-   "",
-   1796727680.924598
   ],
   "q:fps": [
    0,
@@ -15248,6 +15243,11 @@
    "",
    1796733097.4006805
   ],
+  "q:lord of the rings": [
+   0,
+   "",
+   1796900569.1123023
+  ],
   "q:lucasfilm games": [
    0,
    "",
@@ -15262,31 +15262,6 @@
    0,
    "",
    1796815973.1222143
-  ],
-  "q:magic's biggest": [
-   0,
-   "",
-   1796725886.1577084
-  ],
-  "q:magic's biggest commander": [
-   0,
-   "",
-   1796725885.680455
-  ],
-  "q:magic's biggest commander podcast": [
-   0,
-   "",
-   1796725885.202764
-  ],
-  "q:magic's biggest commander podcast just": [
-   0,
-   "",
-   1796725884.6969
-  ],
-  "q:magic's biggest commander podcast just cut": [
-   0,
-   "",
-   1796725884.1405213
   ],
   "q:magic's biggest pauper": [
    0,
@@ -15307,11 +15282,6 @@
    0,
    "",
    1796828480.4259188
-  ],
-  "q:making games is incredibly hard": [
-   0,
-   "",
-   1796727680.3644989
   ],
   "q:mama": [
    4227120,
@@ -15618,6 +15588,21 @@
    "Portal 2",
    1796722428.5573077
   ],
+  "q:power season": [
+   0,
+   "",
+   1796900574.0230768
+  ],
+  "q:power season 7": [
+   0,
+   "",
+   1796900573.5031207
+  ],
+  "q:power season 7 confirmed": [
+   0,
+   "",
+   1796900573.0232108
+  ],
   "q:powerwash simulator 2": [
    2968420,
    "PowerWash Simulator 2",
@@ -15703,6 +15688,36 @@
    "RIKI",
    1795591902.9067888
   ],
+  "q:rings of power": [
+   0,
+   "",
+   1796900572.4498913
+  ],
+  "q:rings of power season": [
+   0,
+   "",
+   1796900572.0029786
+  ],
+  "q:rings of power season 7": [
+   0,
+   "",
+   1796900571.4397826
+  ],
+  "q:rings of power season 7 confirmed": [
+   0,
+   "",
+   1796900570.790981
+  ],
+  "q:rings the rings": [
+   0,
+   "",
+   1796900570.3200998
+  ],
+  "q:rings the rings of power": [
+   0,
+   "",
+   1796900569.6916564
+  ],
   "q:rob run": [
    4262460,
    "ROB RUN",
@@ -15762,6 +15777,11 @@
    0,
    "",
    1796821298.1627457
+  ],
+  "q:rpg": [
+   0,
+   "",
+   1796900487.8576205
   ],
   "q:runescape dragonwilds'": [
    0,
@@ -15862,6 +15882,16 @@
    0,
    "",
    1796875282.106069
+  ],
+  "q:season 7": [
+   0,
+   "",
+   1796900575.2010064
+  ],
+  "q:season 7 confirmed": [
+   0,
+   "",
+   1796900574.5104926
   ],
   "q:second anniversary": [
    0,
@@ -16328,11 +16358,6 @@
    "",
    1796751188.0420763
   ],
-  "q:without devs there are no games": [
-   0,
-   "",
-   1796725938.4836323
-  ],
   "q:work with content originating beyond japan": [
    0,
    "",
@@ -16388,54 +16413,46 @@
   "Mezha": [
    "apple",
    "chatgpt",
-   "google",
+   "hyundai",
+   "hyundai santa fe",
    "mazda",
    "nvidia",
    "openai",
-   "quantum systems",
    "reflex 2",
-   "termit",
    "авто",
+   "блоги",
    "відеокарти",
    "військова техніка",
    "гуманоїдний робот",
    "данія",
    "дрони",
-   "квантові комп'ютери",
    "китай",
+   "крилаті ракети",
    "морські дрони",
    "наземні дрони",
+   "нептун",
    "новини",
    "нрк",
    "оборонка",
+   "р-360 «нептун»",
+   "ракети",
    "роботи",
-   "розробка ігор",
    "сили оборони",
    "софт",
-   "статті",
    "технології",
    "флот",
    "штучний інтелект",
-   "ші",
-   "ігри",
-   "ігрова індустрія"
+   "ігри"
   ]
  },
  "telegraph": [
   1796825014.3030925,
   1796862771.460272,
   1796866430.8624063,
-  1796884370.1627614
+  1796884370.1627614,
+  1796900672.6291118
  ],
  "titles": [
-  [
-   1796727738.5375447,
-   "NYT розкрило подробиці відкриття OpenAI та Anthropic: ШІ знайшов слабкість у сучасному шифруванні"
-  ],
-  [
-   1796727811.3431585,
-   "Back 4 Blood 2 Beta Test Found On Steam"
-  ],
   [
    1796729894.2167873,
    "Square Enix Collective returns to \"work with content originating beyond Japan\""
@@ -17227,17 +17244,21 @@
   [
    1796898781.121138,
    "Чоловік звернувся до ChatGPT по допомогу з комп'ютером, а чатбот помітив у нього ознаки інсульту"
+  ],
+  [
+   1796900489.0126777,
+   "\"Твін Пікс\" отримає детективну RPG із Дейлом Купером у головній ролі"
+  ],
+  [
+   1796900566.8831646,
+   "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027"
+  ],
+  [
+   1796900673.2765896,
+   "Lord of the Rings: The Rings of Power Season 7 Confirmed? Release Date, Plot, and Everything You Need to Know"
   ]
  ],
  "titles_uk": [
-  [
-   1796727738.5375454,
-   "NYT розкрило подробиці відкриття OpenAI та Anthropic: ШІ знайшов слабкість у сучасному шифруванні"
-  ],
-  [
-   1796727811.3431594,
-   "На Steam знайшли сторінку закритого бета-тесту Back 4 Blood 2"
-  ],
   [
    1796729894.2167885,
    "Square Enix Collective знову працюватиме з контентом за межами Японії"
@@ -18029,6 +18050,18 @@
   [
    1796898781.1211393,
    "Чоловік звернувся до ChatGPT по допомогу з комп'ютером, а чатбот помітив у нього ознаки інсульту"
+  ],
+  [
+   1796900489.0126796,
+   "\"Твін Пікс\" отримає детективну RPG із Дейлом Купером у головній ролі"
+  ],
+  [
+   1796900566.8831656,
+   "Amazon планує випустити низку мобільних пристроїв для Alexa Agent із 2027 року"
+  ],
+  [
+   1796900673.2765906,
+   "The Lord of the Rings: The Rings of Power отримає 4-й сезон"
   ]
  ],
  "ukrainian": {
