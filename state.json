@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
+   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Kerrang!» не працює",
+   "sent": 0,
+   "since": 1796956275.151069
+  }
+ },
  "daily_digest_date": "2026-12-10",
  "freebies": {
   "last_check": 1796952793.8024495,
@@ -42,8 +49,8 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-11 02:02 UTC",
-  "gemini_error": "",
+  "at": "2026-12-11 02:35 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemma-4-31b-it": 2
@@ -53,19 +60,6 @@
   ]
  },
  "post_log": [
-  [
-   1796265139.8074644,
-   7635,
-   "🎬",
-   "Зак Брафф та Асім Батра розповіли про триб'ют Сема Ллойда у Scrubs",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115/",
-    "orig": "‘Scrubs’: Zach Braff & Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites & Who May Do Encore"
-   }
-  ],
   [
    1796265322.4892554,
    7636,
@@ -9263,7 +9257,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Онлайн Marathon зріс завдяки оновленню <a href=\"https://store.steampowered.com/app/2874540/\">Symbiosis</a> і безплатному тижню в Steam</b>\n🕹 <a href=\"https://store.steampowered.com/app/2874540/\">Symbiosis</a> — ще не вийшла\n\nГра Marathon отримала масштабне оновлення Symbiosis із новим PvE-режимом Expedition та PvP-режимом Team Deathmatch. На тлі безплатного тижню в Steam піковий онлайн гри зріс до 50 538 одночасних гравців.\n\n🔗 <a href=\"https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update\">Eurogamer</a> · #ігри #Marathon #Bungie",
     "kind": "photo",
     "link": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
     "orig": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis"
@@ -9277,7 +9270,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>Тісний зв&#x27;язок студентки зі ШІ-чатботом тримає в напрузі всю родину</b>\n\nПозов родини розкриває потенційну загрозу від використання ШІ в класах\n\n🔗 <a href=\"https://www.bloomberg.com/news/newsletters/2026-12-10/a-student-s-close-ties-to-an-ai-chatbot-shake-her-family\">Bloomberg</a> · #ШІ",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/a-student-s-close-ties-to-an-ai-chatbot-shake-her-family",
     "orig": "A Student’s Close Ties to an AI Chatbot Shake Her Family"
@@ -10122,6 +10114,34 @@
     "link": "https://lambgoat.com/news/56310/silly-goose-announce-january-mini-tour-with-hang-your-hate/",
     "orig": "Silly Goose announce January mini-tour with Hang Your Hate"
    }
+  ],
+  [
+   1796956372.1361907,
+   8424,
+   "🎮",
+   "Crystal Dynamics анонсували гру Lord of the Rings: Legolas",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Crystal Dynamics анонсували гру Lord of the Rings: Legolas</b>\n🕹 <a href=\"https://store.steampowered.com/app/203160/\">Tomb Raider Game of the Year</a> — 370,00₴\n\nНа The Game Awards представили CGI-трейлер нової гри Lord of the Rings: Legolas від студії Crystal Dynamics. Проєкт є окремим від іншого LotR-тайтла від Warhorse, обидва розробники входять до Embracer Group. Дата виходу та платформи поки що невідомі.\n\n🔗 <a href=\"https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics\">Eurogamer</a> · #ігри #LordOfTheRings #CrystalDynamics",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
+    "orig": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics"
+   }
+  ],
+  [
+   1796956502.9650025,
+   8425,
+   "🎮",
+   "Ремейк The Simpsons Hit & Run підтвердили в пародійному трейлері на The Game Awards",
+   "VGC",
+   {
+    "also": [],
+    "caption": "🎮 <b>Ремейк The Simpsons Hit &amp; Run підтвердили в пародійному трейлері на The Game Awards</b>\n\nПопри нещодавні повідомлення, довгоочікуваний ремейк дійсно перебуває в розробці\n\n🔗 <a href=\"https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-has-been-confirmed-in-a-trailer-parodying-the-game-awards/\">VGC</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-has-been-confirmed-in-a-trailer-parodying-the-game-awards/",
+    "orig": "The Simpsons Hit & Run remake has been confirmed in a trailer parodying The Game Awards"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10177,7 +10197,8 @@
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
    1796904337.8788202,
-   1796907814.8127878
+   1796907814.8127878,
+   1796956372.1364615
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796751260.347611
@@ -10238,7 +10259,8 @@
   "games|VGC|https://www.videogameschronicle.com/feed/": [
    1796904181.5320823,
    1796909539.5540621,
-   1796952730.218798
+   1796952730.218798,
+   1796956502.965266
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1796884370.6299572,
@@ -10408,7 +10430,6 @@
   "035d3b53d8f043ee": 1796806853.54604,
   "036c3c71a5591b36": 1796252560.292027,
   "0377e94c1439db16": 1796652093.6288617,
-  "037c081018eb12de": 1795745120.8957806,
   "039521e0e587ccdf": 1796553162.6524963,
   "03985cb780f3da68": 1796115682.4987116,
   "03a9390f94b35a00": 1796103179.9065394,
@@ -10769,7 +10790,6 @@
   "2dcc19b396e244c5": 1795998599.5651522,
   "2dcd59187deadc80": 1796173275.8284745,
   "2de894c0435f9599": 1796419856.2862535,
-  "2dff2585107938bd": 1795746678.0431478,
   "2e530bfc6283f2b2": 1796765455.1464887,
   "2e648df20b4ffa34": 1796835696.1958175,
   "2e680f98194a41e2": 1796205657.475652,
@@ -10944,7 +10964,6 @@
   "430f54177c96cf76": 1795786267.8966155,
   "431c3a3e53835bd4": 1795838455.4037693,
   "4341b0b748c48f2f": 1796801476.297607,
-  "43495398a9236e70": 1795745028.6345856,
   "435640b3a043593a": 1796787554.2664545,
   "4364b57c1f7f60c3": 1795753854.5243485,
   "43cd89fdf9ecf3c3": 1796596679.1740494,
@@ -11933,7 +11952,6 @@
   "b7b07890d650d949": 1796148061.061062,
   "b7c5ffa09651edba": 1795917742.3197398,
   "b83d768fb0cc4aee": 1796022298.6017792,
-  "b83e801cd0ec1b5c": 1795746716.313004,
   "b8458c4ba579bd6e": 1796380288.4598255,
   "b86ab784a22abae1": 1796769261.1667283,
   "b8790ce894d6ab04": 1796324508.7936842,
@@ -12242,6 +12260,7 @@
   "da533be6630b18e2": 1796144480.0784278,
   "daa1ae0757e182d7": 1795937986.4470918,
   "dac3df701aa39f63": 1796151659.4904857,
+  "dad17b3217bc2985": 1796956255.7691226,
   "daecb813018faea0": 1796754653.3880837,
   "db29b4eadb1d44ac": 1795869053.2698836,
   "db5dc362e86ccdcc": 1795759381.6843016,
@@ -12310,6 +12329,7 @@
   "e332e6699d1eee8d": 1795798858.088159,
   "e33a1ccdb39f7d0a": 1795773719.7534761,
   "e3418d334ccf44b8": 1796790817.9588528,
+  "e34ed57c91790561": 1796956502.965223,
   "e35ccec516ad111f": 1796722511.2026412,
   "e3b5d7a679ab35cf": 1796619747.536544,
   "e3c62d8eb154031c": 1796914859.686235,
@@ -12403,6 +12423,7 @@
   "ed2d00922d80c669": 1796203884.7714553,
   "ed3621b454f1b55d": 1796432742.476732,
   "ed55b4e193ab97aa": 1796792623.624676,
+  "ed5c5108c2871255": 1796956372.1364179,
   "ed96181f836aacff": 1796742165.909067,
   "eda0e4b8a1538366": 1795802540.1287477,
   "eda576d0ffb690e3": 1796342616.8939416,
@@ -13782,7 +13803,7 @@
    "IndieWire": 3,
    "Insider Gaming": 31,
    "Loudwire": 2,
-   "PC Gamer": 7,
+   "PC Gamer": 8,
    "Polygon": 40,
    "Stereogum": 1,
    "The Decoder": 1,
@@ -13799,7 +13820,7 @@
    "Deadline": 54,
    "Digital Foundry": 1,
    "Distorted Sound": 6,
-   "Eurogamer": 6,
+   "Eurogamer": 7,
    "GameSpot": 3,
    "GamesIndustry.biz": 9,
    "GitHub Trending": 26,
@@ -13823,7 +13844,7 @@
    "Stereogum": 1,
    "The Decoder": 14,
    "ThePRP": 5,
-   "VGC": 8,
+   "VGC": 9,
    "Variety": 24
   },
   "translators": {
@@ -13831,7 +13852,7 @@
    "gemini-flash-latest": 18,
    "gemini-flash-lite-latest": 89,
    "gemma-4-26b-a4b-it": 56,
-   "gemma-4-31b-it": 194
+   "gemma-4-31b-it": 196
   },
   "week": "2026-W50"
  },
@@ -14281,6 +14302,21 @@
    "AUTO_BATTLER_RPG",
    1794765690.0339878
   ],
+  "q:avengers": [
+   0,
+   "",
+   1796956288.6281657
+  ],
+  "q:avengers and tomb": [
+   0,
+   "",
+   1796956288.0676444
+  ],
+  "q:avengers and tomb raider": [
+   0,
+   "",
+   1796956287.6007118
+  ],
   "q:avowed": [
    2457220,
    "Avowed",
@@ -14706,6 +14742,11 @@
    "Crusader Kings III",
    1796475678.4290555
   ],
+  "q:crystal dynamics": [
+   0,
+   "",
+   1796956289.1134002
+  ],
   "q:cyber knights flashpoint": [
    1021210,
    "Cyber Knights: Flashpoint",
@@ -14840,6 +14881,11 @@
    239140,
    "Dying Light",
    1796517286.1463232
+  ],
+  "q:dynamics": [
+   0,
+   "",
+   1796956289.6117618
   ],
   "q:ea savvy": [
    0,
@@ -15211,6 +15257,11 @@
    "",
    1796805386.325159
   ],
+  "q:hit run": [
+   0,
+   "",
+   1796956375.539694
+  ],
   "q:hollow knight silksong": [
    1030300,
    "Hollow Knight: Silksong",
@@ -15421,6 +15472,11 @@
    "",
    1796913279.3055022
   ],
+  "q:legolas": [
+   0,
+   "",
+   1796956284.9582474
+  ],
   "q:lodge": [
    0,
    "",
@@ -15440,6 +15496,11 @@
    0,
    "",
    1796900569.1123023
+  ],
+  "q:lord of the rings legolas": [
+   0,
+   "",
+   1796956283.8039792
   ],
   "q:lucasfilm games": [
    0,
@@ -15511,10 +15572,30 @@
    "Manor Lords",
    1796133749.9107058
   ],
+  "q:marvel": [
+   0,
+   "",
+   1796956287.0717368
+  ],
   "q:marvel rivals": [
    2767030,
    "Marvel Rivals",
    1795440684.98752
+  ],
+  "q:marvel's avengers": [
+   0,
+   "",
+   1796956286.5373082
+  ],
+  "q:marvel's avengers and tomb": [
+   0,
+   "",
+   1796956285.971543
+  ],
+  "q:marvel's avengers and tomb raider": [
+   0,
+   "",
+   1796956285.461816
   ],
   "q:marvel's iron man": [
    2494670,
@@ -15976,6 +16057,11 @@
    "RIKI",
    1795591902.9067888
   ],
+  "q:rings legolas": [
+   0,
+   "",
+   1796956284.420925
+  ],
   "q:rings of power": [
    0,
    "",
@@ -16205,6 +16291,21 @@
    0,
    "",
    1796875280.1462028
+  ],
+  "q:simpsons": [
+   0,
+   "",
+   1796956375.0672104
+  ],
+  "q:simpsons hit": [
+   0,
+   "",
+   1796956374.614153
+  ],
+  "q:simpsons hit run": [
+   0,
+   "",
+   1796956374.1021833
   ],
   "q:skate": [
    3354750,
@@ -16661,22 +16762,6 @@
   1796927622.7247417
  ],
  "titles": [
-  [
-   1796781830.4397068,
-   "U2 add shows to next year's Greatest Show On Earth world tour"
-  ],
-  [
-   1796782021.7929096,
-   "Zack Snyder Made His Directorial Debut With A Horror Movie Written By James Gunn"
-  ],
-  [
-   1796783622.9611347,
-   "Return Of The Jorniverse"
-  ],
-  [
-   1796783679.1545525,
-   "Frank Miller, creator of Batman: The Dark Knight Returns, has died"
-  ],
   [
    1796785342.8766694,
    "Raven-Symoné Says She Finds ‘Overtly Gay’ Representation on TV ‘Irritating’: ‘I Can’t Even Watch Some Content’"
@@ -17468,25 +17553,17 @@
   [
    1796954577.6437829,
    "Silly Goose announce January mini-tour with Hang Your Hate"
+  ],
+  [
+   1796956372.1364202,
+   "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics"
+  ],
+  [
+   1796956502.9652252,
+   "The Simpsons Hit & Run remake has been confirmed in a trailer parodying The Game Awards"
   ]
  ],
  "titles_uk": [
-  [
-   1796781830.439708,
-   "U2 додали нові концерти до світового туру Greatest Show On Earth"
-  ],
-  [
-   1796782021.7929106,
-   "Зак Снайдер дебютував як режисер із фільмом Dawn of the Dead за сценарієм Джеймса Ганна"
-  ],
-  [
-   1796783622.9611359,
-   "Йорн Ланде представив ретроспективний альбом Return Of The Jorniverse"
-  ],
-  [
-   1796783679.1545541,
-   "Помер Френк Міллер, автор Batman: The Dark Knight Returns"
-  ],
   [
    1796785342.8766704,
    "Рейвен-Саймоне назвала надмірну репрезентацію ЛГБТ на телебаченні дратівливою"
@@ -18278,6 +18355,14 @@
   [
    1796954577.6437836,
    "Silly Goose анонсували січневий мінітур разом із Hang Your Hate"
+  ],
+  [
+   1796956372.136421,
+   "Crystal Dynamics анонсували гру Lord of the Rings: Legolas"
+  ],
+  [
+   1796956502.9652262,
+   "Ремейк The Simpsons Hit & Run підтвердили в пародійному трейлері на The Game Awards"
   ]
  ],
  "ukrainian": {
@@ -20836,7 +20921,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1796952793.6882958,
+  "last_check": 1796956511.3876877,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
