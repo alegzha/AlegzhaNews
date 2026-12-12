@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
+   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Kerrang!» не працює",
+   "sent": 0,
+   "since": 1797064274.533005
+  }
+ },
  "daily_digest_date": "2026-12-11",
  "freebies": {
-  "last_check": 1797057279.0489,
+  "last_check": 1797064440.5082812,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -42,91 +49,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-12 08:02 UTC",
+  "at": "2026-12-12 08:34 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 3
+   "gemini-flash-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796371400.5990925,
-   7762,
-   "🎮",
-   "AdHoc Studio анонсувала Dispatch Season 2 у новому тизері",
-   "IGN",
-   {
-    "also": [
-     [
-      "VGC",
-      "https://www.videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed/"
-     ],
-     [
-      "Rock Paper Shotgun",
-      "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1"
-     ],
-     [
-      "ITC.ua",
-      "https://itc.ua/ua/novini/dispatch-otrymaye-drugyj-sezon-adhoc-studio-pratsyuye-nad-prodovzhennyam/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
-    "orig": "Dispatch Season 2 Confirmed by AdHoc Studio in New Teaser Video"
-   }
-  ],
-  [
-   1796371403.9327047,
-   7763,
-   "💾",
-   "Google запустила ШІ-інструмент Pillowfort для створення 2D- та 3D-ігор: як він працює",
-   "AIN.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://ain.ua/2026/12/04/google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor/",
-    "orig": "Google запустила ШІ-інструмент Pillowfort для створення 2D- та 3D-ігор: як він працює"
-   }
-  ],
-  [
-   1796373083.4331813,
-   7764,
-   "🎮",
-   "Студія творця PUBG Брендана Ґріна збанкрутувала та звільнила всіх співробітників",
-   "PlayUA",
-   {
-    "also": [
-     [
-      "Eurogamer",
-      "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy"
-     ],
-     [
-      "PC Gamer",
-      "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://playua.net/studiya-tvorczya-pubg-brendana-grina-zbankrutuvala-ta-zvilnyla-vsih-spivrobitnykiv/",
-    "orig": "Студія творця PUBG Брендана Ґріна збанкрутувала та звільнила всіх співробітників"
-   }
-  ],
-  [
-   1796373147.2602835,
-   7765,
-   "🎬",
-   "Banijay Entertainment придбала права на реаліті-шоу EXcape Island",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/excape-island-banijay-format-acquisition-1237239373/",
-    "orig": "‘EXcape Island’: Banijay’s Latest Format Tasks Reunited Reality Exes To Escape A Tropical Paradise"
-   }
-  ],
   [
    1796375162.8571646,
    7766,
@@ -9298,7 +9231,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Cloudflare випустила ШІ-інструмент для пошуку вразливостей у коді</b>\n\nCloudflare представила security-audit-skill — навичку для ШІ-агентів, що перетворює їх на аудиторів безпеки. Інструмент аналізує весь репозиторій, відтворює знайдені проблеми в пісочниці та створює звіти з описами атак і способами виправлення. Для роботи потрібні Node.js 18+, git та сумісний ШІ-агент.\n\n🔗 <a href=\"https://github.com/cloudflare/security-audit-skill\">GitHub Trending</a> · #софт #Cloudflare",
     "kind": "photo",
     "link": "https://github.com/cloudflare/security-audit-skill",
     "orig": "cloudflare/security-audit-skill"
@@ -9312,7 +9244,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>ChatGPT діагностував у чоловіка мікроінсульт і направив до лікарні</b>\n\nВ Ізраїлі чоловік віком 60 років звернувся до ChatGPT по допомогу з комп’ютером, але чат-бот помітив у його повідомленнях ознаки порушення мовлення й порадив негайно звернутися до лікаря.\n\n🔗 <a href=\"https://highload.tech/uk/chatgpt-poradyv-zvernutysya-do-likarya-tranzytorna-ishemichna-ataka/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/chatgpt-poradyv-zvernutysya-do-likarya-tranzytorna-ishemichna-ataka/#new_tab",
     "orig": "ChatGPT діагностував у чоловіка мікроінсульт і направив до лікарні"
@@ -10148,6 +10079,34 @@
     "link": "https://deadline.com/2026/12/musk-documentary-director-alex-gibney-interview-1237248754/",
     "orig": "‘Musk’ Director Alex Gibney On Elon’s Attempt To Deny He Was Ever MAGA: “He’s A Shape Shifter, He’s A Trickster”"
    }
+  ],
+  [
+   1797064370.5650802,
+   8546,
+   "🤖",
+   "Джим Чанос обговорив Nvidia, ШІ та податок на багатство в етері Bloomberg",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Джим Чанос обговорив Nvidia, ШІ та податок на багатство в етері Bloomberg</b>\n\nЗасновник Chanos &amp; Company Джим Чанос та головна економістка PwC Алексіс Кроу стали гостями випуску Bloomberg Money. У фокусі обговорення опинилися перспективи Nvidia, розвиток штучного інтелекту, приватний капітал та податок на багатство.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video\">Bloomberg</a> · #ШІ #Nvidia",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video",
+    "orig": "Chanos Talks Nvidia, AI, & PE; Wealth Tax"
+   }
+  ],
+  [
+   1797064431.9202483,
+   8547,
+   "🤖",
+   "Акції ШІ-компаній відновлюють зростання на тлі падіння цін на нафту",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Акції ШІ-компаній відновлюють зростання на тлі падіння цін на нафту</b>\n\nНа Волл-стріт акції сектору штучного інтелекту пішли вгору на тлі зниження вартості нафти. У програмі The Close експерти інвестиційних та технологічних компаній підбили фінансові підсумки дня та обговорили динаміку ринку перед закриттям торгів.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video\">Bloomberg</a> · #ШІ",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
+    "orig": "AI Stocks Rebound as Oil Prices Retreat"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10156,12 +10115,12 @@
    1796925724.9419785
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1796974352.5463414,
-   1796975049.9737084,
    1797003211.9437828,
    1797019327.5359585,
    1797021168.8268106,
-   1797024731.1367846
+   1797024731.1367846,
+   1797064370.5653594,
+   1797064431.920554
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797012082.6539314
@@ -10794,6 +10753,7 @@
   "2c77b2f3579b69fa": 1796184170.8325517,
   "2c7b3111701b0646": 1796376969.7072368,
   "2c89dfa08b512d79": 1796023853.2920718,
+  "2c93c525f65e4924": 1797064370.5653121,
   "2cc28516d6c02d90": 1796508124.282931,
   "2ce69a936b485d3d": 1796096029.6278498,
   "2d0b8d952d92b7ef": 1796529814.8915405,
@@ -10887,7 +10847,6 @@
   "37b26bec29e9e04e": 1796461332.7514677,
   "38305a0384ac9beb": 1796313661.448702,
   "38550bb5adb897e2": 1796554855.1249075,
-  "38563fb6d4c98ff8": 1795853084.2931774,
   "388ca214d133cb98": 1796772896.2843611,
   "3890b5d9e4b38079": 1796494188.0100572,
   "38a7a7a2f40b28d6": 1796122858.0822434,
@@ -12457,6 +12416,7 @@
   "f306a6f0b61a467e": 1796504452.7100775,
   "f30d77b82234c577": 1797003211.943735,
   "f32c97f0989344e8": 1796328055.938683,
+  "f3311d0b41fcfc6d": 1797064431.9205067,
   "f33c8a5a78cfd7cf": 1796292085.1578448,
   "f34093bcb2db5096": 1796373083.4334042,
   "f369f1cff0483035": 1796733060.1934762,
@@ -13788,7 +13748,7 @@
    "/Film": 13,
    "AIN.ua": 8,
    "Blabbermouth": 10,
-   "Bloomberg": 37,
+   "Bloomberg": 39,
    "DOU": 7,
    "DOU Gamedev": 4,
    "Deadline": 73,
@@ -13823,7 +13783,7 @@
   },
   "translators": {
    "DeepL": 35,
-   "gemini-flash-latest": 41,
+   "gemini-flash-latest": 43,
    "gemini-flash-lite-latest": 96,
    "gemma-4-26b-a4b-it": 66,
    "gemma-4-31b-it": 262
@@ -17084,14 +17044,6 @@
  ],
  "titles": [
   [
-   1796891477.6218486,
-   "Стара програма для дисків «вбила» Windows 11: як перевірити свій ПК"
-  ],
-  [
-   1796891634.898812,
-   "Matt Brittin Says “Netflix Tax” Is “Valid” Because BBC Trained Creatives Working On Streamer’s Shows"
-  ],
-  [
    1796893331.8963022,
    "Writers Guild Of America Payment Model Inspires Frustrated European Scribes To Take Action"
   ],
@@ -17866,17 +17818,17 @@
   [
    1797062559.0861125,
    "‘Musk’ Director Alex Gibney On Elon’s Attempt To Deny He Was Ever MAGA: “He’s A Shape Shifter, He’s A Trickster”"
+  ],
+  [
+   1797064370.5653143,
+   "Chanos Talks Nvidia, AI, & PE; Wealth Tax"
+  ],
+  [
+   1797064431.9205084,
+   "AI Stocks Rebound as Oil Prices Retreat"
   ]
  ],
  "titles_uk": [
-  [
-   1796891477.6218493,
-   "Стара програма для дисків «вбила» Windows 11: як перевірити свій ПК"
-  ],
-  [
-   1796891634.898813,
-   "Мэтт Бриттін назвав «податок на Netflix» обґрунтованим через підготовку кадрів ВВС"
-  ],
   [
    1796893331.8963032,
    "Європейські сценаристи вимагають змінити систему оплати праці за зразком WGA"
@@ -18652,6 +18604,14 @@
   [
    1797062559.0861135,
    "Режисер фільму Musk назвав Ілона Маска «перевертнем» через спробу відхреститися від MAGA"
+  ],
+  [
+   1797064370.5653152,
+   "Джим Чанос обговорив Nvidia, ШІ та податок на багатство в етері Bloomberg"
+  ],
+  [
+   1797064431.9205096,
+   "Акції ШІ-компаній відновлюють зростання на тлі падіння цін на нафту"
   ]
  ],
  "ukrainian": {
@@ -19412,7 +19372,7 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797041306.0008154,
+  "last_check": 1797064449.497573,
   "with_uk": 99
  },
  "weekly_releases_week": "2026-W50",
@@ -21232,7 +21192,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797060896.2506618,
+  "last_check": 1797064440.0977342,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
