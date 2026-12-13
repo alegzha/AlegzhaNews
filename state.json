@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797127275.1764286
+  }
+ },
  "daily_digest_date": "2026-12-12",
  "freebies": {
   "last_check": 1797125808.9511905,
@@ -42,9 +49,9 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-13 01:36 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-13 02:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemma-4-26b-a4b-it": 1,
    "gemma-4-31b-it": 1
@@ -54,37 +61,6 @@
   ]
  },
  "post_log": [
-  [
-   1796436157.184861,
-   7834,
-   "🎬",
-   "Біллі Рей Сайрус та Джейсон Ерлс зіграють у новому ситкомі Clyde",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/",
-    "orig": "Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien"
-   }
-  ],
-  [
-   1796436322.1096852,
-   7835,
-   "🎬",
-   "Дональд Трамп посмертно помилував джазову ікону Біллі Голідей",
-   "Variety",
-   {
-    "also": [
-     [
-      "Deadline",
-      "https://deadline.com/2026/12/billie-holiday-trump-pardon-1237241462/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/",
-    "orig": "Billie Holiday Gets Trump Pardon for 1940s Drug Case"
-   }
-  ],
   [
    1796436424.9723997,
    7836,
@@ -9186,7 +9162,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Рецензія на Bad Day: Кемерон Діаз не витягнула хаотичну комедію Netflix</b>\n\nКемерон Діаз грає матір-одиначку, яка через низку невдач стає випадковою героїнею мережі та підозрюваною в пограбуванні. Сюжет обертається навколо її спроб потрапити на футбольний матч доньки. Попри відомий акторський склад, критики вважають стрічку невдалою.\n\n🔗 <a href=\"https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993/\">Variety</a> · #кіно_і_серіали #BadDay #Netflix",
     "kind": "photo",
     "link": "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993/",
     "orig": "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy"
@@ -9200,7 +9175,6 @@
    "Product Hunt",
    {
     "also": [],
-    "caption": "💾 <b>GPT-6.3 Astra</b>\n\nНовий флагман OpenAI, який бачить, чує та може працювати годинами\n\n🔗 <a href=\"https://www.producthunt.com/products/openai\">Product Hunt</a> · #софт",
     "kind": "text",
     "link": "https://www.producthunt.com/products/openai",
     "orig": "GPT-6.3 Astra"
@@ -10036,6 +10010,34 @@
     "link": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
     "orig": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story"
    }
+  ],
+  [
+   1797127415.9604764,
+   8605,
+   "🎮",
+   "Johnny Cage із Mortal Kombat надихнувся бойовиком 80-х Bloodsport",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Johnny Cage із Mortal Kombat надихнувся бойовиком 80-х Bloodsport</b>\n\nБойовик 1988 року Bloodsport із Жан-Клодом Ван Даммом став джерелом натхнення для персонажа Johnny Cage із Mortal Kombat. Сюжет про турнір Kumite з міжнародними бійцями та фінальним босом нагадує структуру файтингів. Переглянути стрічку можна безкоштовно на YouTube, Pluto TV та Tubi.\n\n🔗 <a href=\"https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/\">Polygon</a> · #ігри #MortalKombat #Bloodsport",
+    "kind": "photo",
+    "link": "https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/",
+    "orig": "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free"
+   }
+  ],
+  [
+   1797127557.1735535,
+   8606,
+   "🎮",
+   "Sonic змагається з Chuck у тизері The Angry Birds Movie 3",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Sonic змагається з Chuck у тизері The Angry Birds Movie 3</b>\n▶️ <a href=\"https://youtu.be/OtbwaYC8-Vw\">Дивитися трейлер</a>\n\nУ новому тизері The Angry Birds Movie 3 Sonic закликає Chuck прискоритися. Анімаційний сиквел за мотивами відеоігри вийде в прокат 23 грудня\n\n🔗 <a href=\"https://insider-gaming.com/sonic-cameo-angry-birds-movie-3-release-date/\">Insider Gaming</a> · #ігри",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/sonic-cameo-angry-birds-movie-3-release-date/",
+    "orig": "Sonic Races Chuck in The Angry Birds Movie 3 Teaser"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10115,10 +10117,10 @@
    1797080645.8494756
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
-   1797037346.1986456,
    1797055372.8069696,
    1797057270.2840328,
-   1797093186.535473
+   1797093186.535473,
+   1797127557.1737165
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1797118330.3155181
@@ -10136,12 +10138,12 @@
    1797091283.6280825
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1797039209.993543,
    1797042811.2886245,
    1797057138.6836884,
    1797059079.560653,
    1797082372.7164624,
-   1797120553.65505
+   1797120553.65505,
+   1797127415.960702
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797112898.5613158,
@@ -11186,6 +11188,7 @@
   "67878f6b94ade020": 1796085155.796814,
   "67952307b136c774": 1796839286.5618472,
   "67b0f27f30f7ad91": 1795921702.501284,
+  "67dbf43bffe135aa": 1797127415.9606519,
   "68011a2794e600ed": 1796639453.676706,
   "6825155c5b247d9c": 1796013078.5526316,
   "683d8acb240b7b74": 1796056284.4267848,
@@ -11309,7 +11312,6 @@
   "778722c08aa30051": 1796733218.149203,
   "77d580ce963782d4": 1796819519.7486885,
   "7859779b21b12d56": 1795989760.261608,
-  "787657c8fa784dc2": 1795917683.463554,
   "7879f54a4d055c7e": 1796162481.2954245,
   "787b0a683d6bf780": 1796875599.6535795,
   "78b0bd23864b3423": 1796263310.3303447,
@@ -11585,6 +11587,7 @@
   "9c1b850d935da79e": 1796751299.8557625,
   "9c4770c76fb8ad6e": 1796916657.887761,
   "9c92c517a32b1789": 1796351658.1908886,
+  "9cb1df0c7421d94f": 1797127557.1736753,
   "9ccceed5e16e7ccb": 1796970681.7986414,
   "9d110a9f87ec3ca0": 1796922234.1627283,
   "9d1a8cb783300f84": 1796895090.7679994,
@@ -11760,7 +11763,6 @@
   "b066dbccce45e3ea": 1796632275.3682725,
   "b070544312346c32": 1796045454.9569457,
   "b08e230b44314d57": 1796360478.3963506,
-  "b09f58cf26bbce22": 1795916216.0736363,
   "b0a6b5808b9b2964": 1796835669.3484952,
   "b0cda72bcd90f0f7": 1797001254.2583535,
   "b0d0ee9eaea1484f": 1796130060.0608952,
@@ -11814,7 +11816,6 @@
   "b76b839aca55d595": 1796043702.413519,
   "b787fc8b28885fb8": 1796684565.3781435,
   "b7b07890d650d949": 1796148061.061062,
-  "b7c5ffa09651edba": 1795917742.3197398,
   "b7ddbcb4da107578": 1797080531.4486558,
   "b83d768fb0cc4aee": 1796022298.6017792,
   "b8458c4ba579bd6e": 1796380288.4598255,
@@ -13692,7 +13693,7 @@
    "IGN": 7,
    "ITC.ua": 47,
    "IndieWire": 15,
-   "Insider Gaming": 19,
+   "Insider Gaming": 20,
    "Kerrang!": 2,
    "Lambgoat": 21,
    "Loudwire": 2,
@@ -13702,7 +13703,7 @@
    "PC Gamer": 20,
    "Pitchfork": 6,
    "PlayUA": 8,
-   "Polygon": 31,
+   "Polygon": 32,
    "Product Hunt": 6,
    "Rock Paper Shotgun": 12,
    "Stereogum": 3,
@@ -13715,8 +13716,8 @@
    "DeepL": 36,
    "gemini-flash-latest": 61,
    "gemini-flash-lite-latest": 103,
-   "gemma-4-26b-a4b-it": 78,
-   "gemma-4-31b-it": 273
+   "gemma-4-26b-a4b-it": 79,
+   "gemma-4-31b-it": 274
   },
   "week": "2026-W50"
  },
@@ -14136,6 +14137,11 @@
    "",
    1797055336.0229015
   ],
+  "q:angry birds movie 3 teaser": [
+   0,
+   "",
+   1797127423.8099582
+  ],
   "q:announced for 2028": [
    0,
    "",
@@ -14336,26 +14342,6 @@
    "BioShock",
    1796952734.3048217
   ],
-  "q:bioshock momento": [
-   0,
-   "",
-   1796952733.788692
-  ],
-  "q:bioshock momento mori": [
-   0,
-   "",
-   1796952733.2765
-  ],
-  "q:bioshock momento mori officially": [
-   0,
-   "",
-   1796952732.7512507
-  ],
-  "q:bioshock momento mori officially revealed": [
-   0,
-   "",
-   1796952732.236246
-  ],
   "q:bioware": [
    0,
    "",
@@ -14435,6 +14421,26 @@
    613830,
    "CHRONO TRIGGER®",
    1794918685.5265646
+  ],
+  "q:chuck": [
+   0,
+   "",
+   1797127423.3303056
+  ],
+  "q:chuck in the angry": [
+   0,
+   "",
+   1797127422.7884352
+  ],
+  "q:chuck in the angry birds": [
+   0,
+   "",
+   1797127422.2459805
+  ],
+  "q:chuck in the angry birds movie": [
+   0,
+   "",
+   1797127421.754449
   ],
   "q:citizen sleeper": [
    1578650,
@@ -15236,6 +15242,11 @@
    "",
    1796959974.8418536
   ],
+  "q:johnny cage was inspired": [
+   0,
+   "",
+   1797127285.7653968
+  ],
   "q:ken levine": [
    0,
    "",
@@ -15245,6 +15256,31 @@
    0,
    "",
    1797084079.7808323
+  ],
+  "q:kombat": [
+   0,
+   "",
+   1797127285.2756352
+  ],
+  "q:kombat's johnny": [
+   0,
+   "",
+   1797127284.745254
+  ],
+  "q:kombat's johnny cage": [
+   0,
+   "",
+   1797127284.2715647
+  ],
+  "q:kombat's johnny cage was": [
+   0,
+   "",
+   1797127283.763545
+  ],
+  "q:kombat's johnny cage was inspired": [
+   0,
+   "",
+   1797127283.2156005
   ],
   "q:laika": [
    1604180,
@@ -15491,35 +15527,35 @@
    "Momento",
    1796952736.3901055
   ],
-  "q:momento mori": [
+  "q:mortal": [
    0,
    "",
-   1796952735.8637726
+   1797127282.7193506
   ],
-  "q:momento mori officially": [
+  "q:mortal kombat": [
    0,
    "",
-   1796952735.3550134
+   1797127282.1381
   ],
-  "q:momento mori officially revealed": [
+  "q:mortal kombat's johnny": [
    0,
    "",
-   1796952734.8138344
+   1797127281.4377396
   ],
-  "q:mori officially": [
+  "q:mortal kombat's johnny cage": [
    0,
    "",
-   1796952738.0241394
+   1797127280.8787322
   ],
-  "q:mori officially revealed": [
+  "q:mortal kombat's johnny cage was": [
    0,
    "",
-   1796952737.436497
+   1797127280.2927113
   ],
-  "q:mori officially revealed at the game": [
+  "q:mortal kombat's johnny cage was inspired": [
    0,
    "",
-   1796952736.9193046
+   1797127279.5845978
   ],
   "q:mount blade 2 bannerlord": [
    261550,
@@ -15876,6 +15912,21 @@
    "Queen's Domain",
    1797120115.593205
   ],
+  "q:races chuck": [
+   0,
+   "",
+   1797127421.2453144
+  ],
+  "q:races chuck in the angry": [
+   0,
+   "",
+   1797127420.7080846
+  ],
+  "q:races chuck in the angry birds": [
+   0,
+   "",
+   1797127420.1523223
+  ],
   "q:rapture": [
    0,
    "",
@@ -16130,6 +16181,26 @@
    0,
    "",
    1797048072.7554474
+  ],
+  "q:sonic": [
+   0,
+   "",
+   1797127419.6495059
+  ],
+  "q:sonic races": [
+   0,
+   "",
+   1797127419.1481678
+  ],
+  "q:sonic races chuck": [
+   0,
+   "",
+   1797127418.6721835
+  ],
+  "q:sonic races chuck in the angry": [
+   0,
+   "",
+   1797127418.0436106
   ],
   "q:south of midnight": [
    1934570,
@@ -16636,14 +16707,6 @@
   1797080640.264863
  ],
  "titles": [
-  [
-   1796954532.4169676,
-   "‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards"
-  ],
-  [
-   1796954577.6437829,
-   "Silly Goose announce January mini-tour with Hang Your Hate"
-  ],
   [
    1796956372.1364202,
    "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics"
@@ -17355,17 +17418,17 @@
   [
    1797125800.3779812,
    "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story"
+  ],
+  [
+   1797127415.9606538,
+   "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free"
+  ],
+  [
+   1797127557.1736765,
+   "Sonic Races Chuck in The Angry Birds Movie 3 Teaser"
   ]
  ],
  "titles_uk": [
-  [
-   1796954532.416969,
-   "Prime Video показали тизер 3 сезону Fallout та назвали дату виходу"
-  ],
-  [
-   1796954577.6437836,
-   "Silly Goose анонсували січневий мінітур разом із Hang Your Hate"
-  ],
   [
    1796956372.136421,
    "Crystal Dynamics анонсували гру Lord of the Rings: Legolas"
@@ -18077,6 +18140,14 @@
   [
    1797125800.377982,
    "Рецензія на Zero A.D.: The Birth of Christ — красива, проте нудна історія Різдва"
+  ],
+  [
+   1797127415.9606545,
+   "Johnny Cage із Mortal Kombat надихнувся бойовиком 80-х Bloodsport"
+  ],
+  [
+   1797127557.1736772,
+   "Sonic змагається з Chuck у тизері The Angry Birds Movie 3"
   ]
  ],
  "ukrainian": {
