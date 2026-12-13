@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|ITC.ua|https://itc.ua/ua/feed/": {
+   "detail": "https://itc.ua/ua/feed/ → 502 Server Error: Bad Gateway for url: https://itc.ua/ua/feed/",
+   "label": "Джерело «ITC.ua» не працює",
+   "sent": 0,
+   "since": 1797165066.1684844
+  }
+ },
  "daily_digest_date": "2026-12-12",
  "freebies": {
-  "last_check": 1797158044.20753,
+  "last_check": 1797165178.4616835,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -42,11 +49,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-13 12:01 UTC",
+  "at": "2026-12-13 12:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
@@ -9167,7 +9174,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>HentaiPark наразі найкраще працює на Android</b>\n\nПроєкт HentaiPark розроблявся насамперед для Android, тому саме ця версія є найбільш стабільною завдяки оптимізованому інтерфейсу. Розробка для інших платформ сповільнилася через труднощі з доступом до Claude, Gemini та GPT. Наразі розробники рекомендують використовувати саме мобільну версію.\n\n🔗 <a href=\"https://github.com/twobirdsfly/Hentai-Park\">GitHub Trending</a> · #софт #HentaiPark",
     "kind": "photo",
     "link": "https://github.com/twobirdsfly/Hentai-Park",
     "orig": "twobirdsfly/Hentai-Park"
@@ -10012,6 +10018,20 @@
     "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
     "orig": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus"
    }
+  ],
+  [
+   1797165169.1480799,
+   8640,
+   "🎮",
+   "The Witcher 4 зібрала 1 мільйон вишлістів за добу після трейлера з Леді Гагою",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>The Witcher 4 зібрала 1 мільйон вишлістів за добу після трейлера з Леді Гагою</b>\n\nThe Witcher 4 отримала понад 1 мільйон вишлістів менш ніж за 24 години після показу трейлера на The Game Awards. У грі з&#x27;явиться Леді Гага в ролі Aurelia Vanderhoff, а вихід проєкту заплановано на 2028 рік для PS5, Xbox Series X/S та PC. Також CD Projekt Red змінили акторку озвучення Ciri на Сіару Берклі.\n\n🔗 <a href=\"https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga\">Eurogamer</a> · #ігри #TheWitcher #CDProjektRed",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+    "orig": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10066,7 +10086,8 @@
   "games|Eurogamer|https://www.eurogamer.net/feed": [
    1797082327.6325905,
    1797121921.941424,
-   1797163308.9624982
+   1797163308.9624982,
+   1797165169.1483097
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796959972.5543349,
@@ -11107,7 +11128,6 @@
   "6082e5a745191ae7": 1796733060.1934762,
   "6096cc3a83ecce40": 1796290348.72406,
   "60a22808c7630418": 1796526119.8196511,
-  "60b76622194bc6de": 1795953841.2913601,
   "6113d2f35cfb7b6d": 1796603091.5660024,
   "612895449b6ff48e": 1796873635.5288959,
   "614017e5a0641d55": 1796338979.3354683,
@@ -11488,6 +11508,7 @@
   "90f95a490da399d0": 1797098456.3927362,
   "9141eaa4846c5e54": 1797150782.9279573,
   "9143098f865716fa": 1796651179.2041068,
+  "917988068a322bf9": 1797165170.6499403,
   "91ba2dbeeb6f4207": 1796511659.9793923,
   "91c3e02019455f5b": 1796241973.1703722,
   "91c47562ea540b30": 1796236259.2430966,
@@ -11625,6 +11646,7 @@
   "a35b0153c9de0ba3": 1796761853.6855972,
   "a3976d0bf313c4c0": 1796913212.5038702,
   "a3992a976394f65e": 1796218257.1864674,
+  "a3a1122f087ff283": 1797165169.148257,
   "a3b8c68c8b61c087": 1796254256.5942314,
   "a3bf1296204a36f0": 1796310673.6330194,
   "a3ce6460991df4f7": 1796878937.4039316,
@@ -12361,7 +12383,6 @@
   "f6df0f1b7f335ebf": 1796002341.8810384,
   "f6fb19a6f80229eb": 1796916694.9840076,
   "f73880b8b2e60cc3": 1796254365.6692555,
-  "f73db5dc9e6b3544": 1795953834.176923,
   "f74189002e27d57d": 1797039209.99349,
   "f78d247e2b01990a": 1796788932.16286,
   "f791246ed9d515cb": 1796491854.059044,
@@ -13660,7 +13681,7 @@
    "Deadline": 89,
    "Digital Foundry": 2,
    "Distorted Sound": 9,
-   "Eurogamer": 13,
+   "Eurogamer": 14,
    "GameSpot": 5,
    "GamesIndustry.biz": 12,
    "GitHub Trending": 36,
@@ -13692,7 +13713,7 @@
    "gemini-flash-latest": 74,
    "gemini-flash-lite-latest": 106,
    "gemma-4-26b-a4b-it": 82,
-   "gemma-4-31b-it": 287
+   "gemma-4-31b-it": 288
   },
   "week": "2026-W50"
  },
@@ -13847,6 +13868,11 @@
    "007 First Light",
    1795100491.5252728
   ],
+  "q:1": [
+   0,
+   "",
+   1797165083.4148176
+  ],
   "q:10": [
    0,
    "",
@@ -13936,6 +13962,11 @@
    0,
    "",
    1797112901.2163522
+  ],
+  "q:4": [
+   0,
+   "",
+   1797165082.630003
   ],
   "q:42": [
    0,
@@ -14592,11 +14623,6 @@
    "DMZ",
    1796205681.9571238
   ],
-  "q:doom": [
-   379720,
-   "DOOM",
-   1794571281.5455735
-  ],
   "q:doom the dark ages": [
    3017860,
    "DOOM: The Dark Ages",
@@ -14847,6 +14873,11 @@
    "",
    1797030157.8495114
   ],
+  "q:gaga": [
+   0,
+   "",
+   1797165084.5214114
+  ],
   "q:game is completely free to play": [
    0,
    "",
@@ -14921,11 +14952,6 @@
    1593500,
    "God of War",
    1795505490.4884477
-  ],
-  "q:god of war laufey": [
-   0,
-   "",
-   1796992279.1701002
   ],
   "q:godot engine": [
    404790,
@@ -15187,6 +15213,11 @@
    "Krampus",
    1797163274.9990706
   ],
+  "q:lady gaga": [
+   0,
+   "",
+   1797165083.9677777
+  ],
   "q:laika": [
    1604180,
    "Laika",
@@ -15201,11 +15232,6 @@
    0,
    "",
    1796992284.0947092
-  ],
-  "q:laufey": [
-   0,
-   "",
-   1796992279.7326503
   ],
   "q:layton": [
    0,
@@ -16447,6 +16473,16 @@
    "",
    1797159813.722221
   ],
+  "q:witcher": [
+   0,
+   "",
+   1797165081.7671463
+  ],
+  "q:witcher 4": [
+   0,
+   "",
+   1797165080.4448462
+  ],
   "q:with guns'": [
    0,
    "",
@@ -16567,14 +16603,6 @@
   1797159945.1380615
  ],
  "titles": [
-  [
-   1796990546.0202317,
-   "‘The Traitors’ Returns: BBC Sets Season 5 Premiere Date & Drops Teaser Trailer"
-  ],
-  [
-   1796992281.5655828,
-   "Фей пройде крізь потойбіччя заради Кратоса й Атрея – новий трейлер God of War Laufey"
-  ],
   [
    1796994078.1066313,
    "Бетмен у пошуках дива: NetherRealm офіційно анонсувала Injustice 3"
@@ -17262,17 +17290,13 @@
   [
    1797163308.9624512,
    "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus"
+  ],
+  [
+   1797165169.1482592,
+   "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal"
   ]
  ],
  "titles_uk": [
-  [
-   1796990546.0202324,
-   "BBC анонсувала дату виходу 5 сезону The Traitors та показала тизер"
-  ],
-  [
-   1796992281.5655837,
-   "Фей пройде крізь потойбіччя заради Кратоса й Атрея – новий трейлер God of War Laufey"
-  ],
   [
    1796994078.1066318,
    "Бетмен у пошуках дива: NetherRealm офіційно анонсувала Injustice 3"
@@ -17960,6 +17984,10 @@
   [
    1797163308.962452,
    "Phasmophobia отримала оновлену мапу 42 Edgefield Road та святковий івент із Крампусом"
+  ],
+  [
+   1797165169.14826,
+   "The Witcher 4 зібрала 1 мільйон вишлістів за добу після трейлера з Леді Гагою"
   ]
  ],
  "ukrainian": {
@@ -20549,7 +20577,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797161541.9527452,
+  "last_check": 1797165178.0981483,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
