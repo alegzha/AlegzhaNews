@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:games|ITC.ua|https://itc.ua/ua/feed/": {
-   "detail": "https://itc.ua/ua/feed/ → 502 Server Error: Bad Gateway for url: https://itc.ua/ua/feed/",
-   "label": "Джерело «ITC.ua» не працює",
-   "sent": 0,
-   "since": 1797165066.1684844
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-12",
  "freebies": {
   "last_check": 1797165178.4616835,
@@ -49,43 +42,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-13 12:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-13 13:04 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-latest": 3
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796475696.9490213,
-   7870,
-   "🎮",
-   "Геймдиректор Crusader Kings 3 зізнався у використанні ШІ для DLC Silk & Silver",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-    "orig": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'"
-   }
-  ],
-  [
-   1796475717.305717,
-   7871,
-   "🎬",
-   "Помер Чі Макбрайд — рекордсмен за кількістю появ у ролі Nick Fury",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2335564/chi-mcbride-played-marvel-nick-fury-more-than-other-actors/",
-    "orig": "Chi McBride Played A Legendary Marvel Character More Than Any Other Actor"
-   }
-  ],
   [
    1796477553.571106,
    7872,
@@ -9187,7 +9154,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>Гендиректор Anthropic розповів, що говорить зі своїм конем перед ухваленням важливих рішень</b>\n\nГенеральний директор Anthropic Даріо Амодеї заявив, що перед ухваленням важливих рішень говорить зі своїм конем на ім&#x27;я Каліпсо. Про це він розповів журналу TIME, який назвав його людиною року.\n\n🔗 <a href=\"https://mezha.ua/news/ceo-anthropic-govorit-zi-svojim-konem-pered-uhvalennyam-vazhlivih-rishen-318196/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/ceo-anthropic-govorit-zi-svojim-konem-pered-uhvalennyam-vazhlivih-rishen-318196/",
     "orig": "Гендиректор Anthropic розповів, що говорить зі своїм конем перед ухваленням важливих рішень"
@@ -9201,7 +9167,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Провідні ШІ-агенти не змогли отримати прибуток у реальному бізнес-тесті</b>\n\nКомпанія Andon Labs протестувала підприємницькі навички трьох провідних ШІ-моделей за допомогою нового бенчмарку Make Me a Million-Bench. Експеримент показав, як різні моделі підходять до продажів і ризиків, проте жодна з них не змогла заробити грошей.\n\n🔗 <a href=\"https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/\">The Decoder</a> · #ШІ #AndonLabs",
     "kind": "photo",
     "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
     "orig": "Real-world business test shows leading AI agents still cannot turn a profit"
@@ -10032,6 +9997,34 @@
     "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
     "orig": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal"
    }
+  ],
+  [
+   1797166986.5284507,
+   8641,
+   "🎮",
+   "Витік даних в EVE Online поставив під загрозу шпигунські мережі гравців",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Витік даних в <a href=\"https://store.steampowered.com/app/8500/\">EVE Online</a> поставив під загрозу шпигунські мережі гравців</b>\n🕹 <a href=\"https://store.steampowered.com/app/8500/\">EVE Online</a> — безкоштовно\n\nЗа словами розробника Fenris Creations, паролі та платіжна інформація залишаються в безпеці.\n\n🔗 <a href=\"https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/\">PC Gamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+    "orig": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'"
+   }
+  ],
+  [
+   1797167085.0880988,
+   8642,
+   "🎮",
+   "Вік Майкеліс розповіли про 4 сезон імпровізаційного шоу Very Important People",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Вік Майкеліс розповіли про 4 сезон імпровізаційного шоу Very Important People</b>\n📖 <a href=\"https://telegra.ph/Vіk-Majkelіs-rozpovіli-pro-4-sezon-іmprovіzacіjnogo-shou-Very-Important-People-12-13\">Читати повністю українською</a>\n\nНа Dropout вийшов 4 сезон імпровізаційного токшоу Very Important People. Ведучі Вік Майкеліс розповіли про еволюцію проєкту, роботу над прем&#x27;єрним епізодом за участі Бена Шварца та тонкощі зйомок. Зокрема, головним критерієм для запрошених коміків є щире бажання брати участь і готовність провести до чотирьох годин у гримі без телефона.\n\n🔗 <a href=\"https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/\">Polygon</a> · #ігри #VeryImportantPeople #Dropout",
+    "kind": "photo",
+    "link": "https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/",
+    "orig": "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10124,10 +10117,10 @@
    1797147082.4880764
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1797078851.012386,
    1797084132.6336217,
    1797089796.7304184,
-   1797120373.0923984
+   1797120373.0923984,
+   1797166986.528688
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1797089802.075145,
@@ -10140,7 +10133,8 @@
    1797120553.65505,
    1797127415.960702,
    1797134543.2164252,
-   1797159945.678848
+   1797159945.678848,
+   1797167085.0883334
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797112898.5613158,
@@ -10347,7 +10341,6 @@
   "03ba7ef79c10dc31": 1796819469.212604,
   "03bb2d21d16f3fff": 1796475655.0328786,
   "03c7fb2de760f07c": 1796897050.771606,
-  "03d1efed32cd145b": 1795957256.031018,
   "03d3fe492e37b09d": 1796234583.7613192,
   "03d70e8dac539fb2": 1796524361.2796307,
   "03f209f4d18fb1a2": 1796013124.3125036,
@@ -11278,6 +11271,7 @@
   "7109abbf0ea90c5c": 1796126455.8448067,
   "713f6dbda6ec1870": 1796137256.3898299,
   "717941a36b3c03fb": 1796977880.519839,
+  "719b10b42a8ad29b": 1797166986.528655,
   "7203879df98082f0": 1796510402.1464248,
   "72103b6d13b503cb": 1796310058.0178583,
   "72679a2791a24e7c": 1796715079.690034,
@@ -12094,6 +12088,7 @@
   "d80437ecee6c02a1": 1796083257.6741621,
   "d81082b4db84811b": 1796369517.9926503,
   "d85441496cbfa1e0": 1796661054.6544354,
+  "d873911e17051e0b": 1797167085.088302,
   "d875e39745f20054": 1797058921.6430788,
   "d8eec2761f654bc6": 1797031937.684219,
   "d8f64fc5f4582e1c": 1796805384.296118,
@@ -12891,9 +12886,9 @@
    "6jdXkhI59ngreTw9GwoKNv",
    "0A7d0PJxaLO7CGI94ht6PX"
   ],
-  "artists_checked": 1797078862.7131166,
+  "artists_checked": 1797167089.0117493,
   "blocked_until": 1797165322.1687157,
-  "cursor": 4,
+  "cursor": 14,
   "digest_week": "2026-W50",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13696,10 +13691,10 @@
    "Metal Hammer (Louder)": 25,
    "Mezha": 47,
    "Neformat": 13,
-   "PC Gamer": 20,
+   "PC Gamer": 21,
    "Pitchfork": 6,
    "PlayUA": 9,
-   "Polygon": 34,
+   "Polygon": 35,
    "Product Hunt": 6,
    "Rock Paper Shotgun": 12,
    "Stereogum": 3,
@@ -13710,7 +13705,7 @@
   },
   "translators": {
    "DeepL": 36,
-   "gemini-flash-latest": 74,
+   "gemini-flash-latest": 77,
    "gemini-flash-lite-latest": 106,
    "gemma-4-26b-a4b-it": 82,
    "gemma-4-31b-it": 288
@@ -14463,11 +14458,6 @@
    "Crimson Desert Enhanced",
    1794612688.9451778
   ],
-  "q:croft": [
-   0,
-   "",
-   1796992285.1706376
-  ],
   "q:crossfire": [
    4687500,
    "Crossfire",
@@ -14482,11 +14472,6 @@
    1158310,
    "Crusader Kings III",
    1796475678.4290555
-  ],
-  "q:crystal dynamic": [
-   0,
-   "",
-   1796992283.58765
   ],
   "q:cyber knights flashpoint": [
    1021210,
@@ -14512,6 +14497,21 @@
    1940340,
    "Darkest Dungeon® II",
    1795280655.7063913
+  ],
+  "q:dead in a ditch": [
+   0,
+   "",
+   1797166988.6508443
+  ],
+  "q:dead in a ditch'": [
+   0,
+   "",
+   1797166989.6741135
+  ],
+  "q:dead in a ditch' vic": [
+   0,
+   "",
+   1797166989.1595588
   ],
   "q:dec 11 17": [
    0,
@@ -14618,6 +14618,31 @@
    "Dispatch",
    1796371285.1124709
   ],
+  "q:ditch'": [
+   0,
+   "",
+   1797166992.4145277
+  ],
+  "q:ditch' vic": [
+   0,
+   "",
+   1797166991.9019003
+  ],
+  "q:ditch' vic michaelis": [
+   0,
+   "",
+   1797166991.359422
+  ],
+  "q:ditch' vic michaelis already": [
+   0,
+   "",
+   1797166990.8199987
+  ],
+  "q:ditch' vic michaelis already knows": [
+   0,
+   "",
+   1797166990.2656713
+  ],
   "q:dmz": [
    2650890,
    "DMZ",
@@ -14722,6 +14747,11 @@
    0,
    "",
    1796995877.1720164
+  ],
+  "q:eve online": [
+   8500,
+   "EVE Online",
+   1797166883.5623934
   ],
   "q:every free": [
    0,
@@ -15223,16 +15253,6 @@
    "Laika",
    1796734883.030866
   ],
-  "q:lara": [
-   0,
-   "",
-   1796992284.6327732
-  ],
-  "q:lara croft": [
-   0,
-   "",
-   1796992284.0947092
-  ],
   "q:layton": [
    0,
    "",
@@ -15497,21 +15517,6 @@
    1262540,
    "Need for Speed™",
    1796139088.0380082
-  ],
-  "q:netherrealm": [
-   0,
-   "",
-   1796994075.8682415
-  ],
-  "q:netherrealm injustice": [
-   0,
-   "",
-   1796994075.177544
-  ],
-  "q:netherrealm injustice 3": [
-   0,
-   "",
-   1796994074.6265292
   ],
   "q:network n": [
    0,
@@ -16408,6 +16413,26 @@
    "",
    1797057140.7952132
   ],
+  "q:vic michaelis already": [
+   0,
+   "",
+   1797166994.6547778
+  ],
+  "q:vic michaelis already knows": [
+   0,
+   "",
+   1797166994.113754
+  ],
+  "q:vic michaelis already knows how": [
+   0,
+   "",
+   1797166993.5102422
+  ],
+  "q:vic michaelis already knows how very": [
+   0,
+   "",
+   1797166992.927913
+  ],
   "q:vincere": [
    3416040,
    "VINCERE",
@@ -16600,17 +16625,10 @@
   1797080640.264863,
   1797141730.6974037,
   1797150782.3694131,
-  1797159945.1380615
+  1797159945.1380615,
+  1797167081.1309733
  ],
  "titles": [
-  [
-   1796994078.1066313,
-   "Бетмен у пошуках дива: NetherRealm офіційно анонсувала Injustice 3"
-  ],
-  [
-   1796994255.6839244,
-   "International Insider: Netanyahu Ousted; Inside Hogwarts; Early Cannes Contenders"
-  ],
   [
    1796994400.1047292,
    "'GTA 6' Fans Should Check Out Florida’s Funniest Crime Thrillers"
@@ -17294,17 +17312,17 @@
   [
    1797165169.1482592,
    "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal"
+  ],
+  [
+   1797166986.5286565,
+   "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'"
+  ],
+  [
+   1797167085.0883036,
+   "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End"
   ]
  ],
  "titles_uk": [
-  [
-   1796994078.1066318,
-   "Бетмен у пошуках дива: NetherRealm офіційно анонсувала Injustice 3"
-  ],
-  [
-   1796994255.6839254,
-   "International Insider: відставка Нетаньягу, лаштунки Hogwarts і фаворити Канн"
-  ],
   [
    1796994400.10473,
    "Фанатам GTA 6 радять найкумедніші кримінальні трилери про Флориду"
@@ -17988,6 +18006,14 @@
   [
    1797165169.14826,
    "The Witcher 4 зібрала 1 мільйон вишлістів за добу після трейлера з Леді Гагою"
+  ],
+  [
+   1797166986.5286572,
+   "Витік даних в EVE Online поставив під загрозу шпигунські мережі гравців"
+  ],
+  [
+   1797167085.0883043,
+   "Вік Майкеліс розповіли про 4 сезон імпровізаційного шоу Very Important People"
   ]
  ],
  "ukrainian": {
