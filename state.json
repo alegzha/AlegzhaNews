@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:software|Bloomberg|https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss": {
+   "detail": "https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss → HTTPSConnectionPool(host='www.bloomberg.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Bloomberg» не працює",
+   "sent": 0,
+   "since": 1797148898.4821174
+  }
+ },
  "daily_digest_date": "2026-12-12",
  "freebies": {
   "last_check": 1797143602.614282,
@@ -42,69 +49,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-13 07:02 UTC",
+  "at": "2026-12-13 08:02 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796455931.4453354,
-   7860,
-   "🎮",
-   "Трейлер Marvel's Iron Man прибрали з The Game Awards через злив геймплею",
-   "IGN",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
-    "orig": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak"
-   }
-  ],
-  [
-   1796455938.5938056,
-   7861,
-   "🎬",
-   "Dune: Part Three увірвалася в гонку за Оскар",
-   "IndieWire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-chances-critics-choice-1235233160/",
-    "orig": "‘Dune: Part Three’ Crashes the Oscar Race as ‘I Play Rocky,’ Sophie Okonedo, and Antonio Banderas Surge in This Week’s Awards"
-   }
-  ],
-  [
-   1796457652.3122053,
-   7862,
-   "🎬",
-   "Кортні Кокс зіграє серійну вбивцю Доротею Пуенте в новому серіалі Netflix",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/",
-    "orig": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series"
-   }
-  ],
-  [
-   1796457725.695855,
-   7863,
-   "🤘",
-   "Едріанн Ленкер виклала концертний фільм Live at Revolution Hall на YouTube",
-   "Pitchfork",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/",
-    "orig": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube"
-   }
-  ],
   [
    1796459514.8871486,
    7864,
@@ -9128,7 +9083,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>«Mandrake» — це єдиний симулятор сільського життя, в якому річки голосно протестують проти надмірного вилову риби: «Їм це взагалі не подобається»</b>\n\nБританські майстри жанру рогалайк створюють власну версію Stardew Valley\n\n🔗 <a href=\"https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/\">PC Gamer</a> · #ігри",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
     "orig": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'"
@@ -9973,6 +9927,20 @@
     "link": "https://mezha.ua/reviews/oglyad-gri-reshine-318193/",
     "orig": "Ручна робота. Огляд гри Reshine"
    }
+  ],
+  [
+   1797148938.3480294,
+   8627,
+   "🎬",
+   "У Weekend Update на SNL висміяли Беньяміна Нетаньягу",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>У Weekend Update на SNL висміяли Беньяміна Нетаньягу</b>\n\nУ свіжому випуску Saturday Night Live ведучий рубрики Weekend Update Майкл Че пожартував про втрату влади прем&#x27;єр-міністром Ізраїлю Беньяміном Нетаньягу. Гуморист саркастично порівняв усунення політика з вимушеним виселенням із дому, де той жив десятиліттями. Запрошеним ведучим епізоду став Роберт Де Ніро.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/\">Variety</a> · #кіно_і_серіали #SNL",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/",
+    "orig": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10135,9 +10103,9 @@
    1797075110.01849
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1797060887.6873038,
    1797125800.3780243,
-   1797139964.2371807
+   1797139964.2371807,
+   1797148938.34829
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1797116532.4776995,
@@ -10472,7 +10440,6 @@
   "1b2c0a4407c2332b": 1796360960.2417648,
   "1bb3824deda919b2": 1797019256.6029534,
   "1bd4b25cd4b75bff": 1796214658.2229302,
-  "1be2dbcfbd13a8d7": 1795937988.1707208,
   "1c038e0657ceba0b": 1797019408.1712778,
   "1c1ae8602d3ed7a9": 1796904337.8787792,
   "1c1f930c99fb2826": 1796119370.24878,
@@ -10576,7 +10543,6 @@
   "28857a89765856d6": 1796081580.2745264,
   "288fcad784a415b1": 1796108557.7796812,
   "28d4e2385e42b5fc": 1796180995.9249904,
-  "28e5b71d7dff850f": 1795937652.0910792,
   "28ee3a1afc39e38d": 1796412875.6987228,
   "28f4db97199e96e6": 1796137324.6677763,
   "28f997845a73567a": 1796976078.109278,
@@ -10610,7 +10576,6 @@
   "2bc1aedd6571d0bc": 1796086887.576638,
   "2bd7e9d50f330c29": 1797100179.8917797,
   "2bf8642a2047ff6f": 1796086863.3820536,
-  "2c18ca245c06edb6": 1795939261.2782738,
   "2c1bf8fd36e03cb2": 1796540559.126591,
   "2c392364188162c5": 1796909541.700914,
   "2c5366cb7dc1cb64": 1796344409.512027,
@@ -10827,6 +10792,7 @@
   "45f240fc6350c0ee": 1796614260.2743967,
   "4633642b6bf4bd22": 1796731539.6717148,
   "4645407ac7182015": 1796223684.0517395,
+  "466b910d8cd23a7a": 1797148938.348244,
   "469870fbee7701c5": 1797030385.094028,
   "46b7a54e353d17a6": 1797051745.404508,
   "474b11fdaee99bab": 1797067866.8188653,
@@ -11343,7 +11309,6 @@
   "833e3178d98079fa": 1796740257.021598,
   "8397e13fbe6e95b4": 1796385682.8407216,
   "83a6a389b4bb0580": 1796321038.7481103,
-  "83a89521dbdcd910": 1795937642.4401958,
   "83b2f4c4d4084fec": 1796182340.1302288,
   "83f0cabda33f9746": 1796709770.4561632,
   "83f1e3f12fd346e3": 1796214658.2229302,
@@ -11659,7 +11624,6 @@
   "acd22ef4f2bf4a33": 1796115683.7398322,
   "ad0756566eebded1": 1796293898.3732626,
   "ad15b37bfd5b4651": 1796137278.3758323,
-  "ad467b309658fd87": 1795937658.7325296,
   "ad755fbb8161bfdf": 1796221854.474036,
   "ad796982a3804082": 1796170213.7300751,
   "ad8d357d270131f1": 1796952730.2187498,
@@ -12050,7 +12014,6 @@
   "da42c7126328fd7d": 1796041865.2517836,
   "da51809ea9f58a83": 1796423683.7865589,
   "da533be6630b18e2": 1796144480.0784278,
-  "daa1ae0757e182d7": 1795937986.4470918,
   "dac3df701aa39f63": 1796151659.4904857,
   "dad17b3217bc2985": 1796956255.7691226,
   "daecb813018faea0": 1796754653.3880837,
@@ -13641,11 +13604,11 @@
    "The Decoder": 20,
    "ThePRP": 11,
    "VGC": 9,
-   "Variety": 38
+   "Variety": 39
   },
   "translators": {
    "DeepL": 36,
-   "gemini-flash-latest": 62,
+   "gemini-flash-latest": 63,
    "gemini-flash-lite-latest": 106,
    "gemma-4-26b-a4b-it": 82,
    "gemma-4-31b-it": 287
@@ -13862,21 +13825,6 @@
    1807750,
    "封神榜2022",
    1795530682.3093562
-  ],
-  "q:2026 winners": [
-   0,
-   "",
-   1796976081.2165725
-  ],
-  "q:2026 winners the full": [
-   0,
-   "",
-   1796976080.7194972
-  ],
-  "q:2026 winners the full list": [
-   0,
-   "",
-   1796976080.2230406
   ],
   "q:28m": [
    0,
@@ -14117,16 +14065,6 @@
    2457220,
    "Avowed",
    1796006252.665044
-  ],
-  "q:awards 2026 winners": [
-   0,
-   "",
-   1796976079.676495
-  ],
-  "q:awards 2026 winners the full": [
-   0,
-   "",
-   1796976079.1768064
   ],
   "q:aware": [
    3249600,
@@ -14758,20 +14696,10 @@
    "",
    1797030086.570391
   ],
-  "q:full list": [
-   0,
-   "",
-   1796976082.772297
-  ],
   "q:fully realize": [
    0,
    "",
    1797030157.8495114
-  ],
-  "q:game awards 2026 winners": [
-   0,
-   "",
-   1796976078.686784
   ],
   "q:game is completely free to play": [
    0,
@@ -15598,36 +15526,6 @@
    "Penguin Colony",
    1796472082.384858
   ],
-  "q:people still": [
-   0,
-   "",
-   1796974786.448373
-  ],
-  "q:people still want": [
-   0,
-   "",
-   1796974785.8863003
-  ],
-  "q:people still want great": [
-   0,
-   "",
-   1796974785.2993536
-  ],
-  "q:people still want great single player": [
-   0,
-   "",
-   1796974784.7886689
-  ],
-  "q:people still want great single player experiences": [
-   0,
-   "",
-   1796974783.6909468
-  ],
-  "q:people still want great single player experiences'": [
-   0,
-   "",
-   1796974784.190438
-  ],
   "q:persona 6": [
    2649560,
    "Persona 6",
@@ -16118,31 +16016,6 @@
    "STEEL GULLET",
    1794915083.3447583
   ],
-  "q:still want": [
-   0,
-   "",
-   1796974789.3417034
-  ],
-  "q:still want great": [
-   0,
-   "",
-   1796974788.5925486
-  ],
-  "q:still want great single player": [
-   0,
-   "",
-   1796974788.067559
-  ],
-  "q:still want great single player experiences'": [
-   0,
-   "",
-   1796974787.569583
-  ],
-  "q:still want great single player experiences' says": [
-   0,
-   "",
-   1796974787.0376437
-  ],
   "q:stranger than heaven": [
    4260840,
    "STRANGER THAN HEAVEN",
@@ -16413,11 +16286,6 @@
    "Walk Hero",
    1796202149.7636957
   ],
-  "q:want great single player experiences' says rockstar": [
-   0,
-   "",
-   1796974789.849526
-  ],
   "q:warlords 4 heroes of etheria": [
    4834780,
    "Warlords IV: Heroes of Etheria",
@@ -16442,16 +16310,6 @@
    0,
    "",
    1797120077.1632683
-  ],
-  "q:winners the full": [
-   0,
-   "",
-   1796976082.2726634
-  ],
-  "q:winners the full list": [
-   0,
-   "",
-   1796976081.7212486
   ],
   "q:with guns'": [
    0,
@@ -16572,26 +16430,6 @@
   1797141730.6974037
  ],
  "titles": [
-  [
-   1796974352.5462914,
-   "MiniMax Says New AI Model Surprisingly Adept at Cryptography"
-  ],
-  [
-   1796974354.7113883,
-   "Claude Duet офіційно став доступним в Україні: ось що він вміє"
-  ],
-  [
-   1796974412.491161,
-   "‘UnMarry’ Director Jeffrey Jeturian Appointed Head Of Puregold CinePanalo Film Festival In The Philippines"
-  ],
-  [
-   1796974963.2420244,
-   "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026"
-  ],
-  [
-   1796975049.9736648,
-   "SMBC Mulls $1 Billion SRT to Hedge Asian Infrastructure, AI Risk"
-  ],
   [
    1796977878.539667,
    "30+ програм фінансування для miltech-стартапів. Суми, умови та дедлайни"
@@ -17295,29 +17133,13 @@
   [
    1797147082.4880311,
    "Ручна робота. Огляд гри Reshine"
+  ],
+  [
+   1797148938.3482456,
+   "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu"
   ]
  ],
  "titles_uk": [
-  [
-   1796974352.5462923,
-   "Нова модель ШІ від MiniMax виявилася здітною до криптографії"
-  ],
-  [
-   1796974354.7113893,
-   "Claude Duet офіційно став доступним в Україні: ось що він вміє"
-  ],
-  [
-   1796974412.4911616,
-   "Режисер UnMarry Джефрі Джетуріан очолив Puregold CinePanalo Film Festival"
-  ],
-  [
-   1796974963.2420251,
-   "GTA 6 отримала GOTY на The Game Awards 2026: у Rockstar зазначають, що гравці все ще хочуть якісних синглплеєрних ігор"
-  ],
-  [
-   1796975049.9736667,
-   "SMBC розглядає SRT на $1 млрд для хеджування ризиків ШІ та інфраструктури в Азії"
-  ],
   [
    1796977878.5396676,
    "30+ програм фінансування для miltech-стартапів. Суми, умови та дедлайни"
@@ -18021,6 +17843,10 @@
   [
    1797147082.4880326,
    "Ручна робота. Огляд гри Reshine"
+  ],
+  [
+   1797148938.348246,
+   "У Weekend Update на SNL висміяли Беньяміна Нетаньягу"
   ]
  ],
  "ukrainian": {
