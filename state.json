@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|DOU Gamedev|https://gamedev.dou.ua/feed/": {
+   "detail": "https://gamedev.dou.ua/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «DOU Gamedev» не працює",
+   "sent": 0,
+   "since": 1797197463.5649567
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797197474.2352648
+  }
+ },
  "daily_digest_date": "2026-12-13",
  "freebies": {
   "last_check": 1797195679.9699717,
@@ -10358,6 +10371,7 @@
   "01c2c49852cdb78c": 1796684693.4750164,
   "01e478ba125afa0c": 1796122945.260652,
   "0214d1bea078d8c9": 1797076908.5590107,
+  "0214dc314bcd61ba": 1797197458.7821732,
   "021589f061b6d0ff": 1796770918.110568,
   "021ab08de10710d7": 1796990460.4719343,
   "02315f77bfee98b6": 1797021056.695262,
@@ -10879,6 +10893,7 @@
   "40d03ad0c0ff797e": 1796360455.1441374,
   "4118b96ec7833746": 1796448789.1320333,
   "411a8eb638372b8d": 1796988812.7326245,
+  "4123021a2b845ce5": 1797197458.7821732,
   "4128d3fda8ce36c5": 1796886359.591795,
   "41466bc60056f4e5": 1796724058.9034905,
   "414c29ba4691857b": 1796196688.1424131,
@@ -12401,6 +12416,7 @@
   "f4dd309e7c106f86": 1796976077.679306,
   "f4ddab3ab34e56d0": 1797170478.4646692,
   "f4e875adc0a0bf48": 1796623481.9971614,
+  "f50f41bf2c2b5a4f": 1797197476.306308,
   "f5160a167e079457": 1797190254.4109895,
   "f52a8ce5106523a1": 1796230856.5353746,
   "f56e2dc7bd8f7587": 1796070657.3776243,
@@ -12469,7 +12485,6 @@
   "fdce15a13a951a34": 1796455931.4455519,
   "fdf18af8d93777fe": 1796040055.6737425,
   "fe190b4ddbb1aa75": 1796814056.1931837,
-  "fe3406a94f452d40": 1795987862.4202445,
   "fe53eeaf1daabd88": 1796049075.9155118,
   "fe7b6a9292719fc8": 1797031881.753613,
   "fea23eb41bc7c171": 1796412654.1656137,
@@ -13689,7 +13704,7 @@
    "Халява": 6
   },
   "filtered": {
-   "/Film": 28,
+   "/Film": 29,
    "Blabbermouth": 1,
    "Bloomberg": 24,
    "Deadline": 23,
@@ -13700,7 +13715,7 @@
    "IndieWire": 3,
    "Insider Gaming": 39,
    "Loudwire": 2,
-   "Metal Hammer (Louder)": 1,
+   "Metal Hammer (Louder)": 2,
    "Metal Injection": 2,
    "PC Gamer": 19,
    "Pitchfork": 1,
@@ -16712,10 +16727,6 @@
  ],
  "titles": [
   [
-   1797022889.2178597,
-   "Anthropic боїться випускати нову Model 7: може вийти з-під контролю"
-  ],
-  [
    1797024731.1367466,
    "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says"
   ],
@@ -17385,10 +17396,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1797022889.2178607,
-   "Anthropic боїться випускати нову Model 7: може вийти з-під контролю"
-  ],
   [
    1797024731.1367476,
    "KBRA: Бум ШІ призведе до боргів на $1,9 трлн до 2029 року"
