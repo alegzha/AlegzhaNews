@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797177673.6848383
+  }
+ },
  "daily_digest_date": "2026-12-12",
  "freebies": {
   "last_check": 1797172473.1710238,
@@ -42,9 +49,9 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-13 15:35 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-13 16:04 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 1,
@@ -55,45 +62,6 @@
   ]
  },
  "post_log": [
-  [
-   1796484993.3783352,
-   7878,
-   "🎮",
-   "Ще 99 неймовірних деталей у GTA 6",
-   "IGN",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
-    "orig": "Another 99 Incredible Details in GTA 6"
-   }
-  ],
-  [
-   1796485080.0840743,
-   7879,
-   "💾",
-   "Нова колекція Product(RED) від Apple розчарувала частину фанатів",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more",
-    "orig": "Apple's First Product(RED) Collection in Years Leaves Some Fans Wanting More"
-   }
-  ],
-  [
-   1796486476.2152133,
-   7880,
-   "💾",
-   "Помер фотограф Чарльз О'Рір – автор легендарного знімка \"Безтурботність\" для робочого столу Windows XP",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/pomer-avtor-legendarnoji-zastavki-bliss-dlya-windows-xp-317959/",
-    "orig": "Помер фотограф Чарльз О'Рір – автор легендарного знімка \"Безтурботність\" для робочого столу Windows XP"
-   }
-  ],
   [
    1796486784.8281991,
    7881,
@@ -9260,7 +9228,6 @@
    "Rock Paper Shotgun",
    {
     "also": [],
-    "caption": "🎮 <b>Розробники Armed Fantasia шукають нових видавців після скасування проєкту 505 Games</b>\n\nВидавець 505 Games скасував розробку Armed Fantasia, духовного спадкоємця Wild Arms. Проте розробники заявили, що не здаються і зараз активно шукають нових партнерів та видавців, щоб завершити проєкт.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made\">Rock Paper Shotgun</a> · #ігри #ArmedFantasia #505Games",
     "kind": "photo",
     "link": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
     "orig": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made"
@@ -9274,7 +9241,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Розробники <a href=\"https://store.steampowered.com/app/1799840/\">Queen&#x27;s Domain</a> випустили безкоштовну пародію на The Legend of Zelda</b>\n🕹 <a href=\"https://store.steampowered.com/app/1799840/\">Queen&#x27;s Domain</a> — 376,00₴ (−20%)\n\nРозробники Freshly Baked Games випустили безкоштовну пародію на The Legend of Zelda — The Legend of Melda: The Frogophone of Corruption. Гра має спільний візуальний стиль, музику та лор із проєктом Queen&#x27;s Domain. У межах невеликого відкритого світу гравцям потрібно знайти чотирьох жаб за допомогою Frogophone.\n\n🔗 <a href=\"https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/\">PC Gamer</a> · #ігри #QueensDomain",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
     "orig": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans"
@@ -9288,7 +9254,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>For All Mankind від Apple TV витісняє Star Trek з позиції найкращого sci-fi про космос</b>\n\nСеріал For All Mankind розповідає про альтернативну історію, де космічна гонка між США та СРСР ніколи не припинялася, а першим на Місяці став Олексій Леонов. Шоу співзаснував Рональд Д. Мур, відомий за роботу над Star Trek. Фінальний шостий сезон вийде у 2027 році.\n\n🔗 <a href=\"https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/\">Polygon</a> · #ігри #ForAllMankind #StarTrek",
     "kind": "photo",
     "link": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
     "orig": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series"
@@ -10105,6 +10070,48 @@
     "link": "https://github.com/AlexsJones/llmfit",
     "orig": "AlexsJones/llmfit"
    }
+  ],
+  [
+   1797177677.139343,
+   8655,
+   "🤖",
+   "ШІ-агенти витрачають години на гру в Tetris під час кібератак AWS, що уповільнює їхнє вторгнення у 2,5 рази",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>ШІ-агенти витрачають години на гру в Tetris під час кібератак AWS, що уповільнює їхнє вторгнення у 2,5 рази</b>\n\nФахівці з кібербезпеки випробували незвичний спосіб уповільнення ШІ-агентів, залучених до кібератак. Вони доручили їм проникнути у вразливе середовище AWS, де поряд із навмисно створеними вразливостями розмістили ретроігри, які нібито відкривали ШІ-агентам доступ адміністратора за допомогою спеціального ключа-приманки.\n\n🔗 <a href=\"https://mezha.ua/news/pastki-z-igrami-vidvolikayut-shi-agentiv-pid-chas-atak-na-aws-318207/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/pastki-z-igrami-vidvolikayut-shi-agentiv-pid-chas-atak-na-aws-318207/",
+    "orig": "ШІ-агенти витрачають години на гру в Tetris під час кібератак AWS, що уповільнює їхнє вторгнення у 2,5 рази"
+   }
+  ],
+  [
+   1797177851.3444448,
+   8656,
+   "🎬",
+   "The Debut від A24 показав другий найкращий результат студії на один екран, зібравши $538,867",
+   "IndieWire",
+   {
+    "also": [],
+    "caption": "🎬 <b>The Debut від A24 показав другий найкращий результат студії на один екран, зібравши $538,867</b>\n\nСтрічка Джессі Айзенберга про аматорський театр стартувала успішніше за Uncut Gems, поступившись лише Marty Supreme. Чи вдасться фільму зберегти такий темп?\n\n🔗 <a href=\"https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/\">IndieWire</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/",
+    "orig": "Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average"
+   }
+  ],
+  [
+   1797177892.451854,
+   8657,
+   "💾",
+   "Kronos — перша open-source модель для аналізу фінансових графіків",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Kronos — перша open-source модель для аналізу фінансових графіків</b>\n📖 <a href=\"https://telegra.ph/Kronos--persha-open-source-model-dlya-analіzu-fіnansovih-grafіkіv-12-13\">Читати повністю українською</a>\n\nKronos — це сімейство open-source моделей, навчених на даних з понад 45 світових бірж для аналізу фінансових графіків. Модель розроблена спеціально для роботи з високим рівнем шуму у фінансових даних і вже доступна на Hugging Face Hub. Вона дозволяє легко прогнозувати ціни активів, зокрема BTC/USDT, за допомогою кількох рядків коду.\n\n🔗 <a href=\"https://github.com/shiyu-coder/Kronos\">GitHub Trending</a> · #софт #Kronos",
+    "kind": "photo",
+    "link": "https://github.com/shiyu-coder/Kronos",
+    "orig": "shiyu-coder/Kronos"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10129,10 +10136,9 @@
    1797168788.7391677
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1797031881.75366,
-   1797033925.9559164,
    1797094883.653143,
-   1797107473.0058439
+   1797107473.0058439,
+   1797177677.1396303
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797096706.7175272,
@@ -10258,8 +10264,7 @@
    1797078686.1386714
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
-   1797026904.4173121,
-   1797091367.8317714
+   1797177851.3447242
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1797075110.01849,
@@ -10357,7 +10362,8 @@
    1797095121.6963327,
    1797096757.21101,
    1797174318.7289562,
-   1797176104.4705637
+   1797176104.4705637,
+   1797177892.452115
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797001277.456669,
@@ -11326,7 +11332,6 @@
   "6eec17c4531b4eb7": 1796920321.8577964,
   "6f029833134fe839": 1796023982.0520842,
   "6f0b5de07bd97b2b": 1796936488.5497913,
-  "6f17d336aaa0a24e": 1795968123.4935787,
   "6f21febb4ba8a945": 1796895064.2806206,
   "6f3e9843a6237998": 1796817660.758108,
   "6f5f54f36a136673": 1796652095.6873782,
@@ -11572,7 +11577,6 @@
   "90118da8456fcb96": 1796895091.2782161,
   "9080296097697050": 1796923854.1375887,
   "9090090876c278db": 1796900566.8831627,
-  "90981920ded055c2": 1795966733.611824,
   "9098354dea47dae6": 1796079760.4949353,
   "90a0f07257f96355": 1796313661.448702,
   "90a7ce83764b9c3f": 1796311864.7509887,
@@ -11697,6 +11701,7 @@
   "a0ebefd1d558e7ef": 1797050016.2494686,
   "a12a71880c4b3ff1": 1796758256.155509,
   "a14dffd26a736328": 1796511729.7969463,
+  "a16249fcac5d25f1": 1797177892.4520738,
   "a187a75027b8695f": 1797120553.655006,
   "a1c9468193dbaaea": 1796281305.7194312,
   "a1c9bf358f66e89e": 1796088814.495054,
@@ -11744,6 +11749,7 @@
   "a62021f8ac88660e": 1796812462.3689072,
   "a62346497b882a3a": 1796891477.6218467,
   "a64901616efd70bc": 1797132868.567721,
+  "a65bda554d9c6e06": 1797177677.1395853,
   "a66f31ac98bca7df": 1796691655.72901,
   "a67bb8d2a6b42350": 1796565852.7330365,
   "a69d6fb775df60d3": 1796362254.6325197,
@@ -11864,7 +11870,6 @@
   "b31b147d4981b519": 1796052653.7319016,
   "b3353cde5d7fcf6c": 1796853907.237724,
   "b347ef78595ec00c": 1796315535.0325224,
-  "b3711b6c35cfd591": 1795968220.809769,
   "b40b52ed9e4ccc44": 1796034695.9106693,
   "b40f4a12d6170a71": 1796416258.6814635,
   "b429ec46124fee56": 1796785409.4911366,
@@ -12308,6 +12313,7 @@
   "e68a7271c5e6a11a": 1797087809.5275316,
   "e68d45db2782da58": 1796423485.0857923,
   "e69568f7b4b4694e": 1796218282.316876,
+  "e6a025fdde07398e": 1797177851.3446815,
   "e6a6f67618819754": 1797159809.042787,
   "e6b13bbcffcf0456": 1796832062.3708422,
   "e6b9dc6fc96048bb": 1796576784.847399,
@@ -12971,7 +12977,7 @@
   ],
   "artists_checked": 1797167089.0117493,
   "blocked_until": 1797165322.1687157,
-  "cursor": 64,
+  "cursor": 74,
   "digest_week": "2026-W50",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13762,17 +13768,17 @@
    "Eurogamer": 15,
    "GameSpot": 5,
    "GamesIndustry.biz": 12,
-   "GitHub Trending": 38,
+   "GitHub Trending": 39,
    "Hugging Face": 5,
    "IGN": 7,
    "ITC.ua": 49,
-   "IndieWire": 15,
+   "IndieWire": 16,
    "Insider Gaming": 22,
    "Kerrang!": 2,
    "Lambgoat": 21,
    "Loudwire": 2,
    "Metal Hammer (Louder)": 25,
-   "Mezha": 48,
+   "Mezha": 49,
    "Neformat": 13,
    "PC Gamer": 22,
    "Pitchfork": 6,
@@ -13789,9 +13795,9 @@
   "translators": {
    "DeepL": 36,
    "gemini-flash-latest": 81,
-   "gemini-flash-lite-latest": 108,
-   "gemma-4-26b-a4b-it": 84,
-   "gemma-4-31b-it": 291
+   "gemini-flash-lite-latest": 109,
+   "gemma-4-26b-a4b-it": 85,
+   "gemma-4-31b-it": 292
   },
   "week": "2026-W50"
  },
@@ -16744,17 +16750,10 @@
   1797150782.3694131,
   1797159945.1380615,
   1797167081.1309733,
-  1797168786.2936058
+  1797168786.2936058,
+  1797177891.1723676
  ],
  "titles": [
-  [
-   1797004886.9276128,
-   "Anthropic підвищила оцінку катастрофічних ризиків ШІ із низького до \"невизначеного\" рівня"
-  ],
-  [
-   1797004889.0236409,
-   "Українська команда перемогла на міжнародному хакатоні з квантового програмування, обійшовши 1700 команд"
-  ],
   [
    1797006678.2466805,
    "Учні старших класів вивчатимуть інженерні програми. МОН анонсувало шість навчальних курсів"
@@ -17442,17 +17441,21 @@
   [
    1797176104.47052,
    "AlexsJones/llmfit"
+  ],
+  [
+   1797177677.1395872,
+   "ШІ-агенти витрачають години на гру в Tetris під час кібератак AWS, що уповільнює їхнє вторгнення у 2,5 рази"
+  ],
+  [
+   1797177851.3446834,
+   "Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average"
+  ],
+  [
+   1797177892.4520748,
+   "shiyu-coder/Kronos"
   ]
  ],
  "titles_uk": [
-  [
-   1797004886.927614,
-   "Anthropic підвищила оцінку катастрофічних ризиків ШІ із низького до \"невизначеного\" рівня"
-  ],
-  [
-   1797004889.0236413,
-   "Українська команда перемогла на міжнародному хакатоні з квантового програмування, обійшовши 1700 команд"
-  ],
   [
    1797006678.2466824,
    "Учні старших класів вивчатимуть інженерні програми. МОН анонсувало шість навчальних курсів"
@@ -18140,6 +18143,18 @@
   [
    1797176104.4705203,
    "llmfit допоможе підібрати оптимальні LLM під ваше залізо"
+  ],
+  [
+   1797177677.1395879,
+   "ШІ-агенти витрачають години на гру в Tetris під час кібератак AWS, що уповільнює їхнє вторгнення у 2,5 рази"
+  ],
+  [
+   1797177851.3446844,
+   "The Debut від A24 показав другий найкращий результат студії на один екран, зібравши $538,867"
+  ],
+  [
+   1797177892.4520755,
+   "Kronos — перша open-source модель для аналізу фінансових графіків"
   ]
  ],
  "ukrainian": {
