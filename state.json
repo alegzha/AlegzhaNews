@@ -1,16 +1,10 @@
 {
  "alerts": {
-  "src:games|DOU Gamedev|https://gamedev.dou.ua/feed/": {
-   "detail": "https://gamedev.dou.ua/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «DOU Gamedev» не працює",
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
    "sent": 0,
-   "since": 1797197463.5649567
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797197474.2352648
+   "since": 1797199296.921153
   }
  },
  "daily_digest_date": "2026-12-13",
@@ -55,108 +49,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-13 19:03 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "at": "2026-12-13 22:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796497522.2923474,
-   7891,
-   "🎮",
-   "Знайомтеся, Leonida Man — найгірше, що сталося з GTA 6",
-   "GameSpot",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
-    "orig": "Meet Leonida Man, The Worst Thing To Happen To GTA 6"
-   }
-  ],
-  [
-   1796499089.5415652,
-   7893,
-   "🤖",
-   "Хакери використали ШІ для викрадення даних клієнтів DoorDash у чотирьох країнах",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-    "orig": "Doordash confirms hackers used AI tools to breach customer data across four countries"
-   }
-  ],
-  [
-   1796500917.0233517,
-   7894,
-   "🤖",
-   "FBI попереджає про автоматизацію хакерських атак за допомогою ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
-    "orig": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets"
-   }
-  ],
-  [
-   1796501052.4798887,
-   7895,
-   "🤖",
-   "Microsoft та китайські університети розробили Freehand для керування ШІ-агентами",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-    "orig": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
-   }
-  ],
-  [
-   1796502739.580448,
-   7896,
-   "🤖",
-   "Очільник MI6 закликає створити кризову лінію зв'язку з Китаєм через небезпеку ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
-    "orig": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’"
-   }
-  ],
-  [
-   1796506277.5555797,
-   7897,
-   "🤖",
-   "OpenAI та Anthropic знайшли вразливості в інтернет-криптографії за допомогою ШІ",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-    "orig": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
-   }
-  ],
-  [
-   1796508124.2827148,
-   7898,
-   "🎬",
-   "Режисер італійського хорору The Spiral прокоментував майбутній американський ремейк",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://deadline.com/2026/12/the-spiral-paolo-strippoli-interview-oscars-1237241050/",
-    "orig": "‘The Spiral’s Paolo Strippoli Talks “Writing Out Of Fear” & Weighs In On U.S. Remake Of His Italian Horror Hit – Contenders International"
-   }
-  ],
   [
    1796508367.836423,
    7899,
@@ -9240,7 +9144,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Рецензія на Zero A.D.: The Birth of Christ — красива, проте нудна історія Різдва</b>\n\nZero A.D.: The Birth of Christ від режисера Алехандро Монтеверде пропонує візуально вишукане переосмислення історії народження Ісуса. Попри якісну операторську роботу, стрічка критикується за монотонність і надмірну похмурість. У головних ролях знялися Джим Кейвізел та Гаель Гарсія Берналь.\n\n🔗 <a href=\"https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/\">Variety</a> · #кіно_і_серіали #ZeroAD",
     "kind": "photo",
     "link": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
     "orig": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story"
@@ -9254,7 +9157,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Johnny Cage із Mortal Kombat надихнувся бойовиком 80-х Bloodsport</b>\n\nБойовик 1988 року Bloodsport із Жан-Клодом Ван Даммом став джерелом натхнення для персонажа Johnny Cage із Mortal Kombat. Сюжет про турнір Kumite з міжнародними бійцями та фінальним босом нагадує структуру файтингів. Переглянути стрічку можна безкоштовно на YouTube, Pluto TV та Tubi.\n\n🔗 <a href=\"https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/\">Polygon</a> · #ігри #MortalKombat #Bloodsport",
     "kind": "photo",
     "link": "https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/",
     "orig": "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free"
@@ -9268,7 +9170,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Sonic змагається з Chuck у тизері The Angry Birds Movie 3</b>\n▶️ <a href=\"https://youtu.be/OtbwaYC8-Vw\">Дивитися трейлер</a>\n\nУ новому тизері The Angry Birds Movie 3 Sonic закликає Chuck прискоритися. Анімаційний сиквел за мотивами відеоігри вийде в прокат 23 грудня\n\n🔗 <a href=\"https://insider-gaming.com/sonic-cameo-angry-birds-movie-3-release-date/\">Insider Gaming</a> · #ігри",
     "kind": "photo",
     "link": "https://insider-gaming.com/sonic-cameo-angry-birds-movie-3-release-date/",
     "orig": "Sonic Races Chuck in The Angry Birds Movie 3 Teaser"
@@ -10090,6 +9991,48 @@
     "link": "https://mezha.ua/news/ukrajinskiy-rozrobnik-za-25-dniv-stvoriv-gru-pro-ppo-kiyeva-318209/",
     "orig": "Український розробник створив гру про ППО Києва менш ніж за 25 днів за допомогою Claude Code"
    }
+  ],
+  [
+   1797199340.3356187,
+   8665,
+   "🤘",
+   "Дружина гітариста The Killers вистрибнула з вікна з немовлям, рятуючись від грабіжників",
+   "Stereogum",
+   {
+    "also": [],
+    "caption": "🤘 <b>Дружина гітариста The Killers вистрибнула з вікна з немовлям, рятуючись від грабіжників</b>\n\nДо будинку гітариста The Killers Дейва Кюнінга в Лос-Анджелесі вдерлися четверо озброєних чоловіків. Його дружина Емілі була змушена вистрибнути з вікна другого поверху разом із маленькою донькою. Немовля не постраждало, а жінка дістала травми ніг. Інцидент стався лише за кілька місяців після того, як музикант переніс інсульт.\n\n🔗 <a href=\"https://stereogum.com/2539571/killers-guitarists-wife-and-baby-escape-armed-intruders-weeks-after-his-major-stroke/news/\">Stereogum</a> · #музика #TheKillers",
+    "kind": "photo",
+    "link": "https://stereogum.com/2539571/killers-guitarists-wife-and-baby-escape-armed-intruders-weeks-after-his-major-stroke/news/",
+    "orig": "Killers Guitarist’s Wife And Baby Escape Armed Intruders, Weeks After His Major Stroke"
+   }
+  ],
+  [
+   1797199487.4070666,
+   8666,
+   "🎮",
+   "Escape from Tarkov недоступна на невизначений термін — Battlestate готує компенсації",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Escape from Tarkov недоступна на невизначений термін — Battlestate готує компенсації</b>\n\nУ Battlestate Games виникли проблеми з технічним обслуговуванням, тому гра залишиться офлайн на невизначений термін\n\n🔗 <a href=\"https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/\">Insider Gaming</a> · #ігри",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
+    "orig": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation"
+   }
+  ],
+  [
+   1797199491.275147,
+   8667,
+   "🤖",
+   "\"Це непередбачувана технологія\": Глава Anthropic заявив, що технологічні компанії недооцінюють ШІ та не розуміють його природи",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>&quot;Це непередбачувана технологія&quot;: Глава Anthropic заявив, що технологічні компанії недооцінюють ШІ та не розуміють його природи</b>\n\nДаріо Амодеї вважає, що керівники компаній у галузях виробництва чипів і програмного забезпечення недооцінюють непередбачуваність систем ШІ. За його словами, технологічні компанії мають сформувати відповідальне ставлення до безпеки та прагнути дотримуватися належних принципів під час розробки ШІ.\n\n🔗 <a href=\"https://mezha.ua/news/ceo-anthropic-tehnologichni-kompaniji-nedoocinyuyut-neperedbachuvanist-shi-318205/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/ceo-anthropic-tehnologichni-kompaniji-nedoocinyuyut-neperedbachuvanist-shi-318205/",
+    "orig": "\"Це непередбачувана технологія\": Глава Anthropic заявив, що технологічні компанії недооцінюють ШІ та не розуміють його природи"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10113,9 +10056,9 @@
    1797168788.7391677
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1797107473.0058439,
    1797177677.1396303,
-   1797188509.3561397
+   1797188509.3561397,
+   1797199491.275375
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797109336.031832,
@@ -10166,10 +10109,10 @@
    1797158033.194326
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
-   1797093186.535473,
    1797127557.1737165,
    1797145342.981023,
-   1797152511.5515983
+   1797152511.5515983,
+   1797199487.4072974
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1797118330.3155181,
@@ -10307,8 +10250,7 @@
    1795070079.4944077
   ],
   "music|Stereogum|https://www.stereogum.com/feed/": [
-   1797028318.0157115,
-   1797055333.9781175
+   1797199340.3358388
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
    1797123713.1912718,
@@ -10746,7 +10688,6 @@
   "2eaf74921069f006": 1796743879.6356559,
   "2ed76e8281fa34d7": 1796292083.2279088,
   "2f198dc0298f28fb": 1796688052.766058,
-  "2f26da6164fe2106": 1795989683.1163871,
   "2f34a7c629a60c1c": 1796427247.8611982,
   "2f34f15dd83f6eed": 1796646731.6276867,
   "2f385c00235473a2": 1796889683.0566256,
@@ -10984,6 +10925,7 @@
   "4cb8a3baf7b74952": 1796619978.8314176,
   "4cc23f93f0a4db81": 1796148225.2269347,
   "4d0136a1c89505a6": 1796846543.3417795,
+  "4d2fcb82766073b5": 1797199491.2753277,
   "4d388f1692929f45": 1796176896.2179065,
   "4d3bede07ba218f6": 1796130060.0608952,
   "4d4a3cc1aa9a054b": 1796248926.4674387,
@@ -11171,6 +11113,7 @@
   "6082e5a745191ae7": 1796733060.1934762,
   "6096cc3a83ecce40": 1796290348.72406,
   "60a22808c7630418": 1796526119.8196511,
+  "60c942a3884bb08c": 1797199340.3357913,
   "6113d2f35cfb7b6d": 1796603091.5660024,
   "612895449b6ff48e": 1796873635.5288959,
   "614017e5a0641d55": 1796338979.3354683,
@@ -11364,7 +11307,6 @@
   "778722c08aa30051": 1796733218.149203,
   "77c411ba2a96ca18": 1797163308.9624496,
   "77d580ce963782d4": 1796819519.7486885,
-  "7859779b21b12d56": 1795989760.261608,
   "7879f54a4d055c7e": 1796162481.2954245,
   "787b0a683d6bf780": 1796875599.6535795,
   "78b0bd23864b3423": 1796263310.3303447,
@@ -11567,6 +11509,7 @@
   "92b2d83410ebf4ce": 1796900487.277725,
   "92bf2e5e725eaac4": 1796016654.1390433,
   "92e0964da356b3e6": 1796564110.9746268,
+  "92e9bd903317b668": 1797199487.4072473,
   "92eb9aa81c6b7178": 1796396382.615599,
   "92feb4cbd06472f4": 1797175967.1867437,
   "930dd1342c71cfa2": 1796918743.467308,
@@ -11586,7 +11529,6 @@
   "945d61c06736eee5": 1796815856.5000846,
   "9481c9bad7bc5229": 1796144636.38206,
   "94ac02285f048a68": 1796459609.299296,
-  "94f9770292342480": 1795989764.3289394,
   "94fa55cead1c9576": 1796657622.7926214,
   "954d64c937fffbe0": 1796382130.9316025,
   "955b896e1e84ba7d": 1796049054.9443967,
@@ -13698,80 +13640,16 @@
   }
  },
  "stats": {
-  "extra": {
-   "Вішліст Steam": 9,
-   "Українська локалізація": 3,
-   "Халява": 6
-  },
-  "filtered": {
-   "/Film": 29,
-   "Blabbermouth": 1,
-   "Bloomberg": 24,
-   "Deadline": 23,
-   "Eurogamer": 2,
-   "GameSpot": 3,
-   "GamesIndustry.biz": 1,
-   "IGN": 22,
-   "IndieWire": 3,
-   "Insider Gaming": 39,
-   "Loudwire": 2,
-   "Metal Hammer (Louder)": 2,
-   "Metal Injection": 2,
-   "PC Gamer": 19,
-   "Pitchfork": 1,
-   "Polygon": 64,
-   "Revolver": 1,
-   "Stereogum": 2,
-   "The Decoder": 3,
-   "ThePRP": 1,
-   "VGC": 33,
-   "Variety": 32
-  },
   "sources": {
-   "/Film": 20,
-   "AIN.ua": 8,
-   "Blabbermouth": 13,
-   "Bloomberg": 45,
-   "DOU": 7,
-   "DOU Gamedev": 4,
-   "Deadline": 90,
-   "Digital Foundry": 3,
-   "Distorted Sound": 9,
-   "Eurogamer": 15,
-   "GameSpot": 5,
-   "GamesIndustry.biz": 12,
-   "GitHub Trending": 41,
-   "Hugging Face": 5,
-   "IGN": 7,
-   "ITC.ua": 49,
-   "IndieWire": 16,
-   "Insider Gaming": 22,
-   "Kerrang!": 2,
-   "Lambgoat": 21,
-   "Loudwire": 2,
-   "Metal Hammer (Louder)": 25,
-   "Mezha": 50,
-   "Neformat": 13,
-   "PC Gamer": 22,
-   "Pitchfork": 6,
-   "PlayUA": 10,
-   "Polygon": 35,
-   "Product Hunt": 6,
-   "Rock Paper Shotgun": 12,
-   "Stereogum": 3,
-   "The Decoder": 23,
-   "ThePRP": 11,
-   "VGC": 9,
-   "Variety": 39
+   "Insider Gaming": 1,
+   "Mezha": 1,
+   "Stereogum": 1
   },
   "translators": {
-   "DeepL": 37,
-   "gemini-flash-latest": 84,
-   "gemini-flash-lite-latest": 109,
-   "gemma-4-26b-a4b-it": 85,
-   "gemma-4-31b-it": 295
+   "gemini-flash-latest": 1,
+   "gemma-4-31b-it": 1
   },
-  "week": "2026-W50"
+  "week": "2026-W51"
  },
  "steam": {
   "id:1110100": [
@@ -14219,6 +14097,21 @@
    "Artifacts",
    1796567475.0835812
   ],
+  "q:as battlestate": [
+   0,
+   "",
+   1797199347.5302033
+  ],
+  "q:as battlestate prepares": [
+   0,
+   "",
+   1797199347.0413542
+  ],
+  "q:as battlestate prepares compensation": [
+   0,
+   "",
+   1797199346.5471315
+  ],
   "q:assassin's creed black flag resynced": [
    3751950,
    "Assassin's Creed Black Flag Resynced",
@@ -14308,6 +14201,11 @@
    1339790,
    "Battleground",
    1795690883.7033238
+  ],
+  "q:battlestate prepares compensation": [
+   0,
+   "",
+   1797199348.0360978
   ],
   "q:before queen": [
    0,
@@ -15203,6 +15101,36 @@
    1133520,
    "ICONIC",
    1795095021.3312762
+  ],
+  "q:indefinitely": [
+   0,
+   "",
+   1797199342.4237196
+  ],
+  "q:indefinitely'": [
+   0,
+   "",
+   1797199346.0552306
+  ],
+  "q:indefinitely' as": [
+   0,
+   "",
+   1797199345.5551136
+  ],
+  "q:indefinitely' as battlestate": [
+   0,
+   "",
+   1797199345.0631206
+  ],
+  "q:indefinitely' as battlestate prepares": [
+   0,
+   "",
+   1797199344.5480216
+  ],
+  "q:indefinitely' as battlestate prepares compensation": [
+   0,
+   "",
+   1797199344.0556896
   ],
   "q:indiana jones and the great circle": [
    2677660,
@@ -16289,6 +16217,16 @@
    "Tabletop Simulator",
    1796564113.5744703
   ],
+  "q:tarkov": [
+   0,
+   "",
+   1797199343.5517251
+  ],
+  "q:tarkov down": [
+   0,
+   "",
+   1797199343.0530875
+  ],
   "q:team falcons": [
    0,
    "",
@@ -16677,43 +16615,35 @@
  },
  "tag_hints": {
   "Mezha": [
-   "android auto",
    "anthropic",
-   "google",
-   "reshine",
-   "samsung",
-   "terafab",
-   "tomb raider",
-   "tsmc",
-   "банки",
+   "cybercab",
+   "fire point",
+   "gpt-6.3 astra",
+   "grand theft auto vi",
+   "gta",
+   "gta vi",
+   "microsoft",
+   "tesla",
+   "windows 11",
+   "авто",
    "безпілотники",
    "бпла",
-   "бізнес",
    "вибір редакції",
-   "гроші",
-   "електроніка",
-   "захист",
-   "комплектуючі",
-   "кібератака",
-   "міноборони",
+   "дослідження",
+   "дрони",
+   "евакуація",
+   "мультикоптери",
    "новини",
-   "носимі гаджети",
-   "німеччина",
    "оборонка",
-   "оборонний завод",
-   "оборонні закупівлі",
    "огляди",
-   "опк",
+   "операційні системи",
    "ракети",
+   "роботаксі",
    "росія",
-   "сбс зсу",
-   "смарткільце",
    "софт",
-   "суд",
-   "технології",
    "україна",
-   "уряд",
    "штучний інтелект",
+   "ші-агенти",
    "ігри"
   ]
  },
@@ -16726,10 +16656,6 @@
   1797177891.1723676
  ],
  "titles": [
-  [
-   1797024731.1367466,
-   "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says"
-  ],
   [
    1797026904.4172642,
    "Is ‘Artificial’ More Nail-Biting Thriller Than Sam Altman Biopic? Los Angeles Premiere Leaves Audiences Unsettled"
@@ -17393,13 +17319,21 @@
   [
    1797188509.3560991,
    "Український розробник створив гру про ППО Києва менш ніж за 25 днів за допомогою Claude Code"
+  ],
+  [
+   1797199340.3357933,
+   "Killers Guitarist’s Wife And Baby Escape Armed Intruders, Weeks After His Major Stroke"
+  ],
+  [
+   1797199487.4072492,
+   "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation"
+  ],
+  [
+   1797199491.2753294,
+   "\"Це непередбачувана технологія\": Глава Anthropic заявив, що технологічні компанії недооцінюють ШІ та не розуміють його природи"
   ]
  ],
  "titles_uk": [
-  [
-   1797024731.1367476,
-   "KBRA: Бум ШІ призведе до боргів на $1,9 трлн до 2029 року"
-  ],
   [
    1797026904.4172652,
    "Чи є фільм «Artificial» більш напруженим трилером, ніж біографічна стрічка про Сема Альтмана? Прем’єра в Лос-Анджелесі залишила глядачів у розгубленості"
@@ -18063,6 +17997,18 @@
   [
    1797188509.3560998,
    "Український розробник створив гру про ППО Києва менш ніж за 25 днів за допомогою Claude Code"
+  ],
+  [
+   1797199340.3357937,
+   "Дружина гітариста The Killers вистрибнула з вікна з немовлям, рятуючись від грабіжників"
+  ],
+  [
+   1797199487.40725,
+   "Escape from Tarkov недоступна на невизначений термін — Battlestate готує компенсації"
+  ],
+  [
+   1797199491.27533,
+   "\"Це непередбачувана технологія\": Глава Anthropic заявив, що технологічні компанії недооцінюють ШІ та не розуміють його природи"
   ]
  ],
  "ukrainian": {
@@ -18825,8 +18771,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797176122.7499733,
-  "with_uk": 100
+  "last_check": 1797199511.6637504,
+  "with_uk": 98
  },
  "weekly_releases_week": "2026-W50",
  "wishlist": {
@@ -20645,7 +20591,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797195679.925852,
+  "last_check": 1797199500.8030462,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
