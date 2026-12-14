@@ -2,7 +2,7 @@
  "alerts": {},
  "daily_digest_date": "2026-12-13",
  "freebies": {
-  "last_check": 1797226622.1008692,
+  "last_check": 1797235472.0924,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -42,44 +42,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-14 07:33 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-14 08:04 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796543409.2513075,
-   7944,
-   "🎮",
-   "Ед Бун спростував чутки про перезапуск Mortal Kombat",
-   "IGN",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
-    "orig": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors"
-   }
-  ],
-  [
-   1796544103.216705,
-   7945,
-   "🎬",
-   "Аманда Сейфрід зіграла вагітну від коня школярку в абсурдному скетчі SNL",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/",
-    "orig": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’"
-   }
-  ],
   [
    1796545919.7779064,
    7946,
@@ -9135,7 +9108,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "💾 <b>Apple готує найбільший запуск продуктів до 20-річчя iPhone</b>\n\nТакож компанія працює над переосмисленням багатозадачності в iOS 28\n\n🔗 <a href=\"https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking\">Bloomberg</a> · #софт",
     "kind": "photo",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
     "orig": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday"
@@ -9149,7 +9121,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Keygraph випустила Shannon — автономного ШІ-пентестера з відкритим кодом</b>\n\nKeygraph представила Shannon — автономного ШІ-пентестера, який аналізує вихідний код вебдодатків та API й виконує реальні експлойти для підтвердження вразливостей. Інструмент працює локально через командний рядок і дозволяє проводити автоматичне тестування безпеки під час кожного релізу.\n\n🔗 <a href=\"https://github.com/KeygraphHQ/shannon\">GitHub Trending</a> · #софт #Keygraph #Shannon",
     "kind": "photo",
     "link": "https://github.com/KeygraphHQ/shannon",
     "orig": "KeygraphHQ/shannon"
@@ -9995,6 +9966,34 @@
     "link": "https://mezha.ua/news/ai-flags-500-scientific-papers-with-fake-data-318212/",
     "orig": "ШІ виявив 500 наукових статей із випадково згенерованими числами, серед них – робота Нобелівського лауреата"
    }
+  ],
+  [
+   1797235331.1086428,
+   8714,
+   "🎮",
+   "Спільнота Escape from Tarkov: Arena звернулася з відкритим листом до Battlestate Games",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Спільнота Escape from Tarkov: Arena звернулася з відкритим листом до Battlestate Games</b>\n\nОрганізатор турнірів Walker опублікував відкритий лист до Нікіти Буянова та студії через ігнорування змагальної сцени гри. Розробники вже рік не підтримують офіційні турніри та мовчать про обіцяні $1 000 000 інвестицій в екосистему, натомість зосередившись на Escape from Tarkov та інших проєктах компанії.\n\n🔗 <a href=\"https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/\">Insider Gaming</a> · #ігри #EscapeFromTarkov #BattlestateGames",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/",
+    "orig": "Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence"
+   }
+  ],
+  [
+   1797235462.4135327,
+   8715,
+   "🤖",
+   "Південна Корея запустить ШІ-агентів із доступом через дзвінки, SMS та застосунки",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Південна Корея запустить ШІ-агентів із доступом через дзвінки, SMS та застосунки</b>\n\nУ понеділок Південна Корея представила загальнонаціональний сервіс ШІ-агентів. В уряді заявляють, що це перша у світі ініціатива такого масштабу, покликана зробити штучний інтелект доступним для кожного громадянина й інтегрувати технологію в повсякденне життя.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps\">Bloomberg</a> · #ШІ",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
+    "orig": "South Korea to Offer AI Agent Access via Text, Calls and Apps"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10005,7 +10004,8 @@
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1797188507.4859319,
    1797212121.5011823,
-   1797226612.9864595
+   1797226612.9864595,
+   1797235462.4137743
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797012082.6539314
@@ -10071,10 +10071,10 @@
    1797158033.194326
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
-   1797145342.981023,
    1797152511.5515983,
    1797199487.4072974,
-   1797217429.8906531
+   1797217429.8906531,
+   1797235331.1088998
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1797118330.3155181,
@@ -10364,6 +10364,7 @@
   "0ca06b9fa16c5227": 1796243504.2785685,
   "0cb527cc0d09e56c": 1796893331.8963006,
   "0cbec05b3dfd74b3": 1796635931.921849,
+  "0cc325a18f5eb683": 1797235276.5954947,
   "0cd41fa204c143da": 1796810652.5565717,
   "0cfdebf01985bbfe": 1796670101.370889,
   "0d0d93bac8a722ff": 1797136334.867729,
@@ -11730,6 +11731,7 @@
   "b070544312346c32": 1796045454.9569457,
   "b08e230b44314d57": 1796360478.3963506,
   "b0a6b5808b9b2964": 1796835669.3484952,
+  "b0bc5e5e48bc472d": 1797235462.4137292,
   "b0cda72bcd90f0f7": 1797001254.2583535,
   "b0d0ee9eaea1484f": 1796130060.0608952,
   "b0d4df870c131ee3": 1796830278.313633,
@@ -12405,6 +12407,7 @@
   "ff5951a88fdd23d3": 1796306541.7277098,
   "ff5e3e51a3ff2250": 1796387457.0652864,
   "ff6255440399efa7": 1797226443.0179548,
+  "ff7c6d149c1754c1": 1797235331.1088555,
   "ff7fdf61d2bb8ec3": 1796218257.1864674,
   "ffb09a3cce4417ed": 1796299306.6408849,
   "ffb5766876db8fe3": 1796814056.1931837,
@@ -13617,12 +13620,12 @@
   "sources": {
    "/Film": 5,
    "Blabbermouth": 3,
-   "Bloomberg": 4,
+   "Bloomberg": 5,
    "Deadline": 7,
    "Distorted Sound": 2,
    "IGN": 2,
    "ITC.ua": 1,
-   "Insider Gaming": 2,
+   "Insider Gaming": 3,
    "Lambgoat": 2,
    "Metal Hammer (Louder)": 5,
    "Mezha": 2,
@@ -13632,7 +13635,7 @@
    "Variety": 3
   },
   "translators": {
-   "gemini-flash-latest": 4,
+   "gemini-flash-latest": 6,
    "gemini-flash-lite-latest": 12,
    "gemma-4-26b-a4b-it": 13,
    "gemma-4-31b-it": 17
@@ -14615,6 +14618,31 @@
    "Embargo",
    1795613575.2611945
   ],
+  "q:esports": [
+   0,
+   "",
+   1797235282.3217027
+  ],
+  "q:esports fans": [
+   0,
+   "",
+   1797235281.66736
+  ],
+  "q:esports fans pen": [
+   0,
+   "",
+   1797235281.1270742
+  ],
+  "q:esports fans pen open": [
+   0,
+   "",
+   1797235280.610119
+  ],
+  "q:esports fans pen open letter": [
+   0,
+   "",
+   1797235280.0986567
+  ],
   "q:eve online": [
    8500,
    "EVE Online",
@@ -14679,6 +14707,16 @@
    22380,
    "Fallout: New Vegas",
    1796835694.0976202
+  ],
+  "q:fans pen open letter": [
+   0,
+   "",
+   1797235283.3450463
+  ],
+  "q:fans pen open letter to battlestate": [
+   0,
+   "",
+   1797235282.8343587
   ],
   "q:fantasia": [
    0,
@@ -16025,6 +16063,31 @@
    "",
    1797199343.0530875
   ],
+  "q:tarkov's esports": [
+   0,
+   "",
+   1797235279.4695323
+  ],
+  "q:tarkov's esports fans": [
+   0,
+   "",
+   1797235278.9441934
+  ],
+  "q:tarkov's esports fans pen": [
+   0,
+   "",
+   1797235278.3946972
+  ],
+  "q:tarkov's esports fans pen open": [
+   0,
+   "",
+   1797235277.8387294
+  ],
+  "q:tarkov's esports fans pen open letter": [
+   0,
+   "",
+   1797235277.1573062
+  ],
   "q:team falcons": [
    0,
    "",
@@ -16381,18 +16444,6 @@
   1797177891.1723676
  ],
  "titles": [
-  [
-   1797060887.6872568,
-   "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy"
-  ],
-  [
-   1797062521.8255699,
-   "GPT-6.3 Astra"
-  ],
-  [
-   1797062559.0861125,
-   "‘Musk’ Director Alex Gibney On Elon’s Attempt To Deny He Was Ever MAGA: “He’s A Shape Shifter, He’s A Trickster”"
-  ],
   [
    1797064370.5653143,
    "Chanos Talks Nvidia, AI, & PE; Wealth Tax"
@@ -17048,21 +17099,17 @@
   [
    1797233621.6902103,
    "ШІ виявив 500 наукових статей із випадково згенерованими числами, серед них – робота Нобелівського лауреата"
+  ],
+  [
+   1797235331.1088574,
+   "Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence"
+  ],
+  [
+   1797235462.4137309,
+   "South Korea to Offer AI Agent Access via Text, Calls and Apps"
   ]
  ],
  "titles_uk": [
-  [
-   1797060887.6872575,
-   "Рецензія на Bad Day: Кемерон Діаз не витягнула хаотичну комедію Netflix"
-  ],
-  [
-   1797062521.8255706,
-   "GPT-6.3 Astra"
-  ],
-  [
-   1797062559.0861135,
-   "Режисер фільму Musk назвав Ілона Маска «перевертнем» через спробу відхреститися від MAGA"
-  ],
   [
    1797064370.5653152,
    "Джим Чанос обговорив Nvidia, ШІ та податок на багатство в етері Bloomberg"
@@ -17718,6 +17765,14 @@
   [
    1797233621.690211,
    "ШІ виявив 500 наукових статей із випадково згенерованими числами, серед них – робота Нобелівського лауреата"
+  ],
+  [
+   1797235331.1088583,
+   "Спільнота Escape from Tarkov: Arena звернулася з відкритим листом до Battlestate Games"
+  ],
+  [
+   1797235462.4137316,
+   "Південна Корея запустить ШІ-агентів із доступом через дзвінки, SMS та застосунки"
   ]
  ],
  "ukrainian": {
@@ -18483,7 +18538,7 @@
   "last_check": 1797222828.407829,
   "with_uk": 98
  },
- "weekly_releases_week": "2026-W50",
+ "weekly_releases_week": "2026-W51",
  "wishlist": {
   "apps": {
    "1016800": {
@@ -20300,7 +20355,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797231753.9754357,
+  "last_check": 1797235471.3076735,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
