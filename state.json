@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797211871.708589
+  }
+ },
  "daily_digest_date": "2026-12-13",
  "freebies": {
   "last_check": 1797210370.9093845,
@@ -42,44 +49,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-14 01:06 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-14 01:35 UTC",
+  "gemini_error": "",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 2,
-   "gemma-4-31b-it": 1
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796520682.134041,
-   7919,
-   "🎬",
-   "Cardi B анонсувала третій альбом і тур на наступний рік",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/music/news/cardi-b-confirms-third-album-tour-no-plans-to-act-hitmakers-1236966782/",
-    "orig": "Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’"
-   }
-  ],
-  [
-   1796520737.459402,
-   7920,
-   "🤘",
-   "I Killed The Prom Queen проведуть додатковий концерт у рідному місті",
-   "Lambgoat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://lambgoat.com/news/56222/i-killed-the-prom-queen-add-hometown-january-australian-show/",
-    "orig": "I Killed The Prom Queen add hometown January Australian show"
-   }
-  ],
   [
    1796522571.2441726,
    7921,
@@ -9114,7 +9095,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Колін Джост викликав обурення глядачів Saturday Night Live жартом про ШІ-іграшки</b>\n\nПід час рубрики Weekend Update в шоу Saturday Night Live Колін Джост пожартував про заборону Amazon продавати деякі ШІ-іграшки через їхній непристойний контент. Глядачі відреагували на жарт обуренням, що помітив і Майкл Че.\n\n🔗 <a href=\"https://deadline.com/2026/12/colin-jost-weekend-update-joke-child-sex-toys-1237249056/\">Deadline</a> · #кіно_і_серіали #SaturdayNightLive",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/colin-jost-weekend-update-joke-child-sex-toys-1237249056/",
     "orig": "Colin Jost Loses ‘Weekend Update’ Audience With Joke About Child Sex Toys: “Guys, It’s Christmas”"
@@ -9128,7 +9108,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>SNL вшанувала пам&#x27;ять Стівена Демарії, який працював на шоу 50 років</b>\n\nКоманда Saturday Night Live вшанувала пам&#x27;ять Стівена «Demo» Демарії, який працював теслею та майстром на шоу з моменту його прем&#x27;єри у 1975 році. Він помер у віці 88 років. У свіжому випуску програми з&#x27;явилися титри на його честь.\n\n🔗 <a href=\"https://deadline.com/2026/12/snl-pays-tribute-50-year-carpenter-foreman-stephen-demaria-1237249064/\">Deadline</a> · #кіно_і_серіали #SaturdayNightLive",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/snl-pays-tribute-50-year-carpenter-foreman-stephen-demaria-1237249064/",
     "orig": "‘SNL’ Pays Tribute To Show’s 50-Year Carpenter & Foreman Stephen DeMaria"
@@ -9142,7 +9121,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Режисер ремейку Knights of the Old Republic: історія залишиться вірною оригіналу</b>\n\nІван Зоркіч заявив, що ремейк Knights of the Old Republic збереже суть оригінального сюжету, але деякі події отримають більше глибини. До своїх ролей повернуться майже всі оригінальні актори озвучення. Дата виходу гри наразі невідома.\n\n🔗 <a href=\"https://insider-gaming.com/kotor-remake-director-story-true-to-original/\">Insider Gaming</a> · #ігри #KOTOR #StarWars",
     "kind": "photo",
     "link": "https://insider-gaming.com/kotor-remake-director-story-true-to-original/",
     "orig": "KOTOR Remake Director Says Story Stays True to Original"
@@ -9964,6 +9942,48 @@
     "link": "https://www.loudersound.com/bands-artists/gallery-smith-and-watt-steakhouse-new-york",
     "orig": "Gallery: Mick Jagger, Bruce Springsteen, Michael Stipe, Patti Smith, Trey Anastasio and more play all-star Smith & Watt Steakhouse show in New York"
    }
+  ],
+  [
+   1797211974.484808,
+   8687,
+   "🎮",
+   "Daniel Thron пояснив, чому стімпанк у Thief сприймається як загроза",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Daniel Thron пояснив, чому стімпанк у Thief сприймається як загроза</b>\n\nДаніель Трон, художник та режисер катсцен оригінальної Thief, розповів про особливості стилю гри. Замість класичного вікторіанського стімпанку розробники використали концепцію «вторгнення з майбутнього», де технології сприймаються як щось загрозливе та чужорідне. Це створює клаустрофобну атмосферу, що підсилює ігровий процес стелс-екшену.\n\n🔗 <a href=\"https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/\">PC Gamer</a> · #ігри #Thief",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+    "orig": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'"
+   }
+  ],
+  [
+   1797212051.5643656,
+   8688,
+   "🎮",
+   "Polygon обрав 5 ідеальних трилогій у жанрі наукової фантастики",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Polygon обрав 5 ідеальних трилогій у жанрі наукової фантастики</b>\n\nPolygon склав список із п&#x27;яти ідеальних науково-фантастичних трилогій. До них увійшли Sprawl Вільяма Гібсона, що надихнула The Matrix та Cyberpunk 2077, а також Foundation Айзека Азімова про падіння Галактичної імперії.\n\n🔗 <a href=\"https://www.polygon.com/sci-fi-book-perfect-trilogies/\">Polygon</a> · #ігри #Polygon",
+    "kind": "photo",
+    "link": "https://www.polygon.com/sci-fi-book-perfect-trilogies/",
+    "orig": "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect"
+   }
+  ],
+  [
+   1797212121.5009687,
+   8689,
+   "🤖",
+   "Сумніви щодо ШІ та політика ФРС підвищили попит на держоблігації США",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Сумніви щодо ШІ та політика ФРС підвищили попит на держоблігації США</b>\n\nСанні Бангія з Bloomberg зазначає, що сумніви щодо ШІ-трейдингу та невизначеність політики Федеральної резервної системи тиснуть на настрої інвесторів. Це призвело до зростання попиту на казначейські облігації США наприкінці року.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video\">Bloomberg</a> · #ШІ #Bloomberg",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
+    "orig": "AI Trade Doubts Lift Treasury Demand as Growth Cools"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9972,9 +9992,9 @@
    1796925724.9419785
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797122007.186886,
    1797139889.5716462,
-   1797188507.4859319
+   1797188507.4859319,
+   1797212121.5011823
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797012082.6539314
@@ -10051,22 +10071,22 @@
    1797170538.2889667
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1797120373.0923984,
    1797166986.528688,
    1797172464.2223136,
-   1797204927.5352976
+   1797204927.5352976,
+   1797211974.4850438
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1797159686.7955055,
    1797179481.1439483
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1797120553.65505,
    1797127415.960702,
    1797134543.2164252,
    1797159945.678848,
    1797167085.0883334,
-   1797201115.5064394
+   1797201115.5064394,
+   1797212051.5645816
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797112898.5613158,
@@ -10469,7 +10489,6 @@
   "1d1784aa48da61b9": 1797118271.3474016,
   "1d1cf238b47d5aab": 1796576479.841623,
   "1d56639393fecd64": 1796756457.833668,
-  "1d97168f0e057644": 1796002275.8186507,
   "1da4e539b8545365": 1796430954.4207952,
   "1e01a451196fac47": 1796164400.7694528,
   "1e1392534a7cc6c0": 1797143593.422372,
@@ -10752,6 +10771,7 @@
   "3f0a8922e9897cc4": 1796335347.5727735,
   "3f1da0d3aa62cf5c": 1796216458.8770342,
   "3f22cc5d692279a9": 1796400180.3445342,
+  "3f35919e6eb4c1c3": 1797211862.2592676,
   "3f7ce9c2e8b5402f": 1797071526.2248793,
   "3f7cf3547eaed390": 1796110392.7196562,
   "3fcf8f4726f6497a": 1796826747.7654128,
@@ -10830,7 +10850,6 @@
   "498397b5a4f345e1": 1797078686.1386256,
   "49cb436481782df9": 1796835669.3484952,
   "49cb778078eac1f6": 1796747561.9173722,
-  "49e88e7fa1bc3231": 1796002275.8190372,
   "49ea7bd3b01ee770": 1796140890.6646085,
   "4a1aa6708555b26d": 1796063465.8253171,
   "4a1e3ad7c277e657": 1796389253.8489823,
@@ -10883,6 +10902,7 @@
   "4f5c854db18e1c6f": 1796952782.627962,
   "4f5caf079dcea2f5": 1796302884.3052206,
   "4f7a605d33164aee": 1796835669.3484952,
+  "4f84b9a6dd4289e3": 1797211974.4849958,
   "4f8f2f3fcc9d55a9": 1796538767.472676,
   "4f9803ec1b6c26b0": 1796630509.8538609,
   "4f9b7092323afdc5": 1796083344.6757243,
@@ -11399,6 +11419,7 @@
   "8cf7650ab2ea59f0": 1796672065.8067079,
   "8d0f7eb65c5e1ba5": 1796545919.7780979,
   "8d38e4680b752ef1": 1796979689.3207426,
+  "8d6d9e636f32b6e6": 1797211862.2592676,
   "8d71d9cea06605eb": 1796772712.135473,
   "8d8534e8d1f8194d": 1797028381.356972,
   "8dc57d91add8d4e1": 1796360455.1441374,
@@ -11586,6 +11607,7 @@
   "a510e59b928682bb": 1796387689.9976664,
   "a531f934b0cca6fa": 1796283077.9209042,
   "a5463f0677246fb5": 1796344537.8612688,
+  "a54bf1046c33594f": 1797211862.2592676,
   "a5675e27eee51d17": 1796803299.5574136,
   "a5763b2b5e85488f": 1797186663.936463,
   "a587cb1bb70a617f": 1796257943.8523712,
@@ -11868,6 +11890,7 @@
   "c6d5b968eeee2972": 1796479342.882415,
   "c6eb6d1e758b214b": 1796949228.5033529,
   "c6ede29b23656c6d": 1796139095.0563815,
+  "c71b62238449c818": 1797211862.2592676,
   "c72e7e78b45413ac": 1796338882.9850013,
   "c7500b91110ac8e1": 1797078851.0123374,
   "c76a4d8fd38ae890": 1796086909.121828,
@@ -11891,6 +11914,7 @@
   "c977d8c32f9fd33f": 1796128316.2002938,
   "c99210420aef6704": 1796297537.3114529,
   "c9c49e41790e6606": 1796583688.8547812,
+  "c9e5d8244d3e4536": 1797212121.5011363,
   "c9edb294c1582b15": 1796994078.1066298,
   "c9f8fdc0fab225e8": 1796729973.8965993,
   "ca1dcc7d488184a9": 1796951018.995328,
@@ -11988,6 +12012,7 @@
   "d41e67748dedbbd9": 1796139058.8542163,
   "d4215a8aa93bd392": 1796625080.5644739,
   "d44f577a0f99aa09": 1796515514.657681,
+  "d4bb70ca0c1fa986": 1797212051.5645342,
   "d5154a4c74311f1e": 1796513572.6027696,
   "d53b4ea08b961974": 1796450489.1274052,
   "d540c298aa92770c": 1796168240.7331226,
@@ -12239,7 +12264,6 @@
   "f04830f8e09fc8c5": 1796817660.758108,
   "f05a94c44a9d0d3c": 1796322658.086011,
   "f0714a8b6109b6f4": 1797116456.7436688,
-  "f07f5f7b4a5dbede": 1796002463.2454531,
   "f089d8faa870be7a": 1796626998.4667463,
   "f0be95e5b76ad1f3": 1796963500.2924638,
   "f0cae3af7176bab2": 1796393051.9678438,
@@ -12307,7 +12331,6 @@
   "f6828bc8ef36afe6": 1796911256.4548666,
   "f6bbf1eeff18d41b": 1796481403.748231,
   "f6c93cd5158f58d4": 1797010355.8566928,
-  "f6df0f1b7f335ebf": 1796002341.8810384,
   "f6fb19a6f80229eb": 1796916694.9840076,
   "f73880b8b2e60cc3": 1796254365.6692555,
   "f74189002e27d57d": 1797039209.99349,
@@ -13569,27 +13592,31 @@
  },
  "stats": {
   "filtered": {
-   "IGN": 1
+   "Deadline": 1,
+   "IGN": 1,
+   "Polygon": 1,
+   "VGC": 2
   },
   "sources": {
    "/Film": 4,
    "Blabbermouth": 2,
+   "Bloomberg": 1,
    "Deadline": 1,
    "Distorted Sound": 2,
    "Insider Gaming": 1,
    "Lambgoat": 1,
    "Metal Hammer (Louder)": 3,
    "Mezha": 1,
-   "PC Gamer": 1,
-   "Polygon": 1,
+   "PC Gamer": 2,
+   "Polygon": 2,
    "Stereogum": 1,
    "Variety": 1
   },
   "translators": {
    "gemini-flash-latest": 3,
    "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 7,
-   "gemma-4-31b-it": 9
+   "gemma-4-26b-a4b-it": 8,
+   "gemma-4-31b-it": 11
   },
   "week": "2026-W51"
  },
@@ -13864,6 +13891,31 @@
    "",
    1797075080.0511944
   ],
+  "q:5 sci fi": [
+   0,
+   "",
+   1797211978.6337721
+  ],
+  "q:5 sci fi book": [
+   0,
+   "",
+   1797211978.1283252
+  ],
+  "q:5 sci fi book trilogies": [
+   0,
+   "",
+   1797211977.6190355
+  ],
+  "q:5 sci fi book trilogies where": [
+   0,
+   "",
+   1797211977.0986397
+  ],
+  "q:5 sci fi book trilogies where every": [
+   0,
+   "",
+   1797211976.591806
+  ],
   "q:6": [
    0,
    "",
@@ -14134,11 +14186,6 @@
    "",
    1797089808.604759
   ],
-  "q:barbie rewind": [
-   4082030,
-   "Barbie™ Rewind",
-   1794619751.7680192
-  ],
   "q:batman in injustice": [
    0,
    "",
@@ -14203,6 +14250,11 @@
    1067580,
    "Bonfire",
    1796722282.4064045
+  ],
+  "q:book trilogies where every entry is": [
+   0,
+   "",
+   1797211982.782452
   ],
   "q:brilliant 'pok": [
    0,
@@ -14323,31 +14375,6 @@
    730,
    "Counter-Strike 2",
    1795937649.098101
-  ],
-  "q:craig": [
-   0,
-   "",
-   1797037288.764541
-  ],
-  "q:craig smith": [
-   0,
-   "",
-   1797037288.2418542
-  ],
-  "q:craig smith is": [
-   0,
-   "",
-   1797037287.6615536
-  ],
-  "q:craig smith is batman": [
-   0,
-   "",
-   1797037287.0591161
-  ],
-  "q:craig smith is batman in injustice": [
-   0,
-   "",
-   1797037286.5631247
   ],
   "q:crossfire": [
    4687500,
@@ -15879,26 +15906,6 @@
    "",
    1797202962.3846738
   ],
-  "q:roger craig": [
-   0,
-   "",
-   1797037286.008847
-  ],
-  "q:roger craig smith": [
-   0,
-   "",
-   1797037285.515669
-  ],
-  "q:roger craig smith is": [
-   0,
-   "",
-   1797037284.9336743
-  ],
-  "q:roger craig smith is batman": [
-   0,
-   "",
-   1797037284.362055
-  ],
   "q:sad": [
    0,
    "",
@@ -15928,6 +15935,36 @@
    0,
    "",
    1797042741.9494188
+  ],
+  "q:sci fi": [
+   0,
+   "",
+   1797211982.163609
+  ],
+  "q:sci fi book": [
+   0,
+   "",
+   1797211981.5385876
+  ],
+  "q:sci fi book trilogies": [
+   0,
+   "",
+   1797211980.9131095
+  ],
+  "q:sci fi book trilogies where": [
+   0,
+   "",
+   1797211980.3947349
+  ],
+  "q:sci fi book trilogies where every": [
+   0,
+   "",
+   1797211979.8271534
+  ],
+  "q:sci fi book trilogies where every entry": [
+   0,
+   "",
+   1797211979.1291895
   ],
   "q:senua": [
    3676410,
@@ -15983,21 +16020,6 @@
    3354750,
    "skate.",
    1795568497.5190318
-  ],
-  "q:smith is batman": [
-   0,
-   "",
-   1797037290.421029
-  ],
-  "q:smith is batman in injustice": [
-   0,
-   "",
-   1797037289.858488
-  ],
-  "q:smith is batman in injustice 3": [
-   0,
-   "",
-   1797037289.3383176
   ],
   "q:so far": [
    0,
@@ -16608,14 +16630,6 @@
   1797177891.1723676
  ],
  "titles": [
-  [
-   1797039156.9700058,
-   "Cradle Of Filth’s Dani Filth hits out at black metal gatekeepers: “They can’t deny the fact we projected this music into a much bigger gene pool”"
-  ],
-  [
-   1797039209.9934924,
-   "Predator Director Is Officially Rebooting Another Cinematic Classic"
-  ],
   [
    1797040912.1664016,
    "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”"
@@ -17267,17 +17281,21 @@
   [
    1797210361.5842981,
    "Gallery: Mick Jagger, Bruce Springsteen, Michael Stipe, Patti Smith, Trey Anastasio and more play all-star Smith & Watt Steakhouse show in New York"
+  ],
+  [
+   1797211974.4849977,
+   "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'"
+  ],
+  [
+   1797212051.5645366,
+   "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect"
+  ],
+  [
+   1797212121.5011384,
+   "AI Trade Doubts Lift Treasury Demand as Growth Cools"
   ]
  ],
  "titles_uk": [
-  [
-   1797039156.9700067,
-   "Дані Філт із Cradle Of Filth захистив роль гурту в популяризації блек-металу"
-  ],
-  [
-   1797039209.9934933,
-   "Ден Трактенберг зніме новий фільм за мотивами Sleeping Beauty"
-  ],
   [
    1797040912.1664023,
    "Meredith Baxter пропустила ювілей NBC100 через хворобу"
@@ -17929,6 +17947,18 @@
   [
    1797210361.584299,
    "Мік Джеггер і Брюс Спрінгстін виступили на шоу Smith & Watt Steakhouse у Нью-Йорку"
+  ],
+  [
+   1797211974.4849987,
+   "Daniel Thron пояснив, чому стімпанк у Thief сприймається як загроза"
+  ],
+  [
+   1797212051.564537,
+   "Polygon обрав 5 ідеальних трилогій у жанрі наукової фантастики"
+  ],
+  [
+   1797212121.5011392,
+   "Сумніви щодо ШІ та політика ФРС підвищили попит на держоблігації США"
   ]
  ],
  "ukrainian": {
