@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
+   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Kerrang!» не працює",
+   "sent": 0,
+   "since": 1797240671.1542861
+  }
+ },
  "daily_digest_date": "2026-12-13",
  "freebies": {
   "last_check": 1797235472.0924,
@@ -42,8 +49,8 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-14 08:33 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-14 09:32 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
    "gemini-flash-latest": 1
@@ -53,19 +60,6 @@
   ]
  },
  "post_log": [
-  [
-   1796547753.0972192,
-   7948,
-   "🤘",
-   "Enter Shikari відсвяткують 20-річчя кар'єри спеціальним шоу на Outbreak Fest",
-   "Distorted Sound",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://distortedsoundmag.com/outbreak-fest-announce-one-off-special-enter-shikari-celebration/",
-    "orig": "Outbreak Fest announce one-off special Enter Shikari celebration"
-   }
-  ],
   [
    1796553162.6522758,
    7949,
@@ -9165,7 +9159,6 @@
    "IndieWire",
    {
     "also": [],
-    "caption": "🎬 <b>The Debut від A24 показав другий найкращий результат студії на один екран, зібравши $538,867</b>\n\nСтрічка Джессі Айзенберга про аматорський театр стартувала успішніше за Uncut Gems, поступившись лише Marty Supreme. Чи вдасться фільму зберегти такий темп?\n\n🔗 <a href=\"https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/\">IndieWire</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/",
     "orig": "Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average"
@@ -9304,7 +9297,12 @@
    "Escape from Tarkov недоступна на невизначений термін — Battlestate готує компенсації",
    "Insider Gaming",
    {
-    "also": [],
+    "also": [
+     [
+      "Eurogamer",
+      "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely"
+     ]
+    ],
     "caption": "🎮 <b>Escape from Tarkov недоступна на невизначений термін — Battlestate готує компенсації</b>\n\nУ Battlestate Games виникли проблеми з технічним обслуговуванням, тому гра залишиться офлайн на невизначений термін\n\n🔗 <a href=\"https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/\">Insider Gaming</a> · #ігри",
     "kind": "photo",
     "link": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
@@ -10020,6 +10018,20 @@
     "link": "https://itc.ua/ua/novini/cyberpunk-2077-z-360-fps-moder-zapuskaye-nvidia-reflex-2-frame-warp-z-dlss-fg/",
     "orig": "Cyberpunk 2077 з 360 FPS: модер запускає NVIDIA Reflex 2 Frame Warp з DLSS FG"
    }
+  ],
+  [
+   1797240728.8167546,
+   8721,
+   "🎮",
+   "Sega пропонує обрати десять класичних серій для повернення у 2027 році – але нових ігор не обіцяє",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎮 <b>Sega пропонує обрати десять класичних серій для повернення у 2027 році – але нових ігор не обіцяє</b>\n\nSega дозволила гравцям обрати десять класичних серій і окремих ігор, які стануть головними проєктами Sega Universe у 2027 році. Серед 36 кандидатів є Shenmue, Skies of Arcadia, Ecco the Dolphin, Panzer Dragoon і The House of the Dead, але перемога не гарантує вихід нової гри.\n\n🔗 <a href=\"https://mezha.ua/news/sega-bring-back-games-318216/\">Mezha</a> · #ігри",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/sega-bring-back-games-318216/",
+    "orig": "Sega пропонує обрати десять класичних серій для повернення у 2027 році – але нових ігор не обіцяє"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10103,9 +10115,8 @@
    1797235331.1088998
   ],
   "games|Mezha|https://mezha.ua/feed/": [
-   1797118330.3155181,
-   1797147082.4880764,
-   1797170538.2889667
+   1797170538.2889667,
+   1797240728.8170955
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1797166986.528688,
@@ -10972,7 +10983,6 @@
   "5286ec2b9b021009": 1796189572.3323848,
   "528990e912bdcf73": 1797078662.2869072,
   "52a138a691456adb": 1796522571.244382,
-  "52adf762d4075bfa": 1796031123.210814,
   "52ed35975aced833": 1796823066.6209416,
   "52f5762544bb3dd0": 1796824877.7624407,
   "531ca50cd7ba81d5": 1796402046.7815793,
@@ -11196,6 +11206,7 @@
   "69fd91a21a1bf779": 1796915046.084948,
   "6a0dad544ece9e0b": 1796983275.353724,
   "6a159cdc422f3cdf": 1796943885.8912783,
+  "6acfddb9dbd4a6c7": 1797240654.0736055,
   "6adb0ac7b2529aa3": 1796510399.5170763,
   "6ae263a7fa0db44f": 1796333620.827813,
   "6ae5ce4e3c2627cd": 1796038259.5680647,
@@ -11813,6 +11824,7 @@
   "b915ee3943bfe561": 1796419979.4488904,
   "b91b4f79625bb783": 1796081483.6467695,
   "b933737a83f124f0": 1796634636.9425602,
+  "b93f3b274ffce0f0": 1797240728.8170424,
   "b980fca38ef6f7ba": 1796317401.7818358,
   "b996b405481d6f3e": 1796682652.6053643,
   "b9a1216c8ccd986f": 1796803307.2338896,
@@ -12010,10 +12022,10 @@
   "cf5e048892227a4c": 1796058262.4045796,
   "cf7763aecac06e29": 1796184315.3750694,
   "cf8d09f2ccce4203": 1796963537.0761511,
-  "cfb15540310713cf": 1796031074.6116073,
   "cfb87a96a8c74084": 1796376685.5707343,
   "cffca111865df626": 1796960017.0391257,
   "d06425628a449473": 1796230856.5353746,
+  "d06f027d2cecfa7d": 1797240727.9181,
   "d097c9c645ae77b3": 1796999975.3119416,
   "d0ae0197514128a0": 1796043674.657543,
   "d0b1015890a18fa4": 1796581946.0851521,
@@ -12119,6 +12131,7 @@
   "dc9b36ca990579ba": 1797053575.470583,
   "dcb15de260f3018e": 1796994255.683923,
   "dccf67b0283599c8": 1796637687.6643012,
+  "dcdef2f6d0ff4d84": 1797240654.0736055,
   "dcebaa73e10eebc1": 1796761853.6855972,
   "dd1e24fbd3133cf7": 1796295696.8402488,
   "dd286ade54338e43": 1796236305.320666,
@@ -12292,7 +12305,6 @@
   "ef2434ebe854dde3": 1797030555.2662911,
   "ef248b1b5731383b": 1796121054.8629394,
   "ef76d0319d76d31b": 1797233619.5619395,
-  "ef8b75daf6fa47dd": 1796031077.5399034,
   "efa1eb387bc2c9cc": 1796863071.7560647,
   "efa86becd7222e3f": 1796338856.7094018,
   "efc341e23c5c74c8": 1796635922.3087726,
@@ -13633,10 +13645,11 @@
  },
  "stats": {
   "filtered": {
+   "/Film": 1,
    "Bloomberg": 4,
    "Deadline": 1,
    "IGN": 1,
-   "Polygon": 1,
+   "Polygon": 2,
    "VGC": 2,
    "Variety": 1
   },
@@ -13652,14 +13665,14 @@
    "Insider Gaming": 3,
    "Lambgoat": 2,
    "Metal Hammer (Louder)": 5,
-   "Mezha": 2,
+   "Mezha": 3,
    "PC Gamer": 2,
    "Polygon": 4,
    "Stereogum": 2,
    "Variety": 4
   },
   "translators": {
-   "gemini-flash-latest": 7,
+   "gemini-flash-latest": 8,
    "gemini-flash-lite-latest": 12,
    "gemma-4-26b-a4b-it": 13,
    "gemma-4-31b-it": 17
@@ -14701,6 +14714,11 @@
    1286320,
    "Exoprimal",
    1795600887.1387472
+  ],
+  "q:extended indefinitely": [
+   0,
+   "",
+   1797240678.1023893
   ],
   "q:extraction": [
    0,
@@ -15912,6 +15930,11 @@
    "",
    1797211979.1291895
   ],
+  "q:sega 2027": [
+   0,
+   "",
+   1797240728.4292986
+  ],
   "q:senua": [
    3676410,
    "Senua",
@@ -16454,6 +16477,7 @@
    "ford puma",
    "instagram",
    "meta",
+   "sega",
    "tesla",
    "whatsapp",
    "авто",
@@ -16474,7 +16498,6 @@
    "соціальні мережі",
    "тест-драйв",
    "технології",
-   "україна",
    "херсон",
    "штучний інтелект",
    "ігри"
@@ -16487,10 +16510,6 @@
   1797177891.1723676
  ],
  "titles": [
-  [
-   1797067925.125088,
-   "POKO"
-  ],
   [
    1797071526.224881,
    "David Harbour On Reuniting With Kristen Bell In ‘Violent Night 2’ After They Were “Broadway Kids Together”"
@@ -17158,13 +17177,13 @@
   [
    1797238878.5982182,
    "Cyberpunk 2077 з 360 FPS: модер запускає NVIDIA Reflex 2 Frame Warp з DLSS FG"
+  ],
+  [
+   1797240728.8170452,
+   "Sega пропонує обрати десять класичних серій для повернення у 2027 році – але нових ігор не обіцяє"
   ]
  ],
  "titles_uk": [
-  [
-   1797067925.125089,
-   "POKO"
-  ],
   [
    1797071526.224882,
    "Девід Гарбор розповів про воззʼєднання з Крістен Белл у Violent Night 2"
@@ -17832,6 +17851,10 @@
   [
    1797238878.5982192,
    "Cyberpunk 2077 з 360 FPS: модер запускає NVIDIA Reflex 2 Frame Warp з DLSS FG"
+  ],
+  [
+   1797240728.8170462,
+   "Sega пропонує обрати десять класичних серій для повернення у 2027 році – але нових ігор не обіцяє"
   ]
  ],
  "ukrainian": {
@@ -20414,7 +20437,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797235471.3076735,
+  "last_check": 1797240737.6652074,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
