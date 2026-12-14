@@ -42,30 +42,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-14 17:31 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-14 18:03 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796578322.649833,
-   7972,
-   "🤖",
-   "Apple обговорює App Store для ШІ-агентів та шукає заміну TechWoven",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-    "orig": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement"
-   }
-  ],
   [
    1796581934.0195985,
    7973,
@@ -9296,7 +9283,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Pokémon Horizons отримає 4 сезон на Netflix у 2027 році</b>\n🕹 <a href=\"https://store.steampowered.com/app/4513280/\">POK</a> — безкоштовно\n\nЧетвертий сезон аніме Pokémon Horizons під назвою Wonders Ahead вийде на Netflix 27 лютого 2027 року в США. Головними героями знову стануть Ліко та Рой, які вирушать у нові пригоди разом зі своїми покемонами.\n\n🔗 <a href=\"https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/\">Polygon</a> · #ігри #Pokemon #Netflix",
     "kind": "photo",
     "link": "https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/",
     "orig": "Pokémon Horizons Officially Returns to Netflix in 2027"
@@ -10156,6 +10142,20 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels",
     "orig": "AI Agent Instinct Adds Text-to-Book Support for Booking, Expedia Hotels"
    }
+  ],
+  [
+   1797271420.965218,
+   8755,
+   "💾",
+   "qBittorrent — швидкий та стабільний BitTorrent-клієнт",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>qBittorrent — швидкий та стабільний BitTorrent-клієнт</b>\n\nПрограма написана на C++ та Qt з використанням libtorrent від Арвіда Норберга. Вона є швидкою та стабільною альтернативою іншим BitTorrent-клієнтам, підтримує Unicode та має широкий функціонал\n\n🔗 <a href=\"https://github.com/qbittorrent/qBittorrent\">GitHub Trending</a> · #софт",
+    "kind": "photo",
+    "link": "https://github.com/qbittorrent/qBittorrent",
+    "orig": "qbittorrent/qBittorrent"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10403,7 +10403,8 @@
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
    1797262588.8344686,
    1797266222.3868365,
-   1797267788.8789687
+   1797267788.8789687,
+   1797271420.9654722
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797237212.46255,
@@ -11435,7 +11436,6 @@
   "797eca55e85d25f8": 1797107472.6207683,
   "7987613162059f04": 1796690047.8895712,
   "79b5220e9a15319d": 1796099478.496005,
-  "7a118eebb9b6f1a8": 1796059935.3756697,
   "7a160c0c69dde9df": 1796945454.2045233,
   "7a451d2864395f21": 1797175855.981526,
   "7a499e4826ac784f": 1797170538.288889,
@@ -11574,6 +11574,7 @@
   "8c0d12cd650dfd50": 1796801478.234182,
   "8c1075c8c1e12732": 1797112908.0763974,
   "8c174ec0864af39e": 1796760061.684406,
+  "8c302ea5a6e76964": 1797271286.045782,
   "8c3123455fc79fa6": 1796218289.559056,
   "8c4a2e3d8ed733b9": 1796602893.1873093,
   "8cb89ae665976f69": 1797210152.6226237,
@@ -11928,6 +11929,7 @@
   "b615a4440f650e73": 1796122886.758791,
   "b64aa8004332a5c1": 1797255066.3152332,
   "b64ecc619338e950": 1796940216.4870684,
+  "b64fbbf0f33de57a": 1797271420.9654245,
   "b6bf9489fbae7bd0": 1796459453.859783,
   "b6db1c6178702a02": 1796490440.212736,
   "b74c882bfeaecf3c": 1796216508.3628185,
@@ -13013,7 +13015,7 @@
   ],
   "artists_checked": 1797255348.334851,
   "blocked_until": 1797253548.8334758,
-  "cursor": 176,
+  "cursor": 186,
   "digest_week": "2026-W50",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13763,6 +13765,9 @@
   }
  },
  "stats": {
+  "extra": {
+   "Вішліст Steam": 2
+  },
   "filtered": {
    "/Film": 5,
    "Bloomberg": 5,
@@ -13784,7 +13789,7 @@
    "Distorted Sound": 2,
    "Eurogamer": 1,
    "GamesIndustry.biz": 2,
-   "GitHub Trending": 3,
+   "GitHub Trending": 4,
    "IGN": 2,
    "ITC.ua": 10,
    "Insider Gaming": 4,
@@ -13805,7 +13810,7 @@
    "gemini-flash-latest": 15,
    "gemini-flash-lite-latest": 20,
    "gemma-4-26b-a4b-it": 16,
-   "gemma-4-31b-it": 24
+   "gemma-4-31b-it": 25
   },
   "week": "2026-W51"
  },
@@ -16582,16 +16587,17 @@
    "anker",
    "bluebird",
    "google",
-   "gta 6",
    "hdmi",
    "linux",
    "macos",
    "samsung",
    "starlink",
+   "taf industries",
    "whatsapp",
    "wikimedia",
    "wikipedia",
-   "xbox",
+   "безпілотники",
+   "бпла",
    "бізнес",
    "ветерани",
    "військова освіта",
@@ -16611,24 +16617,16 @@
    "нрк",
    "оборонка",
    "повернись живим",
+   "розвіддрон",
    "смартфони",
    "софт",
    "третій армійський корпус",
    "ударні безпілотники",
-   "штучний інтелект",
-   "ігри"
+   "штучний інтелект"
   ]
  },
  "telegraph": [],
  "titles": [
-  [
-   1797096706.7174816,
-   "Britain's AI safety watchdog laid out its first playbook for frontier models"
-  ],
-  [
-   1797096757.210969,
-   "twobirdsfly/Hentai-Park"
-  ],
   [
    1797107473.0057933,
    "Гендиректор Anthropic розповів, що говорить зі своїм конем перед ухваленням важливих рішень"
@@ -17312,17 +17310,13 @@
   [
    1797269491.3315525,
    "AI Agent Instinct Adds Text-to-Book Support for Booking, Expedia Hotels"
+  ],
+  [
+   1797271420.9654264,
+   "qbittorrent/qBittorrent"
   ]
  ],
  "titles_uk": [
-  [
-   1797096706.7174826,
-   "Британський AISI представив перші технічні рекомендації з безпеки ШІ"
-  ],
-  [
-   1797096757.21097,
-   "HentaiPark наразі найкраще працює на Android"
-  ],
   [
    1797107473.0057943,
    "Гендиректор Anthropic розповів, що говорить зі своїм конем перед ухваленням важливих рішень"
@@ -18006,6 +18000,10 @@
   [
    1797269491.331553,
    "AI-агент Instinct отримав функцію бронювання готелів у чаті"
+  ],
+  [
+   1797271420.9654272,
+   "qBittorrent — швидкий та стабільний BitTorrent-клієнт"
   ]
  ],
  "ukrainian": {
@@ -18792,23 +18790,23 @@
    },
    "1030300": {
     "coming_soon": false,
-    "discount": 25,
+    "discount": 0,
     "name": "Hollow Knight: Silksong",
-    "price": "311,00₴",
+    "price": "415,00₴",
     "release": 1756994412
    },
    "1035120": {
     "coming_soon": false,
-    "discount": 83,
+    "discount": 0,
     "name": "Lust from Beyond",
-    "price": "47,00₴",
+    "price": "268,00₴",
     "release": 1615481459
    },
    "1040200": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 37,
     "name": "Crime Scene Cleaner",
-    "price": "599,00₴",
+    "price": "572,00₴",
     "release": 1723647079
    },
    "1054490": {
@@ -18841,9 +18839,9 @@
    },
    "1096530": {
     "coming_soon": false,
-    "discount": 75,
+    "discount": 0,
     "name": "Solasta: Crown of the Magister",
-    "price": "150,00₴",
+    "price": "600,00₴",
     "release": 1622126911
    },
    "1097350": {
@@ -18988,9 +18986,9 @@
    },
    "1328350": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 70,
     "name": "Turbo Overkill",
-    "price": "372,00₴",
+    "price": "124,00₴",
     "release": 1691784163
    },
    "1361210": {
@@ -19065,9 +19063,9 @@
    },
    "1449690": {
     "coming_soon": false,
-    "discount": 90,
+    "discount": 0,
     "name": "The Walking Dead: The Telltale Definitive Series",
-    "price": "92,00₴",
+    "price": "925,00₴",
     "release": 1603991832
    },
    "1458140": {
@@ -19275,9 +19273,9 @@
    },
    "1807810": {
     "coming_soon": false,
-    "discount": 80,
+    "discount": 0,
     "name": "The Axis Unseen",
-    "price": "99,00₴",
+    "price": "499,00₴",
     "release": 1729602045
    },
    "1809540": {
@@ -19604,9 +19602,9 @@
    },
    "2464280": {
     "coming_soon": false,
-    "discount": 26,
+    "discount": 0,
     "name": "Tormented Souls 2",
-    "price": "887,00₴",
+    "price": "949,00₴",
     "release": 1761231561
    },
    "2468200": {
@@ -19695,9 +19693,9 @@
    },
    "2644610": {
     "coming_soon": false,
-    "discount": 75,
+    "discount": 0,
     "name": "Menace from the Deep",
-    "price": "90,00₴",
+    "price": "360,00₴",
     "release": 1731315366
    },
    "2651280": {
@@ -19877,9 +19875,9 @@
    },
    "2975950": {
     "coming_soon": false,
-    "discount": 20,
+    "discount": 0,
     "name": "Solasta II",
-    "price": "679,00₴",
+    "price": "849,00₴",
     "release": 1773324148
    },
    "2996040": {
@@ -20423,9 +20421,9 @@
    },
    "718670": {
     "coming_soon": false,
-    "discount": 60,
+    "discount": 0,
     "name": "Cultist Simulator",
-    "price": "111,00₴",
+    "price": "279,00₴",
     "release": 1527782400
    },
    "731040": {
@@ -20486,9 +20484,9 @@
    },
    "826940": {
     "coming_soon": false,
-    "discount": 81,
+    "discount": 0,
     "name": "Maid of Sker",
-    "price": "62,00₴",
+    "price": "329,00₴",
     "release": 1595941260
    },
    "829110": {
@@ -20535,9 +20533,9 @@
    },
    "916350": {
     "coming_soon": false,
-    "discount": 85,
+    "discount": 0,
     "name": "Saturnalia",
-    "price": "75,00₴",
+    "price": "500,00₴",
     "release": 1699462644
    },
    "916440": {
@@ -20590,7 +20588,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797266231.121615,
+  "last_check": 1797271436.0393188,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
