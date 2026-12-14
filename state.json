@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|PC Gamer|https://www.pcgamer.com/rss/": {
+   "detail": "https://www.pcgamer.com/rss/ → HTTPSConnectionPool(host='www.pcgamer.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «PC Gamer» не працює",
+   "sent": 0,
+   "since": 1797228077.529745
+  }
+ },
  "daily_digest_date": "2026-12-13",
  "freebies": {
   "last_check": 1797226622.1008692,
@@ -42,44 +49,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-14 05:37 UTC",
+  "at": "2026-12-14 06:05 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796536968.3018813,
-   7936,
-   "🤘",
-   "Вільям Шатнер випускає важкий рок-альбом What The F Is Metal",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/bands-artists/interviews/the-screech-the-wail-of-an-electric-guitar-is-unlike-anything-else-the-legendary-70s-rock-album-that-blew-star-trek-icon-william-shatners-mind",
-    "orig": "The legendary ’70s rock album that blew Star Trek icon William Shatner’s mind"
-   }
-  ],
-  [
-   1796537019.9460733,
-   7937,
-   "🎬",
-   "Голосник Jensen Huang у шоу Saturday Night Live",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/snl-weekend-update-jensen-huang-porn-search-wife-1236967001/",
-    "orig": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update"
-   }
-  ],
   [
    1796538735.3833628,
    7938,
@@ -9135,7 +9115,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Вік Майкеліс розповіли про 4 сезон імпровізаційного шоу Very Important People</b>\n📖 <a href=\"https://telegra.ph/Vіk-Majkelіs-rozpovіli-pro-4-sezon-іmprovіzacіjnogo-shou-Very-Important-People-12-13\">Читати повністю українською</a>\n\nНа Dropout вийшов 4 сезон імпровізаційного токшоу Very Important People. Ведучі Вік Майкеліс розповіли про еволюцію проєкту, роботу над прем&#x27;єрним епізодом за участі Бена Шварца та тонкощі зйомок. Зокрема, головним критерієм для запрошених коміків є щире бажання брати участь і готовність провести до чотирьох годин у гримі без телефона.\n\n🔗 <a href=\"https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/\">Polygon</a> · #ігри #VeryImportantPeople #Dropout",
     "kind": "photo",
     "link": "https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/",
     "orig": "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End"
@@ -9149,7 +9128,6 @@
    "Digital Foundry",
    {
     "also": [],
-    "caption": "🎮 <b>Nuphy Air75 V3: безшумна низькопрофільна клавіатура з автономністю до 1200 годин</b>\n📖 <a href=\"https://telegra.ph/Nuphy-Air75-V3-bezshumna-nizkoprofіlna-klavіatura-z-avtonomnіstyu-do-1200-godin-12-13\">Читати повністю українською</a>\n\nNuphy випустила клавіатуру Air75 V3 з металевим корпусом і перемикачами Gateron Low Profile 3.0. Пристрій за $119 вирізняється шумоізоляцією, змінним поворотним регулятором гучності та батареєю на 4000 мА·год. Новинка підтримує підключення через Bluetooth, радіоканал 2,4 ГГц або USB-C та налаштовується через браузер.\n\n🔗 <a href=\"https://www.digitalfoundry.net/reviews/nuphy-air75-v3-a-silent-low-profile-mechanical-keyboard-that-feels-like-a-full-height-board\">Digital Foundry</a> · #ігри #Nuphy",
     "kind": "photo",
     "link": "https://www.digitalfoundry.net/reviews/nuphy-air75-v3-a-silent-low-profile-mechanical-keyboard-that-feels-like-a-full-height-board",
     "orig": "Review: Nuphy Air75 V3: A Silent Low Profile Mechanical Keyboard That Feels Like a Full Height Board"
@@ -9713,7 +9691,12 @@
    "Мік Джеггер і Брюс Спрінгстін виступили на шоу Smith & Watt Steakhouse у Нью-Йорку",
    "Metal Hammer (Louder)",
    {
-    "also": [],
+    "also": [
+     [
+      "Stereogum",
+      "https://stereogum.com/2539483/bruce-springsteen-mick-jagger-michael-stipe-trey-anastasio-more-play-nyc-club-show-with-chad-smith-andrew-watt/news/"
+     ]
+    ],
     "caption": "🤘 <b>Мік Джеггер і Брюс Спрінгстін виступили на шоу Smith &amp; Watt Steakhouse у Нью-Йорку</b>\n\nПродюсер Ендрю Ватт і барабанщик Чед Сміт організували два зіркових концерти Smith &amp; Watt Steakhouse. У виступах взяли участь Мік Джеггер, Брюс Спрінгстін, Майкл Стайп, Патті Сміт та Едді Веддер. Музиканти виконали хіти The Rolling Stones, Bruce Springsteen та кавери на U2 й The Allman Brothers Band.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/gallery-smith-and-watt-steakhouse-new-york\">Metal Hammer (Louder)</a> · #музика #TheRollingStones #BruceSpringsteen",
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/gallery-smith-and-watt-steakhouse-new-york",
@@ -9985,6 +9968,34 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-14/is-ai-having-its-dot-com-moment-mxmt13xx",
     "orig": "Is AI Having Its Dot-Com Moment?"
    }
+  ],
+  [
+   1797228212.9976058,
+   8706,
+   "🎬",
+   "Зйомки сиквела The Family Stone завершилися",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Зйомки сиквела The Family Stone завершилися</b>\n\nДермот Малруні поділився світлинами знімального майданчика стрічки The Families Stone, яка виходить через понад 20 років після оригінального фільму\n\n🔗 <a href=\"https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
+    "orig": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”"
+   }
+  ],
+  [
+   1797228306.9224656,
+   8707,
+   "🎬",
+   "Дені Вільнев хоче зняти фільм про Джеймса Бонда",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Дені Вільнев хоче зняти фільм про Джеймса Бонда</b>\n\nПісля завершення роботи над Dune режисер замислюється над франшизою про 007 та зізнається, що ідея створення якісного фільму про агента його захоплює\n\n🔗 <a href=\"https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
+    "orig": "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10113,7 +10124,6 @@
    1796967159.6358724
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797141783.1213787,
    1797143517.0365393,
    1797143593.4224176,
    1797150782.9280002,
@@ -10121,7 +10131,8 @@
    1797179785.7725341,
    1797202959.0209577,
    1797219180.2842438,
-   1797224560.3647869
+   1797224560.3647869,
+   1797228212.9978728
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797078686.1386714
@@ -10134,9 +10145,9 @@
    1797158035.0823667
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1797139964.2371807,
    1797148938.34829,
-   1797213796.3090694
+   1797213796.3090694,
+   1797228306.9227622
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1797129134.0633323,
@@ -10353,6 +10364,7 @@
   "0cd41fa204c143da": 1796810652.5565717,
   "0cfdebf01985bbfe": 1796670101.370889,
   "0d0d93bac8a722ff": 1797136334.867729,
+  "0d18d2f1de56382d": 1797228113.8801246,
   "0d49665e267d6472": 1796752881.657582,
   "0d4d9a0bd6afe18a": 1796205998.254521,
   "0d50c1cafc0eab7f": 1796913054.3491535,
@@ -11249,6 +11261,7 @@
   "7760945d9f99fb6f": 1796817693.1172085,
   "7760cf6673cb485d": 1796193167.126299,
   "7768fbc7a984cb9a": 1796375162.8573923,
+  "777175c85eaa0a0f": 1797228306.9227178,
   "778722c08aa30051": 1796733218.149203,
   "77b7efd54af43bff": 1797217276.3162196,
   "77c411ba2a96ca18": 1797163308.9624496,
@@ -11611,6 +11624,7 @@
   "a5675e27eee51d17": 1796803299.5574136,
   "a5763b2b5e85488f": 1797186663.936463,
   "a587cb1bb70a617f": 1796257943.8523712,
+  "a58835b8f97406e0": 1797228114.3680205,
   "a5dd04d6b882e878": 1796225545.7043061,
   "a6033acc84d72adf": 1797139884.5124292,
   "a62021f8ac88660e": 1796812462.3689072,
@@ -11868,6 +11882,7 @@
   "c4764ac37ccdddc8": 1796825015.2250621,
   "c49c00bd55d4d61b": 1796547753.549086,
   "c4d9d231669e0fa5": 1796387707.2607286,
+  "c4ec6805aa677c10": 1797228212.997826,
   "c4f3b97d990a9bf7": 1796983254.6415575,
   "c50ff20e5aab473f": 1797174145.4183269,
   "c51f856918e58c61": 1796375165.135918,
@@ -12099,7 +12114,6 @@
   "de59228edccf9bd2": 1796794385.8262308,
   "de592cec7aeebc1a": 1796137256.3898299,
   "de6fafe8d87d3b95": 1796742069.4661865,
-  "de9e181917a78859": 1796018486.6663451,
   "dec4b90e69228f3f": 1796864455.938559,
   "def426047d5b7c29": 1796603626.1872678,
   "df07820a091c5e7a": 1796954577.6437814,
@@ -13602,7 +13616,7 @@
    "/Film": 5,
    "Blabbermouth": 3,
    "Bloomberg": 4,
-   "Deadline": 3,
+   "Deadline": 4,
    "Distorted Sound": 2,
    "IGN": 2,
    "Insider Gaming": 2,
@@ -13612,11 +13626,11 @@
    "PC Gamer": 2,
    "Polygon": 4,
    "Stereogum": 2,
-   "Variety": 2
+   "Variety": 3
   },
   "translators": {
    "gemini-flash-latest": 4,
-   "gemini-flash-lite-latest": 7,
+   "gemini-flash-lite-latest": 9,
    "gemma-4-26b-a4b-it": 12,
    "gemma-4-31b-it": 16
   },
@@ -16723,14 +16737,6 @@
  ],
  "titles": [
   [
-   1797055333.9780717,
-   "Pioneer Works Shares Statement On “Grave Misstep” Of Palantir Party As Community Members Protest"
-  ],
-  [
-   1797055372.80693,
-   "Amazon’s ToeJam & Earl Movie Gets a Writer-Director"
-  ],
-  [
    1797057138.6836412,
    "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time"
   ],
@@ -17385,17 +17391,17 @@
   [
    1797226612.9863997,
    "Is AI Having Its Dot-Com Moment?"
+  ],
+  [
+   1797228212.9978273,
+   "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”"
+  ],
+  [
+   1797228306.922719,
+   "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’"
   ]
  ],
  "titles_uk": [
-  [
-   1797055333.978073,
-   "Pioneer Works визнала «грубу помилку» через співпрацю з Palantir"
-  ],
-  [
-   1797055372.806931,
-   "Amazon готує екранізацію класичної франшизи ToeJam & Earl"
-  ],
   [
    1797057138.6836421,
    "Palworld стала безкоштовною у Steam на вихідні"
@@ -18051,6 +18057,14 @@
   [
    1797226612.9864008,
    "Чи переживає ШІ повторення епохи доткомів?"
+  ],
+  [
+   1797228212.9978282,
+   "Зйомки сиквела The Family Stone завершилися"
+  ],
+  [
+   1797228306.92272,
+   "Дені Вільнев хоче зняти фільм про Джеймса Бонда"
   ]
  ],
  "ukrainian": {
