@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797361304.6078534
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797361282.0174003
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-15",
  "freebies": {
   "last_check": 1797357685.8073416,
@@ -56,30 +43,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 18:33 UTC",
+  "at": "2026-12-15 19:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 2
+   "gemini-flash-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796670185.529405,
-   8079,
-   "🤖",
-   "Компанії у США частіше посилаються на ШІ як причину звільнень",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-    "orig": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver"
-   }
-  ],
   [
    1796672063.719543,
    8081,
@@ -9380,7 +9354,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>L.A. Lakers зіштовхнулися з кризою через зупинку виплат від Spectrum SportsNet</b>\n\nТелеканал Spectrum SportsNet повідомив L.A. Lakers про припинення щорічних виплат у розмірі $200 млн за права на трансляцію матчів наприкінці грудня. Через кризу регіональних спортивних мереж доля решти контракту, що діє до 2031-2032 років, опинилася під загрозою.\n\n🔗 <a href=\"https://deadline.com/2026/12/los-angeles-lakers-tv-crisis-charter-spectrum-sportsnet-local-sports-rights-1237250173/\">Deadline</a> · #кіно_і_серіали #LALakers",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/los-angeles-lakers-tv-crisis-charter-spectrum-sportsnet-local-sports-rights-1237250173/",
     "orig": "L.A. Lakers Face TV Crisis As Charter’s Spectrum SportsNet Halts $200M Annual Rights Payments"
@@ -10249,6 +10222,20 @@
     "link": "https://highload.tech/uk/apple-vidklala-siri-recap-live-rewind-apple-watch/#new_tab",
     "orig": "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
    }
+  ],
+  [
+   1797363159.7431707,
+   8863,
+   "💾",
+   "Nuv1",
+   "Product Hunt",
+   {
+    "also": [],
+    "caption": "💾 <b>Nuv1</b>\n\nСаморобний кишеньковий ШІ-компаньйон із власним характером\n\n🔗 <a href=\"https://www.producthunt.com/products/nuv1\">Product Hunt</a> · #софт",
+    "kind": "text",
+    "link": "https://www.producthunt.com/products/nuv1",
+    "orig": "Nuv1"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10511,8 +10498,7 @@
    1797357681.962698
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
-   1797062521.825615,
-   1797067925.1251335
+   1797363159.7434707
   ]
  },
  "seen": {
@@ -10658,6 +10644,7 @@
   "104ca1cbd4b86e6e": 1796387457.0652864,
   "105985c3d1d40f63": 1797174167.2540026,
   "1079d5a6179d2079": 1796817693.7290244,
+  "107d33d4809a50e8": 1797363159.7434242,
   "112736ec9b3b0db8": 1796216500.3354604,
   "11544c632b7ac740": 1796311893.4857392,
   "11667ed44f4544c8": 1796625078.6204188,
@@ -10808,7 +10795,6 @@
   "22abe2adaed9233f": 1797265858.4090319,
   "22aedd9ed2857de6": 1797145342.9809802,
   "22decd4ead6e39fd": 1797361308.210898,
-  "2332967c5ba7cace": 1796153481.5247138,
   "238de003eea88149": 1796619654.1781383,
   "23d7668b2a25b35e": 1796306539.0617638,
   "241df9a466bb7c2b": 1796308337.9030035,
@@ -10881,6 +10867,7 @@
   "2bb2bd5b45584d3f": 1796580054.6304555,
   "2bb507cef38429cc": 1796916657.887761,
   "2bd7e9d50f330c29": 1797100179.8917797,
+  "2c0cb1247b33287e": 1797363081.2082393,
   "2c1bf8fd36e03cb2": 1796540559.126591,
   "2c392364188162c5": 1796909541.700914,
   "2c5366cb7dc1cb64": 1796344409.512027,
@@ -11898,7 +11885,6 @@
   "a80cc5a2e0054f00": 1796405481.076789,
   "a83362f781325bf3": 1796284913.5841599,
   "a8383750ecdf8ad6": 1796475655.0328786,
-  "a842031b18b1437e": 1796153479.471057,
   "a853d42df38c6cff": 1797233621.6902082,
   "a861cd7ad38c0bce": 1796918583.6143987,
   "a86272a41b3234f8": 1796933058.4757116,
@@ -12560,7 +12546,6 @@
   "f3ace85c9f4a6e0b": 1797004886.9276109,
   "f3b29d722a176837": 1796936546.7021255,
   "f3c240128ac0a36d": 1796202147.7663262,
-  "f3e5712931da0ce3": 1796153464.559099,
   "f3f7900e4a420e65": 1796558875.1725519,
   "f402220e4b17f5e6": 1796617852.8910844,
   "f444a0424dfab019": 1796223660.213082,
@@ -13897,6 +13882,7 @@
    "Pitchfork": 1,
    "PlayUA": 4,
    "Polygon": 12,
+   "Product Hunt": 1,
    "Rock Paper Shotgun": 3,
    "Stereogum": 2,
    "The Decoder": 6,
@@ -13906,7 +13892,7 @@
   },
   "translators": {
    "DeepL": 12,
-   "gemini-flash-latest": 25,
+   "gemini-flash-latest": 26,
    "gemini-flash-lite-latest": 47,
    "gemma-4-26b-a4b-it": 25,
    "gemma-4-31b-it": 56
@@ -17761,6 +17747,10 @@
   [
    1797361308.2108998,
    "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
+  ],
+  [
+   1797363159.7434266,
+   "Nuv1"
   ]
  ],
  "titles_uk": [
@@ -18523,6 +18513,10 @@
   [
    1797361308.210901,
    "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
+  ],
+  [
+   1797363159.7434273,
+   "Nuv1"
   ]
  ],
  "ukrainian": {
@@ -21113,7 +21107,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797359623.9614878,
+  "last_check": 1797363169.2093515,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
