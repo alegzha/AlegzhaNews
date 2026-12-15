@@ -43,30 +43,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 20:33 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "at": "2026-12-15 21:03 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796677355.303125,
-   8084,
-   "🤖",
-   "Шрифт Sans AI перетворює зібраний ботами текст на нісенітницю для ШІ",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
-    "orig": "Sans AI font turns scraped web text into gibberish for AI bots"
-   }
-  ],
   [
    1796680887.6817362,
    8085,
@@ -9398,7 +9386,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Marvel вшанувала пам&#x27;ять Патріка Стюарта перед виходом Avengers: Doomsday</b>\n\nMarvel випустила відео на честь Патріка Стюарта перед прем&#x27;єрою Avengers: Doomsday. Актор, який грав Charles Xavier, помер 28 жовтня. Під час зйомок останнього проєкту Кевін Файгі та команда віддали акторові шану, влаштувавши йому овації стоячи.\n\n🔗 <a href=\"https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/\">Deadline</a> · #кіно_і_серіали #Marvel #AvengersDoomsday",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/",
     "orig": "Marvel Pays Tribute To Patrick Stewart Ahead Of ‘Avengers: Doomsday’ Movie Release"
@@ -9412,7 +9399,6 @@
    "IGN",
    {
     "also": [],
-    "caption": "🎮 <b>Рахул Колі зізнався, що розгнівані фанати Saros відбили йому бажання працювати у відеоіграх</b>\n▶️ <a href=\"https://youtu.be/j-xYiDZWHuE\">Дивитися відео</a>\n\nРахул Колі не має бажання повертатися в ігрову індустрію, визнаючи, що негативна реакція шанувальників на його участь у фільмі «Сарос» залишила у нього неприємний осад щодо майбутніх ролей у іграх.\n\n🔗 <a href=\"https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games\">IGN</a> · #ігри",
     "kind": "photo",
     "link": "https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
     "orig": "'I Don't Like the Community' — Rahul Kohli Says Angry Saros Fans Put Him Off of Acting in Video Games"
@@ -10262,6 +10248,34 @@
     "link": "https://github.com/mattpocock/skills",
     "orig": "mattpocock/skills"
    }
+  ],
+  [
+   1797368622.3962119,
+   8869,
+   "🤖",
+   "Нова ШІ-модель Deepseek обійшла конкурентів за хакерськими навичками та ціною",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Нова ШІ-модель Deepseek обійшла конкурентів за хакерськими навичками та ціною</b>\n\nDeepseek V4.1 Flash 1214 очолила рейтинг Blackbox Arena. Модель із відкритими вагами розв&#x27;язала 37 зі 100 хакерських завдань, випередивши Ergo 1.0 від Amazon та Claude Opus 5 від Anthropic. За ціни $1.08 за одне рішення вона також стала найдешевшою в списку, до того ж не відхилила жодного запиту з міркувань безпеки.\n\n🔗 <a href=\"https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+    "orig": "Deepseek's newest model beat rivals on hacking performance and price"
+   }
+  ],
+  [
+   1797368634.9326725,
+   8870,
+   "💾",
+   "Розробник створив нативний клієнт Microsoft Teams на мові Rust",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Розробник створив нативний клієнт Microsoft Teams на мові Rust</b>\n\nРозпочався реліз нативного клієнта Microsoft Teams, написаного мовою Rust. Застосунок працює на Windows, Linux та macOS, підтримує авторизацію через робочий акаунт і зберігає звіти про дзвінки у локальній папці.\n\n🔗 <a href=\"https://github.com/danieldaeschle/rusty-teams\">GitHub Trending</a> · #софт #MicrosoftTeams #Rust",
+    "kind": "photo",
+    "link": "https://github.com/danieldaeschle/rusty-teams",
+    "orig": "danieldaeschle/rusty-teams"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10299,7 +10313,8 @@
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797336232.6016915,
    1797359614.8276358,
-   1797365083.698349
+   1797365083.698349,
+   1797368622.3964748
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10503,7 +10518,8 @@
    1797006678.246728
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797366800.5184574
+   1797366800.5184574,
+   1797368634.9329357
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797350476.705113,
@@ -10584,7 +10600,6 @@
   "07224ab810c84d8d": 1796927625.0892546,
   "075b81bb8e7bb96f": 1797282054.3892636,
   "075fd2e6be66f0b4": 1797024675.1487544,
-  "078aa0695adc631e": 1796158857.9309564,
   "07c4bf938fc0f5ef": 1797339667.2690547,
   "07cb767ba0470230": 1796860881.550364,
   "082efef1a540a221": 1796691655.72901,
@@ -10701,6 +10716,7 @@
   "1618246b7b6ae399": 1797301971.6188483,
   "162bf11a8d8cddb7": 1797161532.6965113,
   "1652af4fb125e208": 1796835669.3484952,
+  "167ec1eb35a6ad1b": 1797368634.9328904,
   "16a1b22576b49698": 1797355867.7189624,
   "16c96739909fb2f5": 1796796081.9037147,
   "16df9c23e54f2852": 1796877124.6765387,
@@ -10785,6 +10801,7 @@
   "1fc7c6d516e28b56": 1796879080.8421335,
   "1fcb4e1a90fcf0f1": 1796666510.0293446,
   "2023aaef09710b24": 1796277686.081235,
+  "20322bccf3f25764": 1797368454.0869906,
   "203e0f1b3b4e4cc4": 1797158035.0823138,
   "2046f5e50fafe44a": 1796207617.0534685,
   "2048b880f9721e3e": 1796983417.6101828,
@@ -12133,7 +12150,6 @@
   "c39bfafa5c9532f4": 1796203886.835868,
   "c3aaa0d3751d0721": 1797316403.2220519,
   "c3ba8d522384bff8": 1796864905.83265,
-  "c3bcd256a2b1c991": 1796158964.2002535,
   "c3fac054d8f6e21a": 1796598234.373892,
   "c404a1489141c621": 1796356895.5189953,
   "c40b513b357d47c4": 1796351653.2564824,
@@ -12235,6 +12251,7 @@
   "ce99d6ed9496b1e1": 1796364175.1212118,
   "ce9e2825c527b23e": 1796162624.0702083,
   "cec82e1f801a8824": 1797118326.4428184,
+  "cec8f38f562c8f9f": 1797368622.3964257,
   "ced9de0f3a452ec6": 1796425323.2221344,
   "cef29a86a00ae746": 1797118330.3154736,
   "cf110853a2fa5f53": 1796927623.1367464,
@@ -13873,7 +13890,7 @@
    "Bloomberg": 14,
    "Deadline": 8,
    "Eurogamer": 1,
-   "GameSpot": 1,
+   "GameSpot": 2,
    "GamesIndustry.biz": 1,
    "IGN": 6,
    "Insider Gaming": 11,
@@ -13895,7 +13912,7 @@
    "Distorted Sound": 3,
    "Eurogamer": 1,
    "GamesIndustry.biz": 3,
-   "GitHub Trending": 7,
+   "GitHub Trending": 8,
    "Hugging Face": 2,
    "IGN": 4,
    "ITC.ua": 26,
@@ -13913,15 +13930,15 @@
    "Product Hunt": 1,
    "Rock Paper Shotgun": 3,
    "Stereogum": 2,
-   "The Decoder": 7,
+   "The Decoder": 8,
    "ThePRP": 1,
    "VGC": 2,
    "Variety": 10
   },
   "translators": {
    "DeepL": 12,
-   "gemini-flash-latest": 27,
-   "gemini-flash-lite-latest": 48,
+   "gemini-flash-latest": 28,
+   "gemini-flash-lite-latest": 49,
    "gemma-4-26b-a4b-it": 25,
    "gemma-4-31b-it": 57
   },
@@ -17796,6 +17813,14 @@
   [
    1797366800.5184073,
    "mattpocock/skills"
+  ],
+  [
+   1797368622.3964272,
+   "Deepseek's newest model beat rivals on hacking performance and price"
+  ],
+  [
+   1797368634.9328923,
+   "danieldaeschle/rusty-teams"
   ]
  ],
  "titles_uk": [
@@ -18582,6 +18607,14 @@
   [
    1797366800.5184085,
    "Метт Покок випустив власний набір навичок для ШІ-агентів розробки"
+  ],
+  [
+   1797368622.3964283,
+   "Нова ШІ-модель Deepseek обійшла конкурентів за хакерськими навичками та ціною"
+  ],
+  [
+   1797368634.9328935,
+   "Розробник створив нативний клієнт Microsoft Teams на мові Rust"
   ]
  ],
  "ukrainian": {
