@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797339681.3964748
+  }
+ },
  "daily_digest_date": "2026-12-14",
  "freebies": {
   "last_check": 1797334411.482801,
@@ -43,15 +50,13 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 12:37 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
+  "at": "2026-12-15 13:02 UTC",
+  "gemini_error": "",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -9369,7 +9374,6 @@
    "Neformat",
    {
     "also": [],
-    "caption": "🤘 <b>Sarnath Eternal випустив новий альбом</b>\n\nПершого грудня сольний блек-метал-проєкт Sarnath Eternal випустив LP &quot;Hymns of the Darker Paths&quot;. Ця робота найповніше втілює те, яким був задуманий проєкт. Hymns of the Darker Paths by Sarnath Etern\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28529-sarnath-eternal-vipustiv-noviy-albom.html\">Neformat</a> · #музика",
     "kind": "photo",
     "link": "https://www.neformat.com.ua/news/28529-sarnath-eternal-vipustiv-noviy-albom.html",
     "orig": "Sarnath Eternal випустив новий альбом"
@@ -9383,7 +9387,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Новий фільм про пограбування з Аланом Річсоном очолив стрімінгові чарти</b>\n\nРіздвяна стрічка The Man with the Bag, де Арнольд Шварценеггер зіграв Санту, стала найпопулярнішою на Prime Video\n\n🔗 <a href=\"https://www.polygon.com/alan-ritchson-christmas-movie-man-with-the-bag-streaming-prime-video/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/alan-ritchson-christmas-movie-man-with-the-bag-streaming-prime-video/",
     "orig": "Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming"
@@ -10239,6 +10242,34 @@
     "link": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
     "orig": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service"
    }
+  ],
+  [
+   1797339685.288103,
+   8837,
+   "🎬",
+   "9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎬 <b>9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ</b>\n\nМинуло 25 років відтоді, як HBO показав «Братів по зброї», і саме з цей серіал досі лишається еталоном кіно про Другу світову. Одним із найкращих рішень Стівена Спілберга й Тома Генкса було дати слово самим ветеранам, завдяки чому історія роти «Easy» вражала ще сильніше. Тепер Netflix пропонує ще раз почути тих, хто воював, а розповідає про це голлівудський актор Джош Бролін.\n\n🔗 <a href=\"https://itc.ua/ua/novini/9-miljoniv-godyn-pereglyadiv-novyj-voyennyj-hit-netflix-pidkoryuye-svit/\">ITC.ua</a> · #кіно_і_серіали",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/9-miljoniv-godyn-pereglyadiv-novyj-voyennyj-hit-netflix-pidkoryuye-svit/",
+    "orig": "9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ"
+   }
+  ],
+  [
+   1797339742.6968274,
+   8838,
+   "🎬",
+   "Skydance випередила YouTube у жовтневому звіті Nielsen",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Skydance випередила YouTube у жовтневому звіті Nielsen</b>\n\nSkydance посіла перше місце у жовтневому звіті Nielsen Media Distributor Gauge із часткою 14,4%. Результат забезпечили трансляції NFL, злиття Paramount та Warner Bros. Discovery, а також зміна методики підрахунку. YouTube та Disney посіли наступні місця з показниками 13,5% та 11,3%.\n\n🔗 <a href=\"https://deadline.com/2026/12/skydance-beats-youtube-nielsen-report-nfl-october-1237250093/\">Deadline</a> · #кіно_і_серіали #Skydance #YouTube",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/skydance-beats-youtube-nielsen-report-nfl-october-1237250093/",
+    "orig": "Skydance Beats YouTube In October Nielsen Report Thanks To NFL And A Methodology Shift"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10363,7 +10394,6 @@
    1796967159.6358724
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797249948.1534755,
    1797253374.037154,
    1797255189.6871839,
    1797256992.0293474,
@@ -10377,12 +10407,14 @@
    1797318227.9718032,
    1797319948.5820332,
    1797321828.2812135,
-   1797325303.3579986
+   1797325303.3579986,
+   1797339742.6969876
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797321830.3393064,
    1797327076.1320891,
-   1797334275.3514335
+   1797334275.3514335,
+   1797339685.288325
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
    1797301924.5462303,
@@ -10562,6 +10594,7 @@
   "075b81bb8e7bb96f": 1797282054.3892636,
   "075fd2e6be66f0b4": 1797024675.1487544,
   "078aa0695adc631e": 1796158857.9309564,
+  "07c4bf938fc0f5ef": 1797339667.2690547,
   "07cb767ba0470230": 1796860881.550364,
   "082efef1a540a221": 1796691655.72901,
   "0835cfc0caf0de10": 1797057138.6836398,
@@ -10829,6 +10862,7 @@
   "27c0b4ff7b50e937": 1796992293.5228634,
   "27c4bf07340d7ef4": 1796923854.1375887,
   "27ef65f016f586ce": 1796985422.2184234,
+  "27f1749772f40b47": 1797339685.2882779,
   "280892f4637cd23c": 1796605797.0006201,
   "281268967b231c2a": 1796863137.9624486,
   "2820b67210a98c89": 1796175126.4106383,
@@ -10996,7 +11030,6 @@
   "3c93363facfa4925": 1796742069.4661865,
   "3c9fdd10bde7ea95": 1796612485.4778047,
   "3cb4d460cc4318aa": 1796170062.4075649,
-  "3ce8398960006112": 1796130060.0608952,
   "3cf91b97eae4f72f": 1796664654.0223231,
   "3d056f72c7d37360": 1796443340.803215,
   "3d0626c77a5ac997": 1796789012.42543,
@@ -11125,7 +11158,6 @@
   "4d0136a1c89505a6": 1796846543.3417795,
   "4d2fcb82766073b5": 1797199491.2753277,
   "4d388f1692929f45": 1796176896.2179065,
-  "4d3bede07ba218f6": 1796130060.0608952,
   "4d4a3cc1aa9a054b": 1796248926.4674387,
   "4d5799a289711b4c": 1796641286.1286173,
   "4d5f1d728371ecff": 1796142688.7112489,
@@ -11277,6 +11309,7 @@
   "5e23b7ef4579917a": 1796394657.1785426,
   "5e500a3ddcbb3de1": 1796747548.0955067,
   "5e57fa109e66610d": 1796578332.8575761,
+  "5e6a41be030b5009": 1797339742.6969461,
   "5e7e69f33cad6796": 1797159661.5460637,
   "5e87832ec09b5282": 1796398262.627073,
   "5ed0a4b6c4b422a7": 1796485080.0842688,
@@ -11296,6 +11329,7 @@
   "5fdb2c9e7694e917": 1796202151.967954,
   "5ffb41c62391822d": 1796927455.00093,
   "60331a259af1808e": 1797175855.981526,
+  "60455f2cb52b9350": 1797339667.2690547,
   "6050e49b898a20fa": 1796371400.599255,
   "607796d1452507c5": 1796317257.383743,
   "6082e5a745191ae7": 1796733060.1934762,
@@ -11458,6 +11492,7 @@
   "72ec8b8b26b9d6f9": 1796585453.852829,
   "732b5d9c41ca2cc2": 1796389443.8070421,
   "7346ce1bda954074": 1796365911.7766638,
+  "734c17ea0124fd51": 1797339667.2690547,
   "7386a302bb190945": 1796447073.582653,
   "738c82d82022dfd0": 1796814123.948237,
   "73d535db931ad34a": 1796751183.6991384,
@@ -11486,6 +11521,7 @@
   "7760945d9f99fb6f": 1796817693.1172085,
   "7760cf6673cb485d": 1796193167.126299,
   "7768fbc7a984cb9a": 1796375162.8573923,
+  "776a5fe9e841b5e6": 1797339667.2690547,
   "777175c85eaa0a0f": 1797228306.9227178,
   "778722c08aa30051": 1796733218.149203,
   "77b7efd54af43bff": 1797217276.3162196,
@@ -11720,6 +11756,7 @@
   "945d61c06736eee5": 1796815856.5000846,
   "9481c9bad7bc5229": 1796144636.38206,
   "94ac02285f048a68": 1796459609.299296,
+  "94dafea302f3c602": 1797339667.2690547,
   "94fa55cead1c9576": 1796657622.7926214,
   "954532095fb30021": 1797244256.507245,
   "954d64c937fffbe0": 1796382130.9316025,
@@ -11966,7 +12003,6 @@
   "b0a6b5808b9b2964": 1796835669.3484952,
   "b0bc5e5e48bc472d": 1797235462.4137292,
   "b0cda72bcd90f0f7": 1797001254.2583535,
-  "b0d0ee9eaea1484f": 1796130060.0608952,
   "b0d4df870c131ee3": 1796830278.313633,
   "b123eed746dba042": 1796398262.627073,
   "b13d4fc41324edf3": 1796290303.1770556,
@@ -13850,15 +13886,15 @@
    "Халява": 1
   },
   "filtered": {
-   "/Film": 5,
-   "Bloomberg": 10,
+   "/Film": 7,
+   "Bloomberg": 12,
    "Deadline": 7,
    "Eurogamer": 1,
    "GamesIndustry.biz": 1,
    "IGN": 5,
    "Insider Gaming": 8,
    "PC Gamer": 2,
-   "Polygon": 15,
+   "Polygon": 16,
    "The Decoder": 1,
    "VGC": 3,
    "Variety": 4
@@ -13869,14 +13905,14 @@
    "Blabbermouth": 4,
    "Bloomberg": 13,
    "DOU Gamedev": 2,
-   "Deadline": 22,
+   "Deadline": 23,
    "Distorted Sound": 3,
    "Eurogamer": 1,
    "GamesIndustry.biz": 3,
    "GitHub Trending": 6,
    "Hugging Face": 1,
    "IGN": 4,
-   "ITC.ua": 18,
+   "ITC.ua": 19,
    "IndieWire": 2,
    "Insider Gaming": 6,
    "Kerrang!": 1,
@@ -13900,7 +13936,7 @@
    "gemini-flash-latest": 25,
    "gemini-flash-lite-latest": 42,
    "gemma-4-26b-a4b-it": 23,
-   "gemma-4-31b-it": 48
+   "gemma-4-31b-it": 49
   },
   "week": "2026-W51"
  },
@@ -14070,11 +14106,6 @@
    "007 First Light",
    1795100491.5252728
   ],
-  "q:1": [
-   0,
-   "",
-   1797165083.4148176
-  ],
   "q:16": [
    4655470,
    "16叠谋杀之谜",
@@ -14094,11 +14125,6 @@
    4042080,
    "초동수사 추리게임 - 에피소드 3, 4",
    1795923076.88205
-  ],
-  "q:4": [
-   0,
-   "",
-   1797165082.630003
   ],
   "q:4 0": [
    0,
@@ -15300,11 +15326,6 @@
    "",
    1797338206.268025
   ],
-  "q:gaga": [
-   0,
-   "",
-   1797165084.5214114
-  ],
   "q:game awards'": [
    0,
    "",
@@ -15779,11 +15800,6 @@
    3670640,
    "Krampus",
    1797163274.9990706
-  ],
-  "q:lady gaga": [
-   0,
-   "",
-   1797165083.9677777
   ],
   "q:laika": [
    1604180,
@@ -16955,16 +16971,6 @@
    "Who's Aller",
    1796592677.3803005
   ],
-  "q:witcher": [
-   0,
-   "",
-   1797165081.7671463
-  ],
-  "q:witcher 4": [
-   0,
-   "",
-   1797165080.4448462
-  ],
   "q:wow'll": [
    0,
    "",
@@ -17013,6 +17019,7 @@
    "bayraktar",
    "bayraktar tb2",
    "cloudflare",
+   "fsd",
    "galaxy watch7",
    "lenovo",
    "lenovo legion go 2",
@@ -17021,7 +17028,8 @@
    "msi crosshair 16 hx",
    "patriot",
    "samsung",
-   "xbox",
+   "tesla",
+   "авто",
    "безпілотники",
    "бпла",
    "дефіцит чипів",
@@ -17043,9 +17051,10 @@
    "портативні консолі",
    "ракети",
    "смартгодинники",
-   "софт",
+   "технології",
    "фінляндія",
    "штучний інтелект",
+   "єс",
    "ігри",
    "ігрові ноутбуки"
   ]
@@ -17805,6 +17814,14 @@
   [
    1797338244.1865103,
    "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service"
+  ],
+  [
+   1797339685.2882798,
+   "9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ"
+  ],
+  [
+   1797339742.696948,
+   "Skydance Beats YouTube In October Nielsen Report Thanks To NFL And A Methodology Shift"
   ]
  ],
  "titles_uk": [
@@ -18559,6 +18576,14 @@
   [
    1797338244.186511,
    "Xbox додав ігри Bandai Namco та FromSoftware до сервісу disc-to-digital"
+  ],
+  [
+   1797339685.2882807,
+   "9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ"
+  ],
+  [
+   1797339742.6969488,
+   "Skydance випередила YouTube у жовтневому звіті Nielsen"
   ]
  ],
  "ukrainian": {
