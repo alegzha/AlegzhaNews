@@ -1,10 +1,16 @@
 {
  "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
+  "src:games|Digital Foundry|https://www.digitalfoundry.net/feed": {
+   "detail": "https://www.digitalfoundry.net/feed → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/feed.xml → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.eurogamer.net/feed/digitalfoundry → 404 Client Error: Not Found for url: https://www.eurogamer.net/feed/digitalfoundry",
+   "label": "Джерело «Digital Foundry» не працює",
    "sent": 0,
-   "since": 1797312681.5352943
+   "since": 1797316291.4531214
+  },
+  "src:games|VGC|https://www.videogameschronicle.com/feed/": {
+   "detail": "https://www.videogameschronicle.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «VGC» не працює",
+   "sent": 0,
+   "since": 1797316277.874335
   }
  },
  "daily_digest_date": "2026-12-14",
@@ -50,50 +56,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 06:06 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-15 06:33 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796625078.620304,
-   8021,
-   "🎬",
-   "Померла акторка серіалу Chicago Med Марлін Барретт",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285/",
-    "orig": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’"
-   }
-  ],
-  [
-   1796625080.5643616,
-   8022,
-   "🤖",
-   "16 днів тому радив купувати: Кійосакі «на 100% вийшов із крипти»",
-   "ITC.ua",
-   {
-    "also": [
-     [
-      "Mezha",
-      "https://oboronka.mezha.ua/svitovi-kompaniji-opk-narostili-dohodi-do-766-mlrd-317989/"
-     ]
-    ],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/16-dniv-tomu-radyv-kupuvaty-kijosaki-na-100-vyjshov-iz-krypty/",
-    "orig": "16 днів тому радив купувати: Кійосакі «на 100% вийшов із крипти»"
-   }
-  ],
   [
    1796626973.1837616,
    8023,
@@ -9381,7 +9354,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Ніколай Костер-Вальдау та Марія Бакалова зіграють у трилері Body Man</b>\n\nЕксклюзив: Ніколай Костер-Вальдау (Game Of Thrones), Марія Бакалова (Borat Subsequent Moviefilm), Том Глінн-Карні (Dunkirk), Омар Бенсон Міллер (Sinners), Саймон Рекс (Red Rocket) та Тео Россі (Sons Of Anarchy) зіграють у трилері Body Man. Зйомки фільму щойно завершилися в Лексингтоні, штат Кентуккі.\n\n🔗 <a href=\"https://deadline.com/2026/12/nikolaj-coster-waldau-theo-rossi-cast-in-body-man-1237249487/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/nikolaj-coster-waldau-theo-rossi-cast-in-body-man-1237249487/",
     "orig": "‘Body Man’: Nikolaj Coster-Waldau, Maria Bakalova, Tom Glynn-Carney, Omar Benson Miller, Simon Rex & Theo Rossi Starring In Thriller"
@@ -9940,7 +9912,12 @@
    "Warner Bros. вимагає від Верховного суду Каліфорнії скасувати рішення у справі Pitt",
    "Variety",
    {
-    "also": [],
+    "also": [
+     [
+      "Deadline",
+      "https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039/"
+     ]
+    ],
     "caption": "🎬 <b>Warner Bros. вимагає від Верховного суду Каліфорнії скасувати рішення у справі Pitt</b>\n\nУ понеділок компанія Warner Bros. Television звернулася до Верховного суду Каліфорнії з проханням відхилити позов, в якому стверджується, що серіал «The Pitt» є несанкціонованим ремейком серіалу «ER». У клопотанні суд просять скасувати одноголосне рішення апеляційної колегії у складі трьох суддів, яке дозволило спадкоємцям Майкла Крайтона продовжувати судовий процес.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571/\">Variety</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571/",
@@ -10226,6 +10203,20 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video",
     "orig": "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets"
    }
+  ],
+  [
+   1797316403.2218654,
+   8811,
+   "🎬",
+   "З'явилися перші реакції на блокбастер Avengers: Doomsday",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>З&#x27;явилися перші реакції на блокбастер Avengers: Doomsday</b>\n\nФільм Avengers: Doomsday отримав перші відгуки від критики та оглядачів. Стрічку називають видовищним блокбастером із безліччю ностальгії та поверненням Роберта Дауні-молодшого до MCU в ролі лиходія Доктора Дума.\n\n🔗 <a href=\"https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/\">Variety</a> · #кіно_і_серіали #Marvel #Avengers",
+    "kind": "photo",
+    "link": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
+    "orig": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns to the MCU ‘With Ease’"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10383,9 +10374,9 @@
    1797158035.0823667
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1797228306.9227622,
    1797237210.3451114,
-   1797303741.5528505
+   1797303741.5528505,
+   1797316403.222102
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1797255336.0568523,
@@ -10584,7 +10575,6 @@
   "0b4482bf092af7ea": 1796195023.171288,
   "0b45a4444dd51702": 1796770965.369082,
   "0ba3a2db55af180a": 1796798013.0119426,
-  "0bf7f4ab40c1b5e8": 1796106695.3979802,
   "0c1830f053b9a5b6": 1796751057.8681452,
   "0c42689a89204186": 1796221939.5851853,
   "0c94216719ff0320": 1796655772.1515067,
@@ -12080,7 +12070,6 @@
   "c1c58dc170b93885": 1796119280.3592143,
   "c1f382e3fe8e821a": 1796617852.8910844,
   "c1f5031fe398d76a": 1797215556.24757,
-  "c24299f317089a2c": 1796106735.7065947,
   "c25e33ffbddfeb2b": 1797247901.7932324,
   "c261706ac4047d32": 1796200335.367766,
   "c27bae7c5cc3217e": 1796688052.766058,
@@ -12100,6 +12089,7 @@
   "c373318807d2ee6d": 1796207456.0861268,
   "c383529ba34a6faf": 1796661075.983197,
   "c39bfafa5c9532f4": 1796203886.835868,
+  "c3aaa0d3751d0721": 1797316403.2220519,
   "c3ba8d522384bff8": 1796864905.83265,
   "c3bcd256a2b1c991": 1796158964.2002535,
   "c3edb172562416d9": 1796137321.3320136,
@@ -12343,6 +12333,7 @@
   "dec4b90e69228f3f": 1796864455.938559,
   "def426047d5b7c29": 1796603626.1872678,
   "df07820a091c5e7a": 1796954577.6437814,
+  "df0f36de06462b33": 1797316309.4559233,
   "df3b5076857707e8": 1796286688.116889,
   "df4e8bfab0f29678": 1796992254.5619826,
   "dffad4d1127038ba": 1796427243.9789546,
@@ -13880,12 +13871,12 @@
    "Stereogum": 2,
    "The Decoder": 4,
    "ThePRP": 1,
-   "Variety": 8
+   "Variety": 9
   },
   "translators": {
    "DeepL": 5,
    "gemini-flash-latest": 25,
-   "gemini-flash-lite-latest": 35,
+   "gemini-flash-lite-latest": 37,
    "gemma-4-26b-a4b-it": 19,
    "gemma-4-31b-it": 42
   },
@@ -16783,14 +16774,6 @@
  "telegraph": [],
  "titles": [
   [
-   1797143517.0364938,
-   "Colin Jost Loses ‘Weekend Update’ Audience With Joke About Child Sex Toys: “Guys, It’s Christmas”"
-  ],
-  [
-   1797143593.4223735,
-   "‘SNL’ Pays Tribute To Show’s 50-Year Carpenter & Foreman Stephen DeMaria"
-  ],
-  [
    1797145342.9809823,
    "KOTOR Remake Director Says Story Stays True to Original"
   ],
@@ -17501,17 +17484,13 @@
   [
    1797314756.0491686,
    "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets"
+  ],
+  [
+   1797316403.222054,
+   "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns to the MCU ‘With Ease’"
   ]
  ],
  "titles_uk": [
-  [
-   1797143517.0364947,
-   "Колін Джост викликав обурення глядачів Saturday Night Live жартом про ШІ-іграшки"
-  ],
-  [
-   1797143593.4223745,
-   "SNL вшанувала пам'ять Стівена Демарії, який працював на шоу 50 років"
-  ],
   [
    1797145342.980983,
    "Режисер ремейку Knights of the Old Republic: історія залишиться вірною оригіналу"
@@ -18223,6 +18202,10 @@
   [
    1797314756.0491693,
    "Акції падають на тлі занепокоєнь щодо ШІ та підвищення ставок ФРС"
+  ],
+  [
+   1797316403.222055,
+   "З'явилися перші реакції на блокбастер Avengers: Doomsday"
   ]
  ],
  "ukrainian": {
