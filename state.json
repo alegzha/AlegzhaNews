@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797332475.1043196
+  }
+ },
  "daily_digest_date": "2026-12-14",
  "freebies": {
   "last_check": 1797327085.394827,
@@ -43,11 +50,12 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 10:34 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
+  "at": "2026-12-15 11:08 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "DeepL",
@@ -55,32 +63,6 @@
   ]
  },
  "post_log": [
-  [
-   1796639747.8774812,
-   8038,
-   "🎮",
-   "T1 увійшли в історію Overwatch, здобувши перемогу у світовому фіналі",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/t1-make-overwatch-history-with-world-finals-victory/",
-    "orig": "T1 Make Overwatch History with World Finals Victory"
-   }
-  ],
-  [
-   1796640041.2317977,
-   8039,
-   "🎮",
-   "Star Wars Galactic Racer отримує безплатне оновлення Speed Legends з новими гонщиками, сценаріями та приватними лобі",
-   "VGC",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/",
-    "orig": "Star Wars Galactic Racer gets free Speed Legends update adding new racers, scenarios and private lobbies"
-   }
-  ],
   [
    1796641286.128428,
    8040,
@@ -9381,7 +9363,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>Дослідник обійшов захист HDMI без зламу та продемонстрував захоплення відео з Netflix у 4K</b>\n\nРозробник обійшов захист від копіювання відео HDCP 2.x, присутній у з’єднаннях HDMI та DisplayPort. За допомогою ШІ він виявив 12 ідентифікаторів та ключів для них, що використовуються у сотнях моніторів десятків виробників.\n\n🔗 <a href=\"https://mezha.ua/news/doslidniy-obiyshov-zahist-hdmi-hdcp-318245/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/doslidniy-obiyshov-zahist-hdmi-hdcp-318245/",
     "orig": "Дослідник обійшов захист HDMI без зламу та продемонстрував захоплення відео з Netflix у 4K"
@@ -10241,6 +10222,20 @@
     "link": "https://mezha.ua/news/cloudflare-ai-cybersec-crysis-318259/",
     "orig": "Гендиректор Cloudflare прогнозує два складні роки для кібербезпеки через ШІ"
    }
+  ],
+  [
+   1797332484.1125696,
+   8828,
+   "🎮",
+   "90 хвилин без монтажу: Larian назвала дату першого показу Divinity",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/3070650/\">90</a> хвилин без монтажу: Larian назвала дату першого показу Divinity</b>\n🕹 <a href=\"https://store.steampowered.com/app/3070650/\">群島物語 - 實習鍊金術士的 90 天之旅</a> — 245,00₴\n\nLarian Studios назвала дату першого публічного показу Divinity. Студія покаже гру 22 квітня 2027 року на виставці PAX East у Бостоні: це буде 90-хвилинна презентація ігроладу наживо, яку також транслюватимуть онлайн. Про це в першому Community Update розповів засновник студії та керівник проєкту Свен Вінке.\n\n🔗 <a href=\"https://itc.ua/ua/novini/divinity-pax-east-2027-90-hvylyn-igroladu/\">ITC.ua</a> · #ігри",
+    "kind": "photo",
+    "link": "https://itc.ua/ua/novini/divinity-pax-east-2027-90-hvylyn-igroladu/",
+    "orig": "90 хвилин без монтажу: Larian назвала дату першого показу Divinity"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10315,9 +10310,8 @@
    1796618000.575837
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
-   1797242528.523078,
-   1797246074.5900846,
-   1797253288.3335555
+   1797253288.3335555,
+   1797332484.1127837
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1797235331.1088998,
@@ -10527,7 +10521,6 @@
   "0121eedb7bee0f17": 1797004889.023639,
   "01bac253ca4eda52": 1796522473.8507593,
   "01c2c49852cdb78c": 1796684693.4750164,
-  "01e478ba125afa0c": 1796122945.260652,
   "0214d1bea078d8c9": 1797076908.5590107,
   "0214dc314bcd61ba": 1797197458.7821732,
   "021589f061b6d0ff": 1796770918.110568,
@@ -10977,7 +10970,6 @@
   "386a78ddca55e79d": 1797226612.986398,
   "388ca214d133cb98": 1796772896.2843611,
   "3890b5d9e4b38079": 1796494188.0100572,
-  "38a7a7a2f40b28d6": 1796122858.0822434,
   "38b001ed907b4147": 1796445402.6182268,
   "38b74e22607019a6": 1797321830.339262,
   "390b06ce79839feb": 1797031992.9677246,
@@ -11255,6 +11247,7 @@
   "5a38c81d0fbc2d61": 1796920367.0186484,
   "5a7c5cf7d77a372d": 1796412723.3549867,
   "5a9fe601b12d97f5": 1796641391.3562949,
+  "5adcdf7e6eefe9c6": 1797332897.1994112,
   "5b3d3230d8d1af62": 1796688146.7715275,
   "5b4da393c00d1833": 1796806853.54604,
   "5b56b2cb23925f0d": 1796927455.00093,
@@ -11272,7 +11265,6 @@
   "5c904ed25558ff85": 1796272328.2116687,
   "5c94f145fa83dbc7": 1796520737.4596112,
   "5ca1936d6078711e": 1796170035.0863202,
-  "5ccb8cc7c55eb9a8": 1796122858.0822434,
   "5ccc9ad2cdd592a3": 1797046329.7208862,
   "5cf037560bbf1b8c": 1796859056.4266522,
   "5d1c06987fdaf63a": 1796781830.4397056,
@@ -11281,7 +11273,6 @@
   "5d89296d2d06ddd4": 1796213042.6646156,
   "5dabc24364a0e9dc": 1796691798.9752138,
   "5dd98d2280d70950": 1797195660.9028444,
-  "5de65603b5f5d6cb": 1796122858.0822434,
   "5dea7dfa39972259": 1796252562.8789258,
   "5e14f42be5fcb145": 1797116532.4776535,
   "5e1612b9430b0e71": 1796974412.4911594,
@@ -11407,6 +11398,7 @@
   "69fd91a21a1bf779": 1796915046.084948,
   "6a0dad544ece9e0b": 1796983275.353724,
   "6a159cdc422f3cdf": 1796943885.8912783,
+  "6a23027c7777c3ac": 1797332619.4589036,
   "6a3826d97baf6da5": 1797276652.4849148,
   "6acfddb9dbd4a6c7": 1797240654.0736055,
   "6adb0ac7b2529aa3": 1796510399.5170763,
@@ -11538,6 +11530,7 @@
   "7ce929de10255349": 1796905860.441282,
   "7d03893f15d7d9e2": 1796664676.2739203,
   "7d6256fdaf550a7d": 1796358689.967999,
+  "7d8d82cd14743250": 1797332461.744416,
   "7dbc48e3401e126a": 1796681022.309515,
   "7de41dadaff680d4": 1796617876.9163194,
   "7dfbdc2255b5e9bc": 1796225481.0226855,
@@ -11640,7 +11633,9 @@
   "8aa81367e9199ba0": 1796976097.5398846,
   "8ab7d8aa87e3161e": 1796213048.7560754,
   "8ad4d7a4a453bdfa": 1796407412.050301,
+  "8b2006d2e136cf46": 1797332461.744416,
   "8b21a7ec0de5fb2a": 1797289563.177561,
+  "8b3062588db4476f": 1797332484.1127367,
   "8b36fe89cbfa7669": 1796722255.952341,
   "8b41d2981bf628ec": 1797233466.0655565,
   "8b4fe0544a48463d": 1797278495.157238,
@@ -12017,7 +12012,6 @@
   "b5be8c8d1b786c08": 1796828458.2609634,
   "b5d7f0fc7972f962": 1797204927.5352552,
   "b615716f3bb2674f": 1796760148.9126072,
-  "b615a4440f650e73": 1796122886.758791,
   "b61eb6ae6b990970": 1797307276.03006,
   "b6363a0391ad767b": 1797273180.4644456,
   "b64aa8004332a5c1": 1797255066.3152332,
@@ -12129,6 +12123,7 @@
   "c4623073ea6b2db4": 1797015663.5904236,
   "c4764ac37ccdddc8": 1796825015.2250621,
   "c49c00bd55d4d61b": 1796547753.549086,
+  "c49fb6ef92e76070": 1797332461.744416,
   "c4d9d231669e0fa5": 1796387707.2607286,
   "c4ec6805aa677c10": 1797228212.997826,
   "c4f3b97d990a9bf7": 1796983254.6415575,
@@ -12628,7 +12623,6 @@
   "fcb3171f0da7876f": 1797321680.0884893,
   "fcc2f8f399decdd4": 1796900673.2765877,
   "fccc5fda76d15d91": 1796601772.945514,
-  "fceced78fbf66c48": 1796122858.0822434,
   "fd6bbc762f5cc3c5": 1796630626.8717976,
   "fd7f247577954b43": 1796148061.061062,
   "fd97a6d57c43f0ea": 1796385878.4189942,
@@ -13859,13 +13853,13 @@
   "filtered": {
    "/Film": 5,
    "Bloomberg": 10,
-   "Deadline": 6,
+   "Deadline": 7,
    "Eurogamer": 1,
    "GamesIndustry.biz": 1,
    "IGN": 5,
    "Insider Gaming": 7,
    "PC Gamer": 1,
-   "Polygon": 13,
+   "Polygon": 15,
    "VGC": 3,
    "Variety": 4
   },
@@ -13882,7 +13876,7 @@
    "GitHub Trending": 6,
    "Hugging Face": 1,
    "IGN": 4,
-   "ITC.ua": 15,
+   "ITC.ua": 16,
    "IndieWire": 2,
    "Insider Gaming": 6,
    "Kerrang!": 1,
@@ -13901,11 +13895,11 @@
    "Variety": 10
   },
   "translators": {
-   "DeepL": 8,
+   "DeepL": 10,
    "gemini-flash-latest": 25,
-   "gemini-flash-lite-latest": 40,
+   "gemini-flash-lite-latest": 41,
    "gemma-4-26b-a4b-it": 19,
-   "gemma-4-31b-it": 46
+   "gemma-4-31b-it": 47
   },
   "week": "2026-W51"
  },
@@ -14210,6 +14204,21 @@
    "",
    1797325305.808984
   ],
+  "q:90": [
+   3070650,
+   "群島物語 - 實習鍊金術士的 90 天之旅",
+   1797332480.0306056
+  ],
+  "q:90 larian": [
+   0,
+   "",
+   1797332479.551458
+  ],
+  "q:90 larian divinity": [
+   0,
+   "",
+   1797332479.1003983
+  ],
   "q:945": [
    0,
    "",
@@ -14420,6 +14429,21 @@
    "",
    1797199346.5471315
   ],
+  "q:as power": [
+   0,
+   "",
+   1797332620.8242722
+  ],
+  "q:as power rangers": [
+   0,
+   "",
+   1797332620.3614042
+  ],
+  "q:as power rangers battle": [
+   0,
+   "",
+   1797332619.9054387
+  ],
   "q:assassin's creed black flag resynced": [
    3751950,
    "Assassin's Creed Black Flag Resynced",
@@ -14489,6 +14513,16 @@
    0,
    "",
    1797202961.3591685
+  ],
+  "q:battle for the grid": [
+   0,
+   "",
+   1797332486.5149171
+  ],
+  "q:battle for the grid and chronoblade": [
+   0,
+   "",
+   1797332486.0604327
   ],
   "q:battleground": [
    1339790,
@@ -14649,6 +14683,11 @@
    613830,
    "CHRONO TRIGGER®",
    1794918685.5265646
+  ],
+  "q:chronoblade": [
+   0,
+   "",
+   1797332487.9070764
   ],
   "q:citizen sleeper": [
    1578650,
@@ -14874,6 +14913,11 @@
    0,
    "",
    1797166990.2656713
+  ],
+  "q:divinity": [
+   0,
+   "",
+   1797332481.5080132
   ],
   "q:dmz": [
    2650890,
@@ -15410,6 +15454,16 @@
    "",
    1797170534.1144905
   ],
+  "q:grid": [
+   0,
+   "",
+   1797332487.4598832
+  ],
+  "q:grid and chronoblade": [
+   0,
+   "",
+   1797332486.9646773
+  ],
   "q:groll": [
    0,
    "",
@@ -15679,6 +15733,16 @@
    1604180,
    "Laika",
    1796734883.030866
+  ],
+  "q:larian": [
+   0,
+   "",
+   1797332481.0310178
+  ],
+  "q:larian divinity": [
+   0,
+   "",
+   1797332480.4947453
   ],
   "q:like the community'": [
    0,
@@ -16740,12 +16804,11 @@
   "Mezha": [
    "anthropic",
    "apple",
-   "chatgpt",
+   "apple watch",
    "claude",
    "cloudflare",
    "frontline robotics",
    "ios 27",
-   "openai",
    "patriot",
    "quantum systems",
    "xbox",
@@ -16767,6 +16830,7 @@
    "російський літак",
    "росія",
    "сили оборони",
+   "смартгодинники",
    "софт",
    "статті",
    "су-34",
@@ -16777,18 +16841,6 @@
   1797319947.9552264
  ],
  "titles": [
-  [
-   1797159686.7954547,
-   "Меч Арнольда Шварценеггера з фільму «Конан-варвар» продали за $188 тисяч"
-  ],
-  [
-   1797159809.0427892,
-   "J.K. Rowling Missing ‘Harry Potter’ Premiere For Family Reasons — Not Because Of Trans Rights Views: “There Was No Banishment!”"
-  ],
-  [
-   1797159945.678801,
-   "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix"
-  ],
   [
    1797161532.696513,
    "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\""
@@ -17516,21 +17568,13 @@
   [
    1797330682.309911,
    "Гендиректор Cloudflare прогнозує два складні роки для кібербезпеки через ШІ"
+  ],
+  [
+   1797332484.1127386,
+   "90 хвилин без монтажу: Larian назвала дату першого показу Divinity"
   ]
  ],
  "titles_uk": [
-  [
-   1797159686.7954557,
-   "Меч Арнольда Шварценеггера з фільму «Конан-варвар» продали за $188 тисяч"
-  ],
-  [
-   1797159809.04279,
-   "Дж. К. Роулінг пропустить прем’єру Harry Potter через родину, а не погляди щодо трансгендерів"
-  ],
-  [
-   1797159945.678802,
-   "Looper із Брюсом Віллісом і Джозефом Гордоном-Левіттом з'явився на Netflix"
-  ],
   [
    1797161532.6965137,
    "Нове доведення гіпотези Рімана від OpenAI назвали «психоделічним сном надлюдського ШІ»"
@@ -18258,6 +18302,10 @@
   [
    1797330682.309912,
    "Гендиректор Cloudflare прогнозує два складні роки для кібербезпеки через ШІ"
+  ],
+  [
+   1797332484.1127396,
+   "90 хвилин без монтажу: Larian назвала дату першого показу Divinity"
   ]
  ],
  "ukrainian": {
