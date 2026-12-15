@@ -1,15 +1,8 @@
 {
- "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797339681.3964748
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-14",
  "freebies": {
-  "last_check": 1797334411.482801,
+  "last_check": 1797341697.3712056,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -50,69 +43,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 13:02 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-15 13:34 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796648714.005023,
-   8048,
-   "🎮",
-   "Режисер розповів, що камео Ugly Sonic у фільмі Chip ‘n Dale додали без дозволу Sega та Paramount",
-   "VGC",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.videogameschronicle.com/news/the-ugly-sonic-cameo-in-the-chip-n-dale-movie-was-added-without-permission-from-sega-or-paramount-director-says/",
-    "orig": "The ‘Ugly Sonic’ cameo in the Chip ‘n Dale movie was added without permission from Sega or Paramount, director says"
-   }
-  ],
-  [
-   1796648878.3278484,
-   8049,
-   "💾",
-   "Представлено Decepticon — автономного ШІ-агента для професійного Red Teaming",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://github.com/BitterSecurity/Decepticon",
-    "orig": "BitterSecurity/Decepticon"
-   }
-  ],
-  [
-   1796650285.6400578,
-   8050,
-   "💾",
-   "Windows 11 нарешті показуватиме, яка саме програма не дає вам видалити папку",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/windows-11-new-file-explorer-error-shows-which-app-uses-folder-317995/",
-    "orig": "Windows 11 нарешті показуватиме, яка саме програма не дає вам видалити папку"
-   }
-  ],
-  [
-   1796650311.6799452,
-   8051,
-   "🤘",
-   "Видання Loudwire опублікувало список найкращих прог-метал альбомів 2026 року",
-   "Loudwire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://loudwire.com/best-prog-metal-albums-2026/",
-    "orig": "The 11 Best Prog Metal Albums of 2026"
-   }
-  ],
   [
    1796651179.2039146,
    8052,
@@ -9400,7 +9341,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Скарлетт Йоханссон починала кар&#x27;єру з ролі у різдвяному сиквелі</b>\n\nУ 1990-х роках зовсім юна Скарлетт Йоханссон знялася в першій із багатьох забутих продовжень культової різдвяної комедії.\n\n🔗 <a href=\"https://www.slashfilm.com/2343938/scarlett-johansson-christmas-movie-sequel-home-alone-3-role/\">/Film</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2343938/scarlett-johansson-christmas-movie-sequel-home-alone-3-role/",
     "orig": "Scarlett Johansson's Early Career Included A Role In A Christmas Movie Sequel"
@@ -9414,7 +9354,6 @@
    "Neformat",
    {
     "also": [],
-    "caption": "🤘 <b>Wolfer презентувала дебютне демо проєкту chrysolith</b>\n\n28 жовтня на лейблі Deepswarming Bloodmagic вийшло «Aporia» — дебютне демо сольного метал-проєкту chrysolith, заснованого музиканткою Wolfer — учасницею гурту Mulyfication. Робота поєднує треш-дезов\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28500-wolfer-prezentuvala-debyutne-demo-proiektu-chrysolith.html\">Neformat</a> · #музика",
     "kind": "photo",
     "link": "https://www.neformat.com.ua/news/28500-wolfer-prezentuvala-debyutne-demo-proiektu-chrysolith.html",
     "orig": "Wolfer презентувала дебютне демо проєкту chrysolith"
@@ -9487,6 +9426,10 @@
      [
       "Eurogamer",
       "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable"
+     ],
+     [
+      "GameSpot",
+      "https://www.gamespot.com/articles/the-witcher-4-developer-isnt-worried-about-appealing-to-everyone/"
      ]
     ],
     "caption": "🎮 <b>Леді Ґаґа розкрила подробиці своєї ролі в The Witcher 4</b>\n\nЛеді Ґаґа поділилася подробицями роботи над The Witcher 4 в інтерв’ю виданню IGN. Співачка та акторка зіграє Аурелію — правительку Цінтри, яку вперше показали в новому трейлері гри під час The Game Awards 2026. За словами Ґаґи, вона прагне з повагою поставитися до всесвіту «Відьмака» та його шанувальників.\n\n🔗 <a href=\"https://playua.net/ledi-gaga-rozkryla-podrobyczi-svoyeyi-roli-v-the-witcher-4/\">PlayUA</a> · #ігри",
@@ -10270,12 +10213,41 @@
     "link": "https://deadline.com/2026/12/skydance-beats-youtube-nielsen-report-nfl-october-1237250093/",
     "orig": "Skydance Beats YouTube In October Nielsen Report Thanks To NFL And A Methodology Shift"
    }
+  ],
+  [
+   1797341692.6564023,
+   8839,
+   "🎬",
+   "Трейлер Narnia: The Magician’s Nephew — панк-рок адаптація класики К. С. Льюїса від Грети Гервіг",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Трейлер Narnia: The Magician’s Nephew — панк-рок адаптація класики К. С. Льюїса від Грети Гервіг</b>\n▶️ <a href=\"https://youtu.be/kEBkQAg2Mv0\">Дивитися трейлер</a>\n\nNetflix представила перший повноцінний трейлер адаптації Narnia від Грети Гервіг. Це сучасне переосмислення першої книги К. С. Льюїса із серії The Chronicles of Narnia.\n\n🔗 <a href=\"https://deadline.com/2026/12/narnia-magicians-nephew-trailer-aslan-jadis-greta-gerwig-1237155940/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/narnia-magicians-nephew-trailer-aslan-jadis-greta-gerwig-1237155940/",
+    "orig": "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic"
+   }
+  ],
+  [
+   1797341695.523394,
+   8840,
+   "🤖",
+   "OpenAI запустила Skydive, який керує компʼютером у реальному часі: як він працює",
+   "AIN.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>OpenAI запустила Skydive, який керує компʼютером у реальному часі: як він працює</b>\n\nНова функція ChatGPT дозволяє керувати застосунками на Mac за допомогою голосу або текстових команд. За даними компанії, Skydive виконує завдання понад упʼятеро швидше за попередню систему керування компʼютером.\n\n🔗 <a href=\"https://ain.ua/2026/12/15/openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi/\">AIN.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://ain.ua/2026/12/15/openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi/",
+    "orig": "OpenAI запустила Skydive, який керує компʼютером у реальному часі: як він працює"
+   }
   ]
  ],
  "posted_by_source": {
   "ai|AIN.ua|https://ain.ua/feed/": [
    1797318230.815679,
-   1797327074.2324207
+   1797327074.2324207,
+   1797341695.5236516
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1797235462.4137743,
@@ -10394,8 +10366,6 @@
    1796967159.6358724
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797253374.037154,
-   1797255189.6871839,
    1797256992.0293474,
    1797260549.4147274,
    1797262447.2937772,
@@ -10408,7 +10378,8 @@
    1797319948.5820332,
    1797321828.2812135,
    1797325303.3579986,
-   1797339742.6969876
+   1797339742.6969876,
+   1797341692.656665
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797321830.3393064,
@@ -10731,7 +10702,6 @@
   "188e036ccbb92039": 1796391090.6460009,
   "1892b127ca8ef8d1": 1796234602.2398515,
   "18b75fef27fe51bd": 1796915092.1447258,
-  "18d292f4dc73f2a7": 1796131888.7593453,
   "191aef8097462a84": 1796938255.7249541,
   "19225078b08aa469": 1797175970.4026237,
   "194ec7c18d00bee5": 1796770874.2768822,
@@ -10938,7 +10908,6 @@
   "2fc410d0758405ce": 1796596609.1121492,
   "2fc94e3c1614cf44": 1796965338.445725,
   "2fcec4a93691727e": 1797305544.3447015,
-  "2ffb6ec2cca79b9b": 1796130300.9481664,
   "303f49ef7f22e567": 1796974280.0236065,
   "30465f5179cf9bac": 1797062463.687553,
   "305a434b38f5b1b1": 1796776258.4871855,
@@ -11271,7 +11240,6 @@
   "5a08d75cf0a4e704": 1797033839.1030455,
   "5a106eb4c1f10332": 1797219129.1953752,
   "5a209f7d99b81d5c": 1796261568.7700126,
-  "5a2c65c03a8380ac": 1796130149.6518292,
   "5a2f23ca1ca26218": 1796882504.1488097,
   "5a3121672f2fbaaf": 1797122007.1868367,
   "5a38c81d0fbc2d61": 1796920367.0186484,
@@ -11436,6 +11404,7 @@
   "6adb0ac7b2529aa3": 1796510399.5170763,
   "6ae263a7fa0db44f": 1796333620.827813,
   "6ae9abc9399dd560": 1796438167.302225,
+  "6afc558d39d48210": 1797341695.5236075,
   "6b40ddfc21d90c4a": 1797327076.1320403,
   "6b4171f76da84ff0": 1797172464.2222626,
   "6b758bc64c725d31": 1796601678.4251924,
@@ -12099,6 +12068,7 @@
   "bda3d5683139e67e": 1796313715.9188144,
   "bdcf02279419ac06": 1796889679.3274183,
   "be1d0db7ea5c6d8e": 1796414513.0581834,
+  "be32a9d098309128": 1797341692.6566167,
   "be583324088adff9": 1796947278.3220994,
   "be58932a584c66f6": 1796322708.8081024,
   "bea649f531006f7e": 1796682738.8912456,
@@ -12167,7 +12137,6 @@
   "c5bcc208c8632a78": 1797278497.2425349,
   "c5cfb4b7cb107b64": 1796227267.0554078,
   "c5e21566e48e4b77": 1796790767.605929,
-  "c60e8132be141e6c": 1796131892.4391983,
   "c611935f28e09841": 1797296762.271706,
   "c623e87b0e7e6264": 1797103855.4505193,
   "c638c2ef38ffb257": 1797276652.4849148,
@@ -12269,6 +12238,7 @@
   "d1aa340a643527c9": 1797269481.520487,
   "d1af59225f55e923": 1796324455.6160934,
   "d1b6720883f022e4": 1796319230.2339528,
+  "d1e119e6fb508f8a": 1797341457.0535436,
   "d209b45e06411b8a": 1796843043.8283699,
   "d214c7a2d6f1334f": 1797215456.7133067,
   "d238471aa5ca3b52": 1797091283.628042,
@@ -12431,6 +12401,7 @@
   "e43c0072c33c2240": 1796837660.4791665,
   "e44cf5092a14ec5e": 1796402044.3747506,
   "e4965ae617654fd5": 1796850055.0421255,
+  "e4a3f9f9ba067cbe": 1797341479.385828,
   "e4b5b7cf153ec7da": 1796315464.9284837,
   "e4bda8835a6c7646": 1796232676.3499236,
   "e4be4183d75a596f": 1796970653.3082497,
@@ -13886,7 +13857,7 @@
    "Халява": 1
   },
   "filtered": {
-   "/Film": 7,
+   "/Film": 8,
    "Bloomberg": 12,
    "Deadline": 7,
    "Eurogamer": 1,
@@ -13901,11 +13872,11 @@
   },
   "sources": {
    "/Film": 8,
-   "AIN.ua": 2,
+   "AIN.ua": 3,
    "Blabbermouth": 4,
    "Bloomberg": 13,
    "DOU Gamedev": 2,
-   "Deadline": 23,
+   "Deadline": 24,
    "Distorted Sound": 3,
    "Eurogamer": 1,
    "GamesIndustry.biz": 3,
@@ -13935,7 +13906,7 @@
    "DeepL": 11,
    "gemini-flash-latest": 25,
    "gemini-flash-lite-latest": 42,
-   "gemma-4-26b-a4b-it": 23,
+   "gemma-4-26b-a4b-it": 24,
    "gemma-4-31b-it": 49
   },
   "week": "2026-W51"
@@ -14766,21 +14737,6 @@
    "Darkest Dungeon® II",
    1795280655.7063913
   ],
-  "q:dead in a ditch": [
-   0,
-   "",
-   1797166988.6508443
-  ],
-  "q:dead in a ditch'": [
-   0,
-   "",
-   1797166989.6741135
-  ],
-  "q:dead in a ditch' vic": [
-   0,
-   "",
-   1797166989.1595588
-  ],
   "q:delta force": [
    2507950,
    "Delta Force",
@@ -14905,31 +14861,6 @@
    2592160,
    "Dispatch",
    1796371285.1124709
-  ],
-  "q:ditch'": [
-   0,
-   "",
-   1797166992.4145277
-  ],
-  "q:ditch' vic": [
-   0,
-   "",
-   1797166991.9019003
-  ],
-  "q:ditch' vic michaelis": [
-   0,
-   "",
-   1797166991.359422
-  ],
-  "q:ditch' vic michaelis already": [
-   0,
-   "",
-   1797166990.8199987
-  ],
-  "q:ditch' vic michaelis already knows": [
-   0,
-   "",
-   1797166990.2656713
   ],
   "q:divinity": [
    0,
@@ -16441,11 +16372,6 @@
    "",
    1797168678.9253547
   ],
-  "q:review nuphy air75 v3": [
-   0,
-   "",
-   1797168678.4197054
-  ],
   "q:revisiting": [
    0,
    "",
@@ -16906,26 +16832,6 @@
    "",
    1797292876.098926
   ],
-  "q:vic michaelis already": [
-   0,
-   "",
-   1797166994.6547778
-  ],
-  "q:vic michaelis already knows": [
-   0,
-   "",
-   1797166994.113754
-  ],
-  "q:vic michaelis already knows how": [
-   0,
-   "",
-   1797166993.5102422
-  ],
-  "q:vic michaelis already knows how very": [
-   0,
-   "",
-   1797166992.927913
-  ],
   "q:vincere": [
    3416040,
    "VINCERE",
@@ -17026,16 +16932,16 @@
    "mq-9 reaper",
    "msi",
    "msi crosshair 16 hx",
+   "osint",
    "patriot",
    "samsung",
    "tesla",
    "авто",
    "безпілотники",
    "бпла",
-   "дефіцит чипів",
+   "військові заводи",
    "дрони",
    "евакуація",
-   "залізо",
    "консолі",
    "кібератаки",
    "кібербезпека",
@@ -17046,12 +16952,13 @@
    "нрк",
    "оборонка",
    "огляди",
-   "пам'ять",
    "перехоплювачі",
    "портативні консолі",
    "ракети",
+   "росія",
    "смартгодинники",
    "технології",
+   "ударні безпілотники",
    "фінляндія",
    "штучний інтелект",
    "єс",
@@ -17063,22 +16970,6 @@
   1797319947.9552264
  ],
  "titles": [
-  [
-   1797166986.5286565,
-   "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'"
-  ],
-  [
-   1797167085.0883036,
-   "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End"
-  ],
-  [
-   1797168786.7598698,
-   "Review: Nuphy Air75 V3: A Silent Low Profile Mechanical Keyboard That Feels Like a Full Height Board"
-  ],
-  [
-   1797168788.7391217,
-   "«Криза вже тут»: Маск заявив про крах фінансування дата-центрів ШІ"
-  ],
   [
    1797168920.4992168,
    "Messy, open-ended tasks might not be the permanent wall for AI that critics expect"
@@ -17822,25 +17713,17 @@
   [
    1797339742.696948,
    "Skydance Beats YouTube In October Nielsen Report Thanks To NFL And A Methodology Shift"
+  ],
+  [
+   1797341692.6566193,
+   "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic"
+  ],
+  [
+   1797341695.5236094,
+   "OpenAI запустила Skydive, який керує компʼютером у реальному часі: як він працює"
   ]
  ],
  "titles_uk": [
-  [
-   1797166986.5286572,
-   "Витік даних в EVE Online поставив під загрозу шпигунські мережі гравців"
-  ],
-  [
-   1797167085.0883043,
-   "Вік Майкеліс розповіли про 4 сезон імпровізаційного шоу Very Important People"
-  ],
-  [
-   1797168786.7598705,
-   "Nuphy Air75 V3: безшумна низькопрофільна клавіатура з автономністю до 1200 годин"
-  ],
-  [
-   1797168788.7391226,
-   "«Криза вже тут»: Маск заявив про крах фінансування дата-центрів ШІ"
-  ],
   [
    1797168920.4992177,
    "Складні та творчі завдання не стануть непереборним бар'єром для ШІ"
@@ -18584,6 +18467,14 @@
   [
    1797339742.6969488,
    "Skydance випередила YouTube у жовтневому звіті Nielsen"
+  ],
+  [
+   1797341692.6566205,
+   "Трейлер Narnia: The Magician’s Nephew — панк-рок адаптація класики К. С. Льюїса від Грети Гервіг"
+  ],
+  [
+   1797341695.5236104,
+   "OpenAI запустила Skydive, який керує компʼютером у реальному часі: як він працює"
   ]
  ],
  "ukrainian": {
