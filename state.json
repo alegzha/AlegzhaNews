@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Distorted Sound» не працює",
+   "sent": 0,
+   "since": 1797296493.5874908
+  }
+ },
  "daily_digest_date": "2026-12-14",
  "freebies": {
-  "last_check": 1797289576.9215813,
+  "last_check": 1797296763.9270966,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -43,12 +50,12 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 00:39 UTC",
+  "at": "2026-12-15 01:06 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-31b-it": 2
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "DeepL",
@@ -56,32 +63,6 @@
   ]
  },
  "post_log": [
-  [
-   1796605434.8142292,
-   7998,
-   "🎬",
-   "Josephine та Cameron Winter лідирують у прокаті незалежного кіно",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962/",
-    "orig": "Indies Flex With ‘Josephine’, ‘Minotaur’, ‘Cameron Winter’ Concert Film — Specialty Box Office"
-   }
-  ],
-  [
-   1796605513.6376567,
-   7999,
-   "🤘",
-   "Дональд Трамп помилував Billie Holiday та Anuel AA",
-   "Pitchfork",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/",
-    "orig": "Billie Holiday and Anuel AA Pardoned by Donald Trump"
-   }
-  ],
   [
    1796605797.000407,
    8000,
@@ -9369,7 +9350,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/2694490/\">Path of Exile 2</a> випередила <a href=\"https://store.steampowered.com/app/377160/\">Fallout 4</a> і <a href=\"https://store.steampowered.com/app/1808500/\">Arc Raiders</a> за піком онлайну в Steam</b>\n🕹 <a href=\"https://store.steampowered.com/app/2694490/\">Path of Exile 2</a> — безкоштовно\n🕹 <a href=\"https://store.steampowered.com/app/377160/\">Fallout 4</a> — 349,00₴\n🕹 <a href=\"https://store.steampowered.com/app/1808500/\">ARC Raiders</a> — 1 390,00₴\n\nPath of Exile 2 вийшла з раннього доступу, перейшла на умовно-безкоштовну модель поширення і завершила сюжет двома новими актами. Це допомогло грі побити власний рекорд у Steam: учора її піковий онлайн становив 682 105 гравців одночасно.\n\n🔗 <a href=\"https://itc.ua/ua/novini/path-of-exile-2-pik-630-tysyach-steam/\">ITC.ua</a> · #ігри",
     "kind": "photo",
     "link": "https://itc.ua/ua/novini/path-of-exile-2-pik-630-tysyach-steam/",
     "orig": "Path of Exile 2 випередила Fallout 4 і Arc Raiders за піком онлайну в Steam"
@@ -9388,7 +9368,6 @@
       "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed"
      ]
     ],
-    "caption": "🤖 <b>Пончик з ШІ від OpenAI: інсайдер розкрив характеристики та дату релізу</b>\n\nПерший компактний ШІ-гаджет OpenAI отримує попередні деталі щодо характеристик та дати релізу.\n\n🔗 <a href=\"https://itc.ua/ua/novini/ponchyk-z-shi-vid-openai-insajder-rozkryv-harakterystyky-ta-datu-relizu/\">ITC.ua</a> · #ШІ",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/ponchyk-z-shi-vid-openai-insajder-rozkryv-harakterystyky-ta-datu-relizu/",
     "orig": "Пончик з ШІ від OpenAI: інсайдер розкрив характеристики та дату релізу"
@@ -9423,6 +9402,10 @@
      [
       "Mezha",
       "https://mezha.ua/news/modder-zapustiv-emulyator-playstation-2-vseredini-gta-6-318251/"
+     ],
+     [
+      "IGN",
+      "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
      ]
     ],
     "caption": "🎮 <b>GTA 6 на ПК вже можна пройти? Неофіційні збірки дійшли до фіналу</b>\n\nМенш ніж за місяць після консольного релізу GTA 6 перші гравці на ПК повідомляють, що пройшли сюжетну кампанію. Неофіційний порт пройшов шлях від відтворення початкових сцен до запуску всієї історії, хоча Rockstar досі не оголосила дату офіційної версії для ПК.\n\n🔗 <a href=\"https://itc.ua/ua/novini/gta-6-pk-neofitsijnyj-port-pershi-projshly-hru/\">ITC.ua</a> · #ігри",
@@ -10228,6 +10211,34 @@
     "link": "https://blabbermouth.net/news/darkthrones-ted-nocturno-culto-skjellum-and-avrak-bandmate-anders-hegna-slam-modern-metal-overproduction",
     "orig": "DARKTHRONE's TED 'NOCTURNO CULTO' SKJELLUM And AVRAK Bandmate ANDERS HEGNA Slam Modern Metal Overproduction"
    }
+  ],
+  [
+   1797296521.8994665,
+   8788,
+   "🤘",
+   "Godsmack пішли з лейбла BMG і випустять новий альбом в оновленому складі",
+   "Lambgoat",
+   {
+    "also": [],
+    "caption": "🤘 <b>Godsmack пішли з лейбла BMG і випустять новий альбом в оновленому складі</b>\n\nФронтмен Godsmack Саллі Ерна повідомив, що гурт розійшовся з лейблом BMG через слабке просування альбому Lighting Up The Sky. Музиканти вже планують новий реліз у зміненому складі — разом із гітаристом Семом Колтуном і барабанщиком Майком Манджині (ex-Dream Theater). Деталі про майбутнє колективу та свіжий матеріал оголосять найближчим часом.\n\n🔗 <a href=\"https://lambgoat.com/news/56351/godsmacks-sully-erna-confirms-band-left-bmg-and-they-will-release-a-new-album-with-a-new-line-up/\">Lambgoat</a> · #музика #Godsmack",
+    "kind": "photo",
+    "link": "https://lambgoat.com/news/56351/godsmacks-sully-erna-confirms-band-left-bmg-and-they-will-release-a-new-album-with-a-new-line-up/",
+    "orig": "Godsmack's Sully Erna confirms band left BMG and they will release a new album with a new line up"
+   }
+  ],
+  [
+   1797296762.2714698,
+   8789,
+   "🎬",
+   "Warner Bros. вимагає від Верховного суду Каліфорнії скасувати рішення у справі Pitt",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Warner Bros. вимагає від Верховного суду Каліфорнії скасувати рішення у справі Pitt</b>\n\nУ понеділок компанія Warner Bros. Television звернулася до Верховного суду Каліфорнії з проханням відхилити позов, в якому стверджується, що серіал «The Pitt» є несанкціонованим ремейком серіалу «ER». У клопотанні суд просять скасувати одноголосне рішення апеляційної колегії у складі трьох суддів, яке дозволило спадкоємцям Майкла Крайтона продовжувати судовий процес.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571/",
+    "orig": "Warner Bros. Urges California Supreme Court to Overturn ‘Pitt’ Decision"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10389,9 +10400,9 @@
    1797237210.3451114
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
-   1797206516.5380633,
    1797255336.0568523,
-   1797287477.411589
+   1797287477.411589,
+   1797296762.27175
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
    1797226443.018006,
@@ -10410,8 +10421,8 @@
    1797251525.9186451
   ],
   "music|Lambgoat|https://feeds.feedburner.com/LambgoatcomNewsHeadlines": [
-   1797208324.0639706,
-   1797213727.2085533
+   1797213727.2085533,
+   1797296521.8997426
   ],
   "music|Loudwire|https://loudwire.com/feed/": [
    1796942157.200838
@@ -10655,6 +10666,7 @@
   "14643f3e6b50307d": 1796230856.5353746,
   "14ca1e2c28788e43": 1797174063.1188273,
   "14ce00e965f90575": 1796526183.9570394,
+  "14f1a2d5ed739462": 1797296455.001405,
   "14f321c495182c59": 1796380691.547969,
   "152ce217046270ab": 1796920255.1204505,
   "152d92f6d4eb3617": 1796848275.752937,
@@ -10857,9 +10869,7 @@
   "2bb2a3c1914199a7": 1796600104.1893644,
   "2bb2bd5b45584d3f": 1796580054.6304555,
   "2bb507cef38429cc": 1796916657.887761,
-  "2bc1aedd6571d0bc": 1796086887.576638,
   "2bd7e9d50f330c29": 1797100179.8917797,
-  "2bf8642a2047ff6f": 1796086863.3820536,
   "2c1bf8fd36e03cb2": 1796540559.126591,
   "2c392364188162c5": 1796909541.700914,
   "2c5366cb7dc1cb64": 1796344409.512027,
@@ -11361,7 +11371,6 @@
   "666779e4f744bdb5": 1796742291.642426,
   "66817c28557b9a30": 1796164396.354695,
   "669b569df4be8d06": 1796486453.2010665,
-  "66ad5e679e065936": 1796086863.3820536,
   "66b46d3b2b6c41c2": 1796859139.1198902,
   "671cd8fd9c9e9468": 1796657542.7462769,
   "67222783d9397902": 1796142749.22615,
@@ -11432,8 +11441,6 @@
   "6f9c12dba672a300": 1796832086.9996886,
   "6f9e36e8387bcaf0": 1797179480.2196152,
   "6fba263337e228da": 1796702487.7822177,
-  "6feb2b512423366b": 1796086863.3820536,
-  "700292e601cf1088": 1796087052.0877535,
   "700f7703df403e48": 1796333454.1977885,
   "7010ecbeacd0fece": 1796913146.788793,
   "704aa6c474ec2547": 1797048139.651789,
@@ -11669,6 +11676,7 @@
   "8ee75fdbc15a6af6": 1796781665.1823893,
   "8eff8c583430316d": 1796970672.2194076,
   "8f23a90b30793a58": 1796601827.2459092,
+  "8f594d2b7863ac1b": 1797296499.6076286,
   "8f6d8b1efd374805": 1796535078.0974514,
   "8f6f7ebaa8e00cc3": 1796902334.986312,
   "8fa563e9a43cbc5f": 1796439820.2974315,
@@ -12132,6 +12140,7 @@
   "c5cfb4b7cb107b64": 1796227267.0554078,
   "c5e21566e48e4b77": 1796790767.605929,
   "c60e8132be141e6c": 1796131892.4391983,
+  "c611935f28e09841": 1797296762.271706,
   "c623e87b0e7e6264": 1797103855.4505193,
   "c638c2ef38ffb257": 1797276652.4849148,
   "c668885413064aa1": 1796297587.8640397,
@@ -12146,7 +12155,6 @@
   "c71b62238449c818": 1797211862.2592676,
   "c72e7e78b45413ac": 1796338882.9850013,
   "c7500b91110ac8e1": 1797078851.0123374,
-  "c76a4d8fd38ae890": 1796086909.121828,
   "c794660dc50f3523": 1796321035.9139154,
   "c7d119363cede0ac": 1796715190.5412052,
   "c7db78cec0e3c44b": 1796133654.7038994,
@@ -12202,7 +12210,6 @@
   "cdb4babb41337207": 1796596254.5217898,
   "cdbbfedbc6514b99": 1797087654.471236,
   "cdc54b59e3b121fd": 1797125633.950916,
-  "cde22cffeac53d6e": 1796086863.3820536,
   "cde5137b9857c5ea": 1797019256.6029534,
   "cde64c27968683d6": 1796724086.9604578,
   "cde9ea4625624606": 1796598052.2213717,
@@ -12521,6 +12528,7 @@
   "f151c99e73f28119": 1796797954.6181605,
   "f15c678ed7b3d97f": 1796288472.0586424,
   "f174e59f0f20249b": 1796142668.673408,
+  "f18118c7761b529b": 1797296521.8996973,
   "f1969f92451b33ad": 1796090587.750154,
   "f1ac93a34e86aba8": 1796182493.9498105,
   "f1afe314bfbba187": 1796594544.1372242,
@@ -13853,7 +13861,7 @@
    "Eurogamer": 1,
    "GamesIndustry.biz": 1,
    "IGN": 5,
-   "Insider Gaming": 6,
+   "Insider Gaming": 7,
    "PC Gamer": 1,
    "Polygon": 12,
    "VGC": 3,
@@ -13874,7 +13882,7 @@
    "ITC.ua": 12,
    "Insider Gaming": 5,
    "Kerrang!": 1,
-   "Lambgoat": 2,
+   "Lambgoat": 3,
    "Metal Hammer (Louder)": 6,
    "Mezha": 7,
    "Neformat": 3,
@@ -13886,12 +13894,12 @@
    "Stereogum": 2,
    "The Decoder": 4,
    "ThePRP": 1,
-   "Variety": 6
+   "Variety": 7
   },
   "translators": {
-   "DeepL": 3,
-   "gemini-flash-latest": 20,
-   "gemini-flash-lite-latest": 27,
+   "DeepL": 4,
+   "gemini-flash-latest": 21,
+   "gemini-flash-lite-latest": 28,
    "gemma-4-26b-a4b-it": 17,
    "gemma-4-31b-it": 34
   },
@@ -14617,11 +14625,6 @@
    4687500,
    "Crossfire",
    1796306498.6999485
-  ],
-  "q:crowned": [
-   4709990,
-   "Crowned",
-   1794704487.4594748
   ],
   "q:crusader kings 3": [
    1158310,
@@ -16684,18 +16687,6 @@
  "telegraph": [],
  "titles": [
   [
-   1797123713.1912005,
-   "Slayer’s Recent “Reign In Blood” 40th Anniversary Show In Santiago Was Professionally Filmed"
-  ],
-  [
-   1797123872.8045108,
-   "Watch LEX LEGION Perform KING DIAMOND Medley And MOTÖRHEAD Classics At First-Ever Concert In Gothenburg"
-  ],
-  [
-   1797123914.4927318,
-   "‘You Deserve Each Other’ Author Says Rom-Com Is “Not A True Adaptation”: “Almost Everything Of Mine Was Erased”"
-  ],
-  [
    1797125633.950918,
    "“I put photos of my ancestors on my altar, make offerings to them. It feels like a personal family séance”: Chelsea Wolfe on witchcraft, magic and stepping out of the darkness"
   ],
@@ -17406,21 +17397,17 @@
   [
    1797295176.8604677,
    "DARKTHRONE's TED 'NOCTURNO CULTO' SKJELLUM And AVRAK Bandmate ANDERS HEGNA Slam Modern Metal Overproduction"
+  ],
+  [
+   1797296521.899699,
+   "Godsmack's Sully Erna confirms band left BMG and they will release a new album with a new line up"
+  ],
+  [
+   1797296762.2717087,
+   "Warner Bros. Urges California Supreme Court to Overturn ‘Pitt’ Decision"
   ]
  ],
  "titles_uk": [
-  [
-   1797123713.1912012,
-   "Slayer професійно зняли концерт у Сантьяго на честь 40-річчя Reign In Blood"
-  ],
-  [
-   1797123872.8045113,
-   "LEX LEGION провели свій перший концерт у Гетеборзі"
-  ],
-  [
-   1797123914.4927325,
-   "Авторка You Deserve Each Other заявила, що фільм не є справжньою адаптацією її книги"
-  ],
   [
    1797125633.9509187,
    "Челсі Вулф розповіла про відьомство та новий альбом The Dark"
@@ -18132,6 +18119,14 @@
   [
    1797295176.8604684,
    "Тед «Nocturno Culto» Скеллум із Darkthrone та Андерс Хегна з Avrak розкритикували оверпродакшн сучасного металу"
+  ],
+  [
+   1797296521.8996994,
+   "Godsmack пішли з лейбла BMG і випустять новий альбом в оновленому складі"
+  ],
+  [
+   1797296762.2717094,
+   "Warner Bros. вимагає від Верховного суду Каліфорнії скасувати рішення у справі Pitt"
   ]
  ],
  "ukrainian": {
