@@ -1,6 +1,19 @@
 {
- "alerts": {},
- "daily_digest_date": "2026-12-14",
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797361304.6078534
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797361282.0174003
+  }
+ },
+ "daily_digest_date": "2026-12-15",
  "freebies": {
   "last_check": 1797357685.8073416,
   "seen": {
@@ -54,19 +67,6 @@
   ]
  },
  "post_log": [
-  [
-   1796670101.3706565,
-   8078,
-   "🤖",
-   "Applied Digital та TeraWulf готують мільярдні облігації для інфраструктури ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf",
-    "orig": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf"
-   }
-  ],
   [
    1796670185.529405,
    8079,
@@ -9354,7 +9354,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Killswitch Engage та Arch Enemy анонсували спільний концерт у Данії</b>\n\nKillswitch Engage та Arch Enemy проведуть спільний виступ 8 червня в Орхусі, Данія, на майданчику Train. Підтримку головних гуртів забезпечить Guilt Trip.\n\n🔗 <a href=\"https://lambgoat.com/news/56352/killswitch-engage-and-arch-enemy-announce-danish-co-headlining-show/\">Lambgoat</a> · #музика #KillswitchEngage #ArchEnemy",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56352/killswitch-engage-and-arch-enemy-announce-danish-co-headlining-show/",
     "orig": "Killswitch Engage and Arch Enemy announce Danish co-headlining show"
@@ -9368,7 +9367,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/3513350/\">Wuthering Waves</a> 4.0 отримає мехкостюми та підводні локації</b>\n🕹 <a href=\"https://store.steampowered.com/app/3513350/\">Wuthering Waves</a> — безкоштовно\n\nОновлення 4.0 Embers of the Everbright додасть у Wuthering Waves мехкостюм Strider, який дозволяє літати та пересуватися під водою. Також з&#x27;явиться новий регіон Sierra Buffalo площею 20 кв. км із підводними локаціями в стилі BioShock та нові персонажі Anna й Lucielle.\n\n🔗 <a href=\"https://insider-gaming.com/preview-wuthering-waves-version-4/\">Insider Gaming</a> · #ігри #WutheringWaves #KuroGames",
     "kind": "photo",
     "link": "https://insider-gaming.com/preview-wuthering-waves-version-4/",
     "orig": "Preview: Wuthering Waves 4.0 Takes a Mechsuit Underwater"
@@ -10223,6 +10221,34 @@
     "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
     "orig": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass"
    }
+  ],
+  [
+   1797361305.555108,
+   8861,
+   "💾",
+   "Meta готує застосунок, який допоможе нарешті відірватися від смартфона",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "💾 <b>Meta готує застосунок, який допоможе нарешті відірватися від смартфона</b>\n\nMeta готує новий застосунок IRL (від англ. In Real Life — «у реальному житті»), який має допомогти людям відкласти смартфон і вибратися з дому. Він збиратиме в одному місці місцеві концерти, ярмарки, фестивалі та вікторини, а також дозволить планувати походи на заходи разом із друзями.\n\n🔗 <a href=\"https://itc.ua/ua/novini/meta-gotuye-zastosunok-yakyj-dopomozhe-nareshti-vidirvatysya-vid-smartfona/\">ITC.ua</a> · #софт",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/meta-gotuye-zastosunok-yakyj-dopomozhe-nareshti-vidirvatysya-vid-smartfona/",
+    "orig": "Meta готує застосунок, який допоможе нарешті відірватися від смартфона"
+   }
+  ],
+  [
+   1797361308.2107255,
+   8862,
+   "💾",
+   "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "💾 <b>Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності</b>\n\nApple не випустила функції Siri Recap і Live Rewind для Apple Watch у фінальній версії watchOS 27.3, хоча вони були в бета-версії.\n\n🔗 <a href=\"https://highload.tech/uk/apple-vidklala-siri-recap-live-rewind-apple-watch/#new_tab\">ITC.ua</a> · #софт",
+    "kind": "photo",
+    "link": "https://highload.tech/uk/apple-vidklala-siri-recap-live-rewind-apple-watch/#new_tab",
+    "orig": "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10474,7 +10500,9 @@
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797350476.705113,
-   1797355887.1157262
+   1797355887.1157262,
+   1797361305.5553565,
+   1797361308.2109458
   ],
   "software|Mezha|https://mezha.ua/feed/": [
    1797276675.689404,
@@ -10779,6 +10807,7 @@
   "2267c7ef14d5c1cf": 1797195660.9028444,
   "22abe2adaed9233f": 1797265858.4090319,
   "22aedd9ed2857de6": 1797145342.9809802,
+  "22decd4ead6e39fd": 1797361308.210898,
   "2332967c5ba7cace": 1796153481.5247138,
   "238de003eea88149": 1796619654.1781383,
   "23d7668b2a25b35e": 1796306539.0617638,
@@ -10797,6 +10826,7 @@
   "259afa669a688e69": 1796947357.9785776,
   "25bbbf9dd4df008b": 1796795763.718822,
   "25e90772032811c2": 1797274879.9949474,
+  "25ee50a12eb8e06a": 1797361305.55531,
   "25ff0d7ae200df80": 1796677355.3033068,
   "26124ff4aaacb65a": 1796823343.1551573,
   "26189f1476516a05": 1796682684.8470383,
@@ -11126,6 +11156,7 @@
   "4f47d6746ea2ad7d": 1796301261.3259733,
   "4f4c4e89e6747ea2": 1796560413.258807,
   "4f4e54b2d938c45a": 1797019406.1136277,
+  "4f595fb1f93f1180": 1797361268.762057,
   "4f5c854db18e1c6f": 1796952782.627962,
   "4f5caf079dcea2f5": 1796302884.3052206,
   "4f7a605d33164aee": 1796835669.3484952,
@@ -11601,7 +11632,6 @@
   "8850703f867b7c3d": 1797305591.6821039,
   "886dd72da5f3ab1e": 1796477553.5713396,
   "8898dc1fb352feb7": 1797262588.8344204,
-  "889bd7d914875a1d": 1796151659.4904857,
   "88c2cbe30e2d88df": 1796859080.150028,
   "88d35503096682a8": 1797107473.0057914,
   "88ea05ed7838c435": 1796648714.0052345,
@@ -11792,7 +11822,6 @@
   "a054de2fb68d835f": 1796783481.1140676,
   "a05a78202ba0b323": 1797321828.2811499,
   "a0823daec41938ec": 1796896856.6894224,
-  "a087e0f4ef2fb499": 1796151682.7774522,
   "a0ebefd1d558e7ef": 1797050016.2494686,
   "a12a71880c4b3ff1": 1796758256.155509,
   "a14dffd26a736328": 1796511729.7969463,
@@ -12288,7 +12317,6 @@
   "da20d794ddac5ce3": 1796356895.5193152,
   "da51809ea9f58a83": 1796423683.7865589,
   "da8b0c8bd8ac6411": 1797273214.1956053,
-  "dac3df701aa39f63": 1796151659.4904857,
   "dad17b3217bc2985": 1796956255.7691226,
   "daecb813018faea0": 1796754653.3880837,
   "daf0d54dece24e32": 1797017463.5239642,
@@ -12579,7 +12607,6 @@
   "f91defd215d1f138": 1796265587.3683534,
   "f929266af2851f87": 1797282054.3892636,
   "f933c448b110b9d7": 1796794313.047247,
-  "f96bd1b644100036": 1796151682.7796206,
   "f991dd82d59c081e": 1796389564.7599175,
   "f9c4d2abd8c24824": 1796844654.0804853,
   "fa1adb0858d08b85": 1797253374.037106,
@@ -13073,8 +13100,8 @@
    "0A7d0PJxaLO7CGI94ht6PX"
   ],
   "artists_checked": 1797343593.275397,
-  "blocked_until": 1797341807.7137234,
-  "cursor": 307,
+  "blocked_until": 1797430053.2905612,
+  "cursor": 309,
   "digest_week": "2026-W50",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13836,7 +13863,7 @@
    "Eurogamer": 1,
    "GameSpot": 1,
    "GamesIndustry.biz": 1,
-   "IGN": 5,
+   "IGN": 6,
    "Insider Gaming": 11,
    "Metal Hammer (Louder)": 1,
    "PC Gamer": 2,
@@ -13858,7 +13885,7 @@
    "GitHub Trending": 6,
    "Hugging Face": 2,
    "IGN": 4,
-   "ITC.ua": 24,
+   "ITC.ua": 26,
    "IndieWire": 2,
    "Insider Gaming": 8,
    "Kerrang!": 1,
@@ -16976,14 +17003,6 @@
  ],
  "titles": [
   [
-   1797188507.4858735,
-   "Microsoft President Calls on Congress to Move Faster on AI Rules"
-  ],
-  [
-   1797188509.3560991,
-   "Український розробник створив гру про ППО Києва менш ніж за 25 днів за допомогою Claude Code"
-  ],
-  [
    1797199340.3357933,
    "Killers Guitarist’s Wife And Baby Escape Armed Intruders, Weeks After His Major Stroke"
   ],
@@ -17734,17 +17753,17 @@
   [
    1797359614.827592,
    "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass"
+  ],
+  [
+   1797361305.555312,
+   "Meta готує застосунок, який допоможе нарешті відірватися від смартфона"
+  ],
+  [
+   1797361308.2108998,
+   "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
   ]
  ],
  "titles_uk": [
-  [
-   1797188507.4858747,
-   "Президент Microsoft закликав Конгрес швидше запровадити правила для ШІ"
-  ],
-  [
-   1797188509.3560998,
-   "Український розробник створив гру про ППО Києва менш ніж за 25 днів за допомогою Claude Code"
-  ],
   [
    1797199340.3357937,
    "Дружина гітариста The Killers вистрибнула з вікна з немовлям, рятуючись від грабіжників"
@@ -18496,6 +18515,14 @@
   [
    1797359614.8275926,
    "Kling AI випустила Kling 4.5 Preview для створення 45-секундних відео"
+  ],
+  [
+   1797361305.555313,
+   "Meta готує застосунок, який допоможе нарешті відірватися від смартфона"
+  ],
+  [
+   1797361308.210901,
+   "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
   ]
  ],
  "ukrainian": {
