@@ -1,21 +1,8 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797325299.5006824
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797325277.3667486
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-14",
  "freebies": {
-  "last_check": 1797319957.115401,
+  "last_check": 1797327085.394827,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -67,32 +54,6 @@
   ]
  },
  "post_log": [
-  [
-   1796634495.1752772,
-   8032,
-   "🎬",
-   "Проект «NAZA» від Neon Boarding доводить, що ситуація з дистрибуцією в Голлівуді стала «менш цензурною», ніж раніше, — заявляє продюсер Джеймс Вілсон",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/naza-drops-guardian-hollywood-landscape-less-censorious-1237239464/",
-    "orig": "Neon Boarding ‘NAZA’ Proves Hollywood Distribution Landscape “Less Censorious” Than Before, Says Producer James Wilson"
-   }
-  ],
-  [
-   1796634636.9423256,
-   8033,
-   "🎮",
-   "Реформа трудового права у Британії змінить правила звільнення в ігровій індустрії",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff",
-    "orig": "UK Employment Rights Act 2025: Unfair dismissal reform is almost here – and it will change how games companies hire, manage, and part ways with staff"
-   }
-  ],
   [
    1796635931.9216523,
    8034,
@@ -9406,7 +9367,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>OpenAI Cookbook містить приклади коду та посібники для роботи з API</b>\n\nРепозиторій OpenAI Cookbook пропонує приклади коду та посібники для виконання типових завдань за допомогою OpenAI API. Більшість прикладів написані мовою Python, проте концепції можна застосувати в будь-якій іншій мові програмування. Для роботи знадобляться обліковий запис OpenAI та API-ключ.\n\n🔗 <a href=\"https://github.com/openai/openai-cookbook\">GitHub Trending</a> · #софт #OpenAI",
     "kind": "photo",
     "link": "https://github.com/openai/openai-cookbook",
     "orig": "openai/openai-cookbook"
@@ -9420,7 +9380,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Утиліта scrcpy для керування Android з комп&#x27;ютера</b>\n\nДодаток scrcpy дозволяє транслювати екрани Android-пристроїв на комп&#x27;ютер і керувати ними за допомогою клавіатури та миші без руз-прав чи встановлення додаткового софту. Програма підтримує Linux, Windows та macOS, працює через USB або TCP/IP та пропонує безліч налаштувань.\n\n🔗 <a href=\"https://github.com/Genymobile/scrcpy\">GitHub Trending</a> · #софт #Android",
     "kind": "photo",
     "link": "https://github.com/Genymobile/scrcpy",
     "orig": "Genymobile/scrcpy"
@@ -9713,7 +9672,12 @@
    "Леді Ґаґа розкрила подробиці своєї ролі в The Witcher 4",
    "PlayUA",
    {
-    "also": [],
+    "also": [
+     [
+      "Eurogamer",
+      "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable"
+     ]
+    ],
     "caption": "🎮 <b>Леді Ґаґа розкрила подробиці своєї ролі в The Witcher 4</b>\n\nЛеді Ґаґа поділилася подробицями роботи над The Witcher 4 в інтерв’ю виданню IGN. Співачка та акторка зіграє Аурелію — правительку Цінтри, яку вперше показали в новому трейлері гри під час The Game Awards 2026. За словами Ґаґи, вона прагне з повагою поставитися до всесвіту «Відьмака» та його шанувальників.\n\n🔗 <a href=\"https://playua.net/ledi-gaga-rozkryla-podrobyczi-svoyeyi-roli-v-the-witcher-4/\">PlayUA</a> · #ігри",
     "kind": "photo",
     "link": "https://playua.net/ledi-gaga-rozkryla-podrobyczi-svoyeyi-roli-v-the-witcher-4/",
@@ -10256,11 +10220,40 @@
     "link": "https://gamedev.dou.ua/articles/games-phenomenal-2026/",
     "orig": "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року"
    }
+  ],
+  [
+   1797327074.232099,
+   8823,
+   "🤖",
+   "Хакери викрали майже $9 млрд у криптовалюті у 2026 році: як ШІ пришвидшує кібератаки",
+   "AIN.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Хакери викрали майже $9 млрд у криптовалюті у 2026 році: як ШІ пришвидшує кібератаки</b>\n\nІз вересня до грудня 2026 року кількість кібератак також була більш ніж учетверо вищою за середній місячний показник 2025 року.\n\n🔗 <a href=\"https://ain.ua/2026/12/14/xakeri-vikrali-maize-9-mlrd-u-kriptovaliuti-u-2026-roci-iak-si-prisvidsuje-kiberataki/\">AIN.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://ain.ua/2026/12/14/xakeri-vikrali-maize-9-mlrd-u-kriptovaliuti-u-2026-roci-iak-si-prisvidsuje-kiberataki/",
+    "orig": "Хакери викрали майже $9 млрд у криптовалюті у 2026 році: як ШІ пришвидшує кібератаки"
+   }
+  ],
+  [
+   1797327076.131801,
+   8824,
+   "🎬",
+   "«Месники: Сходження Доктора Дума» отримали перші реакції критиків",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎬 <b>«Месники: Сходження Доктора Дума» отримали перші реакції критиків</b>\n\nУ Лос-Анджелесі на гігантській арені Intuit Dome відбулася світова прем’єра блокбастера «Месники: Сходження Доктора Дума» (Avengers: Doomsday), і перші глядачі вже поділилися своїми враженнями. Більшість критиків називають новий фільм Marvel «ідеальною розвагою» та «насиченим екшеном видовищем», хоча дехто зазначає, що стрічка здебільшого тримається на «ностальгійному фансервісі».\n\n🔗 <a href=\"https://itc.ua/ua/novini/mesnyky-shodzhennya-doktora-duma-otrymaly-pershi-reaktsiyi-krytykiv/\">ITC.ua</a> · #кіно_і_серіали",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/mesnyky-shodzhennya-doktora-duma-otrymaly-pershi-reaktsiyi-krytykiv/",
+    "orig": "«Месники: Сходження Доктора Дума» отримали перші реакції критиків"
+   }
   ]
  ],
  "posted_by_source": {
   "ai|AIN.ua|https://ain.ua/feed/": [
-   1797318230.815679
+   1797318230.815679,
+   1797327074.2324207
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1797235462.4137743,
@@ -10403,7 +10396,8 @@
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797246076.4469042,
-   1797321830.3393064
+   1797321830.3393064,
+   1797327076.1320891
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
    1797301924.5462303,
@@ -11429,6 +11423,7 @@
   "6adb0ac7b2529aa3": 1796510399.5170763,
   "6ae263a7fa0db44f": 1796333620.827813,
   "6ae9abc9399dd560": 1796438167.302225,
+  "6b40ddfc21d90c4a": 1797327076.1320403,
   "6b4171f76da84ff0": 1797172464.2222626,
   "6b758bc64c725d31": 1796601678.4251924,
   "6ba6ff431e1bba24": 1796609019.1498766,
@@ -11659,7 +11654,6 @@
   "8b21a7ec0de5fb2a": 1797289563.177561,
   "8b36fe89cbfa7669": 1796722255.952341,
   "8b41d2981bf628ec": 1797233466.0655565,
-  "8b4578116758cab0": 1796117484.920581,
   "8b4fe0544a48463d": 1797278495.157238,
   "8b57303c8839b622": 1796691655.72901,
   "8b9f647a5b767e94": 1796709708.3295145,
@@ -11753,6 +11747,7 @@
   "956bcbf9c2374f82": 1796259682.519516,
   "95cd7746b2eb5dd3": 1797321655.8454108,
   "966807f520cda1b1": 1797121921.9413755,
+  "966a22887b092e92": 1797327074.2323723,
   "9681a961e9195b99": 1796333454.1977885,
   "968cb82c93b8a06e": 1797303749.6228309,
   "96df87eff45a1ddd": 1797294661.0944533,
@@ -11769,6 +11764,7 @@
   "980e3d9be10f7ff8": 1797004856.595891,
   "982a9987f724f26d": 1797206516.538013,
   "9844aa5b1e2b071f": 1797222775.351112,
+  "985d18d4bedbaaa3": 1797327073.479182,
   "9866b5e7a60968da": 1796139058.8542163,
   "98f5690d1c3136eb": 1797183058.328295,
   "98f6adb8cfd5739c": 1797066052.962477,
@@ -12085,7 +12081,6 @@
   "bd31861cde87748c": 1796947387.8777506,
   "bd43d5dab514ba4c": 1796400056.195725,
   "bda3d5683139e67e": 1796313715.9188144,
-  "bdad6a1f36107f90": 1796117483.9434142,
   "bdcf02279419ac06": 1796889679.3274183,
   "be1d0db7ea5c6d8e": 1796414513.0581834,
   "be583324088adff9": 1796947278.3220994,
@@ -12267,7 +12262,6 @@
   "d2ac373c69f45b03": 1796704256.9017835,
   "d2ac848889566721": 1796646688.7762256,
   "d2ca577e4393d831": 1796819676.7719069,
-  "d2f81d06847845de": 1796117484.3844879,
   "d2f94c5eb36b20cb": 1797123713.191199,
   "d3151bd01279503b": 1796979738.3933399,
   "d3268ac8f2f6c9d4": 1796699026.7781208,
@@ -13890,7 +13884,7 @@
   },
   "sources": {
    "/Film": 8,
-   "AIN.ua": 1,
+   "AIN.ua": 2,
    "Blabbermouth": 4,
    "Bloomberg": 13,
    "DOU Gamedev": 2,
@@ -13901,7 +13895,7 @@
    "GitHub Trending": 6,
    "Hugging Face": 1,
    "IGN": 4,
-   "ITC.ua": 14,
+   "ITC.ua": 15,
    "IndieWire": 2,
    "Insider Gaming": 6,
    "Kerrang!": 1,
@@ -16697,43 +16691,36 @@
  },
  "tag_hints": {
   "Mezha": [
-   "android",
-   "android 18",
-   "anker",
-   "bluebird",
-   "hdmi",
-   "samsung",
-   "starlink",
-   "taf industries",
-   "the elder scrolls",
-   "the elder scrolls vi",
-   "whatsapp",
-   "wikimedia",
-   "wikipedia",
-   "безпілотники",
-   "блоги",
+   "anthropic",
+   "apple",
+   "chatgpt",
+   "claude",
+   "frontline robotics",
+   "gemini",
+   "google",
+   "gta 6",
+   "ios 27",
+   "microsoft",
+   "microsoft 365",
+   "openai",
+   "quantum systems",
+   "xbox",
+   "авіація",
    "бпла",
    "бізнес",
-   "військова освіта",
-   "вікіпедія",
-   "генератор енергії",
-   "далекобійна зброя",
    "дрони",
-   "залізо",
-   "зарядні станції",
-   "месенджери",
-   "міноборони",
-   "навушники",
-   "наскрізне шифрування",
+   "нацгвардія",
    "новини",
+   "німеччина",
    "оборонка",
-   "повернись живим",
-   "розвіддрон",
-   "смартфони",
+   "російський літак",
+   "росія",
+   "сили оборони",
    "софт",
-   "спам",
-   "ударні безпілотники",
+   "статті",
+   "су-34",
    "штучний інтелект",
+   "ші-агенти",
    "ігри"
   ]
  },
@@ -16741,10 +16728,6 @@
   1797319947.9552264
  ],
  "titles": [
-  [
-   1797152511.5515552,
-   "Team Falcons PUBG: “We’re limit testing a bit more and not being scared of making mistakes”"
-  ],
   [
    1797154293.8027573,
    "Venues release new music video for ‘SHEEN’"
@@ -17484,13 +17467,17 @@
   [
    1797325307.114268,
    "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року"
+  ],
+  [
+   1797327074.2323737,
+   "Хакери викрали майже $9 млрд у криптовалюті у 2026 році: як ШІ пришвидшує кібератаки"
+  ],
+  [
+   1797327076.1320417,
+   "«Месники: Сходження Доктора Дума» отримали перші реакції критиків"
   ]
  ],
  "titles_uk": [
-  [
-   1797152511.551556,
-   "Гравці Team Falcons розповіли про виступ і лідерство на PUBG Global Championship"
-  ],
   [
    1797154293.8027582,
    "Німецькі металкорники VENUES випустили кліп на новий сингл SHEEN"
@@ -18230,6 +18217,14 @@
   [
    1797325307.114269,
    "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року"
+  ],
+  [
+   1797327074.2323747,
+   "Хакери викрали майже $9 млрд у криптовалюті у 2026 році: як ШІ пришвидшує кібератаки"
+  ],
+  [
+   1797327076.1320426,
+   "«Месники: Сходження Доктора Дума» отримали перші реакції критиків"
   ]
  ],
  "ukrainian": {
@@ -20817,7 +20812,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797323493.505996,
+  "last_check": 1797327085.3017552,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
