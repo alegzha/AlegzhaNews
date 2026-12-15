@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:games|Digital Foundry|https://www.digitalfoundry.net/feed": {
-   "detail": "https://www.digitalfoundry.net/feed → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/feed.xml → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.eurogamer.net/feed/digitalfoundry → 404 Client Error: Not Found for url: https://www.eurogamer.net/feed/digitalfoundry",
-   "label": "Джерело «Digital Foundry» не працює",
-   "sent": 0,
-   "since": 1797316291.4531214
-  },
-  "src:games|VGC|https://www.videogameschronicle.com/feed/": {
-   "detail": "https://www.videogameschronicle.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «VGC» не працює",
-   "sent": 0,
-   "since": 1797316277.874335
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-14",
  "freebies": {
   "last_check": 1797312744.3950024,
@@ -56,43 +43,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 06:33 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-15 07:03 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796626973.1837616,
-   8023,
-   "🤘",
-   "Джефф Пілсон розповів про можливе возз'єднання класичного складу DOKKEN для нового альбому",
-   "Blabbermouth",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://blabbermouth.net/news/jeff-pilson-says-classic-dokken-lineup-still-talks-about-making-a-new-album-we-constantly-get-offers-and-we-all-talk-so-its-not-impossible",
-    "orig": "JEFF PILSON Says Classic DOKKEN Lineup Still Talks About Making A New Album: 'We Constantly Get Offers, And We All Talk, So It's Not Impossible'"
-   }
-  ],
-  [
-   1796626998.466527,
-   8024,
-   "🤖",
-   "Кредитний ризик SoftBank зріс до максимуму з 2009 року через OpenAI",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
-    "orig": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns"
-   }
-  ],
   [
    1796628682.2197053,
    8025,
@@ -9367,7 +9328,6 @@
    "Rock Paper Shotgun",
    {
     "also": [],
-    "caption": "🎮 <b>Популярний рушій GZDoom заархівували через рік після конфлікту в спільноті</b>\n🕹 <a href=\"https://store.steampowered.com/app/379720/\">DOOM</a> — 621,00₴\n\nGitHub-сторінку GZDoom заархівували через рік після конфлікту в спільноті модоробів та появи альтернативного форку UZDoom. Конфлікт почався через використання розробником Christoph Oelckers ШІ ChatGPT у коді. Для гравців нічого не зміниться, адже UZDoom повністю підтримує старий контент.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived\">Rock Paper Shotgun</a> · #ігри #Doom #GZDoom",
     "kind": "photo",
     "link": "https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
     "orig": "A year after Doom modding drama spawned a shiny new fork, the source port that underpins tons of popular Doom mods has been archived"
@@ -9381,7 +9341,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Horizon — це переписаний на Rust Minecraft 26.3</b>\n\nHorizon — це версія Minecraft 26.3, повністю переписана на мові Rust. Проєкт дозволяє грати в існуючих світах і на серверах, проте потребує наявної копії Minecraft: Java Edition. Розробка ведеться командою під керівництвом Людовика Марі.\n\n🔗 <a href=\"https://github.com/horizon-rust/horizon\">GitHub Trending</a> · #софт #Minecraft",
     "kind": "photo",
     "link": "https://github.com/horizon-rust/horizon",
     "orig": "horizon-rust/horizon"
@@ -9395,7 +9354,6 @@
    "PlayUA",
    {
     "also": [],
-    "caption": "🎮 <b>Що покласти під ялинку — новорічний ТОП Telemart</b>\n\nНовий рік — це час, коли подарунки можна купувати з чистою совістю. Навіть собі. Особливо собі. Бо хто, як не ви, знає, що старий процесор уже ледве тягне нові ігри, а мишка тримається на чесному слові й останньому заряді батарейки.\n\n🔗 <a href=\"https://playua.net/shho-poklasty-pid-yalynku-novorichnyj-top-telemart/\">PlayUA</a> · #ігри",
     "kind": "photo",
     "link": "https://playua.net/shho-poklasty-pid-yalynku-novorichnyj-top-telemart/",
     "orig": "Що покласти під ялинку — новорічний ТОП Telemart"
@@ -10217,12 +10175,53 @@
     "link": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
     "orig": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns to the MCU ‘With Ease’"
    }
+  ],
+  [
+   1797318079.6678681,
+   8812,
+   "🎮",
+   "AMC готує три нові серіали за всесвітом «Ходячих мерців», серед яких аніме та спіноф про Ніґана",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "🎮 <b>AMC готує три нові серіали за всесвітом «Ходячих мерців», серед яких аніме та спіноф про Ніґана</b>\n\nКомпанія AMC Global Media продовжує розширювати всесвіт «Ходячих мерців» і наразі працює над трьома новими серіалами. Як розповів виданню Deadline президент AMC Studios Ден Макдермотт, глядачів очікують окрема історія Ніґана, аніме про початок зомбі-апокаліпсису в Японії та серіал про нове покоління вцілілих.\n\n🔗 <a href=\"https://playua.net/amc-gotuye-try-novi-serialy-za-vsesvitom-hodyachyh-mercziv-sered-yakyh-anime-ta-spinof-pro-nigana/\">PlayUA</a> · #ігри",
+    "kind": "photo",
+    "link": "https://playua.net/amc-gotuye-try-novi-serialy-za-vsesvitom-hodyachyh-mercziv-sered-yakyh-anime-ta-spinof-pro-nigana/",
+    "orig": "AMC готує три нові серіали за всесвітом «Ходячих мерців», серед яких аніме та спіноф про Ніґана"
+   }
+  ],
+  [
+   1797318227.9715004,
+   8813,
+   "🎬",
+   "HBO готує новий серіал за всесвітом Star Trek",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>HBO готує новий серіал за всесвітом Star Trek</b>\n\nЕксклюзив: Star Trek виходить на рівень престижного телебачення. Креативна команда HBO/HBO Max на чолі з Кейсі Блойсом тепер керує контентом Paramount+ після купівлі Warner Bros. Discovery за $110 млрд. Тепер їхній пріоритет — переосмислення легендарних IP Paramount\n\n🔗 <a href=\"https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/",
+    "orig": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish"
+   }
+  ],
+  [
+   1797318230.8153799,
+   8814,
+   "🤖",
+   "Хакери за допомогою ШІ зламали NASA та десятки держустанов США: що відомо про інцидент",
+   "AIN.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Хакери за допомогою ШІ зламали NASA та десятки держустанов США: що відомо про інцидент</b>\n\nХакери використали вразливість у серверному софті Microsoft IIS, щоб викрадати облікові дані та пошту. Викрити злам вдалося випадково — двоє зловмисників самі залишили свої логи відкритими в мережі.\n\n🔗 <a href=\"https://ain.ua/2026/12/14/xakeri-za-dopomogoiu-si-atakuvali-nasa/\">AIN.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://ain.ua/2026/12/14/xakeri-za-dopomogoiu-si-atakuvali-nasa/",
+    "orig": "Хакери за допомогою ШІ зламали NASA та десятки держустанов США: що відомо про інцидент"
+   }
   ]
  ],
  "posted_by_source": {
   "ai|AIN.ua|https://ain.ua/feed/": [
-   1796897059.0358696,
-   1796925724.9419785
+   1797318230.815679
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1797235462.4137743,
@@ -10314,7 +10313,8 @@
   "games|PlayUA|https://playua.net/feed/": [
    1797267690.148534,
    1797292886.1046233,
-   1797298306.0290372
+   1797298306.0290372,
+   1797318079.6681364
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
    1797250006.937164,
@@ -10346,9 +10346,6 @@
    1796967159.6358724
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797228212.9978728,
-   1797231739.0938342,
-   1797231742.888378,
    1797233619.561982,
    1797249948.1534755,
    1797253374.037154,
@@ -10360,7 +10357,8 @@
    1797285904.3261497,
    1797293026.1525373,
    1797307503.529718,
-   1797312742.8093274
+   1797312742.8093274,
+   1797318227.9718032
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797246076.4469042
@@ -10753,6 +10751,7 @@
   "20fc308d6051a9cc": 1796543409.2515674,
   "2101807c02b81d43": 1797215567.2068713,
   "21032eb07fa2f59b": 1796518971.440982,
+  "211175d1e11c456d": 1797318079.6680894,
   "211a1e41d111e70a": 1797138120.5397663,
   "21498b856bc1a6fd": 1797287484.861386,
   "21531bc5a20d3afc": 1797238876.5649147,
@@ -10817,7 +10816,6 @@
   "28627767f931a2c9": 1796457725.6960611,
   "28697b94809aa623": 1796920255.1204505,
   "287e63e8793554cc": 1796675478.8974657,
-  "288fcad784a415b1": 1796108557.7796812,
   "28d4e2385e42b5fc": 1796180995.9249904,
   "28ee3a1afc39e38d": 1796412875.6987228,
   "28f4db97199e96e6": 1796137324.6677763,
@@ -11041,7 +11039,6 @@
   "43cd89fdf9ecf3c3": 1796596679.1740494,
   "4404143e2a47d2bb": 1796906020.2125187,
   "44262563d85952cf": 1797307409.5522366,
-  "4431201f6db7744f": 1796108480.4142544,
   "445a1fb77d1915c6": 1796677252.9219785,
   "445dd2ac04860db9": 1796400056.195725,
   "4477b70d0184a682": 1797043104.7972345,
@@ -11812,6 +11809,7 @@
   "a3364076c95eaa81": 1796230971.993242,
   "a33da2d0e9f4f515": 1796256132.8497248,
   "a3410fe5660ab071": 1796745786.5761554,
+  "a351e3cc58175dbc": 1797318230.815631,
   "a35b0153c9de0ba3": 1796761853.6855972,
   "a3976d0bf313c4c0": 1796913212.5038702,
   "a3992a976394f65e": 1796218257.1864674,
@@ -11883,6 +11881,7 @@
   "a9bca652f0af0729": 1796384240.0560453,
   "a9d12dd9c46dab25": 1797033923.8921933,
   "a9d28bd56c0636ec": 1796508367.8366332,
+  "a9e858ff8b4e35f5": 1797318078.6195195,
   "aa0b5b717d10279e": 1796823066.6209416,
   "aa176b48b386c8b6": 1797260457.0922458,
   "aa17d618a128f7e7": 1796889678.521222,
@@ -12440,6 +12439,7 @@
   "e9d723295abda931": 1796454139.576547,
   "e9db7b375d6fe075": 1796124685.5943968,
   "ea048167b6ab2f12": 1796805470.8679888,
+  "ea594c9e80f493dd": 1797318227.9717553,
   "ea9365aaf40a5383": 1796839406.622719,
   "eac9898cb5e6b401": 1797060887.6872554,
   "eae1215a24bd5e80": 1796459475.8849251,
@@ -13845,10 +13845,11 @@
   },
   "sources": {
    "/Film": 8,
+   "AIN.ua": 1,
    "Blabbermouth": 4,
    "Bloomberg": 13,
    "DOU Gamedev": 1,
-   "Deadline": 18,
+   "Deadline": 19,
    "Distorted Sound": 3,
    "Eurogamer": 1,
    "GamesIndustry.biz": 2,
@@ -13865,7 +13866,7 @@
    "Neformat": 3,
    "PC Gamer": 2,
    "Pitchfork": 1,
-   "PlayUA": 3,
+   "PlayUA": 4,
    "Polygon": 9,
    "Rock Paper Shotgun": 2,
    "Stereogum": 2,
@@ -13878,7 +13879,7 @@
    "gemini-flash-latest": 25,
    "gemini-flash-lite-latest": 37,
    "gemma-4-26b-a4b-it": 19,
-   "gemma-4-31b-it": 42
+   "gemma-4-31b-it": 43
   },
   "week": "2026-W51"
  },
@@ -15568,36 +15569,6 @@
    "",
    1797309160.2463067
   ],
-  "q:kotor": [
-   0,
-   "",
-   1797145277.7896104
-  ],
-  "q:kotor remake": [
-   0,
-   "",
-   1797145277.227649
-  ],
-  "q:kotor remake director": [
-   0,
-   "",
-   1797145276.701681
-  ],
-  "q:kotor remake director says": [
-   0,
-   "",
-   1797145276.169247
-  ],
-  "q:kotor remake director says story": [
-   0,
-   "",
-   1797145275.6551173
-  ],
-  "q:kotor remake director says story stays": [
-   0,
-   "",
-   1797145275.1211154
-  ],
   "q:kotor remake's cast": [
    0,
    "",
@@ -16082,11 +16053,6 @@
    0,
    "",
    1797145278.862245
-  ],
-  "q:remake director says story stays true": [
-   0,
-   "",
-   1797145278.350963
   ],
   "q:remake's cast": [
    0,
@@ -16773,10 +16739,6 @@
  },
  "telegraph": [],
  "titles": [
-  [
-   1797145342.9809823,
-   "KOTOR Remake Director Says Story Stays True to Original"
-  ],
   [
    1797147082.4880311,
    "Ручна робота. Огляд гри Reshine"
@@ -17488,13 +17450,21 @@
   [
    1797316403.222054,
    "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns to the MCU ‘With Ease’"
+  ],
+  [
+   1797318079.6680908,
+   "AMC готує три нові серіали за всесвітом «Ходячих мерців», серед яких аніме та спіноф про Ніґана"
+  ],
+  [
+   1797318227.9717572,
+   "‘Star Trek’s Next Frontier: New Series For HBO – The Dish"
+  ],
+  [
+   1797318230.815633,
+   "Хакери за допомогою ШІ зламали NASA та десятки держустанов США: що відомо про інцидент"
   ]
  ],
  "titles_uk": [
-  [
-   1797145342.980983,
-   "Режисер ремейку Knights of the Old Republic: історія залишиться вірною оригіналу"
-  ],
   [
    1797147082.4880326,
    "Ручна робота. Огляд гри Reshine"
@@ -18206,6 +18176,18 @@
   [
    1797316403.222055,
    "З'явилися перші реакції на блокбастер Avengers: Doomsday"
+  ],
+  [
+   1797318079.6680923,
+   "AMC готує три нові серіали за всесвітом «Ходячих мерців», серед яких аніме та спіноф про Ніґана"
+  ],
+  [
+   1797318227.9717584,
+   "HBO готує новий серіал за всесвітом Star Trek"
+  ],
+  [
+   1797318230.815634,
+   "Хакери за допомогою ШІ зламали NASA та десятки держустанов США: що відомо про інцидент"
   ]
  ],
  "ukrainian": {
