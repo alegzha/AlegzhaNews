@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797325299.5006824
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797325277.3667486
+  }
+ },
  "daily_digest_date": "2026-12-14",
  "freebies": {
   "last_check": 1797319957.115401,
@@ -43,11 +56,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-15 08:03 UTC",
+  "at": "2026-12-15 09:01 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
@@ -9367,7 +9380,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "💾 <b>Oracle готується до фінансового звіту з фокусом на проєктах дата-центрів</b>\n\nУ понеділок Oracle оприлюднить фінансовий звіт. Компанія перебуває під тиском через необхідність продемонструвати успішну реалізацію масштабних проєктів дата-центрів. Водночас очікується, що продажі її ключового підрозділу хмарної інфраструктури зросли більш ніж удвічі — до $9,06 млрд.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-14/oracle-to-report-with-focus-on-data-center-delivery-video\">Bloomberg</a> · #софт #Oracle",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-to-report-with-focus-on-data-center-delivery-video",
     "orig": "Oracle to Report With Focus on Data Center Delivery"
@@ -9381,7 +9393,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>ByteDance представила Seed3D 3.0 для генерації 3D-об&#x27;єктів із 8K-текстурами</b>\n\nByteDance презентувала Seed3D 3.0 — модель, що створює 3D-об&#x27;єкти з геометрією до 4K та текстурами 8K на основі 1–6 зображень. Вона розбиває моделі на окремі деталі для точного редагування й симуляції фізики для роботів. Інструмент уже доступний на платформі Jimeng, хоча ШІ все ще має труднощі з генерацією облич і дрібного тексту.\n\n🔗 <a href=\"https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/\">The Decoder</a> · #ШІ #ByteDance",
     "kind": "photo",
     "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
     "orig": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures"
@@ -10217,6 +10228,34 @@
     "link": "https://mezha.ua/news/apple-vipustila-stabilnu-versiyu-ios-27-3-318253/",
     "orig": "Вийшла iOS 27.3: Apple покращила Siri, переробила застосунок \"Здоров’я\" та виправила понад 130 вразливостей"
    }
+  ],
+  [
+   1797325303.3577874,
+   8821,
+   "🎬",
+   "Paradise City придбала права на норвезьку комедію Small Talk",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Paradise City придбала права на норвезьку комедію Small Talk</b>\n\nКомпанія Paradise City Sales стала міжнародним дистриб&#x27;ютором дебютного повнометражного фільму Even Hafnor Small Talk. Трагікомедія розповідає про психологиню з Осло, яка на Різдво їде до родини хлопця в Крістіансанд, де святкова вечеря перетворюється на випробування через емоційну стриманість родичів.\n\n🔗 <a href=\"https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475/",
+    "orig": "Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas"
+   }
+  ],
+  [
+   1797325307.1140952,
+   8822,
+   "🎮",
+   "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року",
+   "DOU Gamedev",
+   {
+    "also": [],
+    "caption": "🎮 <b>Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року</b>\n\nЦей рік добігає кінця, і саме час знову поговорити про події та явища, які визначали розвиток ігрової індустрії протягом останніх дванадцяти місяців. Торік ми вже обговорювали френдслоп, генеративний ШІ та феномен Clair Obscur: Expedition 33. Однак 2026-й продемонстрував, що деякі тенденції отримали досить неочікуваний розвиток.\n\n🔗 <a href=\"https://gamedev.dou.ua/articles/games-phenomenal-2026/\">DOU Gamedev</a> · #ігри",
+    "kind": "photo",
+    "link": "https://gamedev.dou.ua/articles/games-phenomenal-2026/",
+    "orig": "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10262,7 +10301,7 @@
    1797174145.418371
   ],
   "games|DOU Gamedev|https://gamedev.dou.ua/feed/": [
-   1797238876.5649614
+   1797325307.114313
   ],
   "games|Digital Foundry|https://www.digitalfoundry.net/feed": [
    1797168786.759921
@@ -10359,7 +10398,8 @@
    1797312742.8093274,
    1797318227.9718032,
    1797319948.5820332,
-   1797321828.2812135
+   1797321828.2812135,
+   1797325303.3579986
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797246076.4469042,
@@ -10515,7 +10555,6 @@
   "036c3c71a5591b36": 1796252560.292027,
   "0377e94c1439db16": 1796652093.6288617,
   "039521e0e587ccdf": 1796553162.6524963,
-  "03985cb780f3da68": 1796115682.4987116,
   "03ba7ef79c10dc31": 1796819469.212604,
   "03bb2d21d16f3fff": 1796475655.0328786,
   "03c7fb2de760f07c": 1796897050.771606,
@@ -10636,6 +10675,7 @@
   "12f437d9a31d0669": 1796365880.7610824,
   "137e08b4221bfbf7": 1796322701.1994793,
   "13ba8543cf2909e2": 1797076872.0060563,
+  "13d3470c6f820cef": 1797325303.357952,
   "13ea02b0dabc85e0": 1796670185.5296283,
   "13f2dd353f3cbd89": 1796769058.8773482,
   "140cc584a7c16853": 1796463053.5434387,
@@ -10830,7 +10870,6 @@
   "29d490e411d0a7fe": 1796389253.8489823,
   "29dff5be29915f2c": 1796931186.5607283,
   "29fe6bec1bcac1a8": 1796322710.9181027,
-  "2a0e90b18ad43bc1": 1796115687.6340086,
   "2a1e3dadc98090a9": 1796569487.8301811,
   "2a22fe95f4a11042": 1796860938.8721259,
   "2a34e58a55b37fec": 1797027034.5204377,
@@ -11172,6 +11211,7 @@
   "542219b92e3fe1d9": 1796533318.0967638,
   "542472c50f5c2286": 1796220232.6702454,
   "542b4c9d10fdd4e5": 1796979674.8198636,
+  "544856f8a87215ae": 1797325263.5861845,
   "54a9411fddef3e49": 1796925724.941935,
   "54ac1df635883fc8": 1796695595.5707223,
   "54c18695cf76db75": 1796295656.5954409,
@@ -11910,7 +11950,6 @@
   "abe806f4f08cd577": 1796745658.3245456,
   "abf03513beeafb28": 1796722426.5546017,
   "ac34fa4a70e0c6ef": 1796162455.363132,
-  "acd22ef4f2bf4a33": 1796115683.7398322,
   "ad0756566eebded1": 1796293898.3732626,
   "ad15b37bfd5b4651": 1796137278.3758323,
   "ad4cbdaeaaa763c5": 1797287477.4115458,
@@ -12049,7 +12088,6 @@
   "bdad6a1f36107f90": 1796117483.9434142,
   "bdcf02279419ac06": 1796889679.3274183,
   "be1d0db7ea5c6d8e": 1796414513.0581834,
-  "be378df11e54074a": 1796115657.9441724,
   "be583324088adff9": 1796947278.3220994,
   "be58932a584c66f6": 1796322708.8081024,
   "bea649f531006f7e": 1796682738.8912456,
@@ -12214,6 +12252,7 @@
   "d0ca606b6df5e7ab": 1796221875.87681,
   "d0faeffcf7c661af": 1797267690.148482,
   "d108442ddaf4016f": 1796542325.6378539,
+  "d12d9d6a5078ccac": 1797325307.1142662,
   "d144f5d457deb607": 1796938479.1969445,
   "d1a6d957e0449ede": 1797012057.9266737,
   "d1aa340a643527c9": 1797269481.520487,
@@ -13845,7 +13884,7 @@
    "IGN": 5,
    "Insider Gaming": 7,
    "PC Gamer": 1,
-   "Polygon": 12,
+   "Polygon": 13,
    "VGC": 3,
    "Variety": 4
   },
@@ -13854,8 +13893,8 @@
    "AIN.ua": 1,
    "Blabbermouth": 4,
    "Bloomberg": 13,
-   "DOU Gamedev": 1,
-   "Deadline": 21,
+   "DOU Gamedev": 2,
+   "Deadline": 22,
    "Distorted Sound": 3,
    "Eurogamer": 1,
    "GamesIndustry.biz": 2,
@@ -13883,7 +13922,7 @@
   "translators": {
    "DeepL": 5,
    "gemini-flash-latest": 25,
-   "gemini-flash-lite-latest": 38,
+   "gemini-flash-lite-latest": 39,
    "gemma-4-26b-a4b-it": 19,
    "gemma-4-31b-it": 45
   },
@@ -14184,6 +14223,11 @@
    0,
    "",
    1797170537.4508379
+  ],
+  "q:6 2026": [
+   0,
+   "",
+   1797325305.808984
   ],
   "q:945": [
    0,
@@ -15025,16 +15069,6 @@
    "",
    1797240678.1023893
   ],
-  "q:falcons": [
-   0,
-   "",
-   1797152475.0071003
-  ],
-  "q:falcons pubg": [
-   0,
-   "",
-   1797152474.4073534
-  ],
   "q:fallout 3": [
    22300,
    "Fallout 3",
@@ -15349,6 +15383,11 @@
    0,
    "",
    1797246074.2037678
+  ],
+  "q:gta 6 2026": [
+   0,
+   "",
+   1797325305.354148
   ],
   "q:guns of eschaton": [
    3734220,
@@ -15975,11 +16014,6 @@
    "Proximity",
    1795568495.30679
   ],
-  "q:pubg": [
-   0,
-   "",
-   1797152475.513606
-  ],
   "q:queen's domain": [
    1799840,
    "Queen's Domain",
@@ -16390,16 +16424,6 @@
    "",
    1797235277.1573062
   ],
-  "q:team falcons": [
-   0,
-   "",
-   1797152473.9060209
-  ],
-  "q:team falcons pubg": [
-   0,
-   "",
-   1797152473.4021788
-  ],
   "q:teams up with": [
    0,
    "",
@@ -16717,10 +16741,6 @@
   1797319947.9552264
  ],
  "titles": [
-  [
-   1797150782.9279592,
-   "‘SNL’ Cold Open Reunites Aziz Ansari & Colin Jost For Trumpless Xmas Party On Robert De Niro Hosted Show"
-  ],
   [
    1797152511.5515552,
    "Team Falcons PUBG: “We’re limit testing a bit more and not being scared of making mistakes”"
@@ -17456,13 +17476,17 @@
   [
    1797323484.6121645,
    "Вийшла iOS 27.3: Apple покращила Siri, переробила застосунок \"Здоров’я\" та виправила понад 130 вразливостей"
+  ],
+  [
+   1797325303.3579538,
+   "Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas"
+  ],
+  [
+   1797325307.114268,
+   "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року"
   ]
  ],
  "titles_uk": [
-  [
-   1797150782.9279602,
-   "Азіз Ансарі та Колін Джост з'явилися у різдвяному скетчі SNL з Робертом Де Ніро"
-  ],
   [
    1797152511.551556,
    "Гравці Team Falcons розповіли про виступ і лідерство на PUBG Global Championship"
@@ -18198,6 +18222,14 @@
   [
    1797323484.6121655,
    "Вийшла iOS 27.3: Apple покращила Siri, переробила застосунок \"Здоров’я\" та виправила понад 130 вразливостей"
+  ],
+  [
+   1797325303.3579545,
+   "Paradise City придбала права на норвезьку комедію Small Talk"
+  ],
+  [
+   1797325307.114269,
+   "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року"
   ]
  ],
  "ukrainian": {
