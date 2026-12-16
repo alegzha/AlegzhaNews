@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797418894.086507
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797418872.583149
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-15",
  "freebies": {
   "last_check": 1797417325.4384062,
@@ -57,12 +44,12 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-16 11:06 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-16 11:35 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
@@ -9433,7 +9420,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>OpenAI опублікувала колекцію прикладів плагінів для Codex</b>\n\nOpenAI створила репозиторій із підбіркою прикладів плагінів для Codex. Кожен плагін містить маніфест та додаткові файли, зокрема навички й агентів. Для користувачів передбачено два маркетплейси: стандартний та окремий для тих, хто використовує API-ключі.\n\n🔗 <a href=\"https://github.com/openai/plugins\">GitHub Trending</a> · #софт #OpenAI #Codex",
     "kind": "photo",
     "link": "https://github.com/openai/plugins",
     "orig": "openai/plugins"
@@ -10288,6 +10274,20 @@
     "link": "https://github.com/obra/superpowers",
     "orig": "obra/superpowers"
    }
+  ],
+  [
+   1797420897.721631,
+   8934,
+   "🎮",
+   "Забудьте про 'Avengers: Doomsday': цей 10-річний супергеройський спецвипуск — ідеальне кіно на Різдво",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Забудьте про &#x27;Avengers: Doomsday&#x27;: цей 10-річний супергеройський спецвипуск — ідеальне кіно на Різдво</b>\n🕹 <a href=\"https://store.steampowered.com/app/1455100/\">SuperHero</a> — ще не вийшла\n\nЯкщо ви сумуєте за часами, коли в MCU була душа, зверніть увагу на супергеройську історію від іншої науково-фантастичної франшизи.\n\n🔗 <a href=\"https://www.polygon.com/avengers-doomsday-doctor-who-the-return-of-doctor-mysterio-2016-christmas-special/\">Polygon</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.polygon.com/avengers-doomsday-doctor-who-the-return-of-doctor-mysterio-2016-christmas-special/",
+    "orig": "Forget 'Avengers: Doomsday,' a 10-Year-Old Superhero Special Is the Perfect Christmas Watch"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10394,7 +10394,8 @@
    1797338197.3001707,
    1797350545.8668294,
    1797377681.3924446,
-   1797415334.9573522
+   1797415334.9573522,
+   1797420897.7218888
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797354199.0660512,
@@ -10671,6 +10672,7 @@
   "0e8763ba78a4e8db": 1797309258.1057634,
   "0eb3d7f464170062": 1797253288.333506,
   "0eb42b11f32f1936": 1796817660.758108,
+  "0ec7e6f4437899fb": 1797420897.72185,
   "0ee3e636633e2e13": 1796902337.0506206,
   "0ef7872e825f9f2d": 1796230968.2289374,
   "0f004c6ae5093749": 1796362337.1241841,
@@ -10716,7 +10718,6 @@
   "152d92f6d4eb3617": 1796848275.752937,
   "1542ab9988995efe": 1797276673.1560414,
   "1543fee53b4a0fc5": 1796396581.2322056,
-  "1555ed6bcb1233ac": 1796211252.3048973,
   "158a87ed91849440": 1796815997.2299376,
   "15993a892a3de53f": 1797156064.405722,
   "15aae2db95c448fc": 1796398417.4333467,
@@ -10755,6 +10756,7 @@
   "198868e385b54c84": 1796950928.9154732,
   "1992bdf56eeb6a68": 1796263254.8064294,
   "199c5b46725fc20d": 1796522453.4245553,
+  "19a9acc75e16c422": 1797420910.6078596,
   "19aa287ca84a7d1a": 1796513628.9976344,
   "19adc12aa3ba9af9": 1796947254.791791,
   "19b1cb8ab07b2d8a": 1796835669.3484952,
@@ -11275,7 +11277,6 @@
   "59024d1540e09334": 1797123872.8045092,
   "590f875c6cb5442a": 1796236259.2430966,
   "59285571b3fe25fa": 1796265372.0311615,
-  "59353a3560d59063": 1796211147.3099484,
   "598c355f2853b038": 1797010263.7766643,
   "5997674732cd2f91": 1796301056.8420289,
   "59eaf5243851b0d3": 1797309080.5735624,
@@ -12249,6 +12250,7 @@
   "cca2abf4a7978445": 1796401860.93881,
   "ccadb5c786f51812": 1796740284.3917882,
   "ccb16d0442f5bfc3": 1796751057.8681452,
+  "ccb8e2ae148d382d": 1797420658.8619552,
   "ccbd23f7e358a10c": 1797206602.1125922,
   "cd0825f4a2430426": 1797003054.115037,
   "cd301236154d5676": 1796538676.9844854,
@@ -12379,6 +12381,7 @@
   "dc051ef84aa3f2bb": 1797370260.2212749,
   "dc0b81d607b6fdd3": 1796997988.9074833,
   "dc170202c4eb07a5": 1796877581.7647212,
+  "dc2157ca9f502ba5": 1797420658.8619552,
   "dc2a1ce4d72fb05c": 1796990546.0202298,
   "dc9a264fc8b742d2": 1796533261.6358242,
   "dc9b36ca990579ba": 1797053575.470583,
@@ -12644,7 +12647,6 @@
   "f791246ed9d515cb": 1796491854.059044,
   "f7b111cbe41c3337": 1797188509.3560967,
   "f7c23a7673884543": 1796864908.2597635,
-  "f7eee6977d03a17f": 1796211078.1487117,
   "f8062ae3e4ea88b4": 1796212869.7109773,
   "f817c4cde6cc01ec": 1797096655.223323,
   "f8379d7aed8f9bd8": 1796643274.3760428,
@@ -13902,7 +13904,7 @@
   },
   "filtered": {
    "/Film": 9,
-   "Bloomberg": 17,
+   "Bloomberg": 18,
    "Deadline": 9,
    "Eurogamer": 1,
    "GameSpot": 2,
@@ -13916,7 +13918,7 @@
    "Rock Paper Shotgun": 1,
    "The Decoder": 1,
    "VGC": 8,
-   "Variety": 8
+   "Variety": 9
   },
   "sources": {
    "/Film": 11,
@@ -13943,7 +13945,7 @@
    "PC Gamer": 6,
    "Pitchfork": 1,
    "PlayUA": 6,
-   "Polygon": 14,
+   "Polygon": 15,
    "Product Hunt": 1,
    "Revolver": 1,
    "Rock Paper Shotgun": 6,
@@ -13957,8 +13959,8 @@
   "translators": {
    "DeepL": 14,
    "gemini-flash-latest": 32,
-   "gemini-flash-lite-latest": 57,
-   "gemma-4-26b-a4b-it": 34,
+   "gemini-flash-lite-latest": 58,
+   "gemma-4-26b-a4b-it": 35,
    "gemma-4-31b-it": 87
   },
   "week": "2026-W51"
@@ -14129,6 +14131,31 @@
    "007 First Light",
    1795100491.5252728
   ],
+  "q:10 year old": [
+   0,
+   "",
+   1797420683.7077572
+  ],
+  "q:10 year old superhero": [
+   0,
+   "",
+   1797420683.183987
+  ],
+  "q:10 year old superhero special": [
+   0,
+   "",
+   1797420682.6890304
+  ],
+  "q:10 year old superhero special is": [
+   0,
+   "",
+   1797420682.168053
+  ],
+  "q:10 year old superhero special is the perfect": [
+   0,
+   "",
+   1797420681.6216779
+  ],
   "q:1047": [
    0,
    "",
@@ -14268,6 +14295,11 @@
    0,
    "",
    1797325305.808984
+  ],
+  "q:60fps": [
+   0,
+   "",
+   1797420899.7283223
   ],
   "q:90": [
    3070650,
@@ -14443,31 +14475,6 @@
    1888160,
    "ARMORED CORE™ VI FIRES OF RUBICON™",
    1797413487.0545917
-  ],
-  "q:arrives 2028": [
-   0,
-   "",
-   1797247879.703787
-  ],
-  "q:arrives 2028 as": [
-   0,
-   "",
-   1797247879.2065272
-  ],
-  "q:arrives 2028 as pre orders": [
-   0,
-   "",
-   1797247878.7132912
-  ],
-  "q:arrives 2028 as pre orders start": [
-   0,
-   "",
-   1797247878.2199333
-  ],
-  "q:arrives 2028 as pre orders start strong": [
-   0,
-   "",
-   1797247877.711237
   ],
   "q:artifacts": [
    1340770,
@@ -14994,31 +15001,6 @@
    "Exoprimal",
    1795600887.1387472
   ],
-  "q:expansion arrives": [
-   0,
-   "",
-   1797247877.1390507
-  ],
-  "q:expansion arrives 2028": [
-   0,
-   "",
-   1797247876.6451437
-  ],
-  "q:expansion arrives 2028 as": [
-   0,
-   "",
-   1797247876.1346135
-  ],
-  "q:expansion arrives 2028 as pre orders": [
-   0,
-   "",
-   1797247875.6393394
-  ],
-  "q:expansion arrives 2028 as pre orders start": [
-   0,
-   "",
-   1797247875.1170657
-  ],
   "q:fallout 3": [
    22300,
    "Fallout 3",
@@ -15088,6 +15070,16 @@
    4131420,
    "Forager: Kingdoms",
    1796581936.2300262
+  ],
+  "q:forget 'avengers": [
+   0,
+   "",
+   1797420680.9977367
+  ],
+  "q:forget 'avengers doomsday": [
+   0,
+   "",
+   1797420680.4548354
   ],
   "q:forza horizon 6": [
    2483190,
@@ -15584,11 +15576,6 @@
    "Lords of the Fallen II",
    1797247874.598711
   ],
-  "q:lords of the fallen 2 expansion": [
-   0,
-   "",
-   1797247874.0875344
-  ],
   "q:lost order": [
    2467240,
    "Lost Order",
@@ -15973,6 +15960,11 @@
    5120160,
    "Proximity",
    1795568495.30679
+  ],
+  "q:ps5 pro": [
+   0,
+   "",
+   1797420900.2449133
   ],
   "q:queen's domain": [
    1799840,
@@ -16434,6 +16426,31 @@
    "Sunder",
    1795523490.1324189
   ],
+  "q:superhero": [
+   1455100,
+   "SuperHero",
+   1797420686.3157058
+  ],
+  "q:superhero special": [
+   0,
+   "",
+   1797420685.7937787
+  ],
+  "q:superhero special is": [
+   0,
+   "",
+   1797420685.2729394
+  ],
+  "q:superhero special is the perfect": [
+   0,
+   "",
+   1797420684.7750983
+  ],
+  "q:superhero special is the perfect christmas": [
+   0,
+   "",
+   1797420684.2529533
+  ],
   "q:symbiosis": [
    2874540,
    "Symbiosis",
@@ -16780,14 +16797,6 @@
  },
  "telegraph": [],
  "titles": [
-  [
-   1797247901.793234,
-   "Lords Of The Fallen 2 Expansion Arrives 2028 As Pre-Orders Start Strong"
-  ],
-  [
-   1797247918.5039527,
-   "Goldman Sachs’ AI Push Threatens Entry-Level Jobs on Wall Street"
-  ],
   [
    1797249948.1534266,
    "AMC Theatres Seeing $100M+ Combined Presales Record For ‘Doomsday’ & ‘Dune 3’"
@@ -17579,17 +17588,13 @@
   [
    1797419188.0684128,
    "obra/superpowers"
+  ],
+  [
+   1797420897.7218516,
+   "Forget 'Avengers: Doomsday,' a 10-Year-Old Superhero Special Is the Perfect Christmas Watch"
   ]
  ],
  "titles_uk": [
-  [
-   1797247901.7932348,
-   "Lords of the Fallen 2 отримає доповнення у 2028 році на тлі успішних передзамовлень"
-  ],
-  [
-   1797247918.5039537,
-   "ШІ в Goldman Sachs загрожує вакансіям для початківців на Wall Street"
-  ],
   [
    1797249948.1534276,
    "AMC Theatres встановили рекорд: попередні продажі квитків на ‘Doomsday’ та ‘Dune 3’ перевищили $100 млн"
@@ -18381,6 +18386,10 @@
   [
    1797419188.0684137,
    "Superpowers — нова методологія розробки ПЗ для кодинг-агентів"
+  ],
+  [
+   1797420897.721853,
+   "Забудьте про 'Avengers: Doomsday': цей 10-річний супергеройський спецвипуск — ідеальне кіно на Різдво"
   ]
  ],
  "ukrainian": {
@@ -20971,7 +20980,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797417324.9975433,
+  "last_check": 1797420918.5119789,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
