@@ -1,5 +1,24 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|Hugging Face|https://huggingface.co/blog/feed.xml": {
+   "detail": "https://huggingface.co/blog/feed.xml → 429 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Hugging Face» не працює",
+   "sent": 0,
+   "since": 1797406296.7857006
+  },
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797406292.527961
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797406270.3810825
+  }
+ },
  "daily_digest_date": "2026-12-15",
  "freebies": {
   "last_check": 1797402867.2045817,
@@ -56,19 +75,6 @@
   ]
  },
  "post_log": [
-  [
-   1796715079.6898246,
-   8130,
-   "🤘",
-   "Документальний фільм про прощальний тур KISS вийде в кінотеатрах США, Мексики та Австралії",
-   "Blabbermouth",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://blabbermouth.net/news/kiss-end-of-the-road-farewell-tour-documentary-coming-to-cinemas-in-usa-mexico-and-australia",
-    "orig": "KISS 'End Of The Road' Farewell Tour Documentary Coming To Cinemas In USA, Mexico And Australia"
-   }
-  ],
   [
    1796715190.541004,
    8131,
@@ -9408,7 +9414,6 @@
    "Rock Paper Shotgun",
    {
     "also": [],
-    "caption": "💾 <b>Final Fantasy VII: Revelation потребує 250 ГБ місця на SSD</b>\n\nФінальна частина трилогії ремейків Final Fantasy VII: Revelation потребуватиме 250 ГБ вільного місця на SSD. Такий обсяг зумовлений розширеним відкритим світом та можливістю керувати Highwind. Для налаштувань Medium при 60fps/1080p рекомендують AMD Radeon RX 7600 XT або RTX 3060.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive\">Rock Paper Shotgun</a> · #софт #FinalFantasyVII",
     "kind": "photo",
     "link": "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
     "orig": "Final Fantasy VII: Revelation wants a whopping 250GB of SSD space, which sucks when these Shinra-esque corps are making memory so expensive"
@@ -9422,7 +9427,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>Xbox для ПК запускається за 1,7 секунди замість 10,7: що змінила Microsoft</b>\n\nMicrosoft переписала застосунок Xbox для ПК мовою Rust і відкрила тестування нової версії. Вона запускається за 1,7 секунди і споживає до 70% менше пам’яті. Нову версію вже можуть спробувати учасники програми Xbox Insider через групу Xbox Labs.\n\n🔗 <a href=\"https://itc.ua/ua/novini/xbox-pc-app-rust-zapusk-1-7-sekundy/\">ITC.ua</a> · #софт",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/xbox-pc-app-rust-zapusk-1-7-sekundy/",
     "orig": "Xbox для ПК запускається за 1,7 секунди замість 10,7: що змінила Microsoft"
@@ -10268,6 +10272,34 @@
     "link": "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/",
     "orig": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’"
    }
+  ],
+  [
+   1797406298.76271,
+   8916,
+   "🎮",
+   "Netflix випустить документальний серіал про Джонні Деппа у 2027 році",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "🎮 <b>Netflix випустить документальний серіал про Джонні Деппа у 2027 році</b>\n\nNetflix готує чотирисерійний документальний проєкт, присвячений особистому життю та кінокар’єрі Джонні Деппа. Як повідомляє The Hollywood Reporter, режисером серіалу став Аллен Г’юз, який раніше співпрацював з актором під час створення фільму «З пекла». Джонні Депп безпосередньо долучився до роботи над проєктом, надавши знімальній групі доступ до особистих архівів.\n\n🔗 <a href=\"https://playua.net/netflix-vypustyt-dokumentalnyj-serial-pro-dzhonni-deppa-u-2027-roczi/\">PlayUA</a> · #ігри",
+    "kind": "photo",
+    "link": "https://playua.net/netflix-vypustyt-dokumentalnyj-serial-pro-dzhonni-deppa-u-2027-roczi/",
+    "orig": "Netflix випустить документальний серіал про Джонні Деппа у 2027 році"
+   }
+  ],
+  [
+   1797406301.0313234,
+   8917,
+   "💾",
+   "Україна отримала $700 млн від Світового банку за програмою RISE: на що спрямують кошти",
+   "AIN.ua",
+   {
+    "also": [],
+    "caption": "💾 <b>Україна отримала $700 млн від Світового банку за програмою RISE: на що спрямують кошти</b>\n\nКошти надійшли до бюджету після того, як держава виконала низку показників, зокрема щодо збереження робочих місць та пільгового кредитування підприємців.\n\n🔗 <a href=\"https://ain.ua/2026/12/15/ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise/\">AIN.ua</a> · #софт",
+    "kind": "photo",
+    "link": "https://ain.ua/2026/12/15/ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise/",
+    "orig": "Україна отримала $700 млн від Світового банку за програмою RISE: на що спрямують кошти"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10367,10 +10399,7 @@
    1797379326.3070488
   ],
   "games|PlayUA|https://playua.net/feed/": [
-   1797267690.148534,
-   1797292886.1046233,
-   1797298306.0290372,
-   1797318079.6681364
+   1797406298.7629366
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
    1797309158.2514958,
@@ -10493,7 +10522,7 @@
    1797399092.9014244
   ],
   "software|AIN.ua|https://ain.ua/feed/": [
-   1796817696.352831
+   1797406301.031547
   ],
   "software|Bloomberg|https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss": [
    1797174167.2540483
@@ -10622,7 +10651,6 @@
   "0ad89297d6b2360e": 1796835669.3484952,
   "0ae6368b9ab09aa5": 1796672016.037738,
   "0af7c268f0859745": 1796936457.166065,
-  "0b4482bf092af7ea": 1796195023.171288,
   "0b45a4444dd51702": 1796770965.369082,
   "0ba3a2db55af180a": 1796798013.0119426,
   "0c1830f053b9a5b6": 1796751057.8681452,
@@ -10705,6 +10733,7 @@
   "160cf893251aa5f6": 1796337461.6709242,
   "1618246b7b6ae399": 1797301971.6188483,
   "162bf11a8d8cddb7": 1797161532.6965113,
+  "1641568957dc6ca0": 1797406301.0315,
   "1652af4fb125e208": 1796835669.3484952,
   "167ec1eb35a6ad1b": 1797368634.9328904,
   "16a1b22576b49698": 1797355867.7189624,
@@ -10908,6 +10937,7 @@
   "2c92ebf1257fcbd0": 1797269457.2394373,
   "2c93c525f65e4924": 1797064370.5653121,
   "2cc28516d6c02d90": 1796508124.282931,
+  "2cca6725d8d88ace": 1797406253.9025729,
   "2d0b8d952d92b7ef": 1796529814.8915405,
   "2d317116a3bcdb29": 1796981452.9916527,
   "2d603abf02193bef": 1796709839.069732,
@@ -11067,7 +11097,6 @@
   "4123021a2b845ce5": 1797197458.7821732,
   "4128d3fda8ce36c5": 1796886359.591795,
   "41466bc60056f4e5": 1796724058.9034905,
-  "414c29ba4691857b": 1796196688.1424131,
   "4154a0770a40ce98": 1796310571.885922,
   "415ddde1deda642d": 1796398262.627073,
   "41937d1154365cd1": 1796216458.8770342,
@@ -11618,6 +11647,7 @@
   "83a6a389b4bb0580": 1796321038.7481103,
   "83f0cabda33f9746": 1796709770.4561632,
   "83f1e3f12fd346e3": 1796214658.2229302,
+  "842d217b74062f3a": 1797406253.9025729,
   "8435e2136be350ed": 1797184933.2364566,
   "844297f50d3d2798": 1796376683.8694353,
   "8493683dfa4ff41a": 1797373940.5632465,
@@ -11830,6 +11860,7 @@
   "9ec643272d1a7861": 1796391057.474882,
   "9ee12e346d08bb98": 1797359547.873646,
   "9efc7e2451ef8dc5": 1797213727.2085056,
+  "9f13721b35dfde10": 1797406298.7628877,
   "9f1aeec883a0404d": 1796632277.2515666,
   "9f3dcad964d22986": 1797031855.0509648,
   "9f8c667ccea002f6": 1797266063.2868903,
@@ -12008,7 +12039,6 @@
   "b138a4640b0ed78f": 1797400944.7590547,
   "b13d4fc41324edf3": 1796290303.1770556,
   "b154d2d727d2e757": 1797035481.5235972,
-  "b1646c90adff642d": 1796195021.004583,
   "b168e981e5e4c05e": 1797395483.3093116,
   "b18ec2155dce5a4a": 1796243459.7557046,
   "b1b9567fcd4f9418": 1797336088.298908,
@@ -12016,7 +12046,6 @@
   "b2495ca8c3d66f24": 1796493683.583367,
   "b2710b30cb012001": 1796311919.7994301,
   "b2716430230835f3": 1796607056.5162287,
-  "b2ad58bb5781e0e5": 1796196681.7291992,
   "b2d442c644a216b7": 1796884414.7217548,
   "b2fe4b61de6eebc3": 1796619845.653332,
   "b2ffae8837289bcd": 1796940217.3526504,
@@ -13892,15 +13921,16 @@
    "Insider Gaming": 12,
    "Metal Hammer (Louder)": 2,
    "PC Gamer": 2,
+   "PlayUA": 1,
    "Polygon": 23,
    "Rock Paper Shotgun": 1,
    "The Decoder": 1,
    "VGC": 7,
-   "Variety": 7
+   "Variety": 8
   },
   "sources": {
    "/Film": 11,
-   "AIN.ua": 3,
+   "AIN.ua": 4,
    "Blabbermouth": 7,
    "Bloomberg": 18,
    "DOU Gamedev": 3,
@@ -13922,7 +13952,7 @@
    "Neformat": 5,
    "PC Gamer": 6,
    "Pitchfork": 1,
-   "PlayUA": 4,
+   "PlayUA": 5,
    "Polygon": 13,
    "Product Hunt": 1,
    "Revolver": 1,
@@ -14148,6 +14178,11 @@
    1807750,
    "封神榜2022",
    1795530682.3093562
+  ],
+  "q:2027": [
+   0,
+   "",
+   1797406297.8820827
   ],
   "q:3 4": [
    4042080,
@@ -15744,6 +15779,11 @@
    "Need for Speed™",
    1796139088.0380082
   ],
+  "q:netflix 2027": [
+   0,
+   "",
+   1797406297.362484
+  ],
   "q:new heist movie officially sends reacher": [
    0,
    "",
@@ -16766,16 +16806,17 @@
    "app store",
    "apple",
    "avengers: doomsday",
-   "dia",
    "google",
    "hisense",
    "lg",
    "marvel",
+   "meta",
+   "openai",
    "samsung",
    "tcl",
-   "the browser company",
+   "youtube",
+   "youtube premium",
    "бпла",
-   "браузери",
    "війна",
    "герань-4",
    "дональд трамп",
@@ -16791,9 +16832,9 @@
    "реактивні безпілотники",
    "симулятори",
    "софт",
+   "стрімінгові платформи",
    "сша",
    "телевізори",
-   "технології",
    "штучний інтелект"
   ]
  },
@@ -17596,6 +17637,14 @@
   [
    1797404583.5232434,
    "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’"
+  ],
+  [
+   1797406298.7628891,
+   "Netflix випустить документальний серіал про Джонні Деппа у 2027 році"
+  ],
+  [
+   1797406301.031502,
+   "Україна отримала $700 млн від Світового банку за програмою RISE: на що спрямують кошти"
   ]
  ],
  "titles_uk": [
@@ -18394,6 +18443,14 @@
   [
    1797404583.5232444,
    "Роберт Дауні-молодший «застерег» Тімоті Шаламе перед прем'єрою Avengers: Doomsday"
+  ],
+  [
+   1797406298.7628903,
+   "Netflix випустить документальний серіал про Джонні Деппа у 2027 році"
+  ],
+  [
+   1797406301.0315037,
+   "Україна отримала $700 млн від Світового банку за програмою RISE: на що спрямують кошти"
   ]
  ],
  "ukrainian": {
