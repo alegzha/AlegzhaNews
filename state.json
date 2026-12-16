@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797418894.086507
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797418872.583149
+  }
+ },
  "daily_digest_date": "2026-12-15",
  "freebies": {
   "last_check": 1797417325.4384062,
@@ -44,11 +57,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-16 10:35 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-16 11:06 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -56,37 +69,6 @@
   ]
  },
  "post_log": [
-  [
-   1796727738.537374,
-   8143,
-   "🤖",
-   "NYT розкрило подробиці відкриття OpenAI та Anthropic: ШІ знайшов слабкість у сучасному шифруванні",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/openai-anthropic-digital-security-318024/",
-    "orig": "NYT розкрило подробиці відкриття OpenAI та Anthropic: ШІ знайшов слабкість у сучасному шифруванні"
-   }
-  ],
-  [
-   1796727811.342992,
-   8144,
-   "🎮",
-   "На Steam знайшли сторінку закритого бета-тесту Back 4 Blood 2",
-   "Insider Gaming",
-   {
-    "also": [
-     [
-      "Eurogamer",
-      "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/back-4-blood-2-beta-test-found-on-steam/",
-    "orig": "Back 4 Blood 2 Beta Test Found On Steam"
-   }
-  ],
   [
    1796729894.216563,
    8145,
@@ -9425,7 +9407,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Розробник створив нативний клієнт Microsoft Teams на мові Rust</b>\n\nРозпочався реліз нативного клієнта Microsoft Teams, написаного мовою Rust. Застосунок працює на Windows, Linux та macOS, підтримує авторизацію через робочий акаунт і зберігає звіти про дзвінки у локальній папці.\n\n🔗 <a href=\"https://github.com/danieldaeschle/rusty-teams\">GitHub Trending</a> · #софт #MicrosoftTeams #Rust",
     "kind": "photo",
     "link": "https://github.com/danieldaeschle/rusty-teams",
     "orig": "danieldaeschle/rusty-teams"
@@ -9439,7 +9420,6 @@
    "SteamDB",
    {
     "also": [],
-    "caption": "🎮 <b>Steam підготував розваги на грудень: Steam Replay та інше</b>\n\n🔗 <a href=\"https://bsky.app/profile/steamdb.info/post/3n4qgymv4a425\">SteamDB</a> · #ігри",
     "kind": "photo",
     "link": "https://bsky.app/profile/steamdb.info/post/3n4qgymv4a425",
     "orig": "December fun on Steam: Your Steam Replay, and more!"
@@ -10280,6 +10260,34 @@
     "link": "https://variety.com/2026/film/news/marilyn-monroe-kurosawa-novel-angel-samurai-ai-film-1236976408/",
     "orig": "Marilyn Monroe Meets Kurosawa Akira in Endo Tomuya Novel ‘Angel and Samurai,’ Optioned by Stars Collective for AI-Assisted Film (EXCLUSIVE)"
    }
+  ],
+  [
+   1797418988.6603444,
+   8932,
+   "🎮",
+   "Студія nWay закривається через 15 років, а разом із нею й усі її мультиплеєрні проєкти",
+   "Rock Paper Shotgun",
+   {
+    "also": [],
+    "caption": "🎮 <b>Студія nWay закривається через 15 років, а разом із нею й усі її мультиплеєрні проєкти</b>\n\nПро це в LinkedIn повідомив гендиректор компанії Стів Курокі. Сан-францисканська студія nWay найбільш відома завдяки ліцензійному файтингу Power Rangers: Battle for the Grid та мобільному проєкту Power Rangers: Legacy Wars\n\n🔗 <a href=\"https://www.rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them\">Rock Paper Shotgun</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them",
+    "orig": "Power Rangers fighting game specialists nWay are closing down after 15 years, and all their multiplayer projects are going down with them"
+   }
+  ],
+  [
+   1797419188.0681987,
+   8933,
+   "💾",
+   "Superpowers — нова методологія розробки ПЗ для кодинг-агентів",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Superpowers — нова методологія розробки ПЗ для кодинг-агентів</b>\n\nSuperpowers — методологія розробки програмного забезпечення для кодинг-агентів, що базується на наборі навичок та інструкцій. Система спочатку узгоджує специфікацію та план реалізації, дотримуючись принципів TDD, YAGNI та DRY, а потім запускає процес розробки за допомогою субагентів. Інструмент підтримує Claude, Codex, Grok та інші платформи.\n\n🔗 <a href=\"https://github.com/obra/superpowers\">GitHub Trending</a> · #софт #Superpowers",
+    "kind": "photo",
+    "link": "https://github.com/obra/superpowers",
+    "orig": "obra/superpowers"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10391,7 +10399,8 @@
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797354199.0660512,
    1797391946.8771226,
-   1797417262.1726553
+   1797417262.1726553,
+   1797418988.6605823
   ],
   "games|SteamDB|https://bsky.app/profile/steamdb.info/rss": [
    1797372136.5473738
@@ -10522,7 +10531,8 @@
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
    1797366800.5184574,
    1797368634.9329357,
-   1797372197.8911903
+   1797372197.8911903,
+   1797419188.0684564
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797350476.705113,
@@ -10786,7 +10796,6 @@
   "1e1b2c1f2e46f043": 1796880829.137117,
   "1e2056fc90499fc5": 1796740421.205017,
   "1e7fb100a6b4ec02": 1796861085.0020618,
-  "1e874fd7ac65feb2": 1796209314.4694734,
   "1eadc8dbb238741d": 1796549453.7737978,
   "1ef28fe8b0ead1d6": 1796502739.5806677,
   "1f0415e9591f2ff4": 1797348518.3730552,
@@ -10796,7 +10805,6 @@
   "1f72554d076e2771": 1797354055.6847894,
   "1f962243f9942c13": 1797019327.535913,
   "1f964df4ebf7c30d": 1797188507.4858716,
-  "1fb256ce62b78d40": 1796209575.4558165,
   "1fc79a8e8da0e9f8": 1796873556.0391755,
   "1fc7c6d516e28b56": 1796879080.8421335,
   "1fcb4e1a90fcf0f1": 1796666510.0293446,
@@ -10804,6 +10812,7 @@
   "2023aaef09710b24": 1796277686.081235,
   "20322bccf3f25764": 1797368454.0869906,
   "203e0f1b3b4e4cc4": 1797158035.0823138,
+  "2046f5e50fafe44a": 1797419188.0684106,
   "2048b880f9721e3e": 1796983417.6101828,
   "2087ff677711cbf0": 1797250006.9371192,
   "20937c809864f692": 1797224560.3647418,
@@ -11458,7 +11467,6 @@
   "6d829cda78f354f6": 1796594613.6437128,
   "6d90e279a8e71e34": 1796340691.7953598,
   "6daea70f1b2c57f0": 1796596750.5006557,
-  "6dc095cc37043896": 1796209502.5156012,
   "6dc4d97b7fa20e5a": 1796650311.6801467,
   "6de28c0165a610c2": 1796643054.9643984,
   "6e0a31487af374a6": 1796311864.7509887,
@@ -11641,6 +11649,7 @@
   "85feca5e1e295356": 1796702697.428537,
   "8610bb7ceb6af7bf": 1796252484.0561771,
   "862dac7b6ee85ea8": 1796221854.474036,
+  "8652cd6a606a25e5": 1797418861.5854106,
   "865f23044dc77464": 1796767495.7663875,
   "865f9615eb612a2b": 1796909462.5328798,
   "86978b17ad88c5fc": 1796672036.7544327,
@@ -12046,6 +12055,7 @@
   "b482b8af625ebe30": 1796621509.6219273,
   "b4ac134cf21fa88f": 1796569418.55773,
   "b4c185c26e45910e": 1796755388.4621072,
+  "b4c4d88536834518": 1797418988.6605325,
   "b4cf2feba0a74f4d": 1796601656.2004013,
   "b4d650e67beddf57": 1796706211.4494586,
   "b509a5f0878061a3": 1796661178.3494124,
@@ -13905,7 +13915,7 @@
    "Polygon": 24,
    "Rock Paper Shotgun": 1,
    "The Decoder": 1,
-   "VGC": 7,
+   "VGC": 8,
    "Variety": 8
   },
   "sources": {
@@ -13918,7 +13928,7 @@
    "Distorted Sound": 4,
    "Eurogamer": 2,
    "GamesIndustry.biz": 3,
-   "GitHub Trending": 9,
+   "GitHub Trending": 10,
    "Hugging Face": 2,
    "IGN": 5,
    "ITC.ua": 26,
@@ -13936,7 +13946,7 @@
    "Polygon": 14,
    "Product Hunt": 1,
    "Revolver": 1,
-   "Rock Paper Shotgun": 5,
+   "Rock Paper Shotgun": 6,
    "SteamDB": 1,
    "Stereogum": 2,
    "The Decoder": 8,
@@ -13948,8 +13958,8 @@
    "DeepL": 14,
    "gemini-flash-latest": 32,
    "gemini-flash-lite-latest": 57,
-   "gemma-4-26b-a4b-it": 33,
-   "gemma-4-31b-it": 86
+   "gemma-4-26b-a4b-it": 34,
+   "gemma-4-31b-it": 87
   },
   "week": "2026-W51"
  },
@@ -14128,6 +14138,11 @@
    0,
    "",
    1797374056.981629
+  ],
+  "q:15": [
+   0,
+   "",
+   1797418895.537582
   ],
   "q:16": [
    4655470,
@@ -14739,11 +14754,6 @@
    "Cyber Knights: Flashpoint",
    1795781307.7533092
   ],
-  "q:cyberpunk 2077": [
-   1091500,
-   "Cyberpunk 2077",
-   1794825088.4918373
-  ],
   "q:dark knight": [
    3898620,
    "Dark Knight",
@@ -15298,11 +15308,6 @@
    0,
    "",
    1797251528.6936033
-  ],
-  "q:gta 6": [
-   0,
-   "",
-   1797246074.2037678
   ],
   "q:gta 6 2026": [
    0,
@@ -15923,6 +15928,11 @@
    620,
    "Portal 2",
    1796722428.5573077
+  ],
+  "q:power rangers": [
+   0,
+   "",
+   1797418894.9116132
   ],
   "q:powerwash simulator 2": [
    2968420,
@@ -16771,18 +16781,6 @@
  "telegraph": [],
  "titles": [
   [
-   1797244643.1065278,
-   "What happened when Shanghai's AI industry grew too fast for the party to keep up"
-  ],
-  [
-   1797246074.5900402,
-   "GTA 6 на ПК вже можна пройти? Неофіційні збірки дійшли до фіналу"
-  ],
-  [
-   1797246076.4468615,
-   "Дені Вільньов про кастинг нового Бонда та свій підхід до проєкту"
-  ],
-  [
    1797247901.793234,
    "Lords Of The Fallen 2 Expansion Arrives 2028 As Pre-Orders Start Strong"
   ],
@@ -17573,21 +17571,17 @@
   [
    1797417316.4419038,
    "Marilyn Monroe Meets Kurosawa Akira in Endo Tomuya Novel ‘Angel and Samurai,’ Optioned by Stars Collective for AI-Assisted Film (EXCLUSIVE)"
+  ],
+  [
+   1797418988.6605346,
+   "Power Rangers fighting game specialists nWay are closing down after 15 years, and all their multiplayer projects are going down with them"
+  ],
+  [
+   1797419188.0684128,
+   "obra/superpowers"
   ]
  ],
  "titles_uk": [
-  [
-   1797244643.1065295,
-   "Що сталося, коли галузь штучного інтелекту в Шанхаї розвивалася надто швидко, і партія не встигала за нею"
-  ],
-  [
-   1797246074.5900416,
-   "GTA 6 на ПК вже можна пройти? Неофіційні збірки дійшли до фіналу"
-  ],
-  [
-   1797246076.4468632,
-   "Дені Вільньов про кастинг нового Бонда та свій підхід до проєкту"
-  ],
   [
    1797247901.7932348,
    "Lords of the Fallen 2 отримає доповнення у 2028 році на тлі успішних передзамовлень"
@@ -18379,6 +18373,14 @@
   [
    1797417316.4419048,
    "Роман Ендо Томуї «Angel and Samurai» екранізують із використанням ШІ"
+  ],
+  [
+   1797418988.6605353,
+   "Студія nWay закривається через 15 років, а разом із нею й усі її мультиплеєрні проєкти"
+  ],
+  [
+   1797419188.0684137,
+   "Superpowers — нова методологія розробки ПЗ для кодинг-агентів"
   ]
  ],
  "ukrainian": {
