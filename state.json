@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
+   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Kerrang!» не працює",
+   "sent": 0,
+   "since": 1797413478.4588897
+  }
+ },
  "daily_digest_date": "2026-12-15",
  "freebies": {
   "last_check": 1797410030.6249626,
@@ -44,95 +51,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-16 09:01 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "at": "2026-12-16 09:35 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796720565.322792,
-   8134,
-   "🎬",
-   "Дубай запроваджує 40% повернення витрат на кіновиробництво",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/dubai-40-percent-rebate-cinema-1237243979/",
-    "orig": "Dubai Unveils 40% Film Rebate As It Expands Cinema Ambitions"
-   }
-  ],
-  [
-   1796720567.3495631,
-   8135,
-   "💾",
-   "Samsung назвала смартфони без Android 18: серед них Galaxy S23 і A54",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/samsung-nazvala-smartfony-bez-android-18-sered-nyh-galaxy-s23-i-a54/",
-    "orig": "Samsung назвала смартфони без Android 18: серед них Galaxy S23 і A54"
-   }
-  ],
-  [
-   1796720569.989299,
-   8136,
-   "🎮",
-   "Розробниця створила застосунок, який перетворює побутові справи на місії з GTA 6",
-   "PlayUA",
-   {
-    "also": [
-     [
-      "Insider Gaming",
-      "https://insider-gaming.com/gta-6-december-8-update-full-patch-notes-download-size/"
-     ],
-     [
-      "VGC",
-      "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/"
-     ],
-     [
-      "Eurogamer",
-      "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://playua.net/rozrobnyczya-stvoryla-zastosunok-yakyj-peretvoryuye-pobutovi-spravy-na-misiyi-z-gta-6/",
-    "orig": "Розробниця створила застосунок, який перетворює побутові справи на місії з GTA 6"
-   }
-  ],
-  [
-   1796722426.5543845,
-   8137,
-   "🎬",
-   "Тейлор Свіфт, Зендея і Том Круз: хто претендує на Золотий глобус 2027",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/tejlor-svift-zendeya-i-tom-kruz-hto-pretenduye-na-zolotyj-globus-2027/",
-    "orig": "Тейлор Свіфт, Зендея і Том Круз: хто претендує на Золотий глобус 2027"
-   }
-  ],
-  [
-   1796722511.2024348,
-   8138,
-   "🎮",
-   "Valve вимкнула онлайн-кооператив у Portal 2 через загрозу RCE-атак",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
-    "orig": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack"
-   }
-  ],
   [
    1796724086.9602406,
    8139,
@@ -9476,7 +9406,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>macOS 27 запустили на ноутбуці Lenovo із чипом Snapdragon X Elite</b>\n\nРозробник проєкту Snapdragon Hackintosh зміг запустити macOS 27 на ноутбуці Lenovo Yoga Slim 7x з процесором Snapdragon X Elite. Він підтримує зовнішні дисплеї, сенсорне введення, графіку Adreno та багато іншого.\n\n🔗 <a href=\"https://mezha.ua/news/macos-27-runs-on-lenovo-yoga-slim-7x-318276/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/macos-27-runs-on-lenovo-yoga-slim-7x-318276/",
     "orig": "macOS 27 запустили на ноутбуці Lenovo із чипом Snapdragon X Elite"
@@ -9490,7 +9419,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>G20 попереджає про ризики ШІ на тлі падіння акцій Nvidia</b>\n\nЕд Ладлоу з Bloomberg розповідає про саміт G20 у Флориді, де світові лідери застерегли від загроз ШІ. Водночас акції Nvidia падають через обмеження експорту чипів, а Oracle звітує про зростання доходів від хмарних сервісів та високий попит на ШІ. (Джерело: Bloomberg)\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-tech-12-15-2026-video\">Bloomberg</a> · #ШІ",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-tech-12-15-2026-video",
     "orig": "G20 Sounds Alarm on AI as Nvidia Shares Slide"
@@ -10336,6 +10264,34 @@
     "link": "https://deadline.com/2026/12/harry-potter-philosophers-stone-british-sign-language-1237251857/",
     "orig": "‘Harry Potter And The Philosopher’s Stone’ To Be Streamed In British Sign Language In Franchise & HBO Max First"
    }
+  ],
+  [
+   1797413532.5096383,
+   8926,
+   "🎮",
+   "Онлайн Armored Core 6 у Steam зріс учетверо після анонсу Prisoner's Vigil",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Онлайн Armored Core 6 у Steam зріс учетверо після анонсу Prisoner&#x27;s Vigil</b>\n🕹 <a href=\"https://store.steampowered.com/app/1888160/\">ARMORED CORE™ VI FIRES OF RUBICON™</a> — 899,00₴ (−50%)\n\nПісля анонсу Armored Core Prisoner&#x27;s Vigil на The Game Awards добовий онлайн Armored Core 6 Fires of Rubicon у Steam зріс учетверо — з 1 000 до понад 4 500 гравців. Сплеску активності також посприяла знижка у 50% від FromSoftware та Bandai Namco. Реліз нової частини серії заплановано на 2027 рік для PC, PS5 та Xbox Series X/S.\n\n🔗 <a href=\"https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal\">Eurogamer</a> · #ігри #ArmoredCore #FromSoftware",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
+    "orig": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil"
+   }
+  ],
+  [
+   1797413727.1310303,
+   8927,
+   "🎬",
+   "Insanity підписала шоуранера Pride and Prejudice Доллі Олдертон та найняла трьох агентів",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Insanity підписала шоуранера Pride and Prejudice Доллі Олдертон та найняла трьох агентів</b>\n\nЕксклюзив: британське агентство Insanity підписало шоуранера Pride and Prejudice Доллі Олдертон для роботи в рекламі та на ТБ. Також компанія найняла трьох агентів. Олдертон представлятиме Грейс О&#x27;Лірі, яка перейшла до Insanity з Independent Talent Group на початку року\n\n🔗 <a href=\"https://deadline.com/2026/12/dolly-alderton-signs-insanity-pride-and-prejudice-1237251870/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/dolly-alderton-signs-insanity-pride-and-prejudice-1237251870/",
+    "orig": "Insanity Signs ‘Pride And Prejudice’ Showrunner Dolly Alderton For Commercial & Adds Three Agents"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10391,10 +10347,7 @@
    1797168786.759921
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1797163308.9624982,
-   1797165169.1483097,
-   1797170532.1639407,
-   1797242518.5858228
+   1797413532.5099084
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796959972.5543349,
@@ -10481,7 +10434,8 @@
    1797400944.7591076,
    1797408227.3668191,
    1797410028.777998,
-   1797411707.7098877
+   1797411707.7098877,
+   1797413727.1312714
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797321830.3393064,
@@ -10882,7 +10836,6 @@
   "2193bb609ac08cc0": 1797210361.5842962,
   "21a355e48908a36f": 1796810654.6050913,
   "21af60b6305bc696": 1796441519.31865,
-  "21d11a907889b5d9": 1796203859.23239,
   "21d40a919de1512c": 1797355887.115676,
   "220dbc19c6833a5a": 1796319136.7982552,
   "223b8470a0b05087": 1797093186.53543,
@@ -11389,7 +11342,6 @@
   "5fb9f29673f72523": 1796254405.2570453,
   "5fcdd247aad2488e": 1797300078.5865362,
   "5fd212b8af0ea99d": 1796736668.0865276,
-  "5fdb2c9e7694e917": 1796202151.967954,
   "5ffb41c62391822d": 1796927455.00093,
   "60331a259af1808e": 1797175855.981526,
   "60455f2cb52b9350": 1797339667.2690547,
@@ -11907,6 +11859,7 @@
   "9f1aeec883a0404d": 1796632277.2515666,
   "9f3dcad964d22986": 1797031855.0509648,
   "9f8c667ccea002f6": 1797266063.2868903,
+  "9fbec47492580c80": 1797413486.46135,
   "9ff75953d9ae9341": 1796646669.515073,
   "a00186dcb9417cb1": 1796686256.5997152,
   "a00b3ee1b5901404": 1796995875.5794804,
@@ -11957,6 +11910,7 @@
   "a4d6a10de55ac5b2": 1796277689.7510386,
   "a4e899474b9f75a3": 1796974963.242023,
   "a505656564c747a8": 1797404583.5232422,
+  "a508ca521c743050": 1797413727.131223,
   "a50e2d3c854b8823": 1796367725.248104,
   "a510e59b928682bb": 1796387689.9976664,
   "a531f934b0cca6fa": 1796283077.9209042,
@@ -12216,7 +12170,6 @@
   "c36e08d1b74cc122": 1796886283.3035092,
   "c373318807d2ee6d": 1796207456.0861268,
   "c383529ba34a6faf": 1796661075.983197,
-  "c39bfafa5c9532f4": 1796203886.835868,
   "c3aaa0d3751d0721": 1797316403.2220519,
   "c3ba8d522384bff8": 1796864905.83265,
   "c3fac054d8f6e21a": 1796598234.373892,
@@ -12347,6 +12300,7 @@
   "d2471ead7a45b4d2": 1796517282.145285,
   "d24b4762c3c3510d": 1797357681.962643,
   "d25b1fd483047469": 1797033925.9558806,
+  "d2928a288034105d": 1797413532.509855,
   "d2ac373c69f45b03": 1796704256.9017835,
   "d2ac848889566721": 1796646688.7762256,
   "d2ca577e4393d831": 1796819676.7719069,
@@ -12581,7 +12535,6 @@
   "ecb606637a326a8f": 1797404527.7261586,
   "ece16072051783fc": 1797190254.4109895,
   "ecef3403fee3e16a": 1796815969.8244011,
-  "ed2d00922d80c669": 1796203884.7714553,
   "ed34abd309d50de4": 1797202924.5186152,
   "ed3621b454f1b55d": 1796432742.476732,
   "ed55b4e193ab97aa": 1796792623.624676,
@@ -12652,7 +12605,6 @@
   "f3ace85c9f4a6e0b": 1797004886.9276109,
   "f3b29d722a176837": 1796936546.7021255,
   "f3c0466b75ca649a": 1797366662.6512523,
-  "f3c240128ac0a36d": 1796202147.7663262,
   "f3d0393bc09a89cf": 1797376138.569411,
   "f3f7900e4a420e65": 1796558875.1725519,
   "f402220e4b17f5e6": 1796617852.8910844,
@@ -13976,9 +13928,9 @@
    "Blabbermouth": 7,
    "Bloomberg": 18,
    "DOU Gamedev": 4,
-   "Deadline": 36,
+   "Deadline": 37,
    "Distorted Sound": 4,
-   "Eurogamer": 1,
+   "Eurogamer": 2,
    "GamesIndustry.biz": 3,
    "GitHub Trending": 9,
    "Hugging Face": 2,
@@ -14008,10 +13960,10 @@
   },
   "translators": {
    "DeepL": 14,
-   "gemini-flash-latest": 30,
+   "gemini-flash-latest": 31,
    "gemini-flash-lite-latest": 56,
    "gemma-4-26b-a4b-it": 33,
-   "gemma-4-31b-it": 84
+   "gemma-4-31b-it": 85
   },
   "week": "2026-W51"
  },
@@ -14470,6 +14422,11 @@
    3333850,
    "Arkheron",
    1796695288.538069
+  ],
+  "q:armored core 6 fires of rubicon": [
+   1888160,
+   "ARMORED CORE™ VI FIRES OF RUBICON™",
+   1797413487.0545917
   ],
   "q:arrives 2028": [
    0,
@@ -15050,11 +15007,6 @@
    0,
    "",
    1797247875.1170657
-  ],
-  "q:extended indefinitely": [
-   0,
-   "",
-   1797240678.1023893
   ],
   "q:fallout 3": [
    22300,
@@ -16026,6 +15978,11 @@
    "",
    1797307276.6422079
   ],
+  "q:prisoner's vigil": [
+   0,
+   "",
+   1797413487.5750554
+  ],
   "q:prologue go wayback": [
    2943740,
    "Prologue: Go Wayback!",
@@ -16616,6 +16573,11 @@
    "",
    1797350484.1904964
   ],
+  "q:vigil": [
+   0,
+   "",
+   1797413488.1787622
+  ],
   "q:vincere": [
    3416040,
    "VINCERE",
@@ -16807,10 +16769,6 @@
  },
  "telegraph": [],
  "titles": [
-  [
-   1797240728.8170452,
-   "Sega пропонує обрати десять класичних серій для повернення у 2027 році – але нових ігор не обіцяє"
-  ],
   [
    1797242518.5857625,
    "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history"
@@ -17606,13 +17564,17 @@
   [
    1797411707.7098372,
    "‘Harry Potter And The Philosopher’s Stone’ To Be Streamed In British Sign Language In Franchise & HBO Max First"
+  ],
+  [
+   1797413532.5098562,
+   "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil"
+  ],
+  [
+   1797413727.1312249,
+   "Insanity Signs ‘Pride And Prejudice’ Showrunner Dolly Alderton For Commercial & Adds Three Agents"
   ]
  ],
  "titles_uk": [
-  [
-   1797240728.8170462,
-   "Sega пропонує обрати десять класичних серій для повернення у 2027 році – але нових ігор не обіцяє"
-  ],
   [
    1797242518.585763,
    "Halo: Campaign Evolved отримає масштабне оновлення з режимом Firefight"
@@ -18408,6 +18370,14 @@
   [
    1797411707.7098386,
    "Harry Potter and the Philosopher’s Stone вийде з британською жестовою мовою на HBO Max"
+  ],
+  [
+   1797413532.509858,
+   "Онлайн Armored Core 6 у Steam зріс учетверо після анонсу Prisoner's Vigil"
+  ],
+  [
+   1797413727.1312256,
+   "Insanity підписала шоуранера Pride and Prejudice Доллі Олдертон та найняла трьох агентів"
   ]
  ],
  "ukrainian": {
@@ -20998,7 +20968,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797408238.8651507,
+  "last_check": 1797413735.8566926,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
