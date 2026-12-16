@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797444080.9558048
+  }
+ },
  "daily_digest_date": "2026-12-15",
  "freebies": {
-  "last_check": 1797435462.2715406,
+  "last_check": 1797444124.6265814,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -44,7 +51,7 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-16 17:01 UTC",
+  "at": "2026-12-16 18:02 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
@@ -55,58 +62,6 @@
   ]
  },
  "post_log": [
-  [
-   1796751260.3473833,
-   8173,
-   "🎮",
-   "CD Projekt Red впроваджує ШІ для ефективності, а не для творчості",
-   "GameSpot",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamespot.com/articles/witcher-4-dev-is-embracing-ai-for-efficiency-not-creativity-studio-claims/",
-    "orig": "Witcher 4 Dev Is Embracing AI For Efficiency, Not Creativity, Studio Claims"
-   }
-  ],
-  [
-   1796751299.8556006,
-   8174,
-   "🎮",
-   "RuneScape: Dragonwilds отримала велике оновлення Luminance з ельфійським контентом",
-   "Rock Paper Shotgun",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.rockpapershotgun.com/runescape-dragonwilds-first-big-update-lets-you-live-out-your-elven-roleplay-dreams-with-some-new-cosmetics-and-a-snazzy-lyre",
-    "orig": "RuneScape: Dragonwilds' first big update lets you live out your elven roleplay dreams with some new cosmetics and a snazzy lyre"
-   }
-  ],
-  [
-   1796752881.6573477,
-   8175,
-   "💾",
-   "Telegram запустив спецформу для відновлення зламаних і втрачених акаунтів",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/telegram-launches-account-recovery-form-318043/",
-    "orig": "Telegram запустив спецформу для відновлення зламаних і втрачених акаунтів"
-   }
-  ],
-  [
-   1796752887.771879,
-   8176,
-   "🤖",
-   "Покупці на Amazon частіше використовують ChatGPT та Gemini замість Alexa",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgpt-gemini",
-    "orig": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini"
-   }
-  ],
   [
    1796754674.4383078,
    8177,
@@ -9419,7 +9374,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Riot Games: набір Valorant Give Back допоміг 50 благодійним організаціям</b>\n\nКомпанія підтвердила, що завдяки набору Valorant Give Back 2026 зібрали $6.5 million для 50 благодійних організацій у 25 регіонах\n\n🔗 <a href=\"https://insider-gaming.com/riot-games-valorant-give-back-bundle-helped-50-charities/\">Insider Gaming</a> · #ігри",
     "kind": "photo",
     "link": "https://insider-gaming.com/riot-games-valorant-give-back-bundle-helped-50-charities/",
     "orig": "Riot Games Reveals Valorant Give Back Bundle Helped 50 Charities"
@@ -9433,7 +9387,6 @@
    "Distorted Sound",
    {
     "also": [],
-    "caption": "🤘 <b>Hippotraktor: The Art Of Progression</b>\n\n«Хобі, що пішло не так». Ви б очікували побачити приємніші слова, описуючи відчуття гурту, який набирає обертів...\n\n🔗 <a href=\"https://distortedsoundmag.com/interview-hippotraktor-the-art-of-progression/\">Distorted Sound</a> · #музика",
     "kind": "photo",
     "link": "https://distortedsoundmag.com/interview-hippotraktor-the-art-of-progression/",
     "orig": "Hippotraktor: The Art Of Progression"
@@ -10269,6 +10222,34 @@
     "link": "https://itc.ua/ua/novini/superheat-i2c-bojler-rtx-4090-shi-server/",
     "orig": "ШІ-сервер замість бойлера: Superheat повернулась з новим шаленим прототипом"
    }
+  ],
+  [
+   1797444086.4029415,
+   8959,
+   "🤖",
+   "Винищувач Mirage 2000D вперше злетів із ШІ",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Винищувач Mirage 2000D вперше злетів із ШІ</b>\n\nФранцузький винищувач Mirage 2000D уперше піднявся в небо з ШІ на борту, але керував не літаком, а маршрутом. Тест, який ВПС Франції провели 8 грудня, перевіряв програму, що прокладає найбезпечніший шлях крізь ворожу протиповітряну оборону. Це перший крок до того, щоб пілот із французького Rafale міг летіти разом із бойовим дроном.\n\n🔗 <a href=\"https://itc.ua/ua/novini/vynyshhuvach-mirage-2000d-vpershe-zletiv-iz-shi/\">ITC.ua</a> · #ШІ",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/vynyshhuvach-mirage-2000d-vpershe-zletiv-iz-shi/",
+    "orig": "Винищувач Mirage 2000D вперше злетів із ШІ"
+   }
+  ],
+  [
+   1797444115.0343914,
+   8960,
+   "🤖",
+   "Hugging Face запускає серію аналітичних записок щодо політики у сфері ШІ",
+   "Hugging Face",
+   {
+    "also": [],
+    "caption": "🤖 <b>Hugging Face запускає серію аналітичних записок щодо політики у сфері ШІ</b>\n\nHugging Face започатковує сертифіковану серію аналітичних записок для політикатів та дослідників, щоб надати відкриті інсайти та рекомендації. Перший випуск присвячений порівнянню безпеки відкритих та закритих моделей після нещодавнього інциденту за участю OpenAI.\n\n🔗 <a href=\"https://huggingface.co/blog/huggingface/hugging-face-memo-series-security\">Hugging Face</a> · #ШІ #HuggingFace #OpenAI",
+    "kind": "photo",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "orig": "Hugging Face Memo Series"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10288,12 +10269,12 @@
    1797012082.6539314
   ],
   "ai|Hugging Face|https://huggingface.co/blog/feed.xml": [
-   1797285832.92393,
-   1797348675.2967567
+   1797444115.0346622
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
    1797442280.968693,
-   1797442282.850249
+   1797442282.850249,
+   1797444086.4032128
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1797355889.424114,
@@ -10743,6 +10724,7 @@
   "19aa287ca84a7d1a": 1796513628.9976344,
   "19adc12aa3ba9af9": 1796947254.791791,
   "19b1cb8ab07b2d8a": 1796835669.3484952,
+  "19e31c1d63ba9b9d": 1797444115.0346189,
   "19e7482d4692d51d": 1796682691.6613944,
   "19f61640c263808a": 1796772654.1680071,
   "19fa7c8f30c2cb65": 1796383854.3936946,
@@ -10781,6 +10763,7 @@
   "1e1392534a7cc6c0": 1797143593.422372,
   "1e1b2c1f2e46f043": 1796880829.137117,
   "1e2056fc90499fc5": 1796740421.205017,
+  "1e7eaf5b8301e809": 1797444086.4031649,
   "1e7fb100a6b4ec02": 1796861085.0020618,
   "1e9af3c6ce64139d": 1797435055.15881,
   "1eadc8dbb238741d": 1796549453.7737978,
@@ -10856,7 +10839,6 @@
   "261ee2957be1b785": 1796776277.9766858,
   "262db149ef819a7b": 1796931066.3634858,
   "269cab487f12116f": 1796897059.0358267,
-  "26af7e1dc3cccf6d": 1796234457.964967,
   "26b0c641d5580b6f": 1796349848.3917933,
   "26b4e36e0cad114a": 1796461254.1215973,
   "26bada40101cc7bb": 1796729894.2167854,
@@ -10997,7 +10979,6 @@
   "36963d006f2c0ee9": 1797096757.2109675,
   "369731e9ece2dde6": 1797431555.8073723,
   "36af03ccdd9d1983": 1796659537.3136232,
-  "36bad40fdc692787": 1796234483.1757858,
   "36bbb3531ec0b4ec": 1797410028.777943,
   "36df934ccda7cde9": 1797238878.5982163,
   "36eb188fd7c88da7": 1796236280.5914576,
@@ -11365,6 +11346,7 @@
   "64ad9f7c32bc5cc1": 1796256281.4913497,
   "64b0783f384a7c58": 1797255336.0567935,
   "64c5cccfcb0a90f9": 1796518913.1056077,
+  "64d6e1e72459d6f9": 1797444085.823393,
   "650e60f1e714950a": 1796430828.2170222,
   "6558c26c3be04356": 1796795712.8636906,
   "655c1eb7a563515b": 1797062489.1404145,
@@ -11495,7 +11477,6 @@
   "74314655bf0804fb": 1797400996.9865048,
   "744cff953a01e2ab": 1797388430.9718177,
   "74e90d3857fbc378": 1797129181.9578516,
-  "74ed3860f9a84591": 1796234457.964967,
   "74f2114bedfc889f": 1796304709.5679004,
   "751f2c0d7775bcab": 1796398420.2051356,
   "753904fe2cf94d4e": 1796635854.3695993,
@@ -11911,6 +11892,7 @@
   "a6b939e9bd5bd838": 1797411707.7098353,
   "a6e046307d473c6f": 1796774625.1839056,
   "a6ed350cfb10090e": 1796335469.80084,
+  "a6edff64324d2a35": 1797444085.8229382,
   "a6eeebc717f1bc6a": 1797053539.7718916,
   "a6f91bf7475b932c": 1796842945.5052814,
   "a6f9e4f9d0970401": 1797256858.6507392,
@@ -12071,6 +12053,7 @@
   "b996b405481d6f3e": 1796682652.6053643,
   "b9a1216c8ccd986f": 1796803307.2338896,
   "b9a6aba44f1d9ebb": 1797233532.7091992,
+  "b9e1f0bf3f8f424d": 1797444085.8225923,
   "b9e7545165aacdb8": 1797210290.861549,
   "b9edbb8eb9ff5d50": 1797381053.7544148,
   "ba0ece0bfd1c7689": 1796877441.144635,
@@ -13116,7 +13099,7 @@
   ],
   "artists_checked": 1797431567.2039819,
   "blocked_until": 1797430053.2905612,
-  "cursor": 4,
+  "cursor": 14,
   "digest_week": "2026-W50",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13901,9 +13884,9 @@
    "Eurogamer": 2,
    "GamesIndustry.biz": 3,
    "GitHub Trending": 16,
-   "Hugging Face": 2,
+   "Hugging Face": 3,
    "IGN": 5,
-   "ITC.ua": 30,
+   "ITC.ua": 31,
    "IndieWire": 4,
    "Insider Gaming": 11,
    "Kerrang!": 1,
@@ -13929,7 +13912,7 @@
   "translators": {
    "DeepL": 15,
    "gemini-flash-latest": 35,
-   "gemini-flash-lite-latest": 62,
+   "gemini-flash-lite-latest": 63,
    "gemma-4-26b-a4b-it": 37,
    "gemma-4-31b-it": 95
   },
@@ -16946,10 +16929,6 @@
  "telegraph": [],
  "titles": [
   [
-   1797269491.3315525,
-   "AI Agent Instinct Adds Text-to-Book Support for Booking, Expedia Hotels"
-  ],
-  [
    1797271420.9654264,
    "qbittorrent/qBittorrent"
   ],
@@ -17744,13 +17723,17 @@
   [
    1797442282.850211,
    "ШІ-сервер замість бойлера: Superheat повернулась з новим шаленим прототипом"
+  ],
+  [
+   1797444086.4031668,
+   "Винищувач Mirage 2000D вперше злетів із ШІ"
+  ],
+  [
+   1797444115.0346205,
+   "Hugging Face Memo Series"
   ]
  ],
  "titles_uk": [
-  [
-   1797269491.331553,
-   "AI-агент Instinct отримав функцію бронювання готелів у чаті"
-  ],
   [
    1797271420.9654272,
    "qBittorrent — швидкий та стабільний BitTorrent-клієнт"
@@ -18546,6 +18529,14 @@
   [
    1797442282.8502116,
    "ШІ-сервер замість бойлера: Superheat повернулась з новим шаленим прототипом"
+  ],
+  [
+   1797444086.403168,
+   "Винищувач Mirage 2000D вперше злетів із ШІ"
+  ],
+  [
+   1797444115.0346212,
+   "Hugging Face запускає серію аналітичних записок щодо політики у сфері ШІ"
   ]
  ],
  "ukrainian": {
@@ -19464,9 +19455,9 @@
    },
    "1234430": {
     "coming_soon": false,
-    "discount": 90,
+    "discount": 0,
     "name": "Ad Infinitum",
-    "price": "90,00₴",
+    "price": "615,00₴",
     "release": 1694707236
    },
    "1238060": {
@@ -19709,9 +19700,9 @@
    },
    "1620730": {
     "coming_soon": false,
-    "discount": 70,
+    "discount": 0,
     "name": "Hell is Us",
-    "price": "599,00₴",
+    "price": "1 500,00₴",
     "release": 1757001588
    },
    "1621690": {
@@ -19891,9 +19882,9 @@
    },
    "1946700": {
     "coming_soon": false,
-    "discount": 65,
+    "discount": 0,
     "name": "Layers of Fear",
-    "price": "210,00₴",
+    "price": "600,00₴",
     "release": 1686846522
    },
    "1951230": {
@@ -19947,9 +19938,9 @@
    },
    "2101960": {
     "coming_soon": false,
-    "discount": 50,
+    "discount": 0,
     "name": "Cronos: The New Dawn",
-    "price": "699,00₴",
+    "price": "1 399,00₴",
     "release": 1757080603
    },
    "2118370": {
@@ -20297,9 +20288,9 @@
    },
    "2760560": {
     "coming_soon": false,
-    "discount": 70,
+    "discount": 0,
     "name": "Cthulhu: The Cosmic Abyss",
-    "price": "450,00₴",
+    "price": "1 199,00₴",
     "release": 1776355207
    },
    "2769570": {
@@ -20339,9 +20330,9 @@
    },
    "2825860": {
     "coming_soon": false,
-    "discount": 30,
+    "discount": 0,
     "name": "The Sinking City 2",
-    "price": "955,00₴",
+    "price": "1 365,00₴",
     "release": 1787043436
    },
    "2828710": {
@@ -20983,16 +20974,16 @@
    },
    "739630": {
     "coming_soon": false,
-    "discount": 30,
+    "discount": 0,
     "name": "Phasmophobia",
-    "price": "272,00₴",
+    "price": "389,00₴",
     "release": 1600451828
    },
    "750130": {
     "coming_soon": false,
-    "discount": 85,
+    "discount": 31,
     "name": "The Sinking City Remastered",
-    "price": "165,00₴",
+    "price": "1 040,00₴",
     "release": 1614355200
    },
    "753640": {
@@ -21053,9 +21044,9 @@
    },
    "867210": {
     "coming_soon": false,
-    "discount": 75,
+    "discount": 0,
     "name": "Songs of Conquest",
-    "price": "150,00₴",
+    "price": "600,00₴",
     "release": 1716217521
    },
    "881100": {
@@ -21136,7 +21127,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797440504.1908581,
+  "last_check": 1797444124.5070271,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
