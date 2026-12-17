@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797480080.5868838
+  }
+ },
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797474767.0102165,
@@ -44,44 +51,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 03:34 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-17 04:03 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796787554.2662444,
-   8220,
-   "🎬",
-   "Вийшов динамічний трейлер аніме Ghost of Tsushima Legends, до акторського складу приєднався Каппей Ямагучі",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/tv-news-roundup-dec-7-2026-1236968333/",
-    "orig": "‘Ghost of Tsushima Legends’ Anime Drops Action-Packed Trailer, Adds Kappei Yamaguchi to Cast (TV News Roundup)"
-   }
-  ],
-  [
-   1796788932.1626441,
-   8221,
-   "🎬",
-   "Сенатор Джон Кеннеді задоволений пародією на себе в Saturday Night Live",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/senator-john-kennedy-snl-impersonation-reaction-1237245143/",
-    "orig": "Senator John Kennedy Thought ‘SNL’ Impersonation “Was Fine” But Would’ve Preferred Brad Pitt, Denzel Washington Or Jeff Bridges"
-   }
-  ],
   [
    1796789012.4252114,
    8222,
@@ -9415,7 +9395,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/1623730/\">Palworld</a> отримала перше велике оновлення Side by Side</b>\n🕹 <a href=\"https://store.steampowered.com/app/1623730/\">Palworld</a> — 420,00₴ (−30%)\n\nPocketpair випустила Side by Side — перше масштабне оновлення для Palworld. Тепер босів веж можна рекрутувати через спеціальні місії, а для досвідчених гравців додано складність Extreme. Оновлення також покращує менеджмент бази, додає 22 нових скини для Pal та спрощує дослідження світу.\n\n🔗 <a href=\"https://www.polygon.com/palworld-v1-1-side-by-side-update-patch-notes/\">Polygon</a> · #ігри #Palworld #Pocketpair",
     "kind": "photo",
     "link": "https://www.polygon.com/palworld-v1-1-side-by-side-update-patch-notes/",
     "orig": "Palworld’s Side By Side Update Officially Arrives With Big Changes"
@@ -9429,7 +9408,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>vLLM Ascend дозволяє запускати ШІ-моделі на NPU від Huawei</b>\n\nvLLM Ascend — це плагін для запуску vLLM на NPU від Huawei. Він підтримує популярні open-source моделі, зокрема Transformer-like, MoE та мультимодальні LLM. Для розробників доступна технічна база знань DeepWiki та блог з інженерними практиками.\n\n🔗 <a href=\"https://github.com/vllm-project/vllm-ascend\">GitHub Trending</a> · #софт #vLLM #Huawei",
     "kind": "photo",
     "link": "https://github.com/vllm-project/vllm-ascend",
     "orig": "vllm-project/vllm-ascend"
@@ -10265,6 +10243,34 @@
     "link": "https://www.pcgamer.com/games/rpg/exodus-guide/",
     "orig": "Everything we know about Exodus, the space RPG from former Mass Effect devs"
    }
+  ],
+  [
+   1797480180.0976636,
+   9004,
+   "🎬",
+   "Фільми з Хав'єром Бардемом та Андрієм Звягінцевим відкриють і закриють кінофестиваль AIFF в Індії",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Фільми з Хав&#x27;єром Бардемом та Андрієм Звягінцевим відкриють і закриють кінофестиваль AIFF в Індії</b>\n\nСтрічка «The Beloved» Родріго Сорогоєна з Хав&#x27;єром Бардемом у головній ролі відкриє 12-й Ajanta-Ellora International Film Festival у Махараштрі. Закриватиме фестиваль картина «Minotaur» Андрія Звягінцева, яка здобула Гран-прі Канн. Подія триватиме з 20 до 24 січня 2027 року в місті Чхатрапаті-Самбхаджінагар.\n\n🔗 <a href=\"https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/",
+    "orig": "Javier Bardem’s ‘The Beloved’ and Cannes Winner ‘Minotaur’ to Bookend India’s Ajanta-Ellora Festival (EXCLUSIVE)"
+   }
+  ],
+  [
+   1797480184.3242056,
+   9005,
+   "🎮",
+   "Новий тизер Blight: Survival продемонстрував ворогуючі фракції та світ гри",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "🎮 <b>Новий тизер <a href=\"https://store.steampowered.com/app/1774880/\">Blight: Survival</a> продемонстрував ворогуючі фракції та світ гри</b>\n🕹 <a href=\"https://store.steampowered.com/app/1774880/\">Blight: Survival</a> — ще не вийшла\n▶️ <a href=\"https://youtu.be/pN9z3iYw1DI\">Дивитися трейлер</a>\n\nСтудії Haenir Studio та Behaviour Interactive представили новий тизер Blight: Survival — кооперативного горору з елементами виживання, події якого розгортаються в умовах середньовічного зомбі-апокаліпсису. Спочатку демонстрацію ролика планували на Гелловін, однак його випуск відклали. Новий тизер знайомить гравців зі світом, спустошеним війною та загадковою епідемією.\n\n🔗 <a href=\"https://playua.net/novyj-tyzer-blight-survival-prodemonstruvav-voroguyuchi-frakcziyi-ta-svit-gry/\">PlayUA</a> · #ігри",
+    "kind": "photo",
+    "link": "https://playua.net/novyj-tyzer-blight-survival-prodemonstruvav-voroguyuchi-frakcziyi-ta-svit-gry/",
+    "orig": "Новий тизер Blight: Survival продемонстрував ворогуючі фракції та світ гри"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10362,7 +10368,8 @@
   "games|PlayUA|https://playua.net/feed/": [
    1797406298.7629366,
    1797410474.1733074,
-   1797422493.8679574
+   1797422493.8679574,
+   1797480184.3244586
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
    1797415334.9573522,
@@ -10426,9 +10433,9 @@
    1797415337.07109
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1797392110.26541,
    1797404583.5232806,
-   1797417316.4419498
+   1797417316.4419498,
+   1797480180.0978947
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1797382931.513606,
@@ -10922,6 +10929,7 @@
   "2c7b3111701b0646": 1796376969.7072368,
   "2c92ebf1257fcbd0": 1797269457.2394373,
   "2c93c525f65e4924": 1797064370.5653121,
+  "2cb89a14b5895f69": 1797480180.0978608,
   "2cc28516d6c02d90": 1796508124.282931,
   "2cca6725d8d88ace": 1797406253.9025729,
   "2d09b223ae4834c1": 1797442259.8693404,
@@ -12219,6 +12227,7 @@
   "cb1b36e025026c5e": 1796340683.9388182,
   "cb497f3be88c9548": 1796295694.929488,
   "cb9e12a6aa3edd75": 1796758281.161226,
+  "cba5f1c6e07c2c75": 1797480184.3244252,
   "cbca74359ce40854": 1796756561.7738955,
   "cbd1a88d1a9844c4": 1796755411.4760664,
   "cbd743cc939c5c5c": 1797334402.6167998,
@@ -13915,7 +13924,7 @@
    "Neformat": 6,
    "PC Gamer": 10,
    "Pitchfork": 1,
-   "PlayUA": 7,
+   "PlayUA": 8,
    "Polygon": 19,
    "Product Hunt": 1,
    "Revolver": 1,
@@ -13925,12 +13934,12 @@
    "The Decoder": 12,
    "ThePRP": 3,
    "VGC": 2,
-   "Variety": 17
+   "Variety": 18
   },
   "translators": {
    "DeepL": 18,
    "gemini-flash-latest": 37,
-   "gemini-flash-lite-latest": 81,
+   "gemini-flash-lite-latest": 82,
    "gemma-4-26b-a4b-it": 43,
    "gemma-4-31b-it": 109
   },
@@ -14182,46 +14191,6 @@
    "",
    1797345099.2634728
   ],
-  "q:4 0": [
-   0,
-   "",
-   1797307282.2944825
-  ],
-  "q:4 0 takes": [
-   0,
-   "",
-   1797307281.7675605
-  ],
-  "q:4 0 takes a mechsuit": [
-   0,
-   "",
-   1797307281.23266
-  ],
-  "q:4 0 takes a mechsuit underwater": [
-   0,
-   "",
-   1797307280.7075186
-  ],
-  "q:4 almost": [
-   0,
-   "",
-   1797305487.4341707
-  ],
-  "q:4 almost didn't": [
-   0,
-   "",
-   1797305486.8158486
-  ],
-  "q:4 almost didn't include": [
-   0,
-   "",
-   1797305486.2748845
-  ],
-  "q:4 almost didn't include shipment": [
-   0,
-   "",
-   1797305485.7434237
-  ],
   "q:4a": [
    0,
    "",
@@ -14336,21 +14305,6 @@
    3165340,
    "All Will Rise",
    1795874486.2193863
-  ],
-  "q:almost didn't": [
-   0,
-   "",
-   1797305489.292744
-  ],
-  "q:almost didn't include": [
-   0,
-   "",
-   1797305488.5834882
-  ],
-  "q:almost didn't include shipment": [
-   0,
-   "",
-   1797305487.9665523
   ],
   "q:amazon luna": [
    0,
@@ -14576,6 +14530,11 @@
    1678420,
    "Blade Runner: Enhanced Edition",
    1795597292.9836895
+  ],
+  "q:blight survival": [
+   1774880,
+   "Blight: Survival",
+   1797480182.1542234
   ],
   "q:blizzard": [
    0,
@@ -14811,16 +14770,6 @@
    2344520,
    "Diablo® IV",
    1796175118.652542
-  ],
-  "q:didn't include": [
-   0,
-   "",
-   1797305490.5990338
-  ],
-  "q:didn't include shipment": [
-   0,
-   "",
-   1797305489.9357119
   ],
   "q:dishonored": [
    205100,
@@ -15426,11 +15375,6 @@
    1133520,
    "ICONIC",
    1795095021.3312762
-  ],
-  "q:include shipment": [
-   0,
-   "",
-   1797305491.1550267
   ],
   "q:infinity nikki": [
    3164330,
@@ -16097,26 +16041,6 @@
    "PowerWash Simulator 2",
    1796263313.3391378
   ],
-  "q:preview wuthering": [
-   0,
-   "",
-   1797307278.2066867
-  ],
-  "q:preview wuthering waves": [
-   0,
-   "",
-   1797307277.702504
-  ],
-  "q:preview wuthering waves 4 0": [
-   0,
-   "",
-   1797307277.1697326
-  ],
-  "q:preview wuthering waves 4 0 takes": [
-   0,
-   "",
-   1797307276.6422079
-  ],
   "q:prisoner's vigil": [
    0,
    "",
@@ -16486,11 +16410,6 @@
    0,
    "",
    1797415283.785592
-  ],
-  "q:shipment": [
-   0,
-   "",
-   1797305491.8569753
   ],
   "q:showmaker": [
    665920,
@@ -16961,21 +16880,6 @@
    3513350,
    "Wuthering Waves",
    1797307280.2037132
-  ],
-  "q:wuthering waves 4 0": [
-   0,
-   "",
-   1797307279.7117906
-  ],
-  "q:wuthering waves 4 0 takes": [
-   0,
-   "",
-   1797307279.2082865
-  ],
-  "q:wuthering waves 4 0 takes a mechsuit": [
-   0,
-   "",
-   1797307278.7080176
   ],
   "q:y2k": [
    5166490,
@@ -17893,6 +17797,14 @@
   [
    1797478464.829619,
    "Everything we know about Exodus, the space RPG from former Mass Effect devs"
+  ],
+  [
+   1797480180.0978625,
+   "Javier Bardem’s ‘The Beloved’ and Cannes Winner ‘Minotaur’ to Bookend India’s Ajanta-Ellora Festival (EXCLUSIVE)"
+  ],
+  [
+   1797480184.3244264,
+   "Новий тизер Blight: Survival продемонстрував ворогуючі фракції та світ гри"
   ]
  ],
  "titles_uk": [
@@ -18703,6 +18615,14 @@
   [
    1797478464.8296201,
    "Космічна RPG Exodus від ветеранів BioWare вийде 7 квітня 2027 року"
+  ],
+  [
+   1797480180.097863,
+   "Фільми з Хав'єром Бардемом та Андрієм Звягінцевим відкриють і закриють кінофестиваль AIFF в Індії"
+  ],
+  [
+   1797480184.3244276,
+   "Новий тизер Blight: Survival продемонстрував ворогуючі фракції та світ гри"
   ]
  ],
  "ukrainian": {
@@ -21287,7 +21207,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797476530.1916327,
+  "last_check": 1797480193.1892943,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
