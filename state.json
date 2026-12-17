@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797525096.645347
+  }
+ },
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797519837.919785,
@@ -53,19 +60,6 @@
   ]
  },
  "post_log": [
-  [
-   1796832320.9734254,
-   8271,
-   "💾",
-   "Посібник із заробітку за допомогою ШІ від XiaomingX",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/XiaomingX/ai-money-maker-handbook",
-    "orig": "XiaomingX/ai-money-maker-handbook"
-   }
-  ],
   [
    1796834187.8967874,
    8272,
@@ -9378,7 +9372,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Персонаж Sandy стане геєм або бісексуалом у сиквелі Romy &amp; Michele 2: про це домовилися Алан Каммінг та сценарист</b>\n\nЧерез 30 років одна з найулюбленіших ролей Алана Каммінга отримає романтичне продовження у фільмі «Ромі та Мішель 2». Актор, двічі номінований на «Золотий глобус», який у сиквелі знову втілює роль успішного винахідника Сенді Фрінка, сказав сценаристу Робіну Шиффу, що волів би, аби його персонаж у продовженні був «геєм або бісексуалом», що…\n\n🔗 <a href=\"https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/",
     "orig": "Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”"
@@ -9816,7 +9809,12 @@
    "Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1",
    "Mezha",
    {
-    "also": [],
+    "also": [
+     [
+      "Product Hunt",
+      "https://www.producthunt.com/products/google"
+     ]
+    ],
     "caption": "🤖 <b>Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1</b>\n\nGoogle випустила голосові моделі Gemini Live 1 і Live Duplex 1. Duplex 1 не чекає завершення репліки, а продовжує слухати користувача й стежити за камерою або екраном під час власної відповіді. Модель уже доступна розробникам, тоді як оновлена Gemini Live 1 поступово з&#x27;являється у мобільному застосунку.\n\n🔗 <a href=\"https://mezha.ua/news/gemini-live-duplex-1-318336/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/gemini-live-duplex-1-318336/",
@@ -10228,6 +10226,20 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-17/ai-cyberattacks-among-top-threats-facing-ireland-minister-says",
     "orig": "AI Cyberattacks Among Top Threats Facing Ireland, Minister Says"
    }
+  ],
+  [
+   1797525101.542059,
+   9055,
+   "💾",
+   "Модери знову випередили NVIDIA: Reflex 2 підтримуватиме Frame Warp у всіх іграх з DirectX 12",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "💾 <b>Модери знову випередили NVIDIA: Reflex 2 підтримуватиме Frame Warp у всіх іграх з DirectX 12</b>\n\nNVIDIA знадобилося майже два роки, щоб випустити Reflex 2, а модерам — менш як тиждень, щоб вийти за межі офіційної підтримки. Новий аддон для ReShade під назвою Reflex2Warp обіцяє ввімкнути технологію Frame Warp у будь-якій грі на DirectX 12 з підтримкою DLSS.\n\n🔗 <a href=\"https://itc.ua/ua/novini/reflex2warp-mod-nvidia-reflex-2-frame-warp-directx-12/\">ITC.ua</a> · #софт",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/reflex2warp-mod-nvidia-reflex-2-frame-warp-directx-12/",
+    "orig": "Модери знову випередили NVIDIA: Reflex 2 підтримуватиме Frame Warp у всіх іграх з DirectX 12"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10482,7 +10494,8 @@
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797440494.9129736,
-   1797521495.7872717
+   1797521495.7872717,
+   1797525101.5422838
   ],
   "software|Mezha|https://mezha.ua/feed/": [
    1797445886.8220391,
@@ -10823,6 +10836,7 @@
   "26b0c641d5580b6f": 1796349848.3917933,
   "26b4e36e0cad114a": 1796461254.1215973,
   "26bada40101cc7bb": 1796729894.2167854,
+  "26d6ed0bf07b48e1": 1797525101.542237,
   "26fead9bb0d7b36b": 1796940057.7860734,
   "271f539b8e066524": 1797395602.19416,
   "27200d81b3e3263b": 1797154293.8027558,
@@ -10990,6 +11004,7 @@
   "3a21b04ed166d65b": 1796839261.3135087,
   "3a794b64c6970cc2": 1797082256.5652924,
   "3a8053a45b00673f": 1796459514.8873749,
+  "3a828f83d3420d77": 1797525083.0466228,
   "3a9a5773fc52176a": 1797501722.314862,
   "3ac49f4c658fc4cc": 1796907692.5280778,
   "3ad12c811db25fac": 1796880758.3843105,
@@ -11065,6 +11080,7 @@
   "445a1fb77d1915c6": 1796677252.9219785,
   "445dd2ac04860db9": 1796400056.195725,
   "4477b70d0184a682": 1797043104.7972345,
+  "4485a8869567d460": 1797525083.0466228,
   "4487aaec5e0aa484": 1796700680.5839763,
   "44b16bb075ef06aa": 1796328055.938683,
   "44d02457c5056046": 1796933120.6244469,
@@ -11291,6 +11307,7 @@
   "6113d2f35cfb7b6d": 1796603091.5660024,
   "612895449b6ff48e": 1796873635.5288959,
   "614017e5a0641d55": 1796338979.3354683,
+  "614345acdbe74480": 1797525083.0466228,
   "61499953af80ece0": 1796778124.4528692,
   "615bf1d20ece82ba": 1797346973.169401,
   "61b0602c947fcaf2": 1797012082.6538846,
@@ -11471,6 +11488,7 @@
   "76a68ecebb59a175": 1796866255.8289676,
   "76bc451fe5cb24a0": 1796437971.92475,
   "76dc72eb832fdf1f": 1796844654.0804853,
+  "76fdc510528240b3": 1797525083.0466228,
   "76fde05a2b6ca9d4": 1796833858.5035892,
   "77083b63a8237183": 1796976097.0978522,
   "77249644fe3d74ab": 1796428899.4632602,
@@ -11877,6 +11895,7 @@
   "a6f9e4f9d0970401": 1797256858.6507392,
   "a740bb6889959ae3": 1796483056.7476158,
   "a760bdf224d238bc": 1797426371.598725,
+  "a797a71cd4a7d30c": 1797525100.819505,
   "a7be7d75f4f1b27b": 1797346919.963065,
   "a7e93e3842061bd9": 1797125800.3779793,
   "a7f0eb506521f320": 1796436157.1850936,
@@ -12219,6 +12238,7 @@
   "d1aa340a643527c9": 1797269481.520487,
   "d1af59225f55e923": 1796324455.6160934,
   "d1b6720883f022e4": 1796319230.2339528,
+  "d1b82a92c3ada2e1": 1797525083.0466228,
   "d1e119e6fb508f8a": 1797341457.0535436,
   "d209b45e06411b8a": 1796843043.8283699,
   "d214c7a2d6f1334f": 1797215456.7133067,
@@ -12379,7 +12399,6 @@
   "e44cf5092a14ec5e": 1796402044.3747506,
   "e4965ae617654fd5": 1796850055.0421255,
   "e4a3f9f9ba067cbe": 1797341479.385828,
-  "e4b5b7cf153ec7da": 1796315464.9284837,
   "e4be4183d75a596f": 1796970653.3082497,
   "e4c8a61407cbf68b": 1797055333.9780688,
   "e4eed50166682dc9": 1797028429.9030843,
@@ -13056,7 +13075,7 @@
   ],
   "artists_checked": 1797519841.3318672,
   "blocked_until": 1797518027.083201,
-  "cursor": 66,
+  "cursor": 76,
   "digest_week": "2026-W50",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13814,12 +13833,12 @@
   "filtered": {
    "/Film": 12,
    "Bloomberg": 25,
-   "Deadline": 12,
+   "Deadline": 13,
    "Eurogamer": 2,
    "GameSpot": 3,
    "GamesIndustry.biz": 2,
    "IGN": 9,
-   "Insider Gaming": 19,
+   "Insider Gaming": 21,
    "Metal Hammer (Louder)": 3,
    "PC Gamer": 3,
    "PlayUA": 1,
@@ -13827,8 +13846,8 @@
    "Rock Paper Shotgun": 3,
    "The Decoder": 2,
    "ThePRP": 1,
-   "VGC": 10,
-   "Variety": 12
+   "VGC": 11,
+   "Variety": 13
   },
   "sources": {
    "/Film": 12,
@@ -13844,7 +13863,7 @@
    "GitHub Trending": 16,
    "Hugging Face": 3,
    "IGN": 9,
-   "ITC.ua": 37,
+   "ITC.ua": 38,
    "IndieWire": 7,
    "Insider Gaming": 12,
    "Kerrang!": 2,
@@ -16560,8 +16579,7 @@
  },
  "tag_hints": {
   "Mezha": [
-   "anthropic",
-   "claude",
+   "bosch",
    "dlss 5",
    "megogo",
    "microsoft",
@@ -17401,6 +17419,10 @@
   [
    1797523425.6143322,
    "AI Cyberattacks Among Top Threats Facing Ireland, Minister Says"
+  ],
+  [
+   1797525101.5422394,
+   "Модери знову випередили NVIDIA: Reflex 2 підтримуватиме Frame Warp у всіх іграх з DirectX 12"
   ]
  ],
  "titles_uk": [
@@ -18203,6 +18225,10 @@
   [
    1797523425.614333,
    "Міністр Ірландії назвав кібератаки за допомогою ШІ однією з головних загроз"
+  ],
+  [
+   1797525101.5422406,
+   "Модери знову випередили NVIDIA: Reflex 2 підтримуватиме Frame Warp у всіх іграх з DirectX 12"
   ]
  ],
  "ukrainian": {
