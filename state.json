@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797494479.3133464
+  }
+ },
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797489081.792803,
@@ -44,43 +51,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 07:06 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-17 08:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 2
+   "gemini-flash-latest": 3,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796803299.557185,
-   8239,
-   "🤖",
-   "Microsoft: «Людство втратило контроль над ШІ», агенти вигадали власну мову",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/microsoft-lyudstvo-vtratylo-kontrol-nad-shi/",
-    "orig": "Microsoft: «Людство втратило контроль над ШІ», агенти вигадали власну мову"
-   }
-  ],
-  [
-   1796803307.2337034,
-   8240,
-   "🎬",
-   "272,5 млн переглядів за добу – трейлер нового \"Людини-павука\" встановив рекорд серед мультфільмів",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/spider-man-beyond-the-spider-verse-record-318063/",
-    "orig": "272,5 млн переглядів за добу – трейлер нового \"Людини-павука\" встановив рекорд серед мультфільмів"
-   }
-  ],
   [
    1796805384.2959225,
    8241,
@@ -9352,7 +9334,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>ШІ-сервер замість бойлера: Superheat повернулась з новим шаленим прототипом</b>\n\nСтартап Superheat представив ШІ-сервер I2C з двома RTX 4090, у якому тепло від інференсу ШІ-моделей гріє воду, а обчислювальні потужності можна продавати.\n\n🔗 <a href=\"https://itc.ua/ua/novini/superheat-i2c-bojler-rtx-4090-shi-server/\">ITC.ua</a> · #ШІ",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/superheat-i2c-bojler-rtx-4090-shi-server/",
     "orig": "ШІ-сервер замість бойлера: Superheat повернулась з новим шаленим прототипом"
@@ -9366,7 +9347,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Винищувач Mirage 2000D вперше злетів із ШІ</b>\n\nФранцузький винищувач Mirage 2000D уперше піднявся в небо з ШІ на борту, але керував не літаком, а маршрутом. Тест, який ВПС Франції провели 8 грудня, перевіряв програму, що прокладає найбезпечніший шлях крізь ворожу протиповітряну оборону. Це перший крок до того, щоб пілот із французького Rafale міг летіти разом із бойовим дроном.\n\n🔗 <a href=\"https://itc.ua/ua/novini/vynyshhuvach-mirage-2000d-vpershe-zletiv-iz-shi/\">ITC.ua</a> · #ШІ",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/vynyshhuvach-mirage-2000d-vpershe-zletiv-iz-shi/",
     "orig": "Винищувач Mirage 2000D вперше злетів із ШІ"
@@ -10217,6 +10197,34 @@
     "link": "https://ain.ua/2026/12/16/inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom/",
     "orig": "Інженер доручив ШІ навчатися замість нього й отримав диплом: як відреагували в університеті"
    }
+  ],
+  [
+   1797494659.4827645,
+   9019,
+   "💾",
+   "Шукайте все за допомогою Context.dev",
+   "Product Hunt",
+   {
+    "also": [],
+    "caption": "💾 <b>Шукайте все за допомогою Context.dev</b>\n\nЄдиний API для вебу, наукових статей, новин, людей та компаній\n\n🔗 <a href=\"https://www.producthunt.com/products/context-dev\">Product Hunt</a> · #софт",
+    "kind": "text",
+    "link": "https://www.producthunt.com/products/context-dev",
+    "orig": "Search Everything by Context.dev"
+   }
+  ],
+  [
+   1797494698.8355517,
+   9020,
+   "🎬",
+   "Хірокадзу Корееда зняв документалку про прощальний тур Arashi для Prime Video",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Хірокадзу Корееда зняв документалку про прощальний тур Arashi для Prime Video</b>\n📖 <a href=\"https://telegra.ph/Hіrokadzu-Koreeda-znyav-dokumentalku-pro-proshchalnij-tur-Arashi-dlya-Prime-Video-12-17\">Читати повністю українською</a>\n\nНа Prime Video вийшов документальний фільм 5 – Our Time as Arashi про фінальний тур культового японського попгурту Arashi, знятий лауреатом «Золотої пальмової гілки» Хірокадзу Кореедою разом із Кохеєм Іманакою та Мамі Сунадою. Стрічка показує залаштунки прощання колективу зі сценою після понад 25 років активної діяльності.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698/\">Variety</a> · #кіно_і_серіали #Arashi #PrimeVideo",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698/",
+    "orig": "Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi’s Farewell Tour in Prime Video Documentary: ‘A Truly Precious Opportunity’ (EXCLUSIVE)"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10377,9 +10385,9 @@
    1797415337.07109
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1797404583.5232806,
    1797417316.4419498,
-   1797480180.0978947
+   1797480180.0978947,
+   1797494698.835805
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1797465949.3137348,
@@ -10485,7 +10493,7 @@
    1797463872.152872
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
-   1797363159.7434707
+   1797494659.4830213
   ]
  },
  "seen": {
@@ -11004,6 +11012,7 @@
   "3d11ad9fcdc16faa": 1796911432.6743402,
   "3d36a55a94e34dae": 1797021056.695262,
   "3d3fe644468419b9": 1796497522.2925386,
+  "3d74026ba169ac87": 1797494698.8357594,
   "3d9c80c9a70970fb": 1796358626.426123,
   "3def475be658213e": 1796572933.7552192,
   "3e0bd26e72186154": 1796356979.4703693,
@@ -11235,6 +11244,7 @@
   "5a9fe601b12d97f5": 1796641391.3562949,
   "5adcdf7e6eefe9c6": 1797332897.1994112,
   "5af096ce7060882b": 1797355867.7189624,
+  "5b204e06c4aea062": 1797494659.482969,
   "5b3d3230d8d1af62": 1796688146.7715275,
   "5b4da393c00d1833": 1796806853.54604,
   "5b56b2cb23925f0d": 1796927455.00093,
@@ -11877,7 +11887,6 @@
   "a7ef3ba30fa9c8df": 1796293867.7697716,
   "a7f0eb506521f320": 1796436157.1850936,
   "a80cc5a2e0054f00": 1796405481.076789,
-  "a83362f781325bf3": 1796284913.5841599,
   "a8383750ecdf8ad6": 1796475655.0328786,
   "a853d42df38c6cff": 1797233621.6902082,
   "a861cd7ad38c0bce": 1796918583.6143987,
@@ -12253,7 +12262,6 @@
   "d5dd464f11aa4c08": 1797372200.2634878,
   "d5fc3fdc7c1f940a": 1797478464.8296177,
   "d6218d30341626ae": 1797030155.765867,
-  "d62b2158ae094de7": 1796284883.9825785,
   "d6616ce5e5e3374c": 1797059079.5606048,
   "d664b5a459f3111e": 1796382306.1654685,
   "d69a91dcaecf3340": 1796758404.5561814,
@@ -13868,7 +13876,7 @@
    "Pitchfork": 1,
    "PlayUA": 8,
    "Polygon": 19,
-   "Product Hunt": 1,
+   "Product Hunt": 2,
    "Revolver": 1,
    "Rock Paper Shotgun": 6,
    "SteamDB": 1,
@@ -13876,14 +13884,14 @@
    "The Decoder": 12,
    "ThePRP": 3,
    "VGC": 2,
-   "Variety": 20
+   "Variety": 21
   },
   "translators": {
    "DeepL": 18,
-   "gemini-flash-latest": 38,
+   "gemini-flash-latest": 41,
    "gemini-flash-lite-latest": 88,
    "gemma-4-26b-a4b-it": 47,
-   "gemma-4-31b-it": 110
+   "gemma-4-31b-it": 111
   },
   "week": "2026-W51"
  },
@@ -16766,14 +16774,13 @@
  },
  "tag_hints": {
   "Mezha": [
-   "adobe",
+   "anna's archive",
    "apple",
    "broadcom",
    "gemini",
    "google",
    "micron",
    "nvidia",
-   "photoshop",
    "spacex",
    "анімаційні серіали",
    "безпілотники",
@@ -16787,28 +16794,20 @@
    "оперативна пам'ять",
    "освіта",
    "пентагон",
+   "піратство",
    "софт",
    "суд",
    "сша",
    "технології",
    "україна",
-   "штучний інтелект"
+   "штучний інтелект",
+   "інтернет"
   ]
  },
- "telegraph": [],
+ "telegraph": [
+  1797494698.2733815
+ ],
  "titles": [
-  [
-   1797319948.5819895,
-   "Nick Gehlfuss Talks Bill’s Dark Turn On ‘CIA’; Remembers ‘Chicago Med’ Co-Star Marlyne Barrett"
-  ],
-  [
-   1797321828.2811515,
-   "‘Adolescence’ Creator Jack Thorne Issues Rallying Cry For BBC Amid Funding Chaos: “The Best Intervention In The History Of Television”"
-  ],
-  [
-   1797321830.3392644,
-   "Заміна Мортенсена: як виглядає новий Араґорн в «Полюванні на Ґолума»"
-  ],
   [
    1797323482.5085258,
    "ШІ забрав роботу вже в Україні: геймстудія відмовилася від програмістів"
@@ -17604,21 +17603,17 @@
   [
    1797492692.135771,
    "Інженер доручив ШІ навчатися замість нього й отримав диплом: як відреагували в університеті"
+  ],
+  [
+   1797494659.482971,
+   "Search Everything by Context.dev"
+  ],
+  [
+   1797494698.8357613,
+   "Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi’s Farewell Tour in Prime Video Documentary: ‘A Truly Precious Opportunity’ (EXCLUSIVE)"
   ]
  ],
  "titles_uk": [
-  [
-   1797319948.5819905,
-   "Нік Гелфусс розповів про розвиток Білла в CIA та згадав Марлін Барретт"
-  ],
-  [
-   1797321828.2811525,
-   "Творець Adolescence Джек Торн закликав уряд захистити BBC"
-  ],
-  [
-   1797321830.3392656,
-   "Заміна Мортенсена: як виглядає новий Араґорн в «Полюванні на Ґолума»"
-  ],
   [
    1797323482.5085268,
    "ШІ забрав роботу вже в Україні: геймстудія відмовилася від програмістів"
@@ -18414,6 +18409,14 @@
   [
    1797492692.135772,
    "Інженер доручив ШІ навчатися замість нього й отримав диплом: як відреагували в університеті"
+  ],
+  [
+   1797494659.4829717,
+   "Шукайте все за допомогою Context.dev"
+  ],
+  [
+   1797494698.8357623,
+   "Хірокадзу Корееда зняв документалку про прощальний тур Arashi для Prime Video"
   ]
  ],
  "ukrainian": {
@@ -21001,7 +21004,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797491151.654826,
+  "last_check": 1797494707.9742641,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
