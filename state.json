@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1797498092.6014357
+  }
+ },
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797496297.932651,
@@ -41,70 +48,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 08:05 UTC",
+  "at": "2026-12-17 09:09 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-latest",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 3,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796805384.2959225,
-   8241,
-   "🎮",
-   "У мережу витекли скриншоти Injustice 3 напередодні The Game Awards",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/injustice-3-screenshots-leak-ahead-of-the-game-awards/",
-    "orig": "Injustice 3 Screenshots Leak Ahead Of The Game Awards"
-   }
-  ],
-  [
-   1796805470.8677957,
-   8242,
-   "🎮",
-   "South of Midnight отримає серіальну адаптацію від компанії подружжя Обама",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
-    "orig": "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions"
-   }
-  ],
-  [
-   1796806874.2321131,
-   8243,
-   "🎮",
-   "GTA 6 тепер можна запускати на телевізорах Samsung без консолі",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/gta-6-samsung-tv-streaming-318064/",
-    "orig": "GTA 6 тепер можна запускати на телевізорах Samsung без консолі"
-   }
-  ],
-  [
-   1796806878.7540498,
-   8244,
-   "🎮",
-   "Консолі були готові, проблеми виникли в Steam. Як Pushka Studios вперше самостійно видала свою гру",
-   "DOU Gamedev",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://gamedev.dou.ua/articles/pushka-studios-self-publishing/",
-    "orig": "Консолі були готові, проблеми виникли в Steam. Як Pushka Studios вперше самостійно видала свою гру"
-   }
-  ],
   [
    1796808684.4690847,
    8245,
@@ -9376,7 +9331,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>Windows 11 отримала оновлене вікно &quot;Виконати&quot; – ось як його увімкнути</b>\n\nУ Windows 11 з&#x27;явилося оновлене вікно &quot;Виконати&quot; зі сучасним дизайном, що відповідає іншим елементам операційної системи, швидшим запуском та вищою продуктивністю. Розповідаємо, як його ввімкнути.\n\n🔗 <a href=\"https://mezha.ua/news/windows-11-new-run-windows-is-already-here-318315/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/windows-11-new-run-windows-is-already-here-318315/",
     "orig": "Windows 11 отримала оновлене вікно \"Виконати\" – ось як його увімкнути"
@@ -9390,7 +9344,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>Гонка за контроль над ШІ триватиме менше року, за словами колишнього директора з кібербезпеки</b>\n\nЙдеться про місяці, а не про роки\n\n🔗 <a href=\"https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says\">Bloomberg</a> · #ШІ",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says",
     "orig": "The Race to Control AI Has Less Than A Year Left, Ex-Cyber Director Says"
@@ -10241,6 +10194,34 @@
     "link": "https://mezha.ua/news/gemini-live-duplex-1-318336/",
     "orig": "Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1"
    }
+  ],
+  [
+   1797498175.5727472,
+   9023,
+   "🎬",
+   "Стрімінговий підрозділ JioStar вийде на глобальний ринок",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🎬 <b>Стрімінговий підрозділ JioStar вийде на глобальний ринок</b>\n\nКомпанія JioStar India планує протягом наступних двох років вийти на всі основні світові ринки. Стратегія спрямована на задоволення попиту на індійський розважальний контент серед діаспори.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-17/ambani-s-streaming-unit-to-widen-global-net-as-diaspora-tunes-in\">Bloomberg</a> · #кіно_і_серіали #JioStar",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/ambani-s-streaming-unit-to-widen-global-net-as-diaspora-tunes-in",
+    "orig": "Ambani’s Streaming Unit to Widen Global Net as Diaspora Tunes In"
+   }
+  ],
+  [
+   1797498543.7190726,
+   9024,
+   "🎬",
+   "Колишній керівник TikTok у Європі очолить комерційний підрозділ компанії на глобальному рівні",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Колишній керівник TikTok у Європі очолить комерційний підрозділ компанії на глобальному рівні</b>\n\nКолишній керівник TikTok Europe Стюарт Флінт призначений комерційним директором студії The News Agents Global. Флінт приступить до виконання обов’язків у лютому, замінивши на цій посаді Майка Гордона, який піде у відставку після 18 років роботи, але залишиться у складі ради директорів та виконуватиме функції виконавчого радника генерального директора Саймона Піттса.\n\n🔗 <a href=\"https://deadline.com/2026/12/global-chief-commercial-officer-stuart-flint-tiktok-europe-1237252964/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/global-chief-commercial-officer-stuart-flint-tiktok-europe-1237252964/",
+    "orig": "Former TikTok Europe Boss To Run Commercial For Global"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10367,12 +10348,10 @@
    1797481950.0214531
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
-   1797458579.392129
+   1797458579.392129,
+   1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797408227.3668191,
-   1797410028.777998,
-   1797411707.7098877,
    1797413727.1312714,
    1797458590.2195222,
    1797462210.4044936,
@@ -10384,7 +10363,8 @@
    1797474765.4328735,
    1797476489.8129463,
    1797489073.3662117,
-   1797491143.2820916
+   1797491143.2820916,
+   1797498543.7193594
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797496294.1305437
@@ -10942,7 +10922,6 @@
   "32989bcc647fbc30": 1797229942.0560987,
   "32a171194b54ad83": 1797366662.6512523,
   "32a1d8c5de00442d": 1797219070.8686395,
-  "3303084b4ce3153f": 1796288472.39044,
   "33333695e0e2f72e": 1796486476.2154138,
   "333653ce1df1ec31": 1797158033.194282,
   "333c3386fc5186b3": 1796378479.7773888,
@@ -11046,6 +11025,7 @@
   "4006d10608100a50": 1796614260.2743967,
   "4031b758c5289baf": 1796891634.8988104,
   "405378eba472320d": 1796412654.1656137,
+  "405801d3c1fa8d39": 1797498099.755789,
   "4098de5f961160ac": 1796900489.0126758,
   "40c9b773789f35f0": 1796981514.0547705,
   "40d03ad0c0ff797e": 1796360455.1441374,
@@ -11281,6 +11261,7 @@
   "5dabc24364a0e9dc": 1796691798.9752138,
   "5dd98d2280d70950": 1797195660.9028444,
   "5e0aef6b088118d9": 1797355867.7189624,
+  "5e126a8c2aaaf02d": 1797498543.7193124,
   "5e14f42be5fcb145": 1797116532.4776535,
   "5e1612b9430b0e71": 1796974412.4911594,
   "5e23b7ef4579917a": 1796394657.1785426,
@@ -11335,6 +11316,7 @@
   "63d1345ea806cbe8": 1797260549.4146783,
   "63d1aa55c6b5ea4d": 1796522453.4245553,
   "63e8b33fb93ea66e": 1796700716.6901307,
+  "6403d4b783061dd9": 1797498056.621836,
   "6426decba2ef7b96": 1797008640.7846172,
   "64356e0417a7a36a": 1796328081.5946927,
   "643c03b32c439b6d": 1797465681.204514,
@@ -11488,7 +11470,6 @@
   "760842170578a578": 1797093052.010336,
   "760932b1add238fc": 1796981493.6154578,
   "763a8ca18930b116": 1797454963.7666929,
-  "7651b8c6c555147f": 1796288634.2480078,
   "76608378b6647553": 1797366800.5184052,
   "7677d408ff276a10": 1797483738.4591525,
   "76a68ecebb59a175": 1796866255.8289676,
@@ -12202,7 +12183,6 @@
   "cc07340ec8736ffc": 1796414454.5822542,
   "cc1053bc49090bb4": 1796364138.0148375,
   "cc12d487100593d6": 1796304770.9823575,
-  "cc5975cf77ca8924": 1796288459.9921045,
   "cc91904f42b52f82": 1796808657.0623143,
   "cca2abf4a7978445": 1796401860.93881,
   "ccadb5c786f51812": 1796740284.3917882,
@@ -12323,7 +12303,6 @@
   "daecb813018faea0": 1796754653.3880837,
   "daf0d54dece24e32": 1797017463.5239642,
   "db246bd646318d13": 1796974280.0244863,
-  "db5df2a372e56d00": 1796288480.5378942,
   "db752c00528861b0": 1796384028.6094036,
   "db9c894064d246ff": 1796981452.9916527,
   "dbb2285f26a4166a": 1796360601.7810378,
@@ -12519,7 +12498,6 @@
   "f10f6ce4d0694bc9": 1797485591.4482481,
   "f1162e2aec657c0f": 1796965280.692274,
   "f151c99e73f28119": 1796797954.6181605,
-  "f15c678ed7b3d97f": 1796288472.0586424,
   "f18118c7761b529b": 1797296521.8996973,
   "f1afe314bfbba187": 1796594544.1372242,
   "f1bf6547dee40cf9": 1797338244.1865082,
@@ -12596,6 +12574,7 @@
   "f817c4cde6cc01ec": 1797096655.223323,
   "f8379d7aed8f9bd8": 1796643274.3760428,
   "f8609bc8691f90da": 1797024654.6489935,
+  "f8ec102b072334af": 1797498175.5729744,
   "f929266af2851f87": 1797282054.3892636,
   "f933c448b110b9d7": 1796794313.047247,
   "f991dd82d59c081e": 1796389564.7599175,
@@ -13856,7 +13835,7 @@
    "Metal Hammer (Louder)": 3,
    "PC Gamer": 2,
    "PlayUA": 1,
-   "Polygon": 33,
+   "Polygon": 34,
    "Rock Paper Shotgun": 1,
    "The Decoder": 2,
    "ThePRP": 1,
@@ -13867,9 +13846,9 @@
    "/Film": 12,
    "AIN.ua": 7,
    "Blabbermouth": 9,
-   "Bloomberg": 28,
+   "Bloomberg": 29,
    "DOU Gamedev": 4,
-   "Deadline": 48,
+   "Deadline": 49,
    "Digital Foundry": 1,
    "Distorted Sound": 5,
    "Eurogamer": 2,
@@ -13901,9 +13880,9 @@
    "Variety": 21
   },
   "translators": {
-   "DeepL": 18,
+   "DeepL": 20,
    "gemini-flash-latest": 41,
-   "gemini-flash-lite-latest": 88,
+   "gemini-flash-lite-latest": 89,
    "gemma-4-26b-a4b-it": 47,
    "gemma-4-31b-it": 111
   },
@@ -16829,14 +16808,6 @@
  ],
  "titles": [
   [
-   1797325303.3579538,
-   "Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas"
-  ],
-  [
-   1797325307.114268,
-   "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року"
-  ],
-  [
    1797327074.2323737,
    "Хакери викрали майже $9 млрд у криптовалюті у 2026 році: як ШІ пришвидшує кібератаки"
   ],
@@ -17631,17 +17602,17 @@
   [
    1797496296.099114,
    "Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1"
+  ],
+  [
+   1797498175.572976,
+   "Ambani’s Streaming Unit to Widen Global Net as Diaspora Tunes In"
+  ],
+  [
+   1797498543.719314,
+   "Former TikTok Europe Boss To Run Commercial For Global"
   ]
  ],
  "titles_uk": [
-  [
-   1797325303.3579545,
-   "Paradise City придбала права на норвезьку комедію Small Talk"
-  ],
-  [
-   1797325307.114269,
-   "Вайбкодинг, френдслоп, закриття студій та GTA VI. Головні ігрові тренди 2026 року"
-  ],
   [
    1797327074.2323747,
    "Хакери викрали майже $9 млрд у криптовалюті у 2026 році: як ШІ пришвидшує кібератаки"
@@ -18437,6 +18408,14 @@
   [
    1797496296.0991147,
    "Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1"
+  ],
+  [
+   1797498175.5729768,
+   "Стрімінговий підрозділ JioStar вийде на глобальний ринок"
+  ],
+  [
+   1797498543.719315,
+   "Колишній керівник TikTok у Європі очолить комерційний підрозділ компанії на глобальному рівні"
   ]
  ],
  "ukrainian": {
@@ -21024,7 +21003,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797494707.9742641,
+  "last_check": 1797498552.5974069,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
