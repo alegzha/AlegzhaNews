@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797476479.5735667
+  }
+ },
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797474767.0102165,
@@ -44,44 +51,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 02:32 UTC",
+  "at": "2026-12-17 03:02 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796783622.9609175,
-   8215,
-   "🤘",
-   "Йорн Ланде представив ретроспективний альбом Return Of The Jorniverse",
-   "Blabbermouth",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://blabbermouth.net/reviews/return-of-the-jorniverse",
-    "orig": "Return Of The Jorniverse"
-   }
-  ],
-  [
-   1796783679.1543214,
-   8216,
-   "🎮",
-   "Помер Френк Міллер, автор Batman: The Dark Knight Returns",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
-    "orig": "Frank Miller, creator of Batman: The Dark Knight Returns, has died"
-   }
-  ],
   [
    1796785342.8764465,
    8217,
@@ -9428,7 +9408,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Витік іграшок Avengers: Doomsday натякає на відомий сюжет про Doctor <a href=\"https://store.steampowered.com/app/379720/\">Doom</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/379720/\">DOOM</a> — 621,00₴\n\nДрузі не дозволяють ворогам відправляти своїх колишніх у пекло\n\n🔗 <a href=\"https://www.polygon.com/avengers-doomsday-latverian-witches/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/avengers-doomsday-latverian-witches/",
     "orig": "Avengers: Doomsday Toy Leak Ties Back to This Infamous Doctor Doom Story"
@@ -9442,7 +9421,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Passenger — нова безкоштовна open-source IDE для C# та .NET</b>\n\nPassenger — це безкоштовна IDE з відкритим кодом під ліцензією MIT для C# та .NET. Інструмент має вбудований дебаггер, профайлер та Hot Reload, підтримує .NET 11 і C# 15. Програма працює на Windows, macOS та Linux і не потребує облікових записів чи ліцензійних ключів.\n\n🔗 <a href=\"https://github.com/Zaneris/passenger\">GitHub Trending</a> · #софт #Passenger #DotNet",
     "kind": "photo",
     "link": "https://github.com/Zaneris/passenger",
     "orig": "Zaneris/passenger"
@@ -10278,6 +10256,34 @@
     "link": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/",
     "orig": "Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him"
    }
+  ],
+  [
+   1797476489.812833,
+   9000,
+   "🎬",
+   "Сиквел фільму The Housemaid отримав назву The Housemaid’s Secret та дату виходу",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Сиквел фільму The Housemaid отримав назву The Housemaid’s Secret та дату виходу</b>\n\nСтрічка The Housemaid’s Secret вийде у кінотеатрах 17 грудня 2027 року. До своїх ролей повернуться Сідні Свіні та Мікеле Морроне, а режисером знову стане Пол Фіг.\n\n🔗 <a href=\"https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/\">Deadline</a> · #кіно_і_серіали #TheHousemaid #Lionsgate",
+    "kind": "photo",
+    "link": "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
+    "orig": "Everything We Know About ‘The Housemaid’s Secret’ Film So Far"
+   }
+  ],
+  [
+   1797476521.4500258,
+   9001,
+   "🎬",
+   "Як у фільмі Behemoth! використали саунд-дизайн для занурення глядачів",
+   "IndieWire",
+   {
+    "also": [],
+    "caption": "🎬 <b>Як у фільмі Behemoth! використали саунд-дизайн для занурення глядачів</b>\n\nУ фільмі Behemoth! Тоні Гілроя звуковий супровід і музика інтегровані в сюжет ще на етапі сценарію. Головну роль віолончеліста виконав Педро Паскаль, який навчався гри на інструменті, а знімальна група змінила звичний порядок виробництва заради автентичності музичних сцен.\n\n🔗 <a href=\"https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298/\">IndieWire</a> · #кіно_і_серіали #Behemoth #PedroPascal",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298/",
+    "orig": "How ‘Behemoth!’ Used Sound Design to Make Its Audiences Lean Forward — Watch"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10419,7 +10425,8 @@
    1797469653.6534283,
    1797472902.489098,
    1797474682.0890067,
-   1797474765.4328735
+   1797474765.4328735,
+   1797476489.8129463
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797321830.3393064,
@@ -10429,7 +10436,8 @@
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
    1797393971.6881242,
-   1797465895.381086
+   1797465895.381086,
+   1797476521.450234
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1797388430.9718623,
@@ -11099,6 +11107,7 @@
   "41c9cb332c915500": 1796790666.3141148,
   "41cd94cc041eeab5": 1796760061.684406,
   "41d81587906c5391": 1796994400.1047277,
+  "41e2b870e5c48b46": 1797476489.812917,
   "4202d90dffd8dcb1": 1796693517.7979238,
   "4217fe6055b0ed8c": 1796828458.2609634,
   "422cc386062dd368": 1796346328.7477171,
@@ -11161,7 +11170,6 @@
   "4a1e3ad7c277e657": 1796389253.8489823,
   "4a2c25bad2ba9d2c": 1796835669.3484952,
   "4a2cea0230614c7e": 1796767282.4630742,
-  "4a499d27cb88071d": 1796265441.9569895,
   "4a676e8ba7b41135": 1796668258.3697958,
   "4ad01de4d11526ff": 1796782021.7929075,
   "4ae1c5723ab31baf": 1796682652.6053643,
@@ -11278,7 +11286,6 @@
   "58c5925ab40c9fa0": 1796472096.561645,
   "58f082ecc0e70b46": 1797462054.9119391,
   "59024d1540e09334": 1797123872.8045092,
-  "59285571b3fe25fa": 1796265372.0311615,
   "598c355f2853b038": 1797010263.7766643,
   "5997674732cd2f91": 1796301056.8420289,
   "59eaf5243851b0d3": 1797309080.5735624,
@@ -11662,7 +11669,6 @@
   "873da43a636e5bd0": 1797472898.1826944,
   "87456c8537e8b893": 1796749471.9967122,
   "875e5b4b2b92e1dd": 1797233483.7430716,
-  "878ae0ba612daf4f": 1796265322.4894269,
   "87a205fc4d503228": 1796884370.6299136,
   "87e04fc02f810cab": 1797422468.9196956,
   "8805de85d4106e0c": 1796916700.0042605,
@@ -11877,6 +11883,7 @@
   "a287eff7d01a4903": 1797066052.962477,
   "a2b00044801a377b": 1796664654.0223231,
   "a2c59f8c8f7cbd35": 1797015663.5904236,
+  "a2c8277978341662": 1797476521.4501994,
   "a2edd38c7c7d7719": 1796331708.1610568,
   "a2fa55b58da357c7": 1796516100.8416069,
   "a2ffbb8ee2f3d0e5": 1796563852.4769068,
@@ -12636,7 +12643,6 @@
   "f817c4cde6cc01ec": 1797096655.223323,
   "f8379d7aed8f9bd8": 1796643274.3760428,
   "f8609bc8691f90da": 1797024654.6489935,
-  "f91defd215d1f138": 1796265587.3683534,
   "f929266af2851f87": 1797282054.3892636,
   "f933c448b110b9d7": 1796794313.047247,
   "f991dd82d59c081e": 1796389564.7599175,
@@ -13910,7 +13916,7 @@
    "Blabbermouth": 8,
    "Bloomberg": 27,
    "DOU Gamedev": 4,
-   "Deadline": 45,
+   "Deadline": 46,
    "Digital Foundry": 1,
    "Distorted Sound": 5,
    "Eurogamer": 2,
@@ -13919,7 +13925,7 @@
    "Hugging Face": 3,
    "IGN": 7,
    "ITC.ua": 32,
-   "IndieWire": 5,
+   "IndieWire": 6,
    "Insider Gaming": 11,
    "Kerrang!": 1,
    "Lambgoat": 10,
@@ -13944,7 +13950,7 @@
   "translators": {
    "DeepL": 18,
    "gemini-flash-latest": 37,
-   "gemini-flash-lite-latest": 78,
+   "gemini-flash-lite-latest": 80,
    "gemma-4-26b-a4b-it": 43,
    "gemma-4-31b-it": 108
   },
@@ -17036,10 +17042,6 @@
  "telegraph": [],
  "titles": [
   [
-   1797301971.6188505,
-   "How ‘Project Hail Mary’ Found Rocky’s ‘Sonic Soul’ — Watch"
-  ],
-  [
    1797303741.5528033,
    "Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down"
   ],
@@ -17846,13 +17848,17 @@
   [
    1797474765.432829,
    "Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him"
+  ],
+  [
+   1797476489.8129182,
+   "Everything We Know About ‘The Housemaid’s Secret’ Film So Far"
+  ],
+  [
+   1797476521.450201,
+   "How ‘Behemoth!’ Used Sound Design to Make Its Audiences Lean Forward — Watch"
   ]
  ],
  "titles_uk": [
-  [
-   1797301971.6188517,
-   "Звукорежисер Project Hail Mary розповів, як створювали голос Роккі"
-  ],
   [
    1797303741.5528045,
    "Spectrum SportsNet закривається: Los Angeles Lakers шукатимуть новий телеканал"
@@ -18660,6 +18666,14 @@
   [
    1797474765.4328296,
    "ШІ-версія Кларка Гейбла зіграє головну роль у новому серіалі"
+  ],
+  [
+   1797476489.8129184,
+   "Сиквел фільму The Housemaid отримав назву The Housemaid’s Secret та дату виходу"
+  ],
+  [
+   1797476521.4502017,
+   "Як у фільмі Behemoth! використали саунд-дизайн для занурення глядачів"
   ]
  ],
  "ukrainian": {
@@ -21244,7 +21258,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797471642.1242225,
+  "last_check": 1797476530.1916327,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
