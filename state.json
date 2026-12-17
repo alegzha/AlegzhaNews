@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797483675.54637
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797483676.4374819
+  }
+ },
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797481994.8521452,
@@ -44,31 +57,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 04:33 UTC",
+  "at": "2026-12-17 05:02 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796790817.958677,
-   8223,
-   "🎬",
-   "Bad Bunny назвав Білий дім Дональда Трампа «комедійним шоу»",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/bad-bunny-donald-trump-white-house-comedy-show-ice-1237245165/",
-    "orig": "Bad Bunny Calls Donald Trump’s White House A “F***ing Comedy Show” After Using His Music To Promote ICE: “The World Laughs At Them”"
-   }
-  ],
   [
    1796792553.5124443,
    8224,
@@ -9423,7 +9423,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Star Wars: Knights of the Old Republic ледь не вилучили з The Game Awards через витік трейлера</b>\n\nЧерез витік трейлера Star Wars: Knights of the Old Republic ледь не вилучили з програми The Game Awards. Компанії Saber Interactive довелося заплатити за участь, хоча гру позбавили статусу фінального анонсу вечора. Під час шоу Дженніфер Гейл, Алікс Вілтон Реган та Бен Старр представили трейлер і оголосили про повну озвучку головного героя.\n\n🔗 <a href=\"https://insider-gaming.com/star-wars-knights-of-the-old-republic-almost-pulled-the-game-awards/\">Insider Gaming</a> · #ігри #StarWars #SaberInteractive",
     "kind": "photo",
     "link": "https://insider-gaming.com/star-wars-knights-of-the-old-republic-almost-pulled-the-game-awards/",
     "orig": "Star Wars: Knights of the Old Republic Was Almost Pulled From The Game Awards Unless They Paid"
@@ -9437,7 +9436,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>gofiber/fiber</b>\n\n⚡️ Вебфреймворк для Go, натхненний Express і побудований на базі Fasthttp. Розроблений для швидкої розробки з акцентом на продуктивність та нульове виділення пам&#x27;яті. Для роботи потрібна Go версії 1.26 або новішої.\n\n🔗 <a href=\"https://github.com/gofiber/fiber\">GitHub Trending</a> · #софт",
     "kind": "photo",
     "link": "https://github.com/gofiber/fiber",
     "orig": "gofiber/fiber"
@@ -10273,6 +10271,34 @@
     "link": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
     "orig": "Mega Man: Dual Override Gets April 23, 2027 Release Date"
    }
+  ],
+  [
+   1797483681.992553,
+   9008,
+   "🎬",
+   "Режисер Makoto Shinkai анонсував новий аніме-фільм Window Between Us",
+   "IndieWire",
+   {
+    "also": [],
+    "caption": "🎬 <b>Режисер Makoto Shinkai анонсував новий аніме-фільм Window Between Us</b>\n\nРежисер Макто Сінкай спільно з Crunchyroll анонсував свій новий аніме-фільм Window Between Us. Стрічка стане восьмою повнометражною роботою автора та вийде у прокат Японії у 2027 році.\n\n🔗 <a href=\"https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/\">IndieWire</a> · #кіно_і_серіали #Crunchyroll #Toho",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/",
+    "orig": "‘Window Between Us’ First Look: ‘Your Name’ Director Makoto Shinkai Unveils Next Anime Film"
+   }
+  ],
+  [
+   1797483738.45898,
+   9009,
+   "🤘",
+   "Стівен Вілсон вважає, що Pink Floyd переживе Yes завдяки простоті музики",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Стівен Вілсон вважає, що Pink Floyd переживе Yes завдяки простоті музики</b>\n\nСтівен Вілсон припускає, що Pink Floyd матиме триваліший вплив на майбутні покоління, ніж Yes. Музикант пояснює це тим, що Pink Floyd зосереджуються на атмосфері та текстурі, а не на віртуозності. Він підтверджує свою повагу до обох гуртів і зазначає, що працював над їхніми проєктами.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/steven-wilson-says-pink-floyd-will-stand-the-test-of-time-but-yes-might-not-is-he-right\">Metal Hammer (Louder)</a> · #музика #PinkFloyd #Yes",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/steven-wilson-says-pink-floyd-will-stand-the-test-of-time-but-yes-might-not-is-he-right",
+    "orig": "Steven Wilson says Pink Floyd will stand the test of time, but Yes might not. Is he right?"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10425,9 +10451,9 @@
    1797339685.288325
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
-   1797393971.6881242,
    1797465895.381086,
-   1797476521.450234
+   1797476521.450234,
+   1797483681.9927785
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1797388430.9718623,
@@ -10472,12 +10498,12 @@
    1797462363.4101555
   ],
   "music|Metal Hammer (Louder)|https://www.loudersound.com/feeds/all": [
-   1797395556.8710208,
    1797397412.5857463,
    1797467538.664851,
    1797469310.776987,
    1797471448.5584035,
-   1797471633.2401521
+   1797471633.2401521,
+   1797483738.4591992
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1795244826.8845444
@@ -10847,6 +10873,7 @@
   "238de003eea88149": 1796619654.1781383,
   "23932852955c349a": 1797422492.2864184,
   "23d7668b2a25b35e": 1796306539.0617638,
+  "23e8bfc9c2166ea2": 1797483681.99273,
   "241df9a466bb7c2b": 1796308337.9030035,
   "2445e57c922bd73d": 1797022889.2178588,
   "24596662c64852e8": 1796308256.9049537,
@@ -11521,6 +11548,7 @@
   "763a8ca18930b116": 1797454963.7666929,
   "7651b8c6c555147f": 1796288634.2480078,
   "76608378b6647553": 1797366800.5184052,
+  "7677d408ff276a10": 1797483738.4591525,
   "76a68ecebb59a175": 1796866255.8289676,
   "76bc451fe5cb24a0": 1796437971.92475,
   "76dc72eb832fdf1f": 1796844654.0804853,
@@ -13913,12 +13941,12 @@
    "Hugging Face": 3,
    "IGN": 9,
    "ITC.ua": 32,
-   "IndieWire": 6,
+   "IndieWire": 7,
    "Insider Gaming": 11,
    "Kerrang!": 1,
    "Lambgoat": 10,
    "Loudwire": 2,
-   "Metal Hammer (Louder)": 15,
+   "Metal Hammer (Louder)": 16,
    "Mezha": 25,
    "Neformat": 6,
    "PC Gamer": 10,
@@ -13938,8 +13966,8 @@
   "translators": {
    "DeepL": 18,
    "gemini-flash-latest": 37,
-   "gemini-flash-lite-latest": 82,
-   "gemma-4-26b-a4b-it": 44,
+   "gemini-flash-lite-latest": 83,
+   "gemma-4-26b-a4b-it": 45,
    "gemma-4-31b-it": 110
   },
   "week": "2026-W51"
@@ -14915,31 +14943,6 @@
    "Embargo",
    1795613575.2611945
   ],
-  "q:end of an era": [
-   0,
-   "",
-   1797309162.7153292
-  ],
-  "q:end of an era for modern": [
-   0,
-   "",
-   1797309162.222308
-  ],
-  "q:era for modern": [
-   0,
-   "",
-   1797309164.196679
-  ],
-  "q:era for modern star": [
-   0,
-   "",
-   1797309163.6987462
-  ],
-  "q:era for modern star trek": [
-   0,
-   "",
-   1797309163.2041357
-  ],
   "q:eve online": [
    8500,
    "EVE Online",
@@ -15405,16 +15408,6 @@
    "It Takes Another Two",
    1796959975.4504237
   ],
-  "q:it's officially": [
-   0,
-   "",
-   1797309160.7370598
-  ],
-  "q:it's officially the end": [
-   0,
-   "",
-   1797309160.2463067
-  ],
   "q:joins the esports nations cup": [
    0,
    "",
@@ -15685,16 +15678,6 @@
    "MindsEye",
    1795953836.2841492
   ],
-  "q:modern star": [
-   0,
-   "",
-   1797309165.2966511
-  ],
-  "q:modern star trek": [
-   0,
-   "",
-   1797309164.765326
-  ],
   "q:momento": [
    2474770,
    "Momento",
@@ -15894,16 +15877,6 @@
    0,
    "",
    1797465687.3715549
-  ],
-  "q:officially the end": [
-   0,
-   "",
-   1797309161.7279136
-  ],
-  "q:officially the end of an era": [
-   0,
-   "",
-   1797309161.2403655
   ],
   "q:old republic": [
    0,
@@ -16500,11 +16473,6 @@
    "",
    1797438858.9985766
   ],
-  "q:star trek": [
-   0,
-   "",
-   1797309165.8401663
-  ],
   "q:star wars": [
    0,
    "",
@@ -16974,14 +16942,6 @@
  },
  "telegraph": [],
  "titles": [
-  [
-   1797309258.1057649,
-   "It’s Officially the End of an Era for Modern Star Trek"
-  ],
-  [
-   1797310887.9035447,
-   "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks"
-  ],
   [
    1797310965.6308331,
    "Steve Hogarth faces spiritual exhaustion on new Marillion album"
@@ -17785,17 +17745,17 @@
   [
    1797481992.9572604,
    "Mega Man: Dual Override Gets April 23, 2027 Release Date"
+  ],
+  [
+   1797483681.9927313,
+   "‘Window Between Us’ First Look: ‘Your Name’ Director Makoto Shinkai Unveils Next Anime Film"
+  ],
+  [
+   1797483738.459154,
+   "Steven Wilson says Pink Floyd will stand the test of time, but Yes might not. Is he right?"
   ]
  ],
  "titles_uk": [
-  [
-   1797309258.1057653,
-   "Кінець епохи для сучасного Star Trek"
-  ],
-  [
-   1797310887.9035454,
-   "ШІ-бум перетворює американську валюту на «технодолар»"
-  ],
   [
    1797310965.630834,
    "Стів Хогарт зіткнувся з духовним виснаженням"
@@ -18599,6 +18559,14 @@
   [
    1797481992.9572613,
    "Mega Man: Dual Override вийде 23 квітня 2027 року"
+  ],
+  [
+   1797483681.992732,
+   "Режисер Makoto Shinkai анонсував новий аніме-фільм Window Between Us"
+  ],
+  [
+   1797483738.4591548,
+   "Стівен Вілсон вважає, що Pink Floyd переживе Yes завдяки простоті музики"
   ]
  ],
  "ukrainian": {
@@ -21183,7 +21151,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797480193.1892943,
+  "last_check": 1797483747.0212214,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
