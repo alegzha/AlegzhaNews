@@ -1,8 +1,15 @@
 {
- "alerts": {},
- "daily_digest_date": "2026-12-16",
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797534081.0675867
+  }
+ },
+ "daily_digest_date": "2026-12-17",
  "freebies": {
-  "last_check": 1797526933.8122873,
+  "last_check": 1797534150.7332785,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -39,73 +46,22 @@
    "3879": 1796924038.866321,
    "3886": 1797289576.9215813,
    "3887": 1797388432.5536413,
-   "3888": 1797526933.8122873
+   "3888": 1797526933.8122873,
+   "3889": 1797534150.7332785
   }
  },
  "last_translation": {
-  "at": "2026-12-17 17:59 UTC",
+  "at": "2026-12-17 19:04 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796839286.5616345,
-   8278,
-   "💾",
-   "ШІ-агенти OpenAI отримали власні електронні адреси Dotmail",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/openai-launches-dotmail-318085/",
-    "orig": "ШІ-агенти OpenAI отримали власні електронні адреси Dotmail"
-   }
-  ],
-  [
-   1796839406.622497,
-   8279,
-   "🤖",
-   "«Агенти, що прокидаються»: як CUGA слухає, діє та звітує",
-   "Hugging Face",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "orig": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
-   }
-  ],
-  [
-   1796841076.9326513,
-   8281,
-   "💾",
-   "Не лише DLSS: Nintendo Switch 2 отримала власну технологію масштабування NDSR",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/ne-lyshe-dlss-nintendo-switch-2-otrymala-vlasnu-tehnologiyu-masshtabuvannya-ndsr/",
-    "orig": "Не лише DLSS: Nintendo Switch 2 отримала власну технологію масштабування NDSR"
-   }
-  ],
-  [
-   1796841213.8825283,
-   8282,
-   "🤖",
-   "Citadel Securities попереджає про ризик «парадоксу Джевонса» через падіння цін на ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/citadel-securities-warns-fading-jevons-paradox-in-ai-boom",
-    "orig": "Citadel Securities Warns ‘Jevons Paradox’ at Risk as AI Cheapens"
-   }
-  ],
   [
    1796842945.5050726,
    8283,
@@ -9348,7 +9304,6 @@
    "IGN",
    {
     "also": [],
-    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/2694490/\">Path of Exile 2</a> отримала перші виправлення після релізу</b>\n🕹 <a href=\"https://store.steampowered.com/app/2694490/\">Path of Exile 2</a> — безкоштовно\n\nPath of Exile 2 вийшла 11 грудня та зібрала 682 000 гравців одночасно в Steam. Розробник Grinding Gear Games уже готує великий список виправлень і змін для гри.\n\n🔗 <a href=\"https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes\">IGN</a> · #ігри #PathOfExile",
     "kind": "photo",
     "link": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
     "orig": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes"
@@ -9362,7 +9317,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Екскерівниця CNN та MS Now Ана Кабрера стала ведучою на KUSA-TV</b>\n\nАна Кабрера приєдналася до денверської станції KUSA-TV як ведуча новин і почне працювати 29 січня. Це повернення журналістки до регіону Скелястих гір після її роботи на CNN та MS Now.\n\n🔗 <a href=\"https://deadline.com/2026/12/former-cnn-ms-now-anchor-ana-cabrera-joins-tegna-denver-kusa-1237252585/\">Deadline</a> · #кіно_і_серіали #CNN",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/former-cnn-ms-now-anchor-ana-cabrera-joins-tegna-denver-kusa-1237252585/",
     "orig": "Former CNN And MS Now Anchor Ana Cabrera Joins Tegna’s Denver NBC Affiliate KUSA-TV"
@@ -10203,6 +10157,34 @@
     "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "orig": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
    }
+  ],
+  [
+   1797534085.480596,
+   9061,
+   "💾",
+   "Bosch і Microsoft розробляють ШІ для автомобілів, який розумітиме контекст і керуватиме їхніми функціями",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>Bosch і Microsoft розробляють ШІ для автомобілів, який розумітиме контекст і керуватиме їхніми функціями</b>\n\nBosch і Microsoft представили ШІ-помічника Ally.Cockpit, який зможе розуміти контекст, взаємодіяти з функціями автомобіля та запускати автоматичне паркування за голосовою командою. Технологія також інтегруватиметься з Microsoft 365, навігацією та системами допомоги водієві.\n\n🔗 <a href=\"https://mezha.ua/news/bosch-and-microsoft-ally-cockpit-ai-assistant-318362/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/bosch-and-microsoft-ally-cockpit-ai-assistant-318362/",
+    "orig": "Bosch і Microsoft розробляють ШІ для автомобілів, який розумітиме контекст і керуватиме їхніми функціями"
+   }
+  ],
+  [
+   1797534139.209988,
+   9062,
+   "💾",
+   "Nvidia пропонує хмарним провайдерам нову модель розподілу доходів",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "💾 <b>Nvidia пропонує хмарним провайдерам нову модель розподілу доходів</b>\n\nNvidia Corp. почала пропонувати нову бізнес-модель для хмарних провайдерів. За цією схемою компанія зберігатиме право власності на сервери дата-центрів за межами США та ділитиме отриманий дохід із партнерами.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers\">Bloomberg</a> · #софт #Nvidia",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+    "orig": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10437,7 +10419,8 @@
    1797454963.7667356,
    1797455134.605539,
    1797500175.9538448,
-   1797523373.6786578
+   1797523373.6786578,
+   1797534139.2102592
   ],
   "software|DOU|https://dou.ua/feed/": [
    1796977878.539715,
@@ -10462,10 +10445,10 @@
    1797528683.7988296
   ],
   "software|Mezha|https://mezha.ua/feed/": [
-   1797445886.8220391,
    1797463872.152872,
    1797508882.2261698,
-   1797517879.267429
+   1797517879.267429,
+   1797534085.4808617
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1797494659.4830213
@@ -10619,7 +10602,6 @@
   "1287e7b3a13d3d20": 1797523425.6143303,
   "12f437d9a31d0669": 1796365880.7610824,
   "13118ec7a4036978": 1797492688.8182015,
-  "137e08b4221bfbf7": 1796322701.1994793,
   "13ba8543cf2909e2": 1797076872.0060563,
   "13d3470c6f820cef": 1797325303.357952,
   "13ea02b0dabc85e0": 1796670185.5296283,
@@ -10826,7 +10808,6 @@
   "299db76aaf851a12": 1796387457.0652864,
   "29d490e411d0a7fe": 1796389253.8489823,
   "29dff5be29915f2c": 1796931186.5607283,
-  "29fe6bec1bcac1a8": 1796322710.9181027,
   "2a1e3dadc98090a9": 1796569487.8301811,
   "2a22fe95f4a11042": 1796860938.8721259,
   "2a34e58a55b37fec": 1797027034.5204377,
@@ -10977,7 +10958,6 @@
   "3b9c99252d6d5948": 1796922076.2710166,
   "3c003a1fe60d9e6c": 1797282054.3892636,
   "3c39b2fa3a00ba0f": 1797109338.015484,
-  "3c48e7150dfa6664": 1796322701.1992743,
   "3c6b10f7230e398a": 1797001303.2168355,
   "3c7edca1dbe4db41": 1796431007.1129951,
   "3c93363facfa4925": 1796742069.4661865,
@@ -11703,6 +11683,7 @@
   "941e806ac3faa5c9": 1797411683.6532729,
   "9421f3748d322596": 1796608856.1163335,
   "944d6e793e96a6c2": 1797516085.361017,
+  "944ea143efcebbee": 1797534085.4808156,
   "945d61c06736eee5": 1796815856.5000846,
   "94ac02285f048a68": 1796459609.299296,
   "94dacd2915b3a478": 1797491034.9083922,
@@ -12001,7 +11982,6 @@
   "b7ddbcb4da107578": 1797080531.4486558,
   "b8458c4ba579bd6e": 1796380288.4598255,
   "b86ab784a22abae1": 1796769261.1667283,
-  "b8790ce894d6ab04": 1796324508.7936842,
   "b8e2d458f11ca8c2": 1797390368.1960495,
   "b8f3f48c13d11a11": 1797474682.0889604,
   "b915ee3943bfe561": 1796419979.4488904,
@@ -12023,7 +12003,6 @@
   "baee8fa5a3ae42cd": 1797442259.8693404,
   "baf9d90bc9432028": 1796839261.3135087,
   "bb21f409f17648cd": 1796414454.5822542,
-  "bb8da5cc9848b227": 1796322701.199894,
   "bb96d61eddd87b98": 1796833858.5035892,
   "bbadc78d66f531d1": 1797386708.6981647,
   "bbc8b56ef4b47b17": 1796446934.7128203,
@@ -12046,7 +12025,6 @@
   "be1d0db7ea5c6d8e": 1796414513.0581834,
   "be32a9d098309128": 1797341692.6566167,
   "be583324088adff9": 1796947278.3220994,
-  "be58932a584c66f6": 1796322708.8081024,
   "bea649f531006f7e": 1796682738.8912456,
   "bebafbeee1ae1e07": 1796834190.6103604,
   "bec117fc577bf734": 1797001277.4566255,
@@ -12070,7 +12048,6 @@
   "c15bd51764adc3e6": 1797028278.9109914,
   "c17e89c3787798d2": 1796662886.4870245,
   "c1b65eeb63ec9954": 1797508854.39722,
-  "c1bbf894aadd7542": 1796324455.6160934,
   "c1f382e3fe8e821a": 1796617852.8910844,
   "c1f5031fe398d76a": 1797215556.24757,
   "c25e33ffbddfeb2b": 1797247901.7932324,
@@ -12200,7 +12177,6 @@
   "d144f5d457deb607": 1796938479.1969445,
   "d1a6d957e0449ede": 1797012057.9266737,
   "d1aa340a643527c9": 1797269481.520487,
-  "d1af59225f55e923": 1796324455.6160934,
   "d1b82a92c3ada2e1": 1797525083.0466228,
   "d1e119e6fb508f8a": 1797341457.0535436,
   "d209b45e06411b8a": 1796843043.8283699,
@@ -12229,6 +12205,7 @@
   "d55ab10c2a21b5dc": 1796686441.1421297,
   "d56d7268db39f92d": 1796949144.0041525,
   "d575e7fff7786285": 1797463925.404426,
+  "d580f26a84dcac4f": 1797534061.4766543,
   "d5b6d424aa476b5e": 1797354142.2587843,
   "d5dd464f11aa4c08": 1797372200.2634878,
   "d5fc3fdc7c1f940a": 1797478464.8296177,
@@ -12414,6 +12391,7 @@
   "ea9365aaf40a5383": 1796839406.622719,
   "eac9898cb5e6b401": 1797060887.6872554,
   "eae1215a24bd5e80": 1796459475.8849251,
+  "eb00a2f7b69706aa": 1797534061.4766543,
   "eb2ffbd49459cb43": 1796887873.3968048,
   "eb3ca2931f7bc537": 1797206559.6095908,
   "eb48e7be12ef5721": 1797152454.176103,
@@ -12531,6 +12509,7 @@
   "f64e4888740408cd": 1797365083.698323,
   "f6537be6e0b0dbd6": 1796763735.0205705,
   "f654ed5728d1778c": 1797381318.8016768,
+  "f661906c7a21c224": 1797534139.2102127,
   "f668f4e3fc1323e6": 1796817693.1165204,
   "f6828bc8ef36afe6": 1796911256.4548666,
   "f6bbf1eeff18d41b": 1796481403.748231,
@@ -12558,7 +12537,6 @@
   "fa9644a46a852f01": 1796508521.0004318,
   "fad3f620d659f243": 1797043033.6427364,
   "fadfa4b4b9da039f": 1796493656.658257,
-  "faee366ea3fe4aef": 1796324527.1242158,
   "fb08c8c0c5b1c1e2": 1796841055.0016863,
   "fb520e2f9994c3b2": 1796679060.9484982,
   "fb81bbda1d6fb7f5": 1797435055.15881,
@@ -13040,7 +13018,7 @@
   ],
   "artists_checked": 1797519841.3318672,
   "blocked_until": 1797518027.083201,
-  "cursor": 126,
+  "cursor": 136,
   "digest_week": "2026-W50",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13791,20 +13769,20 @@
  },
  "stats": {
   "extra": {
-   "Вішліст Steam": 2,
+   "Вішліст Steam": 3,
    "Українська локалізація": 1,
-   "Халява": 4
+   "Халява": 5
   },
   "filtered": {
    "/Film": 12,
-   "Bloomberg": 26,
+   "Bloomberg": 27,
    "Deadline": 15,
    "Eurogamer": 2,
    "GameSpot": 3,
    "GamesIndustry.biz": 2,
    "IGN": 9,
    "IndieWire": 1,
-   "Insider Gaming": 21,
+   "Insider Gaming": 22,
    "Metal Hammer (Louder)": 3,
    "PC Gamer": 3,
    "PlayUA": 1,
@@ -13819,7 +13797,7 @@
    "/Film": 12,
    "AIN.ua": 8,
    "Blabbermouth": 9,
-   "Bloomberg": 33,
+   "Bloomberg": 34,
    "DOU Gamedev": 5,
    "Deadline": 50,
    "Digital Foundry": 2,
@@ -13836,7 +13814,7 @@
    "Lambgoat": 10,
    "Loudwire": 2,
    "Metal Hammer (Louder)": 17,
-   "Mezha": 30,
+   "Mezha": 31,
    "Neformat": 6,
    "PC Gamer": 10,
    "Pitchfork": 1,
@@ -13856,7 +13834,7 @@
    "DeepL": 25,
    "gemini-flash-latest": 45,
    "gemini-flash-lite-latest": 99,
-   "gemma-4-26b-a4b-it": 50,
+   "gemma-4-26b-a4b-it": 51,
    "gemma-4-31b-it": 116
   },
   "week": "2026-W51"
@@ -16597,22 +16575,6 @@
  ],
  "titles": [
   [
-   1797359547.8736477,
-   "Companies to Translate AI Usage into Value in Phase 3 of Buildout, Says Rachel Aguirre"
-  ],
-  [
-   1797359614.827592,
-   "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass"
-  ],
-  [
-   1797361305.555312,
-   "Meta готує застосунок, який допоможе нарешті відірватися від смартфона"
-  ],
-  [
-   1797361308.2108998,
-   "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
-  ],
-  [
    1797363159.7434266,
    "Nuv1"
   ],
@@ -17383,25 +17345,17 @@
   [
    1797530382.1859636,
    "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+  ],
+  [
+   1797534085.4808176,
+   "Bosch і Microsoft розробляють ШІ для автомобілів, який розумітиме контекст і керуватиме їхніми функціями"
+  ],
+  [
+   1797534139.2102144,
+   "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers"
   ]
  ],
  "titles_uk": [
-  [
-   1797359547.8736486,
-   "Компанії мають перетворити використання ШІ на реальну цінність"
-  ],
-  [
-   1797359614.8275926,
-   "Kling AI випустила Kling 4.5 Preview для створення 45-секундних відео"
-  ],
-  [
-   1797361305.555313,
-   "Meta готує застосунок, який допоможе нарешті відірватися від смартфона"
-  ],
-  [
-   1797361308.210901,
-   "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
-  ],
   [
    1797363159.7434273,
    "Nuv1"
@@ -18173,6 +18127,14 @@
   [
    1797530382.1859653,
    "Вийшло оновлення Granite Switch 4.1.2 для моделі Granite"
+  ],
+  [
+   1797534085.4808185,
+   "Bosch і Microsoft розробляють ШІ для автомобілів, який розумітиме контекст і керуватиме їхніми функціями"
+  ],
+  [
+   1797534139.2102153,
+   "Nvidia пропонує хмарним провайдерам нову модель розподілу доходів"
   ]
  ],
  "ukrainian": {
@@ -18955,58 +18917,58 @@
   "apps": {
    "1016800": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Chernobylite Complete Edition",
-    "price": "599,00₴",
+    "price": "119,00₴",
     "release": 1627466160
    },
    "1018020": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Contra Anniversary Collection",
-    "price": "279,00₴",
+    "price": "112,00₴",
     "release": 1560272460
    },
    "1030300": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 25,
     "name": "Hollow Knight: Silksong",
-    "price": "415,00₴",
+    "price": "311,00₴",
     "release": 1756994412
    },
    "1035120": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 85,
     "name": "Lust from Beyond",
-    "price": "268,00₴",
+    "price": "41,00₴",
     "release": 1615481459
    },
    "1040200": {
     "coming_soon": false,
-    "discount": 37,
+    "discount": 30,
     "name": "Crime Scene Cleaner",
-    "price": "572,00₴",
+    "price": "419,00₴",
     "release": 1723647079
    },
    "1054490": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "Wingspan",
-    "price": "399,00₴",
+    "price": "39,00₴",
     "release": 1600357951
    },
    "1065310": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Evil West",
-    "price": "1 293,00₴",
+    "price": "259,00₴",
     "release": 1669071600
    },
    "1091500": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 70,
     "name": "Cyberpunk 2077",
-    "price": "1 399,00₴",
+    "price": "419,00₴",
     "release": 1607558400
    },
    "1092790": {
@@ -19018,16 +18980,16 @@
    },
    "1096530": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Solasta: Crown of the Magister",
-    "price": "600,00₴",
+    "price": "150,00₴",
     "release": 1622126911
    },
    "1097350": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 85,
     "name": "Weird West: Definitive Edition",
-    "price": "699,00₴",
+    "price": "104,00₴",
     "release": 1648731600
    },
    "110800": {
@@ -19046,30 +19008,30 @@
    },
    "1164940": {
     "coming_soon": false,
-    "discount": 23,
+    "discount": 80,
     "name": "Trepang2",
-    "price": "558,00₴",
+    "price": "120,00₴",
     "release": 1687363208
    },
    "1172380": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "STAR WARS Jedi: Fallen Order™",
-    "price": "1 199,00₴",
+    "price": "239,00₴",
     "release": 1573794000
    },
    "1172710": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Dune: Awakening",
-    "price": "1 149,00₴",
+    "price": "574,00₴",
     "release": 1749564063
    },
    "1190970": {
     "coming_soon": false,
-    "discount": 38,
+    "discount": 45,
     "name": "House Flipper 2",
-    "price": "525,00₴",
+    "price": "317,00₴",
     "release": 1702558427
    },
    "1203170": {
@@ -19079,60 +19041,67 @@
     "price": null,
     "release": null
    },
+   "1203620": {
+    "coming_soon": false,
+    "discount": 20,
+    "name": "Enshrouded",
+    "price": "679,00₴",
+    "release": 1792076633
+   },
    "1213210": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "Command & Conquer™ Remastered Collection",
-    "price": "699,00₴",
+    "price": "69,00₴",
     "release": 1591376400
    },
    "1230530": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Atlas Fallen: Reign Of Sand",
-    "price": "1 049,00₴",
+    "price": "209,00₴",
     "release": 1691618020
    },
    "1234430": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "Ad Infinitum",
-    "price": "615,00₴",
+    "price": "61,00₴",
     "release": 1694707236
    },
    "1238060": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "Dead Space™ 3",
-    "price": "699,00₴",
+    "price": "69,00₴",
     "release": 1592506399
    },
    "1245620": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 35,
     "name": "ELDEN RING",
-    "price": "1 799,00₴",
+    "price": "1 169,00₴",
     "release": 1645744078
    },
    "1252330": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "DEATHLOOP",
-    "price": "999,00₴",
+    "price": "199,00₴",
     "release": 1631592000
    },
    "1268750": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 67,
     "name": "Starship Troopers: Extermination",
-    "price": "600,00₴",
+    "price": "198,00₴",
     "release": 1728604776
    },
    "1282730": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Loop Hero",
-    "price": "325,00₴",
+    "price": "65,00₴",
     "release": 1614880560
    },
    "1297900": {
@@ -19144,9 +19113,9 @@
    },
    "1299290": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Somber Echoes",
-    "price": "325,00₴",
+    "price": "81,00₴",
     "release": 1737460847
    },
    "1304930": {
@@ -19172,58 +19141,58 @@
    },
    "1361210": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Warhammer 40,000: Darktide",
-    "price": "759,00₴",
+    "price": "189,00₴",
     "release": 1669831200
    },
    "1361510": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
-    "price": "515,00₴",
+    "price": "206,00₴",
     "release": 1655384280
    },
    "1363080": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 35,
     "name": "Manor Lords",
-    "price": "599,00₴",
+    "price": "389,00₴",
     "release": 1714136367
    },
    "1371980": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "No Rest for the Wicked",
-    "price": "799,00₴",
+    "price": "559,00₴",
     "release": 1713456041
    },
    "1376200": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 48,
     "name": "KARMA: The Dark World",
-    "price": "416,00₴",
+    "price": "267,00₴",
     "release": 1743075839
    },
    "1378990": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Crash Bandicoot™ 4: It’s About Time",
-    "price": "1 699,00₴",
+    "price": "849,00₴",
     "release": 1666113942
    },
    "1429850": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 67,
     "name": "Sumerian Six",
-    "price": "600,00₴",
+    "price": "198,00₴",
     "release": 1725292237
    },
    "1431300": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 20,
     "name": "SAND: Raiders of Sophie",
-    "price": "399,00₴",
+    "price": "319,00₴",
     "release": 1782150653
    },
    "1436700": {
@@ -19235,30 +19204,30 @@
    },
    "1449110": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "The Outer Worlds 2",
-    "price": "2 299,00₴",
+    "price": "919,00₴",
     "release": 1761757153
    },
    "1449690": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "The Walking Dead: The Telltale Definitive Series",
-    "price": "925,00₴",
+    "price": "92,00₴",
     "release": 1603991832
    },
    "1458140": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 67,
     "name": "Pacific Drive",
-    "price": "739,00₴",
+    "price": "243,00₴",
     "release": 1708588765
    },
    "1466060": {
     "coming_soon": false,
-    "discount": 50,
+    "discount": 60,
     "name": "Tainted Grail: The Fall of Avalon",
-    "price": "417,00₴",
+    "price": "334,00₴",
     "release": 1748012455
    },
    "1478500": {
@@ -19270,16 +19239,16 @@
    },
    "1493640": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Banishers: Ghosts of New Eden",
-    "price": "409,00₴",
+    "price": "324,00₴",
     "release": 1707757080
    },
    "1497440": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "COCOON",
-    "price": "499,00₴",
+    "price": "199,00₴",
     "release": 1696003122
    },
    "1501750": {
@@ -19291,23 +19260,23 @@
    },
    "1556200": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Predator: Hunting Grounds",
-    "price": "415,00₴",
+    "price": "207,00₴",
     "release": 1619704518
    },
    "1577250": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "The Chant",
-    "price": "599,00₴",
+    "price": "59,00₴",
     "release": 1667484392
    },
    "1583230": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "High On Life",
-    "price": "699,00₴",
+    "price": "174,00₴",
     "release": 1670918400
    },
    "1585180": {
@@ -19319,9 +19288,9 @@
    },
    "1587130": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 70,
     "name": "Blood West",
-    "price": "499,00₴",
+    "price": "149,00₴",
     "release": 1701788704
    },
    "1590910": {
@@ -19340,16 +19309,16 @@
    },
    "1620730": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Hell is Us",
-    "price": "1 500,00₴",
+    "price": "300,00₴",
     "release": 1757001588
    },
    "1621690": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "Core Keeper",
-    "price": "415,00₴",
+    "price": "249,00₴",
     "release": 1724749928
    },
    "1622910": {
@@ -19361,51 +19330,51 @@
    },
    "1627570": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "The Plucky Squire",
-    "price": "600,00₴",
+    "price": "150,00₴",
     "release": 1726588291
    },
    "1627720": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Lies of P",
-    "price": "1 625,00₴",
+    "price": "812,00₴",
     "release": 1695048142
    },
    "1649240": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 67,
     "name": "Returnal™",
-    "price": "1 699,00₴",
+    "price": "560,00₴",
     "release": 1676476646
    },
    "1659600": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
-    "price": "479,00₴",
+    "price": "192,00₴",
     "release": 1661879160
    },
    "1672810": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 35,
     "name": "MIO: Memories in Orbit",
-    "price": "479,00₴",
+    "price": "311,00₴",
     "release": 1768924164
    },
    "1682970": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 15,
     "name": "Uncrashed : FPV Drone Simulator",
-    "price": "399,00₴",
+    "price": "339,00₴",
     "release": 1630479899
    },
    "1689500": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "Dune: Imperium",
-    "price": "474,00₴",
+    "price": "284,00₴",
     "release": 1710341902
    },
    "1728620": {
@@ -19424,16 +19393,16 @@
    },
    "1748620": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "FlipWitch - Forbidden Sex Hex",
-    "price": "325,00₴",
+    "price": "227,00₴",
     "release": 1700278735
    },
    "1752080": {
     "coming_soon": false,
-    "discount": 10,
+    "discount": 0,
     "name": "HUNGER",
-    "price": "629,00₴",
+    "price": "699,00₴",
     "release": 1796291023
    },
    "1774880": {
@@ -19445,37 +19414,37 @@
    },
    "1790930": {
     "coming_soon": false,
-    "discount": 7,
+    "discount": 40,
     "name": "Crisol: Theater of Idols",
-    "price": "363,00₴",
+    "price": "225,00₴",
     "release": 1770742839
    },
    "1807810": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "The Axis Unseen",
-    "price": "499,00₴",
+    "price": "99,00₴",
     "release": 1729602045
    },
    "1809540": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Nine Sols",
-    "price": "600,00₴",
+    "price": "300,00₴",
     "release": 1716965608
    },
    "1817190": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Marvel’s Spider-Man: Miles Morales",
-    "price": "1 499,00₴",
+    "price": "599,00₴",
     "release": 1668787080
    },
    "1881200": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 25,
     "name": "TRYP FPV: Drone Racer Simulator",
-    "price": "290,00₴",
+    "price": "217,00₴",
     "release": 1656576182
    },
    "1911610": {
@@ -19494,9 +19463,9 @@
    },
    "1929610": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Demonologist",
-    "price": "415,00₴",
+    "price": "166,00₴",
     "release": 1695653691
    },
    "1934570": {
@@ -19508,30 +19477,30 @@
    },
    "1939970": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "Nobody Wants to Die",
-    "price": "666,00₴",
+    "price": "66,00₴",
     "release": 1721227289
    },
    "1940340": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 69,
     "name": "Darkest Dungeon® II",
-    "price": "799,00₴",
+    "price": "247,00₴",
     "release": 1683560828
    },
    "1946700": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 65,
     "name": "Layers of Fear",
-    "price": "600,00₴",
+    "price": "210,00₴",
     "release": 1686846522
    },
    "1951230": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Pizza Possum",
-    "price": "163,00₴",
+    "price": "65,00₴",
     "release": 1695920281
    },
    "1962700": {
@@ -19543,16 +19512,16 @@
    },
    "1978590": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Anger Foot",
-    "price": "415,00₴",
+    "price": "103,00₴",
     "release": 1720718198
    },
    "2019760": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Necrophosis",
-    "price": "340,00₴",
+    "price": "170,00₴",
     "release": 1745602918
    },
    "2055770": {
@@ -19564,30 +19533,30 @@
    },
    "2062430": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "BALL x PIT",
-    "price": "325,00₴",
+    "price": "162,00₴",
     "release": 1760543329
    },
    "2067790": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 22,
     "name": "Crimson Snow (2023)",
-    "price": "129,00₴",
+    "price": "101,00₴",
     "release": 1680082928
    },
    "2101960": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Cronos: The New Dawn",
-    "price": "1 399,00₴",
+    "price": "699,00₴",
     "release": 1757080603
    },
    "2118370": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 76,
     "name": "Bosorka",
-    "price": "119,00₴",
+    "price": "29,00₴",
     "release": 1681488180
    },
    "2129530": {
@@ -19599,23 +19568,23 @@
    },
    "2160480": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Hellboy Web of Wyrd",
-    "price": "515,00₴",
+    "price": "206,00₴",
     "release": 1697640147
    },
    "2161620": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 95,
     "name": "Lysfanga: The Time Shift Warrior",
-    "price": "649,00₴",
+    "price": "32,00₴",
     "release": 1707832878
    },
    "2172010": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Until Dawn™",
-    "price": "1 999,00₴",
+    "price": "999,00₴",
     "release": 1728053880
    },
    "2186990": {
@@ -19627,23 +19596,23 @@
    },
    "219150": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Hotline Miami",
-    "price": "225,00₴",
+    "price": "45,00₴",
     "release": 1351012140
    },
    "2215200": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "LEGO® Batman™: Legacy of the Dark Knight",
-    "price": "1 899,00₴",
+    "price": "1 139,00₴",
     "release": 1779469311
    },
    "2215430": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Ghost of Tsushima DIRECTOR'S CUT",
-    "price": "1 699,00₴",
+    "price": "849,00₴",
     "release": 1715871540
    },
    "2231020": {
@@ -19655,23 +19624,23 @@
    },
    "22330": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009)",
-    "price": "380,00₴",
+    "price": "76,00₴",
     "release": 1245168000
    },
    "2235020": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Contra: Operation Galuga",
-    "price": "740,00₴",
+    "price": "370,00₴",
     "release": 1710226860
    },
    "2269950": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "The Karters 2: Turbo Charged",
-    "price": "600,00₴",
+    "price": "300,00₴",
     "release": 1752767462
    },
    "2272360": {
@@ -19683,16 +19652,16 @@
    },
    "234140": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 85,
     "name": "Mad Max",
-    "price": "549,00₴",
+    "price": "82,00₴",
     "release": 1441090860
    },
    "2344520": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "Diablo® IV",
-    "price": "1 696,00₴",
+    "price": "1 017,00₴",
     "release": 1697568600
    },
    "235460": {
@@ -19704,9 +19673,9 @@
    },
    "2358720": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Black Myth: Wukong",
-    "price": "1 699,00₴",
+    "price": "1 189,00₴",
     "release": 1724119114
    },
    "2362070": {
@@ -19718,72 +19687,72 @@
    },
    "2377280": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "Eriksholm: The Stolen Dream",
-    "price": "1 200,00₴",
+    "price": "720,00₴",
     "release": 1752584432
    },
    "2379910": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Dystopika",
-    "price": "163,00₴",
+    "price": "81,00₴",
     "release": 1718980279
    },
    "2417610": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "METAL GEAR SOLID Δ: SNAKE EATER",
-    "price": "1 475,00₴",
+    "price": "885,00₴",
     "release": 1756386023
    },
    "2420110": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Horizon Forbidden West™ Complete Edition",
-    "price": "1 699,00₴",
+    "price": "849,00₴",
     "release": 1711032960
    },
    "2420660": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Neva",
-    "price": "415,00₴",
+    "price": "166,00₴",
     "release": 1729007124
    },
    "2428980": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 65,
     "name": "Bye Sweet Carole",
-    "price": "680,00₴",
+    "price": "238,00₴",
     "release": 1760025246
    },
    "243950": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "Divinity: Dragon Commander",
-    "price": "479,00₴",
+    "price": "47,00₴",
     "release": 1375772460
    },
    "2446540": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "SLEEP AWAKE",
-    "price": "430,00₴",
+    "price": "215,00₴",
     "release": 1764694795
    },
    "2461850": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Hellblade II: Senua’s Saga",
-    "price": "925,00₴",
+    "price": "231,00₴",
     "release": 1716278303
    },
    "2464280": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 33,
     "name": "Tormented Souls 2",
-    "price": "949,00₴",
+    "price": "636,00₴",
     "release": 1761231561
    },
    "2468200": {
@@ -19795,37 +19764,37 @@
    },
    "2486820": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Sonic Racing: CrossWorlds",
-    "price": "1 349,00₴",
+    "price": "674,00₴",
     "release": 1758816058
    },
    "250900": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 67,
     "name": "The Binding of Isaac: Rebirth",
-    "price": "229,00₴",
+    "price": "75,00₴",
     "release": 1415124000
    },
    "2513280": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "SONIC X SHADOW GENERATIONS",
-    "price": "1 999,00₴",
+    "price": "499,00₴",
     "release": 1729828630
    },
    "2536520": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 35,
     "name": "Diablo II: Resurrected – Infernal Edition",
-    "price": "1 699,00₴",
+    "price": "1 104,00₴",
     "release": 1770849012
    },
    "2569760": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 35,
     "name": "The Mound: Omen of Cthulhu",
-    "price": "899,00₴",
+    "price": "584,00₴",
     "release": 1784109587
    },
    "2581410": {
@@ -19851,16 +19820,16 @@
    },
    "2622380": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "ELDEN RING NIGHTREIGN",
-    "price": "1 199,00₴",
+    "price": "839,00₴",
     "release": 1748555952
    },
    "2623190": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "The Elder Scrolls IV: Oblivion Remastered",
-    "price": "1 799,00₴",
+    "price": "1 079,00₴",
     "release": 1745334060
    },
    "2643540": {
@@ -19872,30 +19841,30 @@
    },
    "2644610": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Menace from the Deep",
-    "price": "360,00₴",
+    "price": "90,00₴",
     "release": 1731315366
    },
    "2651280": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 33,
     "name": "Marvel's Spider-Man 2",
-    "price": "1 699,00₴",
+    "price": "1 138,00₴",
     "release": 1738252800
    },
    "2658450": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 45,
     "name": "LOLLIPOP CHAINSAW RePOP",
-    "price": "1 349,00₴",
+    "price": "741,00₴",
     "release": 1726114314
    },
    "2661300": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 20,
     "name": "Grounded 2",
-    "price": "999,00₴",
+    "price": "799,00₴",
     "release": 1753808815
    },
    "2668510": {
@@ -19907,30 +19876,30 @@
    },
    "2677660": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "Indiana Jones and the Great Circle",
-    "price": "2 449,00₴",
+    "price": "1 469,00₴",
     "release": 1733702499
    },
    "2680010": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "The First Berserker: Khazan",
-    "price": "1 649,00₴",
+    "price": "989,00₴",
     "release": 1743087633
    },
    "2697000": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 25,
     "name": "The Legend of Khiimori",
-    "price": "1 260,00₴",
+    "price": "945,00₴",
     "release": 1772550287
    },
    "2760560": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 70,
     "name": "Cthulhu: The Cosmic Abyss",
-    "price": "1 199,00₴",
+    "price": "359,00₴",
     "release": 1776355207
    },
    "2769570": {
@@ -19942,23 +19911,23 @@
    },
    "2779170": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Pixelorama",
-    "price": "225,00₴",
+    "price": "157,00₴",
     "release": 1722268824
    },
    "2787320": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Revenge of the Savage Planet",
-    "price": "555,00₴",
+    "price": "222,00₴",
     "release": 1746727200
    },
    "2807150": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Worshippers of Cthulhu",
-    "price": "515,00₴",
+    "price": "257,00₴",
     "release": 1747928406
    },
    "2814860": {
@@ -19970,9 +19939,9 @@
    },
    "2825860": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "The Sinking City 2",
-    "price": "1 365,00₴",
+    "price": "955,00₴",
     "release": 1787043436
    },
    "2828710": {
@@ -19991,44 +19960,44 @@
    },
    "2842040": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Star Wars Outlaws",
-    "price": "1 519,00₴",
+    "price": "303,00₴",
     "release": 1732211905
    },
    "285900": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Gang Beasts",
-    "price": "389,00₴",
+    "price": "155,00₴",
     "release": 1513098600
    },
    "2862860": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 35,
     "name": "Ukrainian Fight Drone Simulator (UFDS) - FPV drone simulator",
-    "price": "400,00₴",
+    "price": "260,00₴",
     "release": 1765371411
    },
    "2863640": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "The Midnight Walk",
-    "price": "600,00₴",
+    "price": "240,00₴",
     "release": 1746712615
    },
    "2863680": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 20,
     "name": "ZERO PARADES: Director's Cut",
-    "price": "749,00₴",
+    "price": "599,00₴",
     "release": 1779354201
    },
    "287310": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 15,
     "name": "Re-Volt",
-    "price": "119,00₴",
+    "price": "101,00₴",
     "release": 1659078798
    },
    "2924520": {
@@ -20040,30 +20009,30 @@
    },
    "2947440": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 72,
     "name": "SILENT HILL f",
-    "price": "1 475,00₴",
+    "price": "413,00₴",
     "release": 1758772832
    },
    "295790": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Never Alone (Kisima Ingitchuna)",
-    "price": "229,00₴",
+    "price": "45,00₴",
     "release": 1416323613
    },
    "2975950": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 20,
     "name": "Solasta II",
-    "price": "849,00₴",
+    "price": "679,00₴",
     "release": 1773324148
    },
    "2996040": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Teenage Mutant Ninja Turtles: Splintered Fate",
-    "price": "579,00₴",
+    "price": "144,00₴",
     "release": 1730908982
    },
    "3008130": {
@@ -20075,23 +20044,23 @@
    },
    "3010850": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Gears of War: E-Day",
-    "price": "2 299,00₴",
+    "price": "1 609,00₴",
     "release": 1791298839
    },
    "301910": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Saints Row: Gat out of Hell",
-    "price": "400,00₴",
+    "price": "80,00₴",
     "release": 1421967600
    },
    "3043580": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 35,
     "name": "Keeper",
-    "price": "445,00₴",
+    "price": "289,00₴",
     "release": 1760713327
    },
    "3073940": {
@@ -20103,9 +20072,9 @@
    },
    "3156770": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Witchfire",
-    "price": "740,00₴",
+    "price": "518,00₴",
     "release": 1727106719
    },
    "3166960": {
@@ -20117,16 +20086,16 @@
    },
    "320240": {
     "coming_soon": false,
-    "discount": 75,
+    "discount": 60,
     "name": "We Happy Few",
-    "price": "332,00₴",
+    "price": "532,00₴",
     "release": 1533916800
    },
    "3228590": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Deadzone: Rogue",
-    "price": "449,00₴",
+    "price": "224,00₴",
     "release": 1754931634
    },
    "3241660": {
@@ -20138,16 +20107,16 @@
    },
    "3247750": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Mycopunk",
-    "price": "325,00₴",
+    "price": "162,00₴",
     "release": 1792514913
    },
    "3280350": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 33,
     "name": "DEATH STRANDING 2: ON THE BEACH",
-    "price": "2 299,00₴",
+    "price": "1 540,00₴",
     "release": 1773930523
    },
    "3292470": {
@@ -20159,16 +20128,16 @@
    },
    "3295810": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 20,
     "name": "Remote Reaper: FPV Combat Drone Simulator",
-    "price": "349,00₴",
+    "price": "279,00₴",
     "release": 1791961384
    },
    "3312250": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 20,
     "name": "FEAR OF FAITH",
-    "price": "194,00₴",
+    "price": "155,00₴",
     "release": 1787317035
    },
    "33230": {
@@ -20187,16 +20156,16 @@
    },
    "3449690": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 25,
     "name": "Malys",
-    "price": "325,00₴",
+    "price": "243,00₴",
     "release": 1761259903
    },
    "3489700": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 33,
     "name": "Stellar Blade™",
-    "price": "1 999,00₴",
+    "price": "1 339,00₴",
     "release": 1749678927
    },
    "3548810": {
@@ -20215,9 +20184,9 @@
    },
    "356190": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "Middle-earth™: Shadow of War™",
-    "price": "1 049,00₴",
+    "price": "104,00₴",
     "release": 1507597200
    },
    "3571870": {
@@ -20229,16 +20198,16 @@
    },
    "3590290": {
     "coming_soon": false,
-    "discount": 29,
+    "discount": 25,
     "name": "DIVE or DIE - Children of Rain",
-    "price": "436,00₴",
+    "price": "337,00₴",
     "release": 1784639994
    },
    "3669870": {
     "coming_soon": false,
-    "discount": 39,
+    "discount": 20,
     "name": "CONTROL Resonant",
-    "price": "1 242,00₴",
+    "price": "1 279,00₴",
     "release": 1790258475
    },
    "3685570": {
@@ -20250,9 +20219,9 @@
    },
    "3744430": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Together: Moon Escape",
-    "price": "225,00₴",
+    "price": "157,00₴",
     "release": 1776787167
    },
    "3751950": {
@@ -20264,9 +20233,9 @@
    },
    "376210": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 33,
     "name": "The Isle",
-    "price": "415,00₴",
+    "price": "278,00₴",
     "release": 1449026834
    },
    "3764200": {
@@ -20327,9 +20296,9 @@
    },
    "405310": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "LEGO® MARVEL's Avengers",
-    "price": "279,00₴",
+    "price": "55,00₴",
     "release": 1453830600
    },
    "4084710": {
@@ -20348,9 +20317,9 @@
    },
    "410340": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 25,
     "name": "Liftoff®: FPV Drone Racing",
-    "price": "599,00₴",
+    "price": "449,00₴",
     "release": 1536830760
    },
    "4108000": {
@@ -20369,9 +20338,9 @@
    },
    "414700": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 90,
     "name": "Outlast 2",
-    "price": "415,00₴",
+    "price": "41,00₴",
     "release": 1493092372
    },
    "4165890": {
@@ -20404,30 +20373,30 @@
    },
    "4439310": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Throbbin Hood 🏹🔞",
-    "price": "307,00₴",
+    "price": "153,00₴",
     "release": 1774714082
    },
    "459220": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Halo Wars: Definitive Edition",
-    "price": "699,00₴",
+    "price": "174,00₴",
     "release": 1492707855
    },
    "463530": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Empires of the Undergrowth",
-    "price": "399,00₴",
+    "price": "99,00₴",
     "release": 1717776742
    },
    "469820": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 69,
     "name": "Genital Jousting",
-    "price": "163,00₴",
+    "price": "50,00₴",
     "release": 1516286121
    },
    "4760480": {
@@ -20474,37 +20443,37 @@
    },
    "501300": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "What Remains of Edith Finch",
-    "price": "399,00₴",
+    "price": "99,00₴",
     "release": 1493092830
    },
    "5032750": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Architecture & Design",
-    "price": "470,00₴",
+    "price": "329,00₴",
     "release": 1787328250
    },
    "5053820": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 41,
     "name": "Mimic Party",
-    "price": "170,00₴",
+    "price": "100,00₴",
     "release": 1787839319
    },
    "509980": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 20,
     "name": "BIGFOOT",
-    "price": "399,00₴",
+    "price": "319,00₴",
     "release": 1485854385
    },
    "524220": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "NieR:Automata™",
-    "price": "466,00₴",
+    "price": "186,00₴",
     "release": 1489766340
    },
    "526870": {
@@ -20516,9 +20485,9 @@
    },
    "553850": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 25,
     "name": "HELLDIVERS™ 2",
-    "price": "1 199,00₴",
+    "price": "899,00₴",
     "release": 1707382200
    },
    "5660540": {
@@ -20537,51 +20506,51 @@
    },
    "594330": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 40,
     "name": "Visage",
-    "price": "429,00₴",
+    "price": "257,00₴",
     "release": 1604030380
    },
    "594570": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Total War: WARHAMMER II",
-    "price": "949,00₴",
+    "price": "237,00₴",
     "release": 1506582000
    },
    "598060": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 70,
     "name": "Slasher's Keep",
-    "price": "219,00₴",
+    "price": "65,00₴",
     "release": 1605798042
    },
    "607080": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Psychonauts 2",
-    "price": "699,00₴",
+    "price": "174,00₴",
     "release": 1629849420
    },
    "646570": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Slay the Spire",
-    "price": "499,00₴",
+    "price": "124,00₴",
     "release": 1548258674
    },
    "673880": {
     "coming_soon": false,
     "discount": 90,
     "name": "Warhammer 40,000: Mechanicus",
-    "price": "70,00₴",
+    "price": "60,00₴",
     "release": 1542304800
    },
    "674940": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Stick Fight: The Game",
-    "price": "100,00₴",
+    "price": "40,00₴",
     "release": 1506621634
    },
    "698670": {
@@ -20593,51 +20562,51 @@
    },
    "718670": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Cultist Simulator",
-    "price": "279,00₴",
+    "price": "69,00₴",
     "release": 1527782400
    },
    "731040": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 70,
     "name": "The Invincible",
-    "price": "449,00₴",
+    "price": "134,00₴",
     "release": 1699282578
    },
    "739630": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Phasmophobia",
-    "price": "389,00₴",
+    "price": "272,00₴",
     "release": 1600451828
    },
    "750130": {
     "coming_soon": false,
-    "discount": 31,
+    "discount": 85,
     "name": "The Sinking City Remastered",
-    "price": "1 040,00₴",
+    "price": "165,00₴",
     "release": 1614355200
    },
    "753640": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Outer Wilds",
-    "price": "499,00₴",
+    "price": "249,00₴",
     "release": 1592495439
    },
    "763890": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 35,
     "name": "Wildermyth",
-    "price": "329,00₴",
+    "price": "213,00₴",
     "release": 1623776664
    },
    "773790": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 25,
     "name": "Ostriv",
-    "price": "329,00₴",
+    "price": "246,00₴",
     "release": 1584617863
    },
    "803330": {
@@ -20649,100 +20618,100 @@
    },
    "809880": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 85,
     "name": "Degrees of Separation",
-    "price": "279,00₴",
+    "price": "41,00₴",
     "release": 1550119927
    },
    "826940": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 81,
     "name": "Maid of Sker",
-    "price": "329,00₴",
+    "price": "62,00₴",
     "release": 1595941260
    },
    "829110": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 85,
     "name": "LEGO® DC Super-Villains",
-    "price": "629,00₴",
+    "price": "94,00₴",
     "release": 1539709200
    },
    "847370": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Sunset Overdrive",
-    "price": "280,00₴",
+    "price": "70,00₴",
     "release": 1542387617
    },
    "867210": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Songs of Conquest",
-    "price": "600,00₴",
+    "price": "150,00₴",
     "release": 1716217521
    },
    "881100": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Noita",
-    "price": "279,00₴",
+    "price": "111,00₴",
     "release": 1602781382
    },
    "898890": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 85,
     "name": "Endling - Extinction is Forever",
-    "price": "750,00₴",
+    "price": "112,00₴",
     "release": 1658235579
    },
    "9010": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 60,
     "name": "Return to Castle Wolfenstein",
-    "price": "130,00₴",
+    "price": "52,00₴",
     "release": 1186183800
    },
    "916350": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 87,
     "name": "Saturnalia",
-    "price": "500,00₴",
+    "price": "65,00₴",
     "release": 1699462644
    },
    "916440": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Anno 1800",
-    "price": "915,00₴",
+    "price": "228,00₴",
     "release": 1555430400
    },
    "953490": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "CARRION",
-    "price": "415,00₴",
+    "price": "83,00₴",
     "release": 1595512800
    },
    "964800": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 30,
     "name": "Prodeus",
-    "price": "459,00₴",
+    "price": "321,00₴",
     "release": 1663948691
    },
    "973760": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 80,
     "name": "Thronebreaker: The Witcher Tales",
-    "price": "599,00₴",
+    "price": "119,00₴",
     "release": 1541790316
    },
    "976730": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 75,
     "name": "Halo: The Master Chief Collection",
-    "price": "1 399,00₴",
+    "price": "349,00₴",
     "release": 1575396000
    },
    "977810": {
@@ -20754,13 +20723,13 @@
    },
    "989440": {
     "coming_soon": false,
-    "discount": 0,
+    "discount": 50,
     "name": "Phantom Abyss",
-    "price": "415,00₴",
+    "price": "207,00₴",
     "release": 1706198311
    }
   },
-  "last_check": 1797530501.9528432,
+  "last_check": 1797534150.3977387,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
