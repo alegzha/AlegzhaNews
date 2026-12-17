@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|ThePRP|https://www.theprp.com/feed/": {
-   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ThePRP» не працює",
-   "sent": 0,
-   "since": 1797505290.8359175
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797503553.7640712,
@@ -49,11 +42,12 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 11:04 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-17 11:36 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -61,32 +55,6 @@
   ]
  },
  "post_log": [
-  [
-   1796815969.824189,
-   8253,
-   "🎮",
-   "Кредитори Build a Rocket Boy схвалили план судового позову проти ютубера на $200 мільйонів",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/build-a-rocket-boy-creditors/",
-    "orig": "Build a Rocket Boy Creditors Approve Plans to Pursue $200 Million Litigation Against YouTuber"
-   }
-  ],
-  [
-   1796815997.2297626,
-   8254,
-   "🎮",
-   "Автори Batman: Arkham Shadow знову стали інді-студією після звільнень у Meta",
-   "VGC",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.videogameschronicle.com/news/after-meta-laid-off-most-of-its-staff-batman-arkham-shadow-studio-camouflaj-is-now-indie-and-releasing-lumines-arise-vr/",
-    "orig": "After Meta laid off most of its staff, Batman Arkham Shadow studio Camouflaj is now indie and releasing Lumines Arise VR"
-   }
-  ],
   [
    1796817693.7287908,
    8255,
@@ -9363,7 +9331,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Tracheotomy анонсували концерти у Флориді та Європі й представили новий логотип</b>\n\nГурт Tracheotomy представив новий логотип та оголосив три концерти у Флориді. Після цього колектив вирушить у європейський тур, де підтримає Ingested разом із Psycroptic та Netherwalker.\n\n🔗 <a href=\"https://lambgoat.com/news/56394/tracheotomy-announce-three-florida-shows-prior-to-european-tour-reveal-new-logo-and-line-up/\">Lambgoat</a> · #музика #Tracheotomy",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56394/tracheotomy-announce-three-florida-shows-prior-to-european-tour-reveal-new-logo-and-line-up/",
     "orig": "Tracheotomy announce three Florida shows prior to European tour, reveal new logo and line up"
@@ -9377,7 +9344,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🎬 <b>Голова FCC відзначив схвалення нових проєктів SpaceX</b>\n\nНапередодні Дня подяки голова Федеральної комісії зі зв&#x27;язку США заявив про досягнення свого відомства. Зокрема, було схвалено заявку SpaceX на запуск у космос одного мільйона дата-центрів.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-16/trump-s-media-watchdog-faces-setback-in-feud-with-disney-tv-stations\">Bloomberg</a> · #кіно_і_серіали #SpaceX",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/trump-s-media-watchdog-faces-setback-in-feud-with-disney-tv-stations",
     "orig": "Trump’s Media Watchdog Faces Setback in Feud With Disney, TV Stations"
@@ -10223,6 +10189,34 @@
     "link": "https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk",
     "orig": "New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk"
    }
+  ],
+  [
+   1797507342.840755,
+   9036,
+   "🎮",
+   "GameMaker оголосила про звільнення заради «стійкішого майбутнього» свого рушія",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>GameMaker оголосила про звільнення заради «стійкішого майбутнього» свого рушія</b>\n\nGameMaker змінює бізнес-модель: компанія оголосила про хвилю звільнень\n\n🔗 <a href=\"https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine\">GamesIndustry.biz</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+    "orig": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine"
+   }
+  ],
+  [
+   1797507387.4743848,
+   9037,
+   "🎬",
+   "RisingJoy та Sockets створюватимуть вертикальні мікро-аніме за мотивами манги та ранобе",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>RisingJoy та Sockets створюватимуть вертикальні мікро-аніме за мотивами манги та ранобе</b>\n\nСінгапурська RisingJoy та японська Sockets адаптуватимуть мангу та ранобе у форматі вертикальних мікро-аніме та ігрових мікросеріалів. Партнери використовуватимуть дані Sockets для пошуку популярних історій, а перші релізи очікують у 2027 році.\n\n🔗 <a href=\"https://deadline.com/2026/12/vertical-micro-anime-sockets-risingjoy-japan-1237253013/\">Deadline</a> · #кіно_і_серіали #RisingJoy #Sockets",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/vertical-micro-anime-sockets-risingjoy-japan-1237253013/",
+    "orig": "RisingJoy Partners With Sockets To Adapt Japanese Stories Into Vertical Micro-Anime"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10285,9 +10279,7 @@
    1796970681.79869
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
-   1797260545.4925227,
-   1797267747.684732,
-   1797328939.2228243
+   1797507342.840973
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
    1797467533.8322084,
@@ -10349,7 +10341,6 @@
    1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797413727.1312714,
    1797458590.2195222,
    1797462210.4044936,
    1797464062.8171926,
@@ -10361,7 +10352,8 @@
    1797476489.8129463,
    1797489073.3662117,
    1797491143.2820916,
-   1797498543.7193594
+   1797498543.7193594,
+   1797507387.4745154
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797496294.1305437
@@ -10959,6 +10951,7 @@
   "36ff422531b0e874": 1796752887.7720933,
   "370cd344ce3e1546": 1796680887.6819804,
   "37170a13aaab26ab": 1797454860.5623274,
+  "371e43d2ee407719": 1797507387.474481,
   "373bc8435200a860": 1796823066.6209416,
   "37aba5636d0068bc": 1797035503.517302,
   "37ac69b6db75021d": 1796857256.1407425,
@@ -11113,7 +11106,6 @@
   "4b79f6cfa5850f8e": 1797073257.7935073,
   "4b9cd9016a4941bc": 1796974352.5462897,
   "4bb1a13c4d7a09d0": 1796412654.1656137,
-  "4bc18b6f2c996054": 1796297455.474237,
   "4c19cf59bbb69d4f": 1796936636.1412334,
   "4c9d75c0c3040321": 1796483057.8942118,
   "4cb5a9b6db33fe4e": 1796911256.4548666,
@@ -12132,7 +12124,6 @@
   "c623e87b0e7e6264": 1797103855.4505193,
   "c638c2ef38ffb257": 1797276652.4849148,
   "c6509ad8b75a4b73": 1797338197.3001204,
-  "c668885413064aa1": 1796297587.8640397,
   "c6b4a4dd271167c1": 1796738499.4799554,
   "c6b95fc145df589a": 1797442280.9686542,
   "c6d5b968eeee2972": 1796479342.882415,
@@ -12155,7 +12146,6 @@
   "c90e9290a02ab1eb": 1797469307.5807607,
   "c94ebbd069c65297": 1796369511.155768,
   "c96e6d1f060feb57": 1796996028.2955801,
-  "c99210420aef6704": 1796297537.3114529,
   "c9c49e41790e6606": 1796583688.8547812,
   "c9cd6b6f5590f4a2": 1797242520.5390737,
   "c9e5d8244d3e4536": 1797212121.5011363,
@@ -12263,6 +12253,7 @@
   "d719463976794b14": 1796857256.1407425,
   "d71a422476e42938": 1797312742.8092866,
   "d754ae24b613ab09": 1796472053.4717731,
+  "d76961b7ca81aa02": 1797507342.840936,
   "d770a00ca457c8dc": 1796511925.8898609,
   "d7896de2e3a73636": 1796529681.227648,
   "d7df4da877a41360": 1797374215.9866307,
@@ -12351,7 +12342,6 @@
   "e16e61cb5999436d": 1797346883.2620335,
   "e180258830a99cc6": 1796747460.8794703,
   "e19c9b36375a01f2": 1796484993.3785336,
-  "e19dad95a9de4ca4": 1796297455.474237,
   "e1b8e2ab2274444e": 1796405455.3906581,
   "e1c7a91593a4c4be": 1796528114.6988235,
   "e1e523343ab06f49": 1796904330.8492458,
@@ -12393,7 +12383,6 @@
   "e5693805f207d28a": 1796945475.2318985,
   "e56ef79afe216956": 1796835669.3484952,
   "e5aa7dc9942e3cfe": 1796754742.5697992,
-  "e5aa96e6b4d848bf": 1796297481.4307163,
   "e5ce0c335c868760": 1796655774.196595,
   "e5d3425361e0a47d": 1796349858.1020222,
   "e5d47122a5a6a2a3": 1796799695.653146,
@@ -13842,11 +13831,11 @@
    "Blabbermouth": 9,
    "Bloomberg": 30,
    "DOU Gamedev": 4,
-   "Deadline": 49,
+   "Deadline": 50,
    "Digital Foundry": 1,
    "Distorted Sound": 5,
    "Eurogamer": 3,
-   "GamesIndustry.biz": 3,
+   "GamesIndustry.biz": 4,
    "GitHub Trending": 16,
    "Hugging Face": 3,
    "IGN": 9,
@@ -13875,10 +13864,10 @@
   },
   "translators": {
    "DeepL": 22,
-   "gemini-flash-latest": 43,
-   "gemini-flash-lite-latest": 92,
+   "gemini-flash-latest": 44,
+   "gemini-flash-lite-latest": 93,
    "gemma-4-26b-a4b-it": 47,
-   "gemma-4-31b-it": 113
+   "gemma-4-31b-it": 114
   },
   "week": "2026-W51"
  },
@@ -14307,21 +14296,6 @@
    1340770,
    "Artifacts",
    1796567475.0835812
-  ],
-  "q:as power": [
-   0,
-   "",
-   1797332620.8242722
-  ],
-  "q:as power rangers": [
-   0,
-   "",
-   1797332620.3614042
-  ],
-  "q:as power rangers battle": [
-   0,
-   "",
-   1797332619.9054387
   ],
   "q:assassin's creed black flag resynced": [
    3751950,
@@ -15333,26 +15307,6 @@
    "",
    1797422496.5068555
   ],
-  "q:knights": [
-   0,
-   "",
-   1797334281.2516432
-  ],
-  "q:knights of the old": [
-   0,
-   "",
-   1797334280.7267861
-  ],
-  "q:knights of the old republic": [
-   0,
-   "",
-   1797334280.193432
-  ],
-  "q:knights of the old republic remake": [
-   0,
-   "",
-   1797334279.664744
-  ],
   "q:knights of the old republic was": [
    0,
    "",
@@ -15572,6 +15526,11 @@
    2474770,
    "Momento",
    1796952736.3901055
+  ],
+  "q:more sustainable future": [
+   0,
+   "",
+   1797507098.1317446
   ],
   "q:mount blade 2 bannerlord": [
    261550,
@@ -15803,16 +15762,6 @@
    "",
    1797465687.3715549
   ],
-  "q:old republic": [
-   0,
-   "",
-   1797334282.29923
-  ],
-  "q:old republic remake": [
-   0,
-   "",
-   1797334281.7688687
-  ],
   "q:old republic was": [
    0,
    "",
@@ -15842,11 +15791,6 @@
    2638890,
    "Onimusha: Way of the Sword",
    1795618881.482617
-  ],
-  "q:only humans": [
-   0,
-   "",
-   1797334277.5149279
   ],
   "q:out for a week": [
    0,
@@ -16003,20 +15947,10 @@
    "",
    1797481956.1253572
   ],
-  "q:remake": [
-   0,
-   "",
-   1797334283.3577032
-  ],
   "q:replay": [
    0,
    "",
    1797372081.0219889
-  ],
-  "q:republic remake": [
-   0,
-   "",
-   1797334282.8284621
   ],
   "q:republic was": [
    0,
@@ -16398,16 +16332,6 @@
    "",
    1797433295.183655
   ],
-  "q:star wars galactic racer": [
-   4078430,
-   "STAR WARS: Galactic Racer™",
-   1794913437.4642582
-  ],
-  "q:star wars knights": [
-   0,
-   "",
-   1797334278.0575457
-  ],
   "q:state of decay 3": [
    1340720,
    "State of Decay 3",
@@ -16437,11 +16361,6 @@
    0,
    "",
    1797372077.9094846
-  ],
-  "q:steel gullet": [
-   4626680,
-   "STEEL GULLET",
-   1794915083.3447583
   ],
   "q:stranger than heaven": [
    4260840,
@@ -16723,16 +16642,6 @@
    "Warlords IV: Heroes of Etheria",
    1795393882.5479772
   ],
-  "q:wars knights": [
-   0,
-   "",
-   1797334279.0841784
-  ],
-  "q:wars knights of the old": [
-   0,
-   "",
-   1797334278.5644665
-  ],
   "q:was almost pulled from": [
    0,
    "",
@@ -16881,12 +16790,13 @@
  },
  "tag_hints": {
   "Mezha": [
-   "anna's archive",
    "apple",
    "avengers: doomsday",
    "chatgpt",
    "gemini",
    "google",
+   "himars",
+   "lockheed martin",
    "marvel",
    "nasams",
    "thales",
@@ -16895,9 +16805,11 @@
    "vr",
    "xpeng",
    "авто",
+   "боєприпаси",
    "велика британія",
    "військова допомога",
    "евакуація",
+   "зброя",
    "зсу",
    "китай",
    "кіно",
@@ -16911,8 +16823,8 @@
    "озброєння",
    "опк",
    "ппо",
-   "піратство",
    "радар",
+   "ракети",
    "сили оборони",
    "софт",
    "суд",
@@ -16920,8 +16832,7 @@
    "україна",
    "фільми",
    "штучний інтелект",
-   "ші-агенти",
-   "інтернет"
+   "ші-агенти"
   ]
  },
  "telegraph": [
@@ -16929,14 +16840,6 @@
   1797505439.584254
  ],
  "titles": [
-  [
-   1797334275.3513896,
-   "«Я захищала себе»: Зендея розповіла, як змінилася після 30 років"
-  ],
-  [
-   1797334402.6168015,
-   "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'"
-  ],
   [
    1797336094.6332395,
    "Lenovo готує нову версію портативної консолі Legion Go 2 на базі Intel Arc G3"
@@ -17740,17 +17643,17 @@
   [
    1797505440.1395998,
    "New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk"
+  ],
+  [
+   1797507342.8409374,
+   "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine"
+  ],
+  [
+   1797507387.4744825,
+   "RisingJoy Partners With Sockets To Adapt Japanese Stories Into Vertical Micro-Anime"
   ]
  ],
  "titles_uk": [
-  [
-   1797334275.3513904,
-   "«Я захищала себе»: Зендея розповіла, як змінилася після 30 років"
-  ],
-  [
-   1797334402.6168022,
-   "World of Warcraft сповільнить темп випуску оновлень через проблеми з якістю"
-  ],
   [
    1797336094.6332405,
    "Lenovo готує нову версію портативної консолі Legion Go 2 на базі Intel Arc G3"
@@ -18554,6 +18457,14 @@
   [
    1797505440.1396008,
    "Вийшов інді-шутер Standard Procedures з тактикою та божевільною фізикою"
+  ],
+  [
+   1797507342.8409383,
+   "GameMaker оголосила про звільнення заради «стійкішого майбутнього» свого рушія"
+  ],
+  [
+   1797507387.4744828,
+   "RisingJoy та Sockets створюватимуть вертикальні мікро-аніме за мотивами манги та ранобе"
   ]
  ],
  "ukrainian": {
@@ -21141,7 +21052,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797503553.358677,
+  "last_check": 1797507395.8379104,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
