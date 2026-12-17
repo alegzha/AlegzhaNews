@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
    "sent": 0,
-   "since": 1797510681.6127648
+   "since": 1797512479.8067415
   }
  },
  "daily_digest_date": "2026-12-16",
@@ -49,30 +49,15 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 12:34 UTC",
+  "at": "2026-12-17 13:07 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-31b-it",
-  "gemini_models_used": {
-   "gemma-4-31b-it": 1
-  },
+  "gemini_model": null,
+  "gemini_models_used": {},
   "used": [
-   "Gemini"
+   "DeepL"
   ]
  },
  "post_log": [
-  [
-   1796819676.7716901,
-   8258,
-   "💾",
-   "meshoptimizer оптимізує трикутні меші для GPU",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/zeux/meshoptimizer",
-    "orig": "zeux/meshoptimizer"
-   }
-  ],
   [
    1796821304.9249372,
    8259,
@@ -9385,7 +9370,6 @@
       "https://variety.com/2026/tv/news/michael-mckean-edie-falco-fox-katie-greaves-1236977087/"
      ]
     ],
-    "caption": "🎬 <b>Майкл Маккін отримав роль у новому серіалі Fox Katie Greaves</b>\n\nМайкл Маккін, відомий за This Is Spinal Tap, приєднався до акторського складу серіалу Katie Greaves разом із Edie Falco. Він зіграє батька головної героїні, колишнього професора історії. Прем&#x27;єра проєкту запланована на сезон 2027–2028 років.\n\n🔗 <a href=\"https://deadline.com/2026/12/michael-mckean-cast-fox-series-katie-greaves-1237252647/\">Deadline</a> · #кіно_і_серіали #KatieGreaves",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/michael-mckean-cast-fox-series-katie-greaves-1237252647/",
     "orig": "Michael McKean Cast In Fox Series ‘Katie Greaves’"
@@ -10235,6 +10219,20 @@
     "link": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
     "orig": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed"
    }
+  ],
+  [
+   1797512490.0648987,
+   9042,
+   "🎮",
+   "Сюжетне DLC для GTA 6 ближче, ніж здається? Актори вже обговорюють доповнення",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎮 <b>Сюжетне DLC для GTA 6 ближче, ніж здається? Актори вже обговорюють доповнення</b>\n\nАктори GTA 6 після The Game Awards 2026 говорили про можливі доповнення до гри. Про це розповів Майкл Джей Вайт, який зіграв Корделла Ґранта.\n\n🔗 <a href=\"https://itc.ua/ua/novini/gta-6-aktory-obgovoryuvaly-dlc-pislya-the-game-awards/\">ITC.ua</a> · #ігри",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/gta-6-aktory-obgovoryuvaly-dlc-pislya-the-game-awards/",
+    "orig": "Сюжетне DLC для GTA 6 ближче, ніж здається? Актори вже обговорюють доповнення"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10311,7 +10309,8 @@
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
    1797436882.5118098,
-   1797500185.20595
+   1797500185.20595,
+   1797512490.0651665
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1797433426.9248827,
@@ -11141,12 +11140,10 @@
   "4e76f6d45e7401d7": 1796664692.003026,
   "4f00ef8b63f0f9b7": 1797010263.7766643,
   "4f05832466983684": 1796396518.3205392,
-  "4f47d6746ea2ad7d": 1796301261.3259733,
   "4f4c4e89e6747ea2": 1796560413.258807,
   "4f4e54b2d938c45a": 1797019406.1136277,
   "4f595fb1f93f1180": 1797361268.762057,
   "4f5c854db18e1c6f": 1796952782.627962,
-  "4f5caf079dcea2f5": 1796302884.3052206,
   "4f7a605d33164aee": 1796835669.3484952,
   "4f84b9a6dd4289e3": 1797211974.4849958,
   "4f8f2f3fcc9d55a9": 1796538767.472676,
@@ -11561,6 +11558,7 @@
   "801bca4dfc1a38c9": 1796509866.438475,
   "8024c076b355307b": 1797114921.0469792,
   "807213fdf3b36d21": 1796536968.3021214,
+  "8084e4454748dc65": 1797512860.6708486,
   "80b2fe8d64be3a43": 1797179481.143903,
   "80bdaf53f78144de": 1797003054.115037,
   "81005e22e286df68": 1797377738.5269337,
@@ -11629,6 +11627,7 @@
   "894ac3a12cd1ee39": 1797390085.397797,
   "8956a761f60813cf": 1797219180.2841964,
   "89606e00bf447be6": 1797289468.120148,
+  "899b615ffc5f336e": 1797512490.0651083,
   "89c7f279d4ab6511": 1797491143.2820456,
   "89fa2a5e32fbd711": 1797273056.342754,
   "8a1a61dba7b1ceec": 1796817696.352788,
@@ -11666,7 +11665,6 @@
   "8d8534e8d1f8194d": 1797028381.356972,
   "8daaaf030bac1098": 1797379759.3570542,
   "8dc57d91add8d4e1": 1796360455.1441374,
-  "8dc7d6ff8c879f49": 1796302886.300246,
   "8e5f91549d5030ab": 1796758280.6150174,
   "8e7a28491d0dc90e": 1797352381.2106512,
   "8e7f363680f272f3": 1796783622.961133,
@@ -12454,6 +12452,7 @@
   "eb9ff7bb3fe70efa": 1796564187.5565598,
   "ebb1aab4d6edf247": 1797505305.2049434,
   "ebeb586a2e53537b": 1796826684.7854528,
+  "ec16d988121e7585": 1797512485.1266499,
   "ec1c1aa1f7836a40": 1796556653.9887512,
   "ec4eb42393fe6984": 1797262274.665489,
   "ec8d4293d53545cf": 1796934681.8095112,
@@ -13857,7 +13856,7 @@
    "GitHub Trending": 16,
    "Hugging Face": 3,
    "IGN": 9,
-   "ITC.ua": 34,
+   "ITC.ua": 35,
    "IndieWire": 7,
    "Insider Gaming": 12,
    "Kerrang!": 2,
@@ -13881,7 +13880,7 @@
    "Variety": 21
   },
   "translators": {
-   "DeepL": 22,
+   "DeepL": 24,
    "gemini-flash-latest": 45,
    "gemini-flash-lite-latest": 93,
    "gemma-4-26b-a4b-it": 47,
@@ -14380,16 +14379,6 @@
    "Baldur's Gate 3",
    1795280647.9798372
   ],
-  "q:bandai": [
-   0,
-   "",
-   1797338204.7732604
-  ],
-  "q:bandai namco and fromsoftware": [
-   0,
-   "",
-   1797338204.2822294
-  ],
   "q:battleground": [
    1339790,
    "Battleground",
@@ -14530,11 +14519,6 @@
    "Caves of Qud",
    1794981685.412665
   ],
-  "q:chrono trigger": [
-   613830,
-   "CHRONO TRIGGER®",
-   1794918685.5265646
-  ],
   "q:citizen sleeper": [
    1578650,
    "Citizen Sleeper",
@@ -14655,10 +14639,40 @@
    "Dispatch",
    1796371285.1124709
   ],
+  "q:dlc gta": [
+   0,
+   "",
+   1797512486.2283602
+  ],
+  "q:dlc gta 6": [
+   0,
+   "",
+   1797512485.723713
+  ],
   "q:dmz": [
    2650890,
    "DMZ",
    1796205681.9571238
+  ],
+  "q:does dune": [
+   0,
+   "",
+   1797512496.1444287
+  ],
+  "q:does dune part": [
+   0,
+   "",
+   1797512495.646931
+  ],
+  "q:does dune part three": [
+   0,
+   "",
+   1797512495.1537051
+  ],
+  "q:does dune part three have": [
+   0,
+   "",
+   1797512494.6590636
   ],
   "q:doom": [
    379720,
@@ -14710,6 +14724,46 @@
    "Drop Duchy",
    1796227374.187855
   ],
+  "q:dune": [
+   0,
+   "",
+   1797512494.152813
+  ],
+  "q:dune does": [
+   0,
+   "",
+   1797512493.5431032
+  ],
+  "q:dune does dune": [
+   0,
+   "",
+   1797512493.0512967
+  ],
+  "q:dune does dune part": [
+   0,
+   "",
+   1797512492.5569673
+  ],
+  "q:dune does dune part three": [
+   0,
+   "",
+   1797512492.0599413
+  ],
+  "q:dune part three": [
+   0,
+   "",
+   1797512497.6249397
+  ],
+  "q:dune part three have": [
+   0,
+   "",
+   1797512497.134176
+  ],
+  "q:dune part three have a post credits": [
+   0,
+   "",
+   1797512496.6393828
+  ],
   "q:dungeon crawler": [
    1873960,
    "Dungeon Crawler",
@@ -14759,21 +14813,6 @@
    3629970,
    "Edgefield",
    1797163274.4487302
-  ],
-  "q:elder": [
-   0,
-   "",
-   1797338200.8001661
-  ],
-  "q:elder scrolls": [
-   0,
-   "",
-   1797338200.290561
-  ],
-  "q:elder scrolls 6": [
-   0,
-   "",
-   1797338199.7812154
   ],
   "q:embargo": [
    4760650,
@@ -14939,11 +14978,6 @@
    0,
    "",
    1797505307.2252367
-  ],
-  "q:fromsoftware": [
-   0,
-   "",
-   1797338206.268025
   ],
   "q:game awards 2027 nominees": [
    0,
@@ -15465,16 +15499,6 @@
    "Muv-Luv",
    1795671135.071653
   ],
-  "q:namco": [
-   0,
-   "",
-   1797338205.776661
-  ],
-  "q:namco and fromsoftware": [
-   0,
-   "",
-   1797338205.2718976
-  ],
   "q:name and suzume": [
    0,
    "",
@@ -15609,11 +15633,6 @@
    0,
    "",
    1797501728.0756493
-  ],
-  "q:nostalgia' star": [
-   0,
-   "",
-   1797337885.5231192
   ],
   "q:not pretty": [
    0,
@@ -16045,16 +16064,6 @@
    "Say Goodbye",
    1796569280.9133446
   ],
-  "q:scrolls": [
-   0,
-   "",
-   1797338201.8039553
-  ],
-  "q:scrolls 6": [
-   0,
-   "",
-   1797338201.2951133
-  ],
   "q:season two": [
    0,
    "",
@@ -16064,11 +16073,6 @@
    0,
    "",
    1797345209.4272752
-  ],
-  "q:sentinel bethesda": [
-   0,
-   "",
-   1797338199.29056
   ],
   "q:senua": [
    3676410,
@@ -16655,11 +16659,13 @@
   "Mezha": [
    "apple",
    "chatgpt",
+   "cloud imperium games",
    "google",
    "google пошук",
    "himars",
    "lockheed martin",
    "openai",
+   "squadron 42",
    "tiktok",
    "vision pro",
    "volkswagen",
@@ -16667,33 +16673,28 @@
    "xpeng",
    "авто",
    "боєприпаси",
-   "велика британія",
-   "військова допомога",
    "військова освіта",
    "військовослужбовці",
    "генштаб",
-   "евакуація",
    "зброя",
-   "зсу",
    "китай",
+   "космос",
    "міноборони",
-   "наземні дрони",
    "новини",
-   "нрк",
    "оборонка",
-   "озброєння",
-   "опк",
    "повернись живим",
    "пошукові системи",
    "ракети",
-   "сили оборони",
+   "росія",
    "софт",
    "соціальні мережі",
    "суд",
-   "україна",
+   "супутники",
    "штучний інтелект",
    "ші-агенти",
-   "європейський союз"
+   "європейський союз",
+   "ігри",
+   "іран"
   ]
  },
  "telegraph": [
@@ -16701,26 +16702,6 @@
   1797505439.584254
  ],
  "titles": [
-  [
-   1797338197.300123,
-   "‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era"
-  ],
-  [
-   1797338202.287864,
-   "Sentinel не схожа на гру Bethesda? Що розповів тестувальник The Elder Scrolls VI"
-  ],
-  [
-   1797338244.1865103,
-   "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service"
-  ],
-  [
-   1797339685.2882798,
-   "9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ"
-  ],
-  [
-   1797339742.696948,
-   "Skydance Beats YouTube In October Nielsen Report Thanks To NFL And A Methodology Shift"
-  ],
   [
    1797341692.6566193,
    "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic"
@@ -17516,29 +17497,13 @@
   [
    1797510856.1339889,
    "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed"
+  ],
+  [
+   1797512490.0651104,
+   "Сюжетне DLC для GTA 6 ближче, ніж здається? Актори вже обговорюють доповнення"
   ]
  ],
  "titles_uk": [
-  [
-   1797338197.300124,
-   "Режисер Star Wars: Starfighter задає тон новій ері без опори на ностальгію"
-  ],
-  [
-   1797338202.2878652,
-   "Sentinel не схожа на гру Bethesda? Що розповів тестувальник The Elder Scrolls VI"
-  ],
-  [
-   1797338244.186511,
-   "Xbox додав ігри Bandai Namco та FromSoftware до сервісу disc-to-digital"
-  ],
-  [
-   1797339685.2882807,
-   "9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ"
-  ],
-  [
-   1797339742.6969488,
-   "Skydance випередила YouTube у жовтневому звіті Nielsen"
-  ],
   [
    1797341692.6566205,
    "Трейлер Narnia: The Magician’s Nephew — панк-рок адаптація класики К. С. Льюїса від Грети Гервіг"
@@ -18334,6 +18299,10 @@
   [
    1797510856.1339896,
    "Система розпалювання вогню в The Long Dark 2 виглядає значно кращою за більшість survival-ігор"
+  ],
+  [
+   1797512490.0651116,
+   "Сюжетне DLC для GTA 6 ближче, ніж здається? Актори вже обговорюють доповнення"
   ]
  ],
  "ukrainian": {
@@ -19108,8 +19077,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797491161.2963645,
-  "with_uk": 99
+  "last_check": 1797512878.0321012,
+  "with_uk": 100
  },
  "weekly_releases_week": "2026-W51",
  "wishlist": {
@@ -19361,9 +19330,9 @@
    },
    "1376200": {
     "coming_soon": false,
-    "discount": 46,
+    "discount": 0,
     "name": "KARMA: The Dark World",
-    "price": "224,00₴",
+    "price": "416,00₴",
     "release": 1743075839
    },
    "1378990": {
@@ -20921,7 +20890,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797507395.8379104,
+  "last_check": 1797512868.0594716,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
