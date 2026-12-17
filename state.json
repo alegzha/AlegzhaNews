@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1797512479.8067415
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797510857.689884,
@@ -49,54 +42,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 13:07 UTC",
+  "at": "2026-12-17 13:33 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": null,
-  "gemini_models_used": {},
+  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_models_used": {
+   "gemini-flash-lite-latest": 2
+  },
   "used": [
-   "DeepL"
+   "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796821304.9249372,
-   8259,
-   "🎮",
-   "Campaign 4 від Critical Role може отримати понад 200 епізодів",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/how-long-will-critical-role-campaign-4-be/",
-    "orig": "Critical Role’s Campaign 4 Could Break a Record Set by the Mighty Nein, Star Says"
-   }
-  ],
-  [
-   1796821355.9512367,
-   8260,
-   "💾",
-   "Prometheus — система моніторингу та база даних часових рядів",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://github.com/prometheus/prometheus",
-    "orig": "prometheus/prometheus"
-   }
-  ],
-  [
-   1796823187.6512854,
-   8261,
-   "🎮",
-   "Фанати Star Wars: Unlimited проти кросовера Star Wars у Magic: The Gathering",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/magic-the-gathering-star-wars-unlimited-reaction/",
-    "orig": "'You Already Have a Card Game': Star Wars Unlimited Players Push Back on Magic Crossover"
-   }
-  ],
   [
    1796823343.154894,
    8262,
@@ -9383,7 +9339,6 @@
    "Loudwire",
    {
     "also": [],
-    "caption": "🤘 <b>Себастьян Бах розповів, чому вважав обкладинку журналу з 90-х «неправильною»</b>\n\nІтан Міллер, Getty Images\n\n🔗 <a href=\"https://loudwire.com/sebastian-bach-rolling-stone-cover/\">Loudwire</a> · #музика",
     "kind": "photo",
     "link": "https://loudwire.com/sebastian-bach-rolling-stone-cover/",
     "orig": "Why Sebastian Bach Felt 'Wrong' About '90s Magazine Cover"
@@ -9397,7 +9352,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>Google дозволить Пошук без ШІ у школах США після угоди з FTC та сплати $1 млрд державі</b>\n\nGoogle поступилася у боротьбі зі шкільною системою США через функції ШІ у Пошуку. Компанія дозволить школам K-12 обрати версію Пошуку, яка не матиме функцій Огляди ШІ, Режим ШІ та Об&#x27;єктив.\n\n🔗 <a href=\"https://mezha.ua/news/google-dozvolit-poshuk-bez-shi-u-shkolah-ssha-318333/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/google-dozvolit-poshuk-bez-shi-u-shkolah-ssha-318333/",
     "orig": "Google дозволить Пошук без ШІ у школах США після угоди з FTC та сплати $1 млрд державі"
@@ -10233,6 +10187,34 @@
     "link": "https://itc.ua/ua/novini/gta-6-aktory-obgovoryuvaly-dlc-pislya-the-game-awards/",
     "orig": "Сюжетне DLC для GTA 6 ближче, ніж здається? Актори вже обговорюють доповнення"
    }
+  ],
+  [
+   1797514318.243164,
+   9043,
+   "🎮",
+   "Люсія з GTA 6 стала важливою латиноамериканською героїнею для ігрової індустрії",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Люсія з GTA 6 стала важливою латиноамериканською героїнею для ігрової індустрії</b>\n\nЛюсія з GTA 6 стала чи не першою головною латиноамериканською героїнею у масовій ігровій франшизі. Її образ та глибина персонажа вже завоювали шалену любов фанатів і надихнули мільйони переглядів у соцмережах.\n\n🔗 <a href=\"https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina\">Eurogamer</a> · #ігри #GTA6",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
+    "orig": "GTA 6's Lucia Caminos shows us there is no one way to be Latina"
+   }
+  ],
+  [
+   1797514421.5891063,
+   9044,
+   "🎮",
+   "Creative Assembly показала геймплей за фракцію Eldar у Total War: Warhammer 40,000",
+   "Rock Paper Shotgun",
+   {
+    "also": [],
+    "caption": "🎮 <b>Creative Assembly показала геймплей за фракцію Eldar у <a href=\"https://store.steampowered.com/app/364360/\">Total War: Warhammer</a> 40,000</b>\n🕹 <a href=\"https://store.steampowered.com/app/364360/\">Total War: WARHAMMER</a> — 949,00₴\n▶️ <a href=\"https://youtu.be/yw7rTr4w2Qc\">Дивитися відео</a>\n\nРозробники представили першокласний погляд на Eldar (або Aeldari). Вони покладаються на несподівані телепортації з тилу та потужну артилерію з телекінетичним наведенням.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing\">Rock Paper Shotgun</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
+    "orig": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10288,7 +10270,8 @@
    1797435452.4858425
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1797501722.3149116
+   1797501722.3149116,
+   1797514318.2433932
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796959972.5543349,
@@ -10343,7 +10326,8 @@
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797505440.1396415,
-   1797510856.1340294
+   1797510856.1340294,
+   1797514421.589329
   ],
   "games|SteamDB|https://bsky.app/profile/steamdb.info/rss": [
    1797372136.5473738
@@ -10795,6 +10779,7 @@
   "22abe2adaed9233f": 1797265858.4090319,
   "22aedd9ed2857de6": 1797145342.9809802,
   "22decd4ead6e39fd": 1797361308.210898,
+  "2326ba4dc7d50458": 1797514421.5892806,
   "2382279b8b515a7f": 1797508854.39722,
   "238de003eea88149": 1796619654.1781383,
   "23932852955c349a": 1797422492.2864184,
@@ -11156,7 +11141,6 @@
   "4ff2be1cede82342": 1797093052.010336,
   "500b80cf0aebaa65": 1796605434.8144615,
   "50304b6e44a1d218": 1796986936.2998688,
-  "50316c0943009f62": 1796304667.6216412,
   "5032a5d00ee60620": 1796589055.3830798,
   "504e11933489d5c1": 1796976078.1088119,
   "5077c515a1752b3c": 1796839261.3135087,
@@ -11400,6 +11384,7 @@
   "6b4171f76da84ff0": 1797172464.2222626,
   "6b758bc64c725d31": 1796601678.4251924,
   "6ba6ff431e1bba24": 1796609019.1498766,
+  "6bf45c962188fac8": 1797514318.2433436,
   "6c0372989393d4e9": 1797456673.6232755,
   "6c06fb275c6b1079": 1796472094.3340223,
   "6c0f58b0c58573d4": 1797039156.970004,
@@ -11462,7 +11447,6 @@
   "74314655bf0804fb": 1797400996.9865048,
   "744cff953a01e2ab": 1797388430.9718177,
   "74e90d3857fbc378": 1797129181.9578516,
-  "74f2114bedfc889f": 1796304709.5679004,
   "751f2c0d7775bcab": 1796398420.2051356,
   "753904fe2cf94d4e": 1796635854.3695993,
   "754c104e05ab77cb": 1796533314.2053154,
@@ -12186,7 +12170,6 @@
   "cbe7848f7868c95a": 1797141783.1213336,
   "cc07340ec8736ffc": 1796414454.5822542,
   "cc1053bc49090bb4": 1796364138.0148375,
-  "cc12d487100593d6": 1796304770.9823575,
   "cc91904f42b52f82": 1796808657.0623143,
   "cca2abf4a7978445": 1796401860.93881,
   "ccadb5c786f51812": 1796740284.3917882,
@@ -12308,6 +12291,7 @@
   "daecb813018faea0": 1796754653.3880837,
   "daf0d54dece24e32": 1797017463.5239642,
   "db246bd646318d13": 1796974280.0244863,
+  "db4797020f08070d": 1797514263.773719,
   "db752c00528861b0": 1796384028.6094036,
   "db9c894064d246ff": 1796981452.9916527,
   "dbb2285f26a4166a": 1796360601.7810378,
@@ -12397,7 +12381,6 @@
   "e4eed50166682dc9": 1797028429.9030843,
   "e506e9eae411d697": 1796315537.0682492,
   "e510e63e2be74e8c": 1796914859.686235,
-  "e5630a3efcc02e8d": 1796304710.0580597,
   "e5693805f207d28a": 1796945475.2318985,
   "e56ef79afe216956": 1796835669.3484952,
   "e5aa7dc9942e3cfe": 1796754742.5697992,
@@ -13824,7 +13807,7 @@
    "Халява": 3
   },
   "filtered": {
-   "/Film": 10,
+   "/Film": 11,
    "Bloomberg": 25,
    "Deadline": 12,
    "Eurogamer": 2,
@@ -13851,7 +13834,7 @@
    "Deadline": 50,
    "Digital Foundry": 1,
    "Distorted Sound": 5,
-   "Eurogamer": 3,
+   "Eurogamer": 4,
    "GamesIndustry.biz": 4,
    "GitHub Trending": 16,
    "Hugging Face": 3,
@@ -13871,7 +13854,7 @@
    "Polygon": 20,
    "Product Hunt": 2,
    "Revolver": 1,
-   "Rock Paper Shotgun": 8,
+   "Rock Paper Shotgun": 9,
    "SteamDB": 1,
    "Stereogum": 2,
    "The Decoder": 12,
@@ -13882,7 +13865,7 @@
   "translators": {
    "DeepL": 24,
    "gemini-flash-latest": 45,
-   "gemini-flash-lite-latest": 93,
+   "gemini-flash-lite-latest": 95,
    "gemma-4-26b-a4b-it": 47,
    "gemma-4-31b-it": 115
   },
@@ -14024,6 +14007,11 @@
    "Arkham Horror: The Card Game",
    1796610758.4258888
   ],
+  "q:000": [
+   0,
+   "",
+   1797514322.3886704
+  ],
   "q:007 first light": [
    3768760,
    "007 First Light",
@@ -14144,6 +14132,11 @@
    "",
    1797345099.2634728
   ],
+  "q:40": [
+   0,
+   "",
+   1797514321.8649805
+  ],
   "q:4a": [
    0,
    "",
@@ -14193,6 +14186,16 @@
    0,
    "",
    1797435330.6711974
+  ],
+  "q:6's lucia": [
+   0,
+   "",
+   1797514291.0850394
+  ],
+  "q:6's lucia caminos": [
+   0,
+   "",
+   1797514290.5053558
   ],
   "q:6's nsfw": [
    0,
@@ -14504,6 +14507,11 @@
    "Call of Juarez: Gunslinger",
    1796909486.861949
   ],
+  "q:caminos": [
+   0,
+   "",
+   1797514292.7004216
+  ],
   "q:canceled": [
    2651130,
    "Canceled",
@@ -14578,6 +14586,11 @@
    730,
    "Counter-Strike 2",
    1795937649.098101
+  ],
+  "q:creative assembly": [
+   0,
+   "",
+   1797514320.2416685
   ],
   "q:crossfire": [
    4687500,
@@ -14813,6 +14826,11 @@
    3629970,
    "Edgefield",
    1797163274.4487302
+  ],
+  "q:eldar": [
+   0,
+   "",
+   1797514322.9121115
   ],
   "q:embargo": [
    4760650,
@@ -15129,6 +15147,16 @@
    "",
    1797435329.2139416
   ],
+  "q:gta 6's lucia": [
+   0,
+   "",
+   1797514289.8882318
+  ],
+  "q:gta 6's lucia caminos": [
+   0,
+   "",
+   1797514289.3723865
+  ],
   "q:gta 6's nsfw": [
    0,
    "",
@@ -15319,6 +15347,11 @@
    "Laika",
    1796734883.030866
   ],
+  "q:latina": [
+   0,
+   "",
+   1797514293.206458
+  ],
   "q:launcher": [
    0,
    "",
@@ -15363,6 +15396,16 @@
    2467240,
    "Lost Order",
    1797112888.164946
+  ],
+  "q:lucia": [
+   0,
+   "",
+   1797514292.192855
+  ],
+  "q:lucia caminos": [
+   0,
+   "",
+   1797514291.5981996
   ],
   "q:lumines arise": [
    2370000,
@@ -16394,6 +16437,16 @@
    "Tomb Raider: Legacy of Atlantis",
    1797118328.5423439
   ],
+  "q:total war warhammer": [
+   364360,
+   "Total War: WARHAMMER",
+   1797514321.343216
+  ],
+  "q:total war warhammer 40": [
+   0,
+   "",
+   1797514320.789122
+  ],
   "q:toy leak": [
    0,
    "",
@@ -16657,21 +16710,21 @@
  },
  "tag_hints": {
   "Mezha": [
-   "apple",
    "chatgpt",
    "cloud imperium games",
+   "fpv-дрони",
    "google",
    "google пошук",
    "himars",
    "lockheed martin",
    "openai",
+   "skyfall",
    "squadron 42",
    "tiktok",
-   "vision pro",
    "volkswagen",
-   "vr",
    "xpeng",
    "авто",
+   "безпілотники",
    "боєприпаси",
    "військова освіта",
    "військовослужбовці",
@@ -16685,6 +16738,7 @@
    "повернись живим",
    "пошукові системи",
    "ракети",
+   "робототехніка",
    "росія",
    "софт",
    "соціальні мережі",
@@ -17501,6 +17555,14 @@
   [
    1797512490.0651104,
    "Сюжетне DLC для GTA 6 ближче, ніж здається? Актори вже обговорюють доповнення"
+  ],
+  [
+   1797514318.2433457,
+   "GTA 6's Lucia Caminos shows us there is no one way to be Latina"
+  ],
+  [
+   1797514421.5892825,
+   "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing"
   ]
  ],
  "titles_uk": [
@@ -18303,6 +18365,14 @@
   [
    1797512490.0651116,
    "Сюжетне DLC для GTA 6 ближче, ніж здається? Актори вже обговорюють доповнення"
+  ],
+  [
+   1797514318.243347,
+   "Люсія з GTA 6 стала важливою латиноамериканською героїнею для ігрової індустрії"
+  ],
+  [
+   1797514421.589283,
+   "Creative Assembly показала геймплей за фракцію Eldar у Total War: Warhammer 40,000"
   ]
  ],
  "ukrainian": {
