@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797490883.8576937
+  }
+ },
  "daily_digest_date": "2026-12-16",
  "freebies": {
   "last_check": 1797489081.792803,
@@ -44,74 +51,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 06:31 UTC",
+  "at": "2026-12-17 07:06 UTC",
   "gemini_error": "503: Gemini тимчасово недоступний",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemma-4-26b-a4b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796797954.6179779,
-   8233,
-   "🎮",
-   "Розробник Batman: Arkham Shadow та Iron Man VR — Camouflaj — став незалежним після розриву з Meta",
-   "IGN",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta",
-    "orig": "Batman: Arkham Shadow, Iron Man VR Developer Camouflaj Returns After Splitting from Meta"
-   }
-  ],
-  [
-   1796798013.0117705,
-   8234,
-   "🤖",
-   "ByteDance реорганізує керівництво, щоб прискорити розробку ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development",
-    "orig": "ByteDance Reshuffles Leadership to Quicken AI Development"
-   }
-  ],
-  [
-   1796799693.4948428,
-   8235,
-   "🎬",
-   "Джессі Айзенберг пожартував про номінацію на Golden Globes проти Taylor Swift",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/jesse-eisenberg-taylor-swift-golden-globes-best-original-song-1236969752/",
-    "orig": "Jesse Eisenberg Addresses Taylor Swift Showdown at Golden Globes: ‘I Think She’s Worried’"
-   }
-  ],
-  [
-   1796799695.6529136,
-   8236,
-   "🤖",
-   "Anthropic заборонила використовувати Claude для злому криптографії",
-   "ITC.ua",
-   {
-    "also": [
-     [
-      "AIN.ua",
-      "https://ain.ua/2026/12/09/anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/anthropic-zaboronyla-vykorystovuvaty-claude-dlya-zlomu-kryptografiyi/#new_tab",
-    "orig": "Anthropic заборонила використовувати Claude для злому криптографії"
-   }
-  ],
   [
    1796801476.2973979,
    8237,
@@ -9383,7 +9333,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Squadron 42 отримала офіційну дату виходу</b>\n\nСпінофф Star Citizen під назвою Squadron 42 вийде 30 червня 2027 року в Steam та на платформі RSI. Сюжетна гра про космічні польоти від Cloud Imperium Games отримала зірковий акторський склад, зокрема Генрі Кавілла та Марка Гемілла.\n\n🔗 <a href=\"https://www.polygon.com/squadron-42-star-citizen-release-date-announced-2027/\">Polygon</a> · #ігри #Squadron42 #StarCitizen",
     "kind": "photo",
     "link": "https://www.polygon.com/squadron-42-star-citizen-release-date-announced-2027/",
     "orig": "Star Citizen Spinoff Squadron 42 Officially Gets Release Date"
@@ -9397,7 +9346,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>Більше вебсайтів відкривають доступ для ШІ-агентів ChatGPT</b>\n\nOpenAI вдалося переконати більше власників вебсайтів розблокувати штучний інтелект компанії. Це важливий крок у просуванні ШІ-агентів до масового використання.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents\">Bloomberg</a> · #ШІ #OpenAI #ChatGPT",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
     "orig": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents"
@@ -10248,6 +10196,34 @@
     "link": "https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/",
     "orig": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’"
    }
+  ],
+  [
+   1797491034.9081755,
+   9015,
+   "🤖",
+   "Google агресивно просувала чатбот Gemini серед дітей, свідчать документи",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Google агресивно просувала чатбот Gemini серед дітей, свідчать документи</b>\n\nВнутрішні документи Google свідчать про агресивний план компанії щодо просування чатбота Gemini серед дітей. Деякі співробітники були незадоволені цим підходом, проте побоювалися, що керівництво відхилить будь-які заходи безпеки, які можуть завадити прогресу.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show\">Bloomberg</a> · #ШІ #Google #Gemini",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+    "orig": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show"
+   }
+  ],
+  [
+   1797491143.2818334,
+   9016,
+   "🎬",
+   "CBS показала перші кадри Survivor 52 після фіналу 51 сезону",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>CBS показала перші кадри Survivor 52 після фіналу 51 сезону</b>\n\nПісля оголошення переможця 51 сезону Survivor, CBS показала тизер наступного сезону реаліті-шоу. Новий етап проєкту обіцяє стати масштабнішим: епізоди стануть більшими, а призовий фонд може сягнути $3 мільйонів.\n\n🔗 <a href=\"https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
+    "orig": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10257,12 +10233,12 @@
    1797427885.8212454
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797402742.8766217,
    1797435325.983584,
    1797440492.8385684,
    1797447765.2039404,
    1797449674.1955698,
-   1797454954.9250584
+   1797454954.9250584,
+   1797491034.9084558
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797012082.6539314
@@ -10390,7 +10366,8 @@
    1797474682.0890067,
    1797474765.4328735,
    1797476489.8129463,
-   1797489073.3662117
+   1797489073.3662117,
+   1797491143.2820916
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797321830.3393064,
@@ -10897,7 +10874,6 @@
   "2c392364188162c5": 1796909541.700914,
   "2c5366cb7dc1cb64": 1796344409.512027,
   "2c5829efb8a52851": 1797265858.4090319,
-  "2c64417cf44f1d65": 1796279500.5669303,
   "2c7b3111701b0646": 1796376969.7072368,
   "2c92ebf1257fcbd0": 1797269457.2394373,
   "2c93c525f65e4924": 1797064370.5653121,
@@ -11645,6 +11621,7 @@
   "894ac3a12cd1ee39": 1797390085.397797,
   "8956a761f60813cf": 1797219180.2841964,
   "89606e00bf447be6": 1797289468.120148,
+  "89c7f279d4ab6511": 1797491143.2820456,
   "89fa2a5e32fbd711": 1797273056.342754,
   "8a1a61dba7b1ceec": 1796817696.352788,
   "8a2ec60564158231": 1796767257.6860518,
@@ -11746,6 +11723,7 @@
   "9421f3748d322596": 1796608856.1163335,
   "945d61c06736eee5": 1796815856.5000846,
   "94ac02285f048a68": 1796459609.299296,
+  "94dacd2915b3a478": 1797491034.9083922,
   "94dafea302f3c602": 1797339667.2690547,
   "94fa55cead1c9576": 1796657622.7926214,
   "954532095fb30021": 1797244256.507245,
@@ -11840,7 +11818,6 @@
   "a14dffd26a736328": 1796511729.7969463,
   "a16249fcac5d25f1": 1797177892.4520738,
   "a187a75027b8695f": 1797120553.655006,
-  "a1c9468193dbaaea": 1796281305.7194312,
   "a1f4d36756055935": 1796640041.2320044,
   "a1fe2b8112272c01": 1796293867.7697716,
   "a287eff7d01a4903": 1797066052.962477,
@@ -12268,7 +12245,6 @@
   "d3151bd01279503b": 1796979738.3933399,
   "d3268ac8f2f6c9d4": 1796699026.7781208,
   "d35696cae444fa1c": 1796403683.9455729,
-  "d35dac3592cbd90f": 1796281285.7718184,
   "d3d3dc546997bd37": 1796389253.8489823,
   "d40994b6d03d5aa5": 1796835669.3484952,
   "d41cb98c070c8b1b": 1796564192.1830552,
@@ -12455,7 +12431,6 @@
   "e8465498af08901a": 1796342574.6027975,
   "e883604e0f58befb": 1796457570.2065442,
   "e897f8baa5e3cf52": 1796513575.7727044,
-  "e8a8f8a3ceaddee5": 1796279497.4517357,
   "e8b264e96b65d2be": 1797244278.519875,
   "e8cc69031dd44dfc": 1796499091.4741561,
   "e8f6ef9307b46c45": 1797213796.3090231,
@@ -13878,9 +13853,9 @@
    "/Film": 12,
    "AIN.ua": 6,
    "Blabbermouth": 9,
-   "Bloomberg": 27,
+   "Bloomberg": 28,
    "DOU Gamedev": 4,
-   "Deadline": 47,
+   "Deadline": 48,
    "Digital Foundry": 1,
    "Distorted Sound": 5,
    "Eurogamer": 2,
@@ -13915,7 +13890,7 @@
    "DeepL": 18,
    "gemini-flash-latest": 38,
    "gemini-flash-lite-latest": 88,
-   "gemma-4-26b-a4b-it": 45,
+   "gemma-4-26b-a4b-it": 47,
    "gemma-4-31b-it": 110
   },
   "week": "2026-W51"
@@ -16831,22 +16806,6 @@
  "telegraph": [],
  "titles": [
   [
-   1797316403.222054,
-   "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns to the MCU ‘With Ease’"
-  ],
-  [
-   1797318079.6680908,
-   "AMC готує три нові серіали за всесвітом «Ходячих мерців», серед яких аніме та спіноф про Ніґана"
-  ],
-  [
-   1797318227.9717572,
-   "‘Star Trek’s Next Frontier: New Series For HBO – The Dish"
-  ],
-  [
-   1797318230.815633,
-   "Хакери за допомогою ШІ зламали NASA та десятки держустанов США: що відомо про інцидент"
-  ],
-  [
    1797319885.526409,
    "OpenAI представила Skydive – ШІ, який керує комп'ютером швидше за людину"
   ],
@@ -17641,25 +17600,17 @@
   [
    1797489080.175942,
    "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’"
+  ],
+  [
+   1797491034.9083943,
+   "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show"
+  ],
+  [
+   1797491143.2820475,
+   "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS"
   ]
  ],
  "titles_uk": [
-  [
-   1797316403.222055,
-   "З'явилися перші реакції на блокбастер Avengers: Doomsday"
-  ],
-  [
-   1797318079.6680923,
-   "AMC готує три нові серіали за всесвітом «Ходячих мерців», серед яких аніме та спіноф про Ніґана"
-  ],
-  [
-   1797318227.9717584,
-   "HBO готує новий серіал за всесвітом Star Trek"
-  ],
-  [
-   1797318230.815634,
-   "Хакери за допомогою ШІ зламали NASA та десятки держустанов США: що відомо про інцидент"
-  ],
   [
    1797319885.5264096,
    "OpenAI представила Skydive – ШІ, який керує комп'ютером швидше за людину"
@@ -18455,6 +18406,14 @@
   [
    1797489080.1759427,
    "Меріл Стріп озвучить Аслана у фільмі «Narnia: The Magician’s Nephew» від Ґрети Гервіґ"
+  ],
+  [
+   1797491034.908395,
+   "Google агресивно просувала чатбот Gemini серед дітей, свідчать документи"
+  ],
+  [
+   1797491143.2820482,
+   "CBS показала перші кадри Survivor 52 після фіналу 51 сезону"
   ]
  ],
  "ukrainian": {
@@ -18651,6 +18610,7 @@
    "1973530": "",
    "1974050": "",
    "1978590": "",
+   "1984270": "",
    "1985810": "",
    "2001120": "",
    "2019760": "is",
@@ -19037,6 +18997,7 @@
    "4218360": "",
    "4223290": "",
    "4231820": "",
+   "4234750": "",
    "4245560": "",
    "4251460": "",
    "4253570": "",
@@ -19090,6 +19051,7 @@
    "47890": "",
    "4810650": "is",
    "4817620": "",
+   "4818880": "",
    "482400": "",
    "4824220": "",
    "4824610": "",
@@ -19226,7 +19188,7 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797467614.4320436,
+  "last_check": 1797491161.2963645,
   "with_uk": 99
  },
  "weekly_releases_week": "2026-W51",
@@ -21039,7 +21001,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797487455.8844652,
+  "last_check": 1797491151.654826,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
