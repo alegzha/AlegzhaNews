@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:games|VGC|https://www.videogameschronicle.com/feed/": {
-   "detail": "https://www.videogameschronicle.com/feed/ → HTTPSConnectionPool(host='www.videogameschronicle.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «VGC» не працює",
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
    "sent": 0,
-   "since": 1797485484.1729026
+   "since": 1797487285.4738727
   }
  },
  "daily_digest_date": "2026-12-16",
@@ -51,43 +51,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-17 05:34 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-17 06:04 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796795712.8634827,
-   8229,
-   "🤘",
-   "Dynazty випустили новий кліп на сингл Red Herring",
-   "Distorted Sound",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://distortedsoundmag.com/dynazty-release-new-music-video-for-red-herring/",
-    "orig": "Dynazty release new music video for ‘Red Herring’"
-   }
-  ],
-  [
-   1796795763.7186737,
-   8230,
-   "🎬",
-   "Кредитори Technicolor повертають кіностудіям оригінальні матеріали культових фільмів",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/avatar-apocalypse-now-black-panther-titanic-masters-technicolor-creditors-1237245088/",
-    "orig": "Hollywood History In Motion: Technicolor Creditors Offering ‘Casablanca,’ ‘Apocalypse Now,’ Black Panther’ & ‘Titanic’ Masters & More For Claimants"
-   }
-  ],
   [
    1796796301.7698739,
    8231,
@@ -9390,7 +9365,6 @@
    "Digital Foundry",
    {
     "also": [],
-    "caption": "🎮 <b>Порівняння GTA 6 та The Matrix Awakens: як Rockstar перевершила демку Epic</b>\n🕹 <a href=\"https://store.steampowered.com/app/1133520/\">ICONIC</a> — безкоштовно\n\nФахівці порівняли графіку GTA 6 та технодемки The Matrix Awakens на Unreal Engine 5. Гра від Rockstar перевершила демо за масштабом глобального освітлення, дальністю RT-відбитків і м&#x27;якістю тіней на PS5 Pro. Водночас The Matrix Awakens усе ще виграє у віртуалізованій геометрії Nanite та фотореалізмі облич MetaHuman.\n\n🔗 <a href=\"https://www.digitalfoundry.net/features/gta-6-vs-the-matrix-awakens-how-rockstar-beat-epics-iconic-tech-demo\">Digital Foundry</a> · #ігри #GTA6 #EpicGames",
     "kind": "photo",
     "link": "https://www.digitalfoundry.net/features/gta-6-vs-the-matrix-awakens-how-rockstar-beat-epics-iconic-tech-demo",
     "orig": "Feature: GTA 6 vs The Matrix Awakens: How Rockstar Beat Epic's Iconic Tech Demo"
@@ -9404,7 +9378,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🎮 <b>Найкращу екшн-гру 2026 року можна спробувати безкоштовно в PS Plus</b>\n\nПередплатники PlayStation Plus Premium можуть безкоштовно зіграти в Phantom Blade Zero — переможницю The Game Awards 2026 у категорії «Найкраща екшн-гра». Пробна версія розрахована на три години.\n\n🔗 <a href=\"https://itc.ua/ua/novini/phantom-blade-zero-probna-versiya-ps-plus-premium/\">ITC.ua</a> · #ігри",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/phantom-blade-zero-probna-versiya-ps-plus-premium/",
     "orig": "Найкращу екшн-гру 2026 року можна спробувати безкоштовно в PS Plus"
@@ -10216,7 +10189,12 @@
    "Режисер Makoto Shinkai анонсував новий аніме-фільм Window Between Us",
    "IndieWire",
    {
-    "also": [],
+    "also": [
+     [
+      "Deadline",
+      "https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/"
+     ]
+    ],
     "caption": "🎬 <b>Режисер Makoto Shinkai анонсував новий аніме-фільм Window Between Us</b>\n\nРежисер Макто Сінкай спільно з Crunchyroll анонсував свій новий аніме-фільм Window Between Us. Стрічка стане восьмою повнометражною роботою автора та вийде у прокат Японії у 2027 році.\n\n🔗 <a href=\"https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/\">IndieWire</a> · #кіно_і_серіали #Crunchyroll #Toho",
     "kind": "photo",
     "link": "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/",
@@ -10249,6 +10227,34 @@
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/the-night-kiss-theatrical-tricks-backfired",
     "orig": "The story of the night Kiss's theatrics sent Peter Criss to hospital"
+   }
+  ],
+  [
+   1797487360.431889,
+   9011,
+   "🎬",
+   "У Лондоні відбулася світова прем’єра серіалу Harry Potter від HBO",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>У Лондоні відбулася світова прем’єра серіалу Harry Potter від HBO</b>\n\nУ Лондоні показали перші два епізоди нового серіалу Harry Potter від HBO за участі нового акторського складу. Найбільший захват і овації глядачів у залі викликала поява Паапи Ессьєду в ролі Severus Snape. Авторка книжок Джоан Роулінг подію пропустила, а біля кінотеатру зібралися активісти з протестом проти її висловлювань.\n\n🔗 <a href=\"https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/\">Variety</a> · #кіно_і_серіали #HarryPotter #HBO",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
+    "orig": "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape"
+   }
+  ],
+  [
+   1797487447.4950461,
+   9012,
+   "🤘",
+   "Девід Еллефсон порівняв резиденцію METALLICA у Sphere з польотом на Місяць",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "🤘 <b>Девід Еллефсон порівняв резиденцію METALLICA у Sphere з польотом на Місяць</b>\n\nКолишній бас-гітарист MEGADETH Девід Еллефсон поділився враженнями від старту резиденції METALLICA у лас-вегаському майданчику Sphere. Музикант назвав візуальні ефекти феноменальними та зазначив, що вони повністю занурюють глядачів у шоу, не перекриваючи при цьому класичну атмосферу металу.\n\n🔗 <a href=\"https://blabbermouth.net/news/david-ellefson-praises-metallicas-sphere-residency-in-las-vegas-its-literally-like-going-to-the-moon\">Blabbermouth</a> · #музика #METALLICA #MEGADETH",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/david-ellefson-praises-metallicas-sphere-residency-in-las-vegas-its-literally-like-going-to-the-moon",
+    "orig": "DAVID ELLEFSON Praises METALLICA's Sphere Residency In Las Vegas: 'It's Literally Like Going To The Moon'"
    }
   ]
  ],
@@ -10416,15 +10422,13 @@
    1797480180.0978947
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
-   1797382931.513606,
-   1797384739.0801458,
-   1797465949.3137348
+   1797465949.3137348,
+   1797487360.4321213
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
-   1797388428.9917383,
-   1797393830.5669951,
    1797402858.0283508,
-   1797472245.4094524
+   1797472245.4094524,
+   1797487447.4952168
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797469307.5808055
@@ -10785,7 +10789,6 @@
   "1fc7c6d516e28b56": 1796879080.8421335,
   "1fcb4e1a90fcf0f1": 1796666510.0293446,
   "1fd834cd8d18c5be": 1797417316.4419017,
-  "2023aaef09710b24": 1796277686.081235,
   "20322bccf3f25764": 1797368454.0869906,
   "203e0f1b3b4e4cc4": 1797158035.0823138,
   "2046f5e50fafe44a": 1797419188.0684106,
@@ -11136,6 +11139,7 @@
   "4a1e3ad7c277e657": 1796389253.8489823,
   "4a2c25bad2ba9d2c": 1796835669.3484952,
   "4a2cea0230614c7e": 1796767282.4630742,
+  "4a576ac57b3e2b01": 1797487360.4320712,
   "4a676e8ba7b41135": 1796668258.3697958,
   "4ad01de4d11526ff": 1796782021.7929075,
   "4ae1c5723ab31baf": 1796682652.6053643,
@@ -11825,6 +11829,7 @@
   "9efc7e2451ef8dc5": 1797213727.2085056,
   "9f13721b35dfde10": 1797406298.7628877,
   "9f1aeec883a0404d": 1796632277.2515666,
+  "9f3770653d109866": 1797487289.1348987,
   "9f3dcad964d22986": 1797031855.0509648,
   "9f8c667ccea002f6": 1797266063.2868903,
   "9fbec47492580c80": 1797413486.46135,
@@ -11870,7 +11875,6 @@
   "a46a1f25e3b96d45": 1797397412.5856893,
   "a47a9391706af1fe": 1796581867.0700965,
   "a490bcd7b3954edf": 1797093359.2607625,
-  "a4d6a10de55ac5b2": 1796277689.7510386,
   "a4e899474b9f75a3": 1796974963.242023,
   "a505656564c747a8": 1797404583.5232422,
   "a508ca521c743050": 1797413727.131223,
@@ -12328,6 +12332,7 @@
   "da20d794ddac5ce3": 1796356895.5193152,
   "da51809ea9f58a83": 1796423683.7865589,
   "da546a59d8be2d9d": 1797440458.3694355,
+  "da54707c345d38b6": 1797487447.4951715,
   "da8b0c8bd8ac6411": 1797273214.1956053,
   "dad17b3217bc2985": 1796956255.7691226,
   "dadd269a2e52f25a": 1797462155.3028226,
@@ -13879,7 +13884,7 @@
   "sources": {
    "/Film": 12,
    "AIN.ua": 6,
-   "Blabbermouth": 8,
+   "Blabbermouth": 9,
    "Bloomberg": 27,
    "DOU Gamedev": 4,
    "Deadline": 46,
@@ -13911,12 +13916,12 @@
    "The Decoder": 12,
    "ThePRP": 3,
    "VGC": 2,
-   "Variety": 18
+   "Variety": 19
   },
   "translators": {
    "DeepL": 18,
-   "gemini-flash-latest": 37,
-   "gemini-flash-lite-latest": 85,
+   "gemini-flash-latest": 38,
+   "gemini-flash-lite-latest": 86,
    "gemma-4-26b-a4b-it": 45,
    "gemma-4-31b-it": 110
   },
@@ -14768,16 +14773,6 @@
    "DMZ",
    1796205681.9571238
   ],
-  "q:don't like": [
-   0,
-   "",
-   1797314477.8441896
-  ],
-  "q:don't like the community'": [
-   0,
-   "",
-   1797314477.2983644
-  ],
   "q:doom": [
    379720,
    "DOOM",
@@ -15313,26 +15308,6 @@
    "Huntsman",
    1796225486.544252
   ],
-  "q:i don": [
-   0,
-   "",
-   1797314475.2494016
-  ],
-  "q:i don't": [
-   0,
-   "",
-   1797314476.8021572
-  ],
-  "q:i don't like": [
-   0,
-   "",
-   1797314476.2457957
-  ],
-  "q:i don't like the community'": [
-   0,
-   "",
-   1797314475.7442381
-  ],
   "q:iconic": [
    1133520,
    "ICONIC",
@@ -15487,11 +15462,6 @@
    0,
    "",
    1797336088.875333
-  ],
-  "q:like the community'": [
-   0,
-   "",
-   1797314478.3714476
   ],
   "q:locked to 30": [
    0,
@@ -15997,31 +15967,6 @@
    1799840,
    "Queen's Domain",
    1797120115.593205
-  ],
-  "q:rahul kohli": [
-   0,
-   "",
-   1797314480.9888825
-  ],
-  "q:rahul kohli says": [
-   0,
-   "",
-   1797314480.477644
-  ],
-  "q:rahul kohli says angry": [
-   0,
-   "",
-   1797314479.9872377
-  ],
-  "q:rahul kohli says angry saros": [
-   0,
-   "",
-   1797314479.489781
-  ],
-  "q:rahul kohli says angry saros fans": [
-   0,
-   "",
-   1797314478.9797924
   ],
   "q:rayman legends retold": [
    4084710,
@@ -17695,6 +17640,14 @@
   [
    1797485684.6947076,
    "The story of the night Kiss's theatrics sent Peter Criss to hospital"
+  ],
+  [
+   1797487360.4320729,
+   "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape"
+  ],
+  [
+   1797487447.495174,
+   "DAVID ELLEFSON Praises METALLICA's Sphere Residency In Las Vegas: 'It's Literally Like Going To The Moon'"
   ]
  ],
  "titles_uk": [
@@ -18501,6 +18454,14 @@
   [
    1797485684.6947088,
    "Як піротехніка Kiss відправила Peter Criss до лікарні на гастролях з Rory Gallagher"
+  ],
+  [
+   1797487360.432074,
+   "У Лондоні відбулася світова прем’єра серіалу Harry Potter від HBO"
+  ],
+  [
+   1797487447.4951744,
+   "Девід Еллефсон порівняв резиденцію METALLICA у Sphere з польотом на Місяць"
   ]
  ],
  "ukrainian": {
@@ -21085,7 +21046,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797483747.0212214,
+  "last_check": 1797487455.8844652,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
