@@ -44,12 +44,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-18 09:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-18 10:03 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1,
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-latest": 2
   },
   "used": [
    "Gemini"
@@ -9319,7 +9318,6 @@
    "Hugging Face",
    {
     "also": [],
-    "caption": "🤖 <b>Molmo 3 інтегрували у vLLM із підтримкою сегментації та вказування</b>\n\nMolmo 3 — це візуально-мовна модель (VLM), що використовує спеціальні голови для сегментації та вказування об&#x27;єктів замість текстових координат. Її інтегрували у vLLM для оптимізації інференсу, що потребувало технічних хитрощів для адаптації архітектури моделі під пайплайн інструменту.\n\n🔗 <a href=\"https://huggingface.co/blog/allenai/molmo3-vllm\">Hugging Face</a> · #ШІ #Molmo3 #vLLM",
     "kind": "photo",
     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
     "orig": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
@@ -9333,7 +9331,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>ШІ-кібератаки продовжують атакувати приватний сектор та уряд США</b>\n\nАмериканський страховик Allstate пов&#x27;язує тижневі збої в IT-системах із підозрою на кібератаки за допомогою ШІ, що зачепили клієнтську службу та нові бізнес-процеси. Водночас хвиля вторгнень через вразливість Microsoft IIS вплинула на близько 80 установ США, зокрема NASA та Міністерство юстиції. Розслідування щодо того, хто стоїть за атаками та чи було викрадено дані, триває.\n\n🔗 <a href=\"https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/\">The Decoder</a> · #ШІ",
     "kind": "photo",
     "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
     "orig": "Suspected AI-powered cyberattacks continue to hit the private sector and US government"
@@ -10164,6 +10161,34 @@
     "link": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
     "orig": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures"
    }
+  ],
+  [
+   1797588085.1960201,
+   9128,
+   "🎮",
+   "Doom запустили на вимикачі світла – гра працює локально і керується через сенсорний екран",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎮 <b>Doom запустили на вимикачі світла – гра працює локально і керується через сенсорний екран</b>\n\nМоддер перетворив старий сенсорний вимикач Wink Relay на настінну консоль для Doom. Гра запускається безпосередньо на двоядерному процесорі пристрою з Android 4.3, не використовує трансляцію з ПК та керується кнопками на 4,3-дюймовому екрані. Наступним кроком автор хоче підключити звук і фізичні клавіші вимикача.\n\n🔗 <a href=\"https://mezha.ua/news/doom-smart-light-switch-318387/\">Mezha</a> · #ігри",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/doom-smart-light-switch-318387/",
+    "orig": "Doom запустили на вимикачі світла – гра працює локально і керується через сенсорний екран"
+   }
+  ],
+  [
+   1797588193.314453,
+   9129,
+   "🎮",
+   "Sony поки не поспішає з випуском PS6 через дефіцит памʼяті та зростання витрат",
+   "VGC",
+   {
+    "also": [],
+    "caption": "🎮 <b>Sony поки не поспішає з випуском PS6 через дефіцит памʼяті та зростання витрат</b>\n\n«Ми хочемо врахувати відгуки гравців, коли вирішуватимемо, що робити далі»\n\n🔗 <a href=\"https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/\">VGC</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+    "orig": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10250,7 +10275,8 @@
    1797550287.852549
   ],
   "games|Mezha|https://mezha.ua/feed/": [
-   1797546793.429533
+   1797546793.429533,
+   1797588085.1962845
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1797472320.928281,
@@ -10276,7 +10302,8 @@
   ],
   "games|VGC|https://www.videogameschronicle.com/feed/": [
    1797501798.1636193,
-   1797508895.5051305
+   1797508895.5051305,
+   1797588193.314712
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1797545780.385137,
@@ -10797,7 +10824,6 @@
   "2c1bf8fd36e03cb2": 1796540559.126591,
   "2c392364188162c5": 1796909541.700914,
   "2c5829efb8a52851": 1797265858.4090319,
-  "2c7b3111701b0646": 1796376969.7072368,
   "2c9025bcbfd461f1": 1797516282.5716662,
   "2c92ebf1257fcbd0": 1797269457.2394373,
   "2c93c525f65e4924": 1797064370.5653121,
@@ -10854,7 +10880,6 @@
   "32a1d8c5de00442d": 1797219070.8686395,
   "33333695e0e2f72e": 1796486476.2154138,
   "333653ce1df1ec31": 1797158033.194282,
-  "333c3386fc5186b3": 1796378479.7773888,
   "33662e6284fb3faf": 1796650260.566094,
   "338c5bbdf532a0af": 1796731591.6084967,
   "3397a02b1225d493": 1797535860.0579023,
@@ -11059,6 +11084,7 @@
   "4e05881edf6e6d00": 1796799693.4950795,
   "4e2207eccfd431ee": 1796745820.3001113,
   "4e4f0367dfa9b740": 1796940165.5303483,
+  "4e5bda04622e914b": 1797588085.1962414,
   "4e76f6d45e7401d7": 1796664692.003026,
   "4f00ef8b63f0f9b7": 1797010263.7766643,
   "4f05832466983684": 1796396518.3205392,
@@ -11556,6 +11582,7 @@
   "8a7b8e753e94c23e": 1796931134.8930848,
   "8aa81367e9199ba0": 1796976097.5398846,
   "8ad4d7a4a453bdfa": 1796407412.050301,
+  "8afab09e7a610d9a": 1797588060.737753,
   "8b2006d2e136cf46": 1797332461.744416,
   "8b21a7ec0de5fb2a": 1797289563.177561,
   "8b3062588db4476f": 1797332484.1127367,
@@ -11829,6 +11856,7 @@
   "a8dc1017b07288ea": 1797168920.4992158,
   "a8e5b92515eb48b6": 1796689910.4691963,
   "a8e7284e2b5e1c03": 1797312687.3332996,
+  "a8e76d0004a71055": 1797588193.3146706,
   "a92c7f35e54eeda2": 1796697119.3314824,
   "a97087c8f97f4c54": 1796659444.513762,
   "a970e6e35111471d": 1796524357.5800447,
@@ -12257,7 +12285,6 @@
   "ddce8934e17bb55a": 1796389253.8489823,
   "ddf94fa82a45083d": 1796700749.0286076,
   "de46b27bb979de02": 1797201119.5794506,
-  "de50248ee731c2a4": 1796378586.7948444,
   "de59228edccf9bd2": 1796794385.8262308,
   "de592cec7aeebc1a": 1797517854.4694626,
   "de6fafe8d87d3b95": 1796742069.4661865,
@@ -13744,7 +13771,7 @@
   },
   "filtered": {
    "/Film": 13,
-   "Bloomberg": 31,
+   "Bloomberg": 32,
    "Deadline": 16,
    "Eurogamer": 2,
    "GameSpot": 3,
@@ -13786,7 +13813,7 @@
    "Lambgoat": 11,
    "Loudwire": 4,
    "Metal Hammer (Louder)": 22,
-   "Mezha": 35,
+   "Mezha": 36,
    "Neformat": 7,
    "PC Gamer": 11,
    "Pitchfork": 1,
@@ -13799,12 +13826,12 @@
    "Stereogum": 3,
    "The Decoder": 14,
    "ThePRP": 3,
-   "VGC": 4,
+   "VGC": 5,
    "Variety": 24
   },
   "translators": {
    "DeepL": 27,
-   "gemini-flash-latest": 52,
+   "gemini-flash-latest": 54,
    "gemini-flash-lite-latest": 117,
    "gemma-4-26b-a4b-it": 66,
    "gemma-4-31b-it": 134
@@ -14171,26 +14198,6 @@
    4665290,
    "Alien: Isolation 2",
    1795916130.7190757
-  ],
-  "q:alien romulus": [
-   0,
-   "",
-   1797415280.9394956
-  ],
-  "q:alien romulus sequel": [
-   0,
-   "",
-   1797415280.4449763
-  ],
-  "q:alien romulus sequel status": [
-   0,
-   "",
-   1797415279.9776027
-  ],
-  "q:alien romulus sequel status remains": [
-   0,
-   "",
-   1797415279.5025866
   ],
   "q:all will rise": [
    3165340,
@@ -15792,11 +15799,6 @@
    "PowerWash Simulator 2",
    1796263313.3391378
   ],
-  "q:prisoner's vigil": [
-   0,
-   "",
-   1797413487.5750554
-  ],
   "q:prologue go wayback": [
    2943740,
    "Prologue: Go Wayback!",
@@ -15816,6 +15818,11 @@
    0,
    "",
    1797420900.2449133
+  ],
+  "q:ps6": [
+   0,
+   "",
+   1797588087.3530166
   ],
   "q:queen's domain": [
    1799840,
@@ -16047,31 +16054,6 @@
    "",
    1797575484.8663855
   ],
-  "q:romulus": [
-   0,
-   "",
-   1797415283.3324656
-  ],
-  "q:romulus sequel": [
-   0,
-   "",
-   1797415282.8577082
-  ],
-  "q:romulus sequel status": [
-   0,
-   "",
-   1797415282.3639529
-  ],
-  "q:romulus sequel status remains": [
-   0,
-   "",
-   1797415281.9143908
-  ],
-  "q:romulus sequel status remains uncertain": [
-   0,
-   "",
-   1797415281.4571838
-  ],
   "q:rpg": [
    0,
    "",
@@ -16131,21 +16113,6 @@
    3676410,
    "Senua",
    1795525567.0279038
-  ],
-  "q:sequel status": [
-   0,
-   "",
-   1797415284.7725086
-  ],
-  "q:sequel status remains": [
-   0,
-   "",
-   1797415284.2493143
-  ],
-  "q:sequel status remains uncertain": [
-   0,
-   "",
-   1797415283.785592
   ],
   "q:showmaker": [
    665920,
@@ -16577,11 +16544,6 @@
    "",
    1797465684.7503548
   ],
-  "q:vigil": [
-   0,
-   "",
-   1797413488.1787622
-  ],
   "q:vincere": [
    3416040,
    "VINCERE",
@@ -16722,15 +16684,13 @@
   "Mezha": [
    "4308",
    "anthropic",
-   "cd projekt red",
    "claude",
+   "doom",
    "grok",
    "perplexity",
-   "red dead redemption 2",
    "spacexai",
    "steam",
    "suno",
-   "the witcher 4",
    "valve",
    "безпілотники",
    "бронеавтомобілі",
@@ -16763,18 +16723,6 @@
   1797582712.5874593
  ],
  "titles": [
-  [
-   1797413727.1312249,
-   "Insanity Signs ‘Pride And Prejudice’ Showrunner Dolly Alderton For Commercial & Adds Three Agents"
-  ],
-  [
-   1797415334.957309,
-   "Alien: Romulus Sequel Status Remains Uncertain, Report Says"
-  ],
-  [
-   1797415337.0710418,
-   "Більше, ніж 7 сезонів: творці серіалу \"Гаррі Поттер\" розглядають поділ книг на кілька частин"
-  ],
   [
    1797417262.1726072,
    "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small"
@@ -17542,21 +17490,17 @@
   [
    1797586369.2816648,
    "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures"
+  ],
+  [
+   1797588085.1962433,
+   "Doom запустили на вимикачі світла – гра працює локально і керується через сенсорний екран"
+  ],
+  [
+   1797588193.3146725,
+   "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs"
   ]
  ],
  "titles_uk": [
-  [
-   1797413727.1312256,
-   "Insanity підписала шоуранера Pride and Prejudice Доллі Олдертон та найняла трьох агентів"
-  ],
-  [
-   1797415334.95731,
-   "Сиквел Alien: Romulus поставили на паузу заради окремого фільму франшизи"
-  ],
-  [
-   1797415337.0710425,
-   "Більше, ніж 7 сезонів: творці серіалу \"Гаррі Поттер\" розглядають поділ книг на кілька частин"
-  ],
   [
    1797417262.172609,
    "«Жодних live service»: розробники Splitgate робитимуть наступну гру меншою"
@@ -18324,6 +18268,14 @@
   [
    1797586369.2816656,
    "The Game Awards 2026 зібрала 205 мільйонів переглядів"
+  ],
+  [
+   1797588085.196244,
+   "Doom запустили на вимикачі світла – гра працює локально і керується через сенсорний екран"
+  ],
+  [
+   1797588193.3146734,
+   "Sony поки не поспішає з випуском PS6 через дефіцит памʼяті та зростання витрат"
   ]
  ],
  "ukrainian": {
