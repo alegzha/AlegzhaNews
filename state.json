@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797593480.8223288
+  }
+ },
  "daily_digest_date": "2026-12-17",
  "freebies": {
-  "last_check": 1797586377.925953,
+  "last_check": 1797593577.2025788,
   "seen": {
    "1302": 1796846552.5177522,
    "3426": 1793288201.2109208,
@@ -44,43 +51,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-18 11:03 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-18 11:32 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796900673.2763448,
-   8354,
-   "🎮",
-   "The Lord of the Rings: The Rings of Power отримає 4-й сезон",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/lotr-rings-of-power-season-4-release-date-plot/",
-    "orig": "Lord of the Rings: The Rings of Power Season 7 Confirmed? Release Date, Plot, and Everything You Need to Know"
-   }
-  ],
-  [
-   1796902337.0503683,
-   8355,
-   "🎮",
-   "PlayStation Plus Extra завершує рік гучною добіркою: які ігри додадуть у грудні",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/playstation-plus-extra-zavershuye-rik-guchnoyu-dobirkoyu-yaki-igry-dodadut-u-grudni/",
-    "orig": "PlayStation Plus Extra завершує рік гучною добіркою: які ігри додадуть у грудні"
-   }
-  ],
   [
    1796904181.531824,
    8356,
@@ -9326,7 +9307,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>HBO замовляє пілот хоррор-серіалу Sunken Meadow від Мака Смоллена</b>\n\nHBO дала зелене світло пілотному епізоду сімейної хоррор-драми Sunken Meadow від сценариста Мака Смоллена. Режисером проєкту стане Антоніо Кампос, а продюсерські функції виконуватиме компанія LuckyChap.\n\n🔗 <a href=\"https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369/\">Deadline</a> · #кіно_і_серіали #HBO",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369/",
     "orig": "HBO Orders ‘Sunken Meadow’ Pilot From Mac Smullen And North Road TV Studios With Antonio Campos Directing; LuckyChap Joining As Producers"
@@ -9465,7 +9445,12 @@
    "Paradox Interactive робить використання генеративного ШІ обов'язковим для розробників",
    "Insider Gaming",
    {
-    "also": [],
+    "also": [
+     [
+      "GamesIndustry.biz",
+      "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use"
+     ]
+    ],
     "caption": "🎮 <b>Paradox Interactive робить використання генеративного ШІ обов&#x27;язковим для розробників</b>\n\nВидавець Paradox Interactive запровадив обов&#x27;язкове використання генеративного ШІ в процесі розробки. Співробітників зобов&#x27;язали звітувати про застосування технології, інакше їм можуть загрожувати санкції. Це викликало невдоволення всередині компанії та негативну реакцію гравців.\n\n🔗 <a href=\"https://insider-gaming.com/paradox-makes-generative-ai-mandatory/\">Insider Gaming</a> · #ігри #ParadoxInteractive",
     "kind": "photo",
     "link": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
@@ -10171,6 +10156,20 @@
     "link": "https://dou.ua/lenta/interviews/eu4innovation-east-startups-interview/",
     "orig": "«Проблема не в інженерах». Програмний директор EU4Innovation East про сильні і слабкі сторони українських стартапів"
    }
+  ],
+  [
+   1797593567.8347692,
+   9134,
+   "🤖",
+   "ФБР не змогло, а ШІ зміг: документи Епштейна склали з 10 000 клаптиків",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>ФБР не змогло, а ШІ зміг: документи Епштейна склали з 10 000 клаптиків</b>\n\nФБР так і не змогло зібрати подрібнені документи Джеффрі Епштейна, а 20-річний студент упорався з цією задачею за допомогою ШІ. Тейс Сімоніан, студент Стенфорда і колишній стажер OpenAI, прогнав через модель GPT-6.3 Astra фотографії тисяч смужок паперу й отримав 182 сторінки тексту.\n\n🔗 <a href=\"https://itc.ua/ua/novini/fbr-shi-dokumenty-epshtejna-z-10000-klaptykiv/\">ITC.ua</a> · #ШІ",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/fbr-shi-dokumenty-epshtejna-z-10000-klaptykiv/",
+    "orig": "ФБР не змогло, а ШІ зміг: документи Епштейна склали з 10 000 клаптиків"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10193,7 +10192,8 @@
    1797536152.0735664
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
-   1797584482.820328
+   1797584482.820328,
+   1797593567.8350837
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1797496296.0991652,
@@ -10634,7 +10634,6 @@
   "19e31c1d63ba9b9d": 1797444115.0346189,
   "19e7482d4692d51d": 1796682691.6613944,
   "19f61640c263808a": 1796772654.1680071,
-  "19fa7c8f30c2cb65": 1796383854.3936946,
   "1a01afe6b15e252e": 1797174318.7289088,
   "1a1c20375c4422dd": 1797136400.4764342,
   "1a67b5f8ba97cd32": 1796639453.676706,
@@ -12190,7 +12189,6 @@
   "d5fc3fdc7c1f940a": 1797478464.8296177,
   "d6218d30341626ae": 1797030155.765867,
   "d6616ce5e5e3374c": 1797059079.5606048,
-  "d664b5a459f3111e": 1796382306.1654685,
   "d69a91dcaecf3340": 1796758404.5561814,
   "d6a9e92d1c1aa474": 1796864455.938559,
   "d6aaa2ff1f4db8f2": 1796733096.8313317,
@@ -12237,6 +12235,7 @@
   "daf0d54dece24e32": 1797017463.5239642,
   "db246bd646318d13": 1796974280.0244863,
   "db4797020f08070d": 1797514263.773719,
+  "db5e703f8852e910": 1797593567.8350143,
   "db752c00528861b0": 1796384028.6094036,
   "db9c894064d246ff": 1796981452.9916527,
   "dbbf7d171f796075": 1797159945.6787994,
@@ -12260,7 +12259,6 @@
   "dd3000d4e7d21677": 1796673656.0750628,
   "dd3f69a46b57d4ef": 1796942157.2007916,
   "dd69effbc60b9936": 1797345205.917391,
-  "dd851624bab35d27": 1796383882.8675697,
   "dd93a308573a70e2": 1796713281.0193613,
   "dda40bb9b00f475b": 1796551251.610959,
   "ddce8934e17bb55a": 1796389253.8489823,
@@ -12377,6 +12375,7 @@
   "eb761367cc91fa81": 1796731388.6862535,
   "eb9ff7bb3fe70efa": 1796564187.5565598,
   "ebb1aab4d6edf247": 1797505305.2049434,
+  "ebc4b964bf68e5bf": 1797593567.352736,
   "ebeb586a2e53537b": 1796826684.7854528,
   "ec16d988121e7585": 1797512485.1266499,
   "ec1c1aa1f7836a40": 1796556653.9887512,
@@ -13789,7 +13788,7 @@
    "GitHub Trending": 17,
    "Hugging Face": 5,
    "IGN": 13,
-   "ITC.ua": 41,
+   "ITC.ua": 42,
    "IndieWire": 12,
    "Insider Gaming": 15,
    "Kerrang!": 3,
@@ -13815,7 +13814,7 @@
   "translators": {
    "DeepL": 27,
    "gemini-flash-latest": 54,
-   "gemini-flash-lite-latest": 117,
+   "gemini-flash-lite-latest": 118,
    "gemma-4-26b-a4b-it": 67,
    "gemma-4-31b-it": 136
   },
@@ -13982,36 +13981,6 @@
    "007 First Light",
    1795100491.5252728
   ],
-  "q:10 year old": [
-   0,
-   "",
-   1797420683.7077572
-  ],
-  "q:10 year old superhero": [
-   0,
-   "",
-   1797420683.183987
-  ],
-  "q:10 year old superhero special": [
-   0,
-   "",
-   1797420682.6890304
-  ],
-  "q:10 year old superhero special is": [
-   0,
-   "",
-   1797420682.168053
-  ],
-  "q:10 year old superhero special is the perfect": [
-   0,
-   "",
-   1797420681.6216779
-  ],
-  "q:15": [
-   0,
-   "",
-   1797418895.537582
-  ],
   "q:16": [
    4655470,
    "16叠谋杀之谜",
@@ -14166,6 +14135,11 @@
    3070650,
    "群島物語 - 實習鍊金術士的 90 天之旅",
    1797332480.0306056
+  ],
+  "q:a company direction not a personal choice": [
+   0,
+   "",
+   1797593485.2577648
   ],
   "q:activision": [
    0,
@@ -14937,16 +14911,6 @@
    "",
    1797548654.5939312
   ],
-  "q:forget 'avengers": [
-   0,
-   "",
-   1797420680.9977367
-  ],
-  "q:forget 'avengers doomsday": [
-   0,
-   "",
-   1797420680.4548354
-  ],
   "q:forza horizon 6": [
    2483190,
    "Forza Horizon 6",
@@ -15271,6 +15235,11 @@
    4266320,
    "Injustice™ 3",
    1796994076.4323487
+  ],
+  "q:interactive": [
+   0,
+   "",
+   1797593486.4584904
   ],
   "q:into the breach": [
    590380,
@@ -15742,6 +15711,11 @@
    "",
    1797548651.3038425
   ],
+  "q:paradox interactive": [
+   0,
+   "",
+   1797593485.8377256
+  ],
   "q:paradox reportedly": [
    0,
    "",
@@ -15826,11 +15800,6 @@
    620,
    "Portal 2",
    1796722428.5573077
-  ],
-  "q:power rangers": [
-   0,
-   "",
-   1797418894.9116132
   ],
   "q:powerwash simulator 2": [
    2968420,
@@ -16352,11 +16321,6 @@
    "",
    1797420684.7750983
   ],
-  "q:superhero special is the perfect christmas": [
-   0,
-   "",
-   1797420684.2529533
-  ],
   "q:suzume director's new": [
    0,
    "",
@@ -16722,14 +16686,14 @@
   "Mezha": [
    "4308",
    "anthropic",
+   "apple watch",
    "brave1",
    "chatgpt",
    "claude",
    "doom",
    "gpt-6.3 astra",
+   "openai",
    "perplexity",
-   "steam",
-   "valve",
    "безпілотники",
    "бронеавтомобілі",
    "бронетехніка",
@@ -16755,7 +16719,6 @@
   ]
  },
  "telegraph": [
-  1797505439.584254,
   1797548648.7424986,
   1797563128.6322877,
   1797570140.2380202,
@@ -16763,10 +16726,6 @@
   1797582712.5874593
  ],
  "titles": [
-  [
-   1797419188.0684128,
-   "obra/superpowers"
-  ],
   [
    1797420897.7218516,
    "Forget 'Avengers: Doomsday,' a 10-Year-Old Superhero Special Is the Perfect Christmas Watch"
@@ -17542,13 +17501,13 @@
   [
    1797591830.1538758,
    "«Проблема не в інженерах». Програмний директор EU4Innovation East про сильні і слабкі сторони українських стартапів"
+  ],
+  [
+   1797593567.835017,
+   "ФБР не змогло, а ШІ зміг: документи Епштейна склали з 10 000 клаптиків"
   ]
  ],
  "titles_uk": [
-  [
-   1797419188.0684137,
-   "Superpowers — нова методологія розробки ПЗ для кодинг-агентів"
-  ],
   [
    1797420897.721853,
    "Забудьте про 'Avengers: Doomsday': цей 10-річний супергеройський спецвипуск — ідеальне кіно на Різдво"
@@ -18324,6 +18283,10 @@
   [
    1797591830.1538765,
    "«Проблема не в інженерах». Програмний директор EU4Innovation East про сильні і слабкі сторони українських стартапів"
+  ],
+  [
+   1797593567.835018,
+   "ФБР не змогло, а ШІ зміг: документи Епштейна склали з 10 000 клаптиків"
   ]
  ],
  "ukrainian": {
@@ -20924,7 +20887,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797590011.522712,
+  "last_check": 1797593576.8713403,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
