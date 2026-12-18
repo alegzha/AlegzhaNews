@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797573688.2434273
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-17",
  "freebies": {
   "last_check": 1797571977.8299863,
@@ -51,15 +44,14 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-18 06:07 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-18 06:32 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -9327,7 +9319,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 ⚠️ <b>Обережно, спойлери!</b>\n<tg-spoiler><b>Чим закінчується Dune: Part Three і що насправді стається з Paul та Chani</b></tg-spoiler>\n\n<tg-spoiler>Фільм завершує історію Paul і Chani, а також натякає на подальше майбутнє франшизи.</tg-spoiler>\n\n🔗 <a href=\"https://www.polygon.com/dune-part-three-ending-explained-paul-chani/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/dune-part-three-ending-explained-paul-chani/",
     "orig": "'Dune: Part Three’ Ending Explained: What Really Happens to Paul and Chani"
@@ -9341,7 +9332,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>NPU замінює відеокарти NVIDIA: DLSS 5 працює на Snapdragon X2 Elite</b>\n\nНейронний рендеринг NVIDIA DLSS 5 запустили на NPU у процесорах Qualcomm Snapdragon X2 Elite.\n\n🔗 <a href=\"https://itc.ua/ua/novini/npu-zaminyuye-videokarty-nvidia-dlss-5-pratsyuye-na-snapdragon-x2-elite/\">ITC.ua</a> · #софт",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/npu-zaminyuye-videokarty-nvidia-dlss-5-pratsyuye-na-snapdragon-x2-elite/",
     "orig": "NPU замінює відеокарти NVIDIA: DLSS 5 працює на Snapdragon X2 Elite"
@@ -10172,6 +10162,34 @@
     "link": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
     "orig": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans"
    }
+  ],
+  [
+   1797575547.811284,
+   9114,
+   "🎮",
+   "Rockstar та Sideshow випустять колекційні предмети до GTA 6 — відкрито список реєстрації",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>Rockstar та Sideshow випустять колекційні предмети до GTA 6 — відкрито список реєстрації</b>\n\nRockstar Games офіційно об&#x27;єдналися з Sideshow для створення загадкової лінійки колекційних речей за мотивами GTA 6\n\n🔗 <a href=\"https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open\">IGN</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+    "orig": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open"
+   }
+  ],
+  [
+   1797575557.2031424,
+   9115,
+   "🎮",
+   "У Roblox повертається святкова подія Giftsplosion із безплатними речами",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>У Roblox повертається святкова подія Giftsplosion із безплатними речами</b>\n\nУ Roblox проходить святкова подія Giftsplosion, яка триватиме до 31 грудня. Гравці можуть отримати безплатні предмети для аватарів, займатися пакуванням подарунків та скористатися трьома днями розпакування.\n\n🔗 <a href=\"https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december\">IGN</a> · #ігри #Roblox",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
+    "orig": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10240,7 +10258,9 @@
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
    1797573763.7121882,
-   1797574042.084568
+   1797574042.084568,
+   1797575547.8115208,
+   1797575557.2033823
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796543409.2516217,
@@ -10485,6 +10505,7 @@
   "03bb2d21d16f3fff": 1796475655.0328786,
   "03c7fb2de760f07c": 1796897050.771606,
   "03d70e8dac539fb2": 1796524361.2796307,
+  "03e8114bc5e8005d": 1797575557.203331,
   "0406fe4492f6adc6": 1796814076.2166777,
   "043b5ed897e27f8f": 1796776258.4871855,
   "04726f2a62ec550e": 1796767333.717811,
@@ -10586,7 +10607,6 @@
   "1261f03c93da61bd": 1796738540.589562,
   "1281d9c28e773287": 1797021168.8267374,
   "1287e7b3a13d3d20": 1797523425.6143303,
-  "12f437d9a31d0669": 1796365880.7610824,
   "13118ec7a4036978": 1797492688.8182015,
   "13ba8543cf2909e2": 1797076872.0060563,
   "13d3470c6f820cef": 1797325303.357952,
@@ -11386,7 +11406,6 @@
   "72cb62dbf198454b": 1797262447.2937286,
   "72ec8b8b26b9d6f9": 1796585453.852829,
   "732b5d9c41ca2cc2": 1796389443.8070421,
-  "7346ce1bda954074": 1796365911.7766638,
   "734c17ea0124fd51": 1797339667.2690547,
   "734cc6f42474081a": 1797438657.576743,
   "7365b140abe88c77": 1797431481.1591537,
@@ -11448,7 +11467,6 @@
   "7a8338f833bf63c0": 1797022857.853912,
   "7a8c0a1b9ceee018": 1796542317.180001,
   "7ac367c03d548172": 1796668281.29063,
-  "7af23a4a7268cf9c": 1796365907.5236828,
   "7af82587df1b1015": 1797291207.0928266,
   "7b1a45eb0a6a905c": 1797348675.296725,
   "7b614be9c52902f4": 1796837463.0888543,
@@ -12030,6 +12048,7 @@
   "bf594cf602378a80": 1797384959.0705404,
   "bf6d7345d29d3c49": 1797500175.9537835,
   "bf86ea87325ca3c5": 1797402654.5405173,
+  "bfe3b83503a51f98": 1797575547.8114595,
   "c01c2402ea2eba24": 1796403686.1096919,
   "c030a1d96f7a4333": 1797359614.8275898,
   "c0b49c8204ae02f4": 1797545022.9077282,
@@ -13793,7 +13812,7 @@
    "GamesIndustry.biz": 4,
    "GitHub Trending": 16,
    "Hugging Face": 5,
-   "IGN": 11,
+   "IGN": 13,
    "ITC.ua": 39,
    "IndieWire": 12,
    "Insider Gaming": 14,
@@ -13820,9 +13839,9 @@
   "translators": {
    "DeepL": 27,
    "gemini-flash-latest": 49,
-   "gemini-flash-lite-latest": 112,
+   "gemini-flash-lite-latest": 113,
    "gemma-4-26b-a4b-it": 65,
-   "gemma-4-31b-it": 133
+   "gemma-4-31b-it": 134
   },
   "week": "2026-W51"
  },
@@ -14962,6 +14981,36 @@
    "",
    1797481953.0467758
   ],
+  "q:giftsplosion": [
+   0,
+   "",
+   1797575554.6624682
+  ],
+  "q:giftsplosion returns": [
+   0,
+   "",
+   1797575554.179999
+  ],
+  "q:giftsplosion returns with": [
+   0,
+   "",
+   1797575553.6965542
+  ],
+  "q:giftsplosion returns with free": [
+   0,
+   "",
+   1797575553.2002666
+  ],
+  "q:giftsplosion returns with free avatar": [
+   0,
+   "",
+   1797575552.7109056
+  ],
+  "q:giftsplosion returns with free avatar items": [
+   0,
+   "",
+   1797575552.2238958
+  ],
   "q:girls' frontline 2 exilium": [
    3347400,
    "GIRLS' FRONTLINE 2: EXILIUM",
@@ -15887,6 +15936,11 @@
    "Resident Evil Veronica",
    1796963502.4264681
   ],
+  "q:returns with free avatar items until": [
+   0,
+   "",
+   1797575555.149771
+  ],
   "q:rgg boss masayoshi": [
    0,
    "",
@@ -15942,6 +15996,31 @@
    "",
    1797436886.5859108
   ],
+  "q:roblox giftsplosion": [
+   0,
+   "",
+   1797575551.7390606
+  ],
+  "q:roblox giftsplosion returns": [
+   0,
+   "",
+   1797575551.2550752
+  ],
+  "q:roblox giftsplosion returns with": [
+   0,
+   "",
+   1797575550.7704344
+  ],
+  "q:roblox giftsplosion returns with free": [
+   0,
+   "",
+   1797575550.2834072
+  ],
+  "q:roblox giftsplosion returns with free avatar": [
+   0,
+   "",
+   1797575549.7983687
+  ],
   "q:roblox rivals": [
    0,
    "",
@@ -15966,6 +16045,26 @@
    1107940,
    "Rocket Boy",
    1795014100.4285238
+  ],
+  "q:rockstar teams": [
+   0,
+   "",
+   1797575486.3416195
+  ],
+  "q:rockstar teams up": [
+   0,
+   "",
+   1797575485.8570337
+  ],
+  "q:rockstar teams up with": [
+   0,
+   "",
+   1797575485.37369
+  ],
+  "q:rockstar teams up with sideshow": [
+   0,
+   "",
+   1797575484.8663855
   ],
   "q:romulus": [
    0,
@@ -16307,6 +16406,26 @@
    "",
    1797501725.8789103
   ],
+  "q:teams up": [
+   0,
+   "",
+   1797575488.2850668
+  ],
+  "q:teams up with": [
+   0,
+   "",
+   1797575487.8011684
+  ],
+  "q:teams up with sideshow": [
+   0,
+   "",
+   1797575487.3188353
+  ],
+  "q:teams up with sideshow for gta": [
+   0,
+   "",
+   1797575486.8245597
+  ],
   "q:tells employees": [
    0,
    "",
@@ -16426,6 +16545,26 @@
    2172010,
    "Until Dawn™",
    1797345094.8915074
+  ],
+  "q:up with": [
+   0,
+   "",
+   1797575490.3341417
+  ],
+  "q:up with sideshow": [
+   0,
+   "",
+   1797575489.8208323
+  ],
+  "q:up with sideshow for gta": [
+   0,
+   "",
+   1797575489.329213
+  ],
+  "q:up with sideshow for gta 6": [
+   0,
+   "",
+   1797575488.8452618
   ],
   "q:vampire survivors": [
    1794680,
@@ -16654,10 +16793,6 @@
   1797570140.2380202
  ],
  "titles": [
-  [
-   1797402742.8765752,
-   "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns"
-  ],
   [
    1797402858.0283074,
    "NEVERMORE's JEFF LOOMIS Looks Back On His Late-'80s MEGADETH Audition: 'It Was Super Cool'"
@@ -17437,13 +17572,17 @@
   [
    1797574042.084522,
    "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans"
+  ],
+  [
+   1797575547.811461,
+   "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open"
+  ],
+  [
+   1797575557.2033331,
+   "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December"
   ]
  ],
  "titles_uk": [
-  [
-   1797402742.8765762,
-   "ШІ-кібератаки можуть заморозити банківські рахунки, попереджає Енді Бернем"
-  ],
   [
    1797402858.028308,
    "Джефф Луміс згадав про прослуховування в MEGADETH наприкінці 80-х"
@@ -18223,6 +18362,14 @@
   [
    1797574042.0845225,
    "«Я не підлаштовуюся під них» — керівник RGG Масайоші Йокояма викликав хвилю обурення своїми коментарями щодо прихильниць якудзи"
+  ],
+  [
+   1797575547.8114622,
+   "Rockstar та Sideshow випустять колекційні предмети до GTA 6 — відкрито список реєстрації"
+  ],
+  [
+   1797575557.2033339,
+   "У Roblox повертається святкова подія Giftsplosion із безплатними речами"
   ]
  ],
  "ukrainian": {
