@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797627697.5929017
+  }
+ },
  "daily_digest_date": "2026-12-18",
  "freebies": {
-  "last_check": 1797618855.904215,
+  "last_check": 1797628003.04442,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -47,43 +54,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-18 20:31 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-18 21:06 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796936546.7019079,
-   8395,
-   "🤖",
-   "Spotify звільнив 5% працівників на початку другого року правління спів-CEO",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/spotify-s-co-ceos-are-contending-with-more-than-just-ai",
-    "orig": "Spotify’s Co-CEOs Are Contending With More Than Just AI"
-   }
-  ],
-  [
-   1796936636.1410282,
-   8396,
-   "🤖",
-   "Google випустила Gemini Transcribe 1 та Gemini Transcribe Live 1",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-    "orig": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors"
-   }
-  ],
   [
    1796938479.1967158,
    8397,
@@ -9260,7 +9242,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Professor X загине в Avengers: Doomsday</b>\n📖 <a href=\"https://telegra.ph/Professor-X-zagine-v-Avengers-Doomsday-12-18\">Читати повністю українською</a>\n\nProfessor X допомагає Sentry стабілізувати свідомість, щоб запобігти зіткненню двох планет. Проте відьма на службі Doctor Doom вбиває його за допомогою смертельного закляття. Це стане останньою роллю Патріка Стюарта як лідера X-Men.\n\n🔗 <a href=\"https://www.slashfilm.com/2347905/patrick-stewart-professor-x-avengers-doomsday-death-explained/\">/Film</a> · #кіно_і_серіали #Marvel",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2347905/patrick-stewart-professor-x-avengers-doomsday-death-explained/",
     "orig": "What Happens To Patrick Stewart's Professor X In Avengers: Doomsday?"
@@ -10118,6 +10099,20 @@
     "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
     "orig": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
    }
+  ],
+  [
+   1797627993.83368,
+   9174,
+   "🤖",
+   "Прогрес Китаю в галузі ШІ випробовує на міцність американський контроль над чипами",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Прогрес Китаю в галузі ШІ випробовує на міцність американський контроль над чипами</b>\n\nЗасновниця та генеральна директорка компанії Decoding Discontinuity Рафаель Д’Орнано аналізує ефективність заходів контролю за експортом мікросхем у США після свідчень міністра торгівлі Говарда Лутніка перед Конгресом. Вона пояснює, як китайські розробники штучного інтелекту використовують архітектурні інновації для подолання обмежень обчислювальної потужності, чому Китай досі стикається зі значним відставанням у продуктивності мікросхем та виробничих потужностях, а також як доступ до технологій Nvidia залишається інструментом переговорів у…\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video\">Bloomberg</a> · #ШІ",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
+    "orig": "China’s AI Advances Put US Chip Controls to the Test"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10125,12 +10120,12 @@
    1797580923.768537
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797537948.1068003,
    1797543174.9823651,
    1797589935.804789,
    1797611529.0190055,
    1797616955.6650546,
-   1797623585.7799766
+   1797623585.7799766,
+   1797627993.8339455
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797012082.6539314
@@ -10620,7 +10615,6 @@
   "1ef28fe8b0ead1d6": 1796502739.5806677,
   "1f0415e9591f2ff4": 1797348518.3730552,
   "1f3be6c74d7fc152": 1796574921.5730312,
-  "1f493df0dafb64c9": 1796418239.1218998,
   "1f4951b2b3938316": 1797462210.4044557,
   "1f4c089640cf6618": 1797276672.7672284,
   "1f72554d076e2771": 1797354055.6847894,
@@ -11952,7 +11946,6 @@
   "bbf0a33fafeb44d4": 1797610356.819826,
   "bc1145819b312e50": 1797285904.326102,
   "bc1c7db981c2cf9b": 1797131082.5826263,
-  "bc6400206a49de30": 1796418054.9601712,
   "bca476fd34631d9d": 1796556776.9938352,
   "bccb5a2792f6cc3c": 1796461334.7158785,
   "bccfbaecd5b9f670": 1796484859.8093228,
@@ -12023,6 +12016,7 @@
   "c5710112d4dd747a": 1797291428.9803154,
   "c57dc1a47ce78afa": 1796684519.9858723,
   "c5bcc208c8632a78": 1797278497.2425349,
+  "c5be53926747207c": 1797627993.8338895,
   "c5e21566e48e4b77": 1796790767.605929,
   "c607b77f8776c240": 1797381315.300699,
   "c611935f28e09841": 1797296762.271706,
@@ -13728,7 +13722,7 @@
    "/Film": 18,
    "AIN.ua": 9,
    "Blabbermouth": 10,
-   "Bloomberg": 46,
+   "Bloomberg": 47,
    "DOU": 1,
    "DOU Gamedev": 6,
    "Deadline": 61,
@@ -13763,10 +13757,10 @@
    "Variety": 24
   },
   "translators": {
-   "DeepL": 32,
+   "DeepL": 33,
    "gemini-flash-latest": 60,
    "gemini-flash-lite-latest": 133,
-   "gemma-4-26b-a4b-it": 71,
+   "gemma-4-26b-a4b-it": 72,
    "gemma-4-31b-it": 140
   },
   "week": "2026-W51"
@@ -16627,18 +16621,6 @@
  ],
  "titles": [
   [
-   1797454954.9250176,
-   "Janus Henderson Sees Strong AI Demand Despite Tech Rout"
-  ],
-  [
-   1797454963.7666943,
-   "Australia Becomes Cautionary Tale of Hackers Roiling a Country"
-  ],
-  [
-   1797455134.6054983,
-   "DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident"
-  ],
-  [
    1797456673.623277,
    "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away"
   ],
@@ -17401,21 +17383,13 @@
   [
    1797625888.0049582,
    "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
+  ],
+  [
+   1797627993.8338914,
+   "China’s AI Advances Put US Chip Controls to the Test"
   ]
  ],
  "titles_uk": [
-  [
-   1797454954.9250183,
-   "Janus Henderson бачить високий попит на ШІ попри падіння техсектору"
-  ],
-  [
-   1797454963.7666955,
-   "Австралія стала застереженням для всього світу через масові хакерські атаки"
-  ],
-  [
-   1797455134.605499,
-   "Мін'юст США заявив про кібератаку на «застарілу систему»"
-  ],
   [
    1797456673.623278,
    "ШІ від OpenAI схитрував у Minecraft, коли дослідник відійшов від комп'ютера"
@@ -18179,6 +18153,10 @@
   [
    1797625888.0049589,
    "Microsoft перенесла дедлайн квантово-безпечного шифрування на кінець 2027 року"
+  ],
+  [
+   1797627993.833892,
+   "Прогрес Китаю в галузі ШІ випробовує на міцність американський контроль над чипами"
   ]
  ],
  "ukrainian": {
@@ -18781,7 +18759,7 @@
    "4356430": "",
    "4358660": "",
    "4358690": "",
-   "4377440": "i",
+   "4377440": "is",
    "438100": "i",
    "4384550": "",
    "4393700": "",
@@ -18959,8 +18937,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797604642.6117067,
-  "with_uk": 101
+  "last_check": 1797628012.7357407,
+  "with_uk": 103
  },
  "weekly_releases_week": "2026-W51",
  "wishlist": {
@@ -20779,7 +20757,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797623595.3074985,
+  "last_check": 1797628002.6699324,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
