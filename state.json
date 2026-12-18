@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797580911.1414576
+  }
+ },
  "daily_digest_date": "2026-12-17",
  "freebies": {
   "last_check": 1797579188.4422212,
@@ -55,37 +62,6 @@
   ]
  },
  "post_log": [
-  [
-   1796889679.3271801,
-   8341,
-   "🤖",
-   "OpenAI порахувала, які запити в ChatGPT найбільше споживають води та електроенергії",
-   "ITC.ua",
-   {
-    "also": [
-     [
-      "Mezha",
-      "https://mezha.ua/news/chatgpt-s-water-use-318124/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/openai-porahuvala-skilky-vody-j-elektroenerhiyi-spozhyvaye-chatgpt/#new_tab",
-    "orig": "OpenAI порахувала, які запити в ChatGPT найбільше споживають води та електроенергії"
-   }
-  ],
-  [
-   1796889683.0564203,
-   8342,
-   "🎮",
-   "За підтримки Bethesda вийшла благодійна гра про пошуки котів у всесвіті Fallout",
-   "PlayUA",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://playua.net/za-pidtrymky-bethesda-vyjshla-blagodijna-gra-pro-poshuky-kotiv-u-vsesviti-fallout/",
-    "orig": "За підтримки Bethesda вийшла благодійна гра про пошуки котів у всесвіті Fallout"
-   }
-  ],
   [
    1796891477.6216354,
    8343,
@@ -9318,7 +9294,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>ШІ-колонка від OpenAI затримується через проблеми з ланцюжком постачань</b>\n\nРеліз першого апаратного пристрою від OpenAI перенесли на березень-квітень через проблеми з постачаннями. Корпоративний гаджет вартістю понад $300 тепер орієнтуватимуть переважно на бізнес-клієнтів.\n\n🔗 <a href=\"https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/\">The Decoder</a> · #ШІ #OpenAI",
     "kind": "photo",
     "link": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
     "orig": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues"
@@ -9337,7 +9312,6 @@
       "https://github.com/google-gemini/gemini-skills"
      ]
     ],
-    "caption": "💾 <b>Google обмежила пошукову видачу після 30-го результату</b>\n\nПошук Google тепер вимагає від неавторизованих користувачів увійти в акаунт, щоб побачити результати далі третьої сторінки.\n\n🔗 <a href=\"https://highload.tech/uk/google-poshuk-vhid-v-akaunt-rezultaty-dali-30/#new_tab\">ITC.ua</a> · #софт",
     "kind": "photo",
     "link": "https://highload.tech/uk/google-poshuk-vhid-v-akaunt-rezultaty-dali-30/#new_tab",
     "orig": "Google обмежила пошукову видачу після 30-го результату"
@@ -10168,13 +10142,39 @@
     "link": "https://github.com/commaai/openpilot",
     "orig": "commaai/openpilot"
    }
+  ],
+  [
+   1797580921.2395346,
+   9120,
+   "🤖",
+   "Anthropic відкрила каталог із сотнями біологічних гіпотез ШІ: за їх перевірку обіцяють до $100 млн",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>Anthropic відкрила каталог із сотнями біологічних гіпотез ШІ: за їх перевірку обіцяють до $100 млн</b>\n\nAnthropic опублікувала каталог Claude Conjectures, що містить кілька сотень потенційних біологічних відкриттів, виявлених за допомогою штучного інтелекту. Вченим, які візьмуться їх перевірити, обіцяють гранти на загальну суму до $100 млн.\n\n🔗 <a href=\"https://mezha.ua/news/anthropic-ai-biology-research-318380/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/anthropic-ai-biology-research-318380/",
+    "orig": "Anthropic відкрила каталог із сотнями біологічних гіпотез ШІ: за їх перевірку обіцяють до $100 млн"
+   }
+  ],
+  [
+   1797580923.7682862,
+   9121,
+   "🤖",
+   "Anthropic запустила нові голосові функції у Claude: що змінилося",
+   "AIN.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Anthropic запустила нові голосові функції у Claude: що змінилося</b>\n\nКомпанія оновила голосовий режим чатбота, додала диктування 60 мовами й функцію живого перекладу діалогів на смартфоні.\n\n🔗 <a href=\"https://ain.ua/2026/12/18/anthropic-zapustila-novi-golosovi-funkciyi-u-claude/\">AIN.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://ain.ua/2026/12/18/anthropic-zapustila-novi-golosovi-funkciyi-u-claude/",
+    "orig": "Anthropic запустила нові голосові функції у Claude: що змінилося"
+   }
   ]
  ],
  "posted_by_source": {
   "ai|AIN.ua|https://ain.ua/feed/": [
-   1797424306.8679929,
-   1797427885.8212454,
-   1797492692.1358128
+   1797580923.768537
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1797491034.9084558,
@@ -10198,10 +10198,10 @@
    1797445884.6589985
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1797492688.818249,
    1797496296.0991652,
    1797519677.445191,
-   1797535883.0783951
+   1797535883.0783951,
+   1797580921.2397983
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797456673.6233187,
@@ -11260,6 +11260,7 @@
   "64c5cccfcb0a90f9": 1796518913.1056077,
   "64d6e1e72459d6f9": 1797444085.823393,
   "650e60f1e714950a": 1796430828.2170222,
+  "6523fae5c1a9a17f": 1797580923.7684927,
   "6558c26c3be04356": 1796795712.8636906,
   "655c1eb7a563515b": 1797062489.1404145,
   "6565b3e3bb258bec": 1797350545.8667839,
@@ -11620,6 +11621,7 @@
   "9080296097697050": 1796923854.1375887,
   "9090090876c278db": 1796900566.8831627,
   "90be9be916b8ead9": 1796769215.1524806,
+  "90bfd97067fdd492": 1797580921.2397454,
   "90c9bb9633cc0f95": 1797445884.6589668,
   "90d4e8496369e344": 1797224637.261405,
   "90f95a490da399d0": 1797098456.3927362,
@@ -12444,6 +12446,7 @@
   "f30d77b82234c577": 1797003211.943735,
   "f3311d0b41fcfc6d": 1797064431.9205067,
   "f34093bcb2db5096": 1796373083.4334042,
+  "f35602003571bd2d": 1797580862.5393977,
   "f369f1cff0483035": 1796733060.1934762,
   "f37c8d3979801734": 1796727738.5375428,
   "f3964810ac432af2": 1797372136.5473309,
@@ -13757,7 +13760,7 @@
    "GamesIndustry.biz": 2,
    "IGN": 11,
    "IndieWire": 1,
-   "Insider Gaming": 25,
+   "Insider Gaming": 26,
    "Loudwire": 1,
    "Metal Hammer (Louder)": 3,
    "Mezha": 1,
@@ -13772,7 +13775,7 @@
   },
   "sources": {
    "/Film": 18,
-   "AIN.ua": 8,
+   "AIN.ua": 9,
    "Blabbermouth": 10,
    "Bloomberg": 39,
    "DOU Gamedev": 5,
@@ -13791,7 +13794,7 @@
    "Lambgoat": 11,
    "Loudwire": 4,
    "Metal Hammer (Louder)": 21,
-   "Mezha": 34,
+   "Mezha": 35,
    "Neformat": 7,
    "PC Gamer": 11,
    "Pitchfork": 1,
@@ -14036,11 +14039,6 @@
    0,
    "",
    1797436880.872427
-  ],
-  "q:2027": [
-   0,
-   "",
-   1797406297.8820827
   ],
   "q:2027 release": [
    0,
@@ -15506,11 +15504,6 @@
    0,
    "",
    1797467487.7593918
-  ],
-  "q:netflix 2027": [
-   0,
-   "",
-   1797406297.362484
   ],
   "q:night and day": [
    1292440,
@@ -17543,6 +17536,14 @@
   [
    1797579179.6921647,
    "commaai/openpilot"
+  ],
+  [
+   1797580921.2397466,
+   "Anthropic відкрила каталог із сотнями біологічних гіпотез ШІ: за їх перевірку обіцяють до $100 млн"
+  ],
+  [
+   1797580923.7684946,
+   "Anthropic запустила нові голосові функції у Claude: що змінилося"
   ]
  ],
  "titles_uk": [
@@ -18329,6 +18330,14 @@
   [
    1797579179.6921651,
    "openpilot — операційна система для робототехніки"
+  ],
+  [
+   1797580921.2397473,
+   "Anthropic відкрила каталог із сотнями біологічних гіпотез ШІ: за їх перевірку обіцяють до $100 млн"
+  ],
+  [
+   1797580923.7684956,
+   "Anthropic запустила нові голосові функції у Claude: що змінилося"
   ]
  ],
  "ukrainian": {
