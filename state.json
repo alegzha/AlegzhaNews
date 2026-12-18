@@ -1,14 +1,20 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797618678.1285043
+  }
+ },
  "daily_digest_date": "2026-12-17",
  "freebies": {
-  "last_check": 1797610370.3240166,
+  "last_check": 1797618855.904215,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
    "3426": 1793288201.2109208,
    "3716": 1797503553.7640712,
-   "3820": 1792427716.1264315,
    "3822": 1792621919.5982528,
    "3823": 1792687140.5404787,
    "3824": 1792687140.5404787,
@@ -42,52 +48,23 @@
    "3887": 1797388432.5536413,
    "3888": 1797526933.8122873,
    "3889": 1797534150.7332785,
-   "3894": 1797610370.3240166
+   "3894": 1797610370.3240166,
+   "3895": 1797618855.904215,
+   "3896": 1797618855.904215
   }
  },
  "last_translation": {
-  "at": "2026-12-18 18:02 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "at": "2026-12-18 18:34 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796927623.1364844,
-   8387,
-   "🤖",
-   "Ai2 тренує нову відкриту модель Olmo на чипах Google Cloud TPU",
-   "Hugging Face",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "orig": "Training the next Olmo with Google Cloud TPUs"
-   }
-  ],
-  [
-   1796927625.0890045,
-   8388,
-   "💾",
-   "iOS 27 запустили на Android-смартфонах завдяки застосунку iDroid",
-   "Mezha",
-   {
-    "also": [
-     [
-      "ITC.ua",
-      "https://itc.ua/ua/novini/ios-27-zapustyly-na-android-smartfoni/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/native-ios-27-on-android-318133/",
-    "orig": "iOS 27 запустили на Android-смартфонах завдяки застосунку iDroid"
-   }
-  ],
   [
    1796931134.8928628,
    8389,
@@ -9259,7 +9236,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Розбираємо гітарні секрети Stairway To Heaven від Led Zeppelin</b>\n📖 <a href=\"https://telegra.ph/Rozbirayemo-gіtarnі-sekreti-Stairway-To-Heaven-vіd-Led-Zeppelin-12-18\">Читати повністю українською</a>\n\nДетальний розбір композиції Stairway To Heaven гурту Led Zeppelin. У матеріалі аналізують гітарні партії Джиммі Пейджа, вплив англійського фолку та використання різних інструментів, зокрема Gibson Les Paul і Fender Telecaster.\n\n🔗 <a href=\"https://www.loudersound.com/features/led-zeppelin-jimmy-page-stairway-to-heaven-breakdown\">Metal Hammer (Louder)</a> · #музика #LedZeppelin",
     "kind": "photo",
     "link": "https://www.loudersound.com/features/led-zeppelin-jimmy-page-stairway-to-heaven-breakdown",
     "orig": "Led Zeppelin and Stairway To Heaven: A comprehensive breakdown for guitar nerds"
@@ -9273,7 +9249,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Тімоті Шаламе пожартував про те, що не виграв Оскар, у новому промо SNL</b>\n\nУ новому промо до Saturday Night Live Тімоті Шаламе жартома висловлює образу через те, що не отримав Оскар за роль у Marty Supreme. Актор викличе Майкі Дея на реп-батл. Музичним гостем випуску стане Charli XCX.\n\n🔗 <a href=\"https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/\">Deadline</a> · #кіно_і_серіали #SaturdayNightLive #CharliXCX",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/",
     "orig": "‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar"
@@ -10122,6 +10097,34 @@
     "link": "https://mezha.ua/news/air-alert-map-adds-four-countries-318413/",
     "orig": "Українська \"Мапа повітряних тривог\" розширилась на Польщу та країни Балтії"
    }
+  ],
+  [
+   1797618794.8425014,
+   9164,
+   "💾",
+   "Microsoft прискорює захист систем від зломів за допомогою ШІ",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "💾 <b>Microsoft прискорює захист систем від зломів за допомогою ШІ</b>\n\nКомпанія посилює безпеку, щоб запобігти загрозам від кібератак на основі ШІ, які здатні зламати звичне шифрування.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking\">Bloomberg</a> · #софт",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking",
+    "orig": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking"
+   }
+  ],
+  [
+   1797618846.9610622,
+   9165,
+   "💾",
+   "Salesforce купує Rune Technologies для розвитку оборонного напряму",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "💾 <b>Salesforce купує Rune Technologies для розвитку оборонного напряму</b>\n\nКомпанія завершила угоду щодо купівлі Rune Technologies на початку цього місяця. Керівники Salesforce Missionforce &amp; Government Cloud і Rune Technologies обговорили угоду, майбутнє військової логістики на базі ШІ та впровадження штучного інтелекту у військову сферу.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-18/salesforce-s-million-dollar-defense-bet-video\">Bloomberg</a> · #софт",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/salesforce-s-million-dollar-defense-bet-video",
+    "orig": "Salesforce’s Million Dollar Defense Bet"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10353,11 +10356,11 @@
    1797174167.2540483
   ],
   "software|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797500175.9538448,
-   1797523373.6786578,
    1797534139.2102592,
    1797543090.1833572,
-   1797554048.2834177
+   1797554048.2834177,
+   1797618794.8427763,
+   1797618846.9613173
   ],
   "software|DOU|https://dou.ua/feed/": [
    1797591830.153952
@@ -10464,6 +10467,7 @@
   "0994f3c482436b4b": 1796423985.8483756,
   "09d76a0216cf70a0": 1797465895.381042,
   "09e3e4973433cfeb": 1797427885.8212025,
+  "09f25f7db495cade": 1797618659.7832842,
   "09fd763b2c5e6504": 1797089796.7303689,
   "0a13f2359fbbfb83": 1797442259.8693404,
   "0a264293deef8dd6": 1796626973.184015,
@@ -10724,7 +10728,6 @@
   "28f2c2b1e822c32f": 1797601052.7635283,
   "28f997845a73567a": 1796976078.109278,
   "292da58229131800": 1797458579.39208,
-  "294380d1fa5d8b93": 1796409216.2999244,
   "29606409c62339e6": 1796920255.1204505,
   "29dff5be29915f2c": 1796931186.5607283,
   "2a1e3dadc98090a9": 1796569487.8301811,
@@ -11093,6 +11096,7 @@
   "576a4ac359c7b2eb": 1797251560.2453024,
   "5779a8f3a9f58637": 1796864508.6379802,
   "57a1fc930b7b8402": 1796913351.9767458,
+  "57ca6a11cc958bb7": 1797618659.7832842,
   "57eb5c04d46a8c35": 1797377883.3386455,
   "57ebbc04910cf4f7": 1797010263.7766643,
   "5822c8cb694b467e": 1796839286.0261548,
@@ -11142,6 +11146,7 @@
   "5cfc61b640c510bc": 1797447767.2583094,
   "5d1c06987fdaf63a": 1796781830.4397056,
   "5d34197b8f795ab6": 1796515452.4443123,
+  "5d95b1f7afbb8b04": 1797618681.6782708,
   "5dabc24364a0e9dc": 1796691798.9752138,
   "5dc73f0fc120879a": 1797528658.3613665,
   "5dd98d2280d70950": 1797195660.9028444,
@@ -11339,6 +11344,7 @@
   "74314655bf0804fb": 1797400996.9865048,
   "744cff953a01e2ab": 1797388430.9718177,
   "74e90d3857fbc378": 1797129181.9578516,
+  "74ebe31d7a97560a": 1797618659.7832842,
   "752e470f39c7ff03": 1797602457.1212723,
   "7534fea7411433cb": 1797598859.303089,
   "753904fe2cf94d4e": 1796635854.3695993,
@@ -11517,7 +11523,6 @@
   "8a2ec60564158231": 1796767257.6860518,
   "8a7b8e753e94c23e": 1796931134.8930848,
   "8aa81367e9199ba0": 1796976097.5398846,
-  "8ad4d7a4a453bdfa": 1796407412.050301,
   "8afab09e7a610d9a": 1797588060.737753,
   "8b2006d2e136cf46": 1797332461.744416,
   "8b21a7ec0de5fb2a": 1797289563.177561,
@@ -11875,11 +11880,13 @@
   "b1d98399cc37419b": 1796974354.7113867,
   "b2495ca8c3d66f24": 1796493683.583367,
   "b2716430230835f3": 1796607056.5162287,
+  "b27522341d0ad8a7": 1797618846.9612737,
   "b2a3c8fcef571eb3": 1797426237.1006298,
   "b2d442c644a216b7": 1796884414.7217548,
   "b2fe4b61de6eebc3": 1796619845.653332,
   "b2ffae8837289bcd": 1796940217.3526504,
   "b3353cde5d7fcf6c": 1796853907.237724,
+  "b3d6f6032f57d9ab": 1797618794.8427298,
   "b3ef0c474a5f0897": 1797329200.7151155,
   "b3fef23eb75bb233": 1797181339.9266355,
   "b40f4a12d6170a71": 1796416258.6814635,
@@ -12948,7 +12955,7 @@
   ],
   "artists_checked": 1797608098.152488,
   "blocked_until": 1797606301.156645,
-  "cursor": 198,
+  "cursor": 208,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13701,11 +13708,11 @@
   "extra": {
    "Вішліст Steam": 4,
    "Українська локалізація": 2,
-   "Халява": 7
+   "Халява": 9
   },
   "filtered": {
-   "/Film": 13,
-   "Bloomberg": 35,
+   "/Film": 14,
+   "Bloomberg": 36,
    "Deadline": 19,
    "Eurogamer": 2,
    "GameSpot": 4,
@@ -13713,7 +13720,7 @@
    "IGN": 12,
    "ITC.ua": 1,
    "IndieWire": 2,
-   "Insider Gaming": 30,
+   "Insider Gaming": 31,
    "Loudwire": 2,
    "Metal Hammer (Louder)": 3,
    "Mezha": 2,
@@ -13730,7 +13737,7 @@
    "/Film": 18,
    "AIN.ua": 9,
    "Blabbermouth": 10,
-   "Bloomberg": 42,
+   "Bloomberg": 44,
    "DOU": 1,
    "DOU Gamedev": 6,
    "Deadline": 61,
@@ -13767,7 +13774,7 @@
   "translators": {
    "DeepL": 32,
    "gemini-flash-latest": 60,
-   "gemini-flash-lite-latest": 128,
+   "gemini-flash-lite-latest": 130,
    "gemma-4-26b-a4b-it": 70,
    "gemma-4-31b-it": 140
   },
@@ -16586,14 +16593,14 @@
    "dram",
    "fpv-дрони",
    "galaxy s27",
-   "google",
-   "google pixel 11a",
    "gripen",
    "io interactive",
    "micron",
+   "microsoft",
    "openai",
    "saab jas 39 gripen",
    "samsung",
+   "windows 11",
    "xcover",
    "безпілотники",
    "боєприпаси",
@@ -16605,6 +16612,7 @@
    "новини",
    "оборонка",
    "оперативна пам'ять",
+   "операційні системи",
    "пам'ять",
    "ппо",
    "росія",
@@ -16624,14 +16632,6 @@
   1797582712.5874593
  ],
  "titles": [
-  [
-   1797445884.6589677,
-   "640 ГБ пам'яті HBM: ентузіаст зібрав ШІ-сервер з 8 розблокованих відеокарт NVIDIA CMP 170HX"
-  ],
-  [
-   1797445886.8220055,
-   "Windows 11 отримала оновлене вікно \"Виконати\" – ось як його увімкнути"
-  ],
   [
    1797447765.2038891,
    "The Race to Control AI Has Less Than A Year Left, Ex-Cyber Director Says"
@@ -17395,17 +17395,17 @@
   [
    1797616957.6733556,
    "Українська \"Мапа повітряних тривог\" розширилась на Польщу та країни Балтії"
+  ],
+  [
+   1797618794.8427312,
+   "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking"
+  ],
+  [
+   1797618846.961275,
+   "Salesforce’s Million Dollar Defense Bet"
   ]
  ],
  "titles_uk": [
-  [
-   1797445884.6589682,
-   "640 ГБ пам'яті HBM: ентузіаст зібрав ШІ-сервер з 8 розблокованих відеокарт NVIDIA CMP 170HX"
-  ],
-  [
-   1797445886.822006,
-   "Windows 11 отримала оновлене вікно \"Виконати\" – ось як його увімкнути"
-  ],
   [
    1797447765.20389,
    "Гонка за контроль над ШІ триватиме менше року, за словами колишнього директора з кібербезпеки"
@@ -18169,6 +18169,14 @@
   [
    1797616957.6733565,
    "Українська \"Мапа повітряних тривог\" розширилась на Польщу та країни Балтії"
+  ],
+  [
+   1797618794.8427324,
+   "Microsoft прискорює захист систем від зломів за допомогою ШІ"
+  ],
+  [
+   1797618846.9612765,
+   "Salesforce купує Rune Technologies для розвитку оборонного напряму"
   ]
  ],
  "ukrainian": {
@@ -20769,7 +20777,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797615284.3750744,
+  "last_check": 1797618855.7865412,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
