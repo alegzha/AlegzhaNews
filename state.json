@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797573688.2434273
+  }
+ },
  "daily_digest_date": "2026-12-17",
  "freebies": {
   "last_check": 1797571977.8299863,
@@ -44,43 +51,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-18 05:36 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "at": "2026-12-18 06:07 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796882504.1486025,
-   8333,
-   "🤖",
-   "Виручка TSMC зросла на 64% через високий попит на ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
-    "orig": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum"
-   }
-  ],
-  [
-   1796882507.870859,
-   8334,
-   "🎬",
-   "Ріта Морено зізналася у заздрощах до успіху Аріани ДеБозе у West Side Story",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/news/rita-moreno-arianna-debose-anita-west-side-story-oscar-win-1236971000/",
-    "orig": "Rita Moreno Admits She Was ‘Jealous’ of Ariana DeBose’s Success After Playing Anita in ‘West Side Story’ Because She ‘Couldn’t Get a Job’ After Her Oscar Win"
-   }
-  ],
   [
    1796884370.6297083,
    8335,
@@ -9318,7 +9301,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>Anthropic запустила &quot;Увійти через Claude&quot; – але підписка не працюватиме у сторонніх застосунках</b>\n\nAnthropic запустила бета-версію Sign in with Claude для реєстрації та входу у сторонні застосунки й плагіни. Функцію вже підтримують Airtable, Vercel, WordPress.com, Zapier та інші сервіси, однак вона не передає їм кредити або доступний ліміт із підписки Claude.\n\n🔗 <a href=\"https://mezha.ua/news/anthropic-sign-with-claude-318349/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/anthropic-sign-with-claude-318349/",
     "orig": "Anthropic запустила \"Увійти через Claude\" – але підписка не працюватиме у сторонніх застосунках"
@@ -9332,7 +9314,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>60% українців залучають ШІ до шопінгу – дослідження показало, наскільки точні його поради</b>\n\n60% українців використовують штучний інтелект для онлайн-покупок, а 45% хочуть знаходити за його допомогою найнижчі ціни. Водночас дослідження показують, що ChatGPT може помилятися в цінах і характеристиках товарів, тому його рекомендації варто перевіряти.\n\n🔗 <a href=\"https://mezha.ua/news/chatbots-are-making-mistakes-during-online-shopping-318356/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/chatbots-are-making-mistakes-during-online-shopping-318356/",
     "orig": "60% українців залучають ШІ до шопінгу – дослідження показало, наскільки точні його поради"
@@ -10163,6 +10144,34 @@
     "link": "https://lambgoat.com/news/56411/age-of-ruin-drummer-hendrik-osinga-exits-band-mid-tour/",
     "orig": "Age Of Ruin drummer Hendrik Osinga exits band mid tour"
    }
+  ],
+  [
+   1797573763.7119403,
+   9112,
+   "🎮",
+   "Paradox зобов'язала співробітників використовувати ШІ після скандалу з Crusader Kings 3",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>Paradox зобов&#x27;язала співробітників використовувати ШІ після скандалу з <a href=\"https://store.steampowered.com/app/1158310/\">Crusader Kings 3</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/1158310/\">Crusader Kings III</a> — 404,00₴ (−70%)\n\nМинулого місяця реліз DLC Silk &amp; Silver для Crusader Kings 3 викликав обурення через згенеровані штучним інтелектом ігрові події. У відповідь Paradox опублікувала блог про використання ШІ, а згодом з&#x27;ясувалося, що компанія зробила роботу з цією технологією обов&#x27;язковою для своїх працівників.\n\n🔗 <a href=\"https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy\">IGN</a> · #ігри #Paradox #CrusaderKings3",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
+    "orig": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy"
+   }
+  ],
+  [
+   1797574042.0843468,
+   9113,
+   "🎮",
+   "«Я не підлаштовуюся під них» — керівник RGG Масайоші Йокояма викликав хвилю обурення своїми коментарями щодо прихильниць якудзи",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>«Я не підлаштовуюся під них» — керівник RGG Масайоші Йокояма викликав хвилю обурення своїми коментарями щодо прихильниць якудзи</b>\n\nГолова Ryu Ga Gotoku studios Масайоші Йокояма відмовився «підігрувати» жінкам-фанатам Yakuza, хоча вони становлять майже 40% гравців серії\n\n🔗 <a href=\"https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans\">IGN</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+    "orig": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10230,10 +10239,8 @@
    1797507342.840973
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
-   1797467533.8322084,
-   1797472898.182746,
-   1797478289.2694473,
-   1797481992.9573023
+   1797573763.7121882,
+   1797574042.084568
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796543409.2516217,
@@ -10527,6 +10534,7 @@
   "0a4aeaf0e84ba73a": 1797255189.687135,
   "0a4bb8ddcff058e3": 1797273056.342754,
   "0a9e1294c94a347e": 1797292886.1045911,
+  "0ad0dc51302ffa9c": 1797573763.7121205,
   "0ad89297d6b2360e": 1796835669.3484952,
   "0ae6368b9ab09aa5": 1796672016.037738,
   "0af7c268f0859745": 1796936457.166065,
@@ -10749,6 +10757,7 @@
   "259ad5f2ee271b7b": 1797091256.4124258,
   "259afa669a688e69": 1796947357.9785776,
   "25bbbf9dd4df008b": 1796795763.718822,
+  "25db9e2dd134af62": 1797574042.0845196,
   "25e90772032811c2": 1797274879.9949474,
   "25ee50a12eb8e06a": 1797361305.55531,
   "25ff0d7ae200df80": 1796677355.3033068,
@@ -12113,7 +12122,6 @@
   "cbdf08d0db56b52d": 1797451255.6620145,
   "cbe7848f7868c95a": 1797141783.1213336,
   "cc07340ec8736ffc": 1796414454.5822542,
-  "cc1053bc49090bb4": 1796364138.0148375,
   "cc91904f42b52f82": 1796808657.0623143,
   "cca2abf4a7978445": 1796401860.93881,
   "ccadb5c786f51812": 1796740284.3917882,
@@ -12132,7 +12140,6 @@
   "ce09f2d86df3cc59": 1797545850.787824,
   "ce5dcea1b62848f9": 1796515412.5433915,
   "ce76832b6e552fdf": 1796835669.3484952,
-  "ce99d6ed9496b1e1": 1796364175.1212118,
   "cec82e1f801a8824": 1797118326.4428184,
   "cec8f38f562c8f9f": 1797368622.3964257,
   "ced9de0f3a452ec6": 1796425323.2221344,
@@ -13786,7 +13793,7 @@
    "GamesIndustry.biz": 4,
    "GitHub Trending": 16,
    "Hugging Face": 5,
-   "IGN": 9,
+   "IGN": 11,
    "ITC.ua": 39,
    "IndieWire": 12,
    "Insider Gaming": 14,
@@ -13811,11 +13818,11 @@
    "Variety": 24
   },
   "translators": {
-   "DeepL": 26,
-   "gemini-flash-latest": 48,
+   "DeepL": 27,
+   "gemini-flash-latest": 49,
    "gemini-flash-lite-latest": 112,
    "gemma-4-26b-a4b-it": 65,
-   "gemma-4-31b-it": 132
+   "gemma-4-31b-it": 133
   },
   "week": "2026-W51"
  },
@@ -13964,11 +13971,6 @@
    "4908460",
    "Flame and Blame",
    1796893333.5228992
-  ],
-  "id:5249200": [
-   "5249200",
-   "Caves of Qud: Diaspora",
-   1794981684.867033
   ],
   "id:5285870": [
    "5285870",
@@ -14169,6 +14171,11 @@
    0,
    "",
    1797508884.9553497
+  ],
+  "q:ai is mandatory": [
+   0,
+   "",
+   1797573693.823345
   ],
   "q:alien isolation 2": [
    4665290,
@@ -14410,11 +14417,6 @@
    "Canceled",
    1795997170.536263
   ],
-  "q:caves of qud": [
-   333640,
-   "Caves of Qud",
-   1794981685.412665
-  ],
   "q:citizen sleeper": [
    1578650,
    "Citizen Sleeper",
@@ -14574,6 +14576,16 @@
    0,
    "",
    1797512494.6590636
+  ],
+  "q:don't pander": [
+   0,
+   "",
+   1797573768.1156833
+  ],
+  "q:don't pander to them'": [
+   0,
+   "",
+   1797573767.6420949
   ],
   "q:doom": [
    379720,
@@ -14744,6 +14756,11 @@
    4760650,
    "Embargo",
    1795613575.2611945
+  ],
+  "q:employees 'ai": [
+   0,
+   "",
+   1797573699.2461305
   ],
   "q:eve online": [
    8500,
@@ -15144,6 +15161,26 @@
    3814680,
    "Huntsman",
    1796225486.544252
+  ],
+  "q:i don": [
+   0,
+   "",
+   1797573765.706804
+  ],
+  "q:i don't": [
+   0,
+   "",
+   1797573767.1471317
+  ],
+  "q:i don't pander": [
+   0,
+   "",
+   1797573766.6612258
+  ],
+  "q:i don't pander to them'": [
+   0,
+   "",
+   1797573766.1843648
   ],
   "q:iconic": [
    1133520,
@@ -15590,6 +15627,16 @@
    "",
    1797429687.2687297
   ],
+  "q:pander": [
+   0,
+   "",
+   1797573769.064294
+  ],
+  "q:pander to them'": [
+   0,
+   "",
+   1797573768.5934887
+  ],
   "q:paradox": [
    0,
    "",
@@ -15619,6 +15666,26 @@
    0,
    "",
    1797548651.3038425
+  ],
+  "q:paradox reportedly": [
+   0,
+   "",
+   1797573695.7599647
+  ],
+  "q:paradox reportedly tells": [
+   0,
+   "",
+   1797573695.288586
+  ],
+  "q:paradox reportedly tells employees": [
+   0,
+   "",
+   1797573694.8095171
+  ],
+  "q:paradox reportedly tells employees 'ai": [
+   0,
+   "",
+   1797573694.3125534
   ],
   "q:part three'": [
    0,
@@ -15765,6 +15832,26 @@
    "",
    1797481956.1253572
   ],
+  "q:reportedly": [
+   0,
+   "",
+   1797573697.8128307
+  ],
+  "q:reportedly tells": [
+   0,
+   "",
+   1797573697.3349683
+  ],
+  "q:reportedly tells employees": [
+   0,
+   "",
+   1797573696.856216
+  ],
+  "q:reportedly tells employees 'ai": [
+   0,
+   "",
+   1797573696.3707466
+  ],
   "q:republic was": [
    0,
    "",
@@ -15799,6 +15886,26 @@
    4824610,
    "Resident Evil Veronica",
    1796963502.4264681
+  ],
+  "q:rgg boss masayoshi": [
+   0,
+   "",
+   1797573771.0095646
+  ],
+  "q:rgg boss masayoshi yokoyama": [
+   0,
+   "",
+   1797573770.5185084
+  ],
+  "q:rgg boss masayoshi yokoyama sparks": [
+   0,
+   "",
+   1797573770.0258572
+  ],
+  "q:rgg boss masayoshi yokoyama sparks backlash": [
+   0,
+   "",
+   1797573769.5379832
   ],
   "q:riki": [
    2832370,
@@ -16200,6 +16307,16 @@
    "",
    1797501725.8789103
   ],
+  "q:tells employees": [
+   0,
+   "",
+   1797573698.768304
+  ],
+  "q:tells employees 'ai": [
+   0,
+   "",
+   1797573698.292318
+  ],
   "q:the odyssey": [
    516560,
    "The Odyssey",
@@ -16537,14 +16654,6 @@
   1797570140.2380202
  ],
  "titles": [
-  [
-   1797400944.7590566,
-   "In An Event Of A Disaster Your Acting Governor Of California Could Be An NFL Agent, The Team EVP & Gavin Newsom Podcast Co-Host"
-  ],
-  [
-   1797400996.9865065,
-   "Katatonia to release 'Finis Melancholium', an 8 LP boxset focusing on everything prior to 1997"
-  ],
   [
    1797402742.8765752,
    "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns"
@@ -17320,17 +17429,17 @@
   [
    1797572196.9211125,
    "Age Of Ruin drummer Hendrik Osinga exits band mid tour"
+  ],
+  [
+   1797573763.7121224,
+   "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy"
+  ],
+  [
+   1797574042.084522,
+   "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans"
   ]
  ],
  "titles_uk": [
-  [
-   1797400944.759057,
-   "Агент NFL може очолити Каліфорнію у разі катастрофи"
-  ],
-  [
-   1797400996.9865074,
-   "Katatonia випустить бокссет Finis Melancholium з ранніми записами гурту"
-  ],
   [
    1797402742.8765762,
    "ШІ-кібератаки можуть заморозити банківські рахунки, попереджає Енді Бернем"
@@ -18106,6 +18215,14 @@
   [
    1797572196.9211135,
    "Барабанщик Age Of Ruin кинув гурт просто посеред туру"
+  ],
+  [
+   1797573763.7121232,
+   "Paradox зобов'язала співробітників використовувати ШІ після скандалу з Crusader Kings 3"
+  ],
+  [
+   1797574042.0845225,
+   "«Я не підлаштовуюся під них» — керівник RGG Масайоші Йокояма викликав хвилю обурення своїми коментарями щодо прихильниць якудзи"
   ]
  ],
  "ukrainian": {
@@ -20704,7 +20821,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797568720.698221,
+  "last_check": 1797574050.3613079,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
