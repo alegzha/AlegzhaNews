@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
-   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Kerrang!» не працює",
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
    "sent": 0,
-   "since": 1797597077.8073983
+   "since": 1797598697.361959
   }
  },
  "daily_digest_date": "2026-12-17",
@@ -51,45 +51,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-18 12:06 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-18 12:58 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1,
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-latest": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796906020.2123375,
-   8359,
-   "🤖",
-   "Тісний зв'язок студентки зі ШІ-чатботом тримає в напрузі всю родину",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/a-student-s-close-ties-to-an-ai-chatbot-shake-her-family",
-    "orig": "A Student’s Close Ties to an AI Chatbot Shake Her Family"
-   }
-  ],
-  [
-   1796906131.8318005,
-   8360,
-   "🎮",
-   "Nvidia скоротила зарплату CEO Jensen Huang до $1 і попередила про ризик штрафів через експортні обмеження",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
-    "orig": "Nvidia reveals it has cut CEO Jensen Huang's salary to $1 and warns of potential risk of export fines in its SEC filings"
-   }
-  ],
   [
    1796907692.5278308,
    8361,
@@ -9335,7 +9307,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Режисер Jurassic World зніме ігровий фільм Attack on Titan</b>\n\nWarner Bros. призначила Хуана Антоніо Байону режисером та продюсером ігрової адаптації Attack on Titan. Сценарій пише Джастін Куріцкес на основі чернетки Джейн Голдман. Проєкт має представити історію про боротьбу людей із людожерними гігантами західній аудиторії.\n\n🔗 <a href=\"https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/\">Polygon</a> · #ігри #AttackOnTitan #WarnerBros",
     "kind": "photo",
     "link": "https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/",
     "orig": "Jurassic World Director Officially Tackles Attack on Titan Movie"
@@ -10185,6 +10156,20 @@
     "link": "https://highload.tech/uk/claude-quick-write-dyktuvannya-zhyvyj-pereklad/#new_tab",
     "orig": "Anthropic навчила Claude диктувати текст в інші програми та перекладати живі розмови"
    }
+  ],
+  [
+   1797598701.523978,
+   9139,
+   "💾",
+   "Spotify спростив імпорт власних аудіофайлів для прослуховування на різних пристроях",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>Spotify спростив імпорт власних аудіофайлів для прослуховування на різних пристроях</b>\n\nСтримінговий сервіс Spotify оновив функцію Local Files, яка відтепер пропонує спрощений імпорт власних файлів і дає змогу прослуховувати їх на різних пристроях.\n\n🔗 <a href=\"https://mezha.ua/news/spotify-local-file-318386/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/spotify-local-file-318386/",
+    "orig": "Spotify спростив імпорт власних аудіофайлів для прослуховування на різних пристроях"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10435,10 +10420,10 @@
    1797528683.7988296
   ],
   "software|Mezha|https://mezha.ua/feed/": [
-   1797508882.2261698,
    1797517879.267429,
    1797534085.4808617,
-   1797572087.932006
+   1797572087.932006,
+   1797598701.5242019
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1797494659.4830213
@@ -11125,6 +11110,7 @@
   "52f5762544bb3dd0": 1796824877.7624407,
   "531ca50cd7ba81d5": 1796402046.7815793,
   "53a12cd2c6a5a8ad": 1797579076.0007613,
+  "53c0e1e9dee9eab9": 1797598717.7005308,
   "53c925dd3dcc4e14": 1796637681.5699868,
   "53d6d4d0734f81d9": 1797586254.3766866,
   "53fe7a0d5ff30966": 1796729609.1255667,
@@ -11812,7 +11798,6 @@
   "a4e899474b9f75a3": 1796974963.242023,
   "a505656564c747a8": 1797404583.5232422,
   "a508ca521c743050": 1797413727.131223,
-  "a510e59b928682bb": 1796387689.9976664,
   "a540a4d70711fe92": 1797489080.17594,
   "a54bf1046c33594f": 1797211862.2592676,
   "a54fdb3e30460d81": 1797381313.34946,
@@ -12044,6 +12029,7 @@
   "bfe3b83503a51f98": 1797575547.8114595,
   "c01c2402ea2eba24": 1796403686.1096919,
   "c030a1d96f7a4333": 1797359614.8275898,
+  "c06510ca97f4ed87": 1797598701.5241518,
   "c0b49c8204ae02f4": 1797545022.9077282,
   "c0d8f91af238bf7f": 1796537019.9463058,
   "c0e1dfd395f0168f": 1796846454.394005,
@@ -12078,7 +12064,6 @@
   "c49c00bd55d4d61b": 1796547753.549086,
   "c49fb6ef92e76070": 1797332461.744416,
   "c4c61aa5c95ee8f3": 1797454902.9348235,
-  "c4d9d231669e0fa5": 1796387707.2607286,
   "c4ec6805aa677c10": 1797228212.997826,
   "c4f3b97d990a9bf7": 1796983254.6415575,
   "c50ff20e5aab473f": 1797174145.4183269,
@@ -13810,7 +13795,7 @@
    "Lambgoat": 11,
    "Loudwire": 4,
    "Metal Hammer (Louder)": 22,
-   "Mezha": 37,
+   "Mezha": 38,
    "Neformat": 7,
    "PC Gamer": 11,
    "Pitchfork": 1,
@@ -13828,7 +13813,7 @@
   },
   "translators": {
    "DeepL": 28,
-   "gemini-flash-latest": 55,
+   "gemini-flash-latest": 56,
    "gemini-flash-lite-latest": 119,
    "gemma-4-26b-a4b-it": 67,
    "gemma-4-31b-it": 136
@@ -16181,11 +16166,6 @@
    "",
    1797550282.1411083
   ],
-  "q:sandfall": [
-   1742230,
-   "Sandfall",
-   1795005110.5409803
-  ],
   "q:satisfactory": [
    526870,
    "Satisfactory",
@@ -16768,28 +16748,27 @@
    "gemini",
    "gpt-6.3 astra",
    "monobank",
+   "naudi",
    "openai",
-   "perplexity",
+   "spotify",
    "temu",
-   "безпілотники",
+   "аудіо",
    "бронеавтомобілі",
    "бронетехніка",
    "буцефал",
-   "велика британія",
    "військові технології",
-   "дрони",
-   "морські дрони",
+   "зброя",
    "наука",
    "новини",
    "оборона",
    "оборонка",
    "софт",
-   "сша",
+   "стримінгові сервіси",
    "технології",
    "україна",
+   "українська зброя",
    "хкбм",
    "штучний інтелект",
-   "ші-агенти",
    "ігри",
    "історія"
   ]
@@ -16802,14 +16781,6 @@
   1797582712.5874593
  ],
  "titles": [
-  [
-   1797424306.8679483,
-   "Росіяни використовували Claude для вербування іноземців на війну проти України: як працювала схема"
-  ],
-  [
-   1797424371.335863,
-   "shanraisshan/claude-code-best-practice"
-  ],
   [
    1797426237.1006315,
    "Avengers: Doomsday Toy Leak Ties Back to This Infamous Doctor Doom Story"
@@ -17585,17 +17556,13 @@
   [
    1797597087.6705346,
    "Anthropic навчила Claude диктувати текст в інші програми та перекладати живі розмови"
+  ],
+  [
+   1797598701.524154,
+   "Spotify спростив імпорт власних аудіофайлів для прослуховування на різних пристроях"
   ]
  ],
  "titles_uk": [
-  [
-   1797424306.8679492,
-   "Росіяни використовували Claude для вербування іноземців на війну проти України: як працювала схема"
-  ],
-  [
-   1797424371.335864,
-   "Опублікували збірку найкращих практик для роботи з Claude Code"
-  ],
   [
    1797426237.1006327,
    "Витік іграшок Avengers: Doomsday натякає на відомий сюжет про Doctor Doom"
@@ -18371,6 +18338,10 @@
   [
    1797597087.6705353,
    "Anthropic навчила Claude диктувати текст в інші програми та перекладати живі розмови"
+  ],
+  [
+   1797598701.5241547,
+   "Spotify спростив імпорт власних аудіофайлів для прослуховування на різних пристроях"
   ]
  ],
  "ukrainian": {
