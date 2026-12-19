@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797687107.6368551
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797687085.4016037
+  }
+ },
  "daily_digest_date": "2026-12-18",
  "freebies": {
   "last_check": 1797683686.6043491,
@@ -47,32 +60,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-19 13:11 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-19 13:33 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-26b-a4b-it": 1,
-   "gemma-4-31b-it": 2
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796995977.264231,
-   8468,
-   "🎮",
-   "Epic Games випустила Unreal Engine 5.9 з генеративним ШІ та підтримкою веббраузерів",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
-    "orig": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool"
-   }
-  ],
   [
    1796996028.2953794,
    8469,
@@ -9150,7 +9149,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Steam заборонив стороннім івентам замінити скасований Next Fest через затримки з перевіркою білдів</b>\n\nSteam змінює правила для сторонніх івентів, щоб полегшити роботу організаторам і уникнути проблем, через які скасували лютневий Next Fest\n\n🔗 <a href=\"https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/\">PC Gamer</a> · #ігри",
     "kind": "photo",
     "link": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
     "orig": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place"
@@ -9164,7 +9162,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Для третього сезону Beef почали підбирати акторів</b>\n\nТворець серіалу Beef Лі Сон Джін розпочав кастинг для третього сезону. Хоча Netflix ще не оголосив офіційне продовження, новини про склад акторів очікуються на початку наступного року. Також він працював над сценарієм для перезапуску X-Men.\n\n🔗 <a href=\"https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/\">Variety</a> · #кіно_і_серіали #Beef #Netflix",
     "kind": "photo",
     "link": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/",
     "orig": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin"
@@ -9178,7 +9175,6 @@
    "ThePRP",
    {
     "also": [],
-    "caption": "🤘 <b>PSYCHO-FRAME приєдналися до північноамериканського туру thrown</b>\n\nГурт PSYCHO-FRAME долучився до майбутнього туру thrown Північною Америкою. Також у гастролях беруть участь Guilt Trip та fromjoy. Тур стартує 12 березня.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/18/news/psycho-frame-added-to-thrown-guilt-trip-fromjoy-north-american-tour/\">ThePRP</a> · #музика #PSYCHOFRAME",
     "kind": "photo",
     "link": "https://www.theprp.com/2026/12/18/news/psycho-frame-added-to-thrown-guilt-trip-fromjoy-north-american-tour/",
     "orig": "PSYCHO-FRAME Added To Thrown, Guilt Trip & Fromjoy North American Tour"
@@ -10019,6 +10015,48 @@
     "link": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/",
     "orig": "The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch"
    }
+  ],
+  [
+   1797687181.5477061,
+   9240,
+   "🎮",
+   "Огляд Beyerdynamic MMX 100 Wireless: зручна й витривала гарнітура менш ніж за £90",
+   "Digital Foundry",
+   {
+    "also": [],
+    "caption": "🎮 <b>Огляд Beyerdynamic MMX 100 Wireless: зручна й витривала гарнітура менш ніж за £<a href=\"https://store.steampowered.com/app/3070650/\">90</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/3070650/\">群島物語 - 實習鍊金術士的 90 天之旅</a> — 196,00₴ (−20%)\n📖 <a href=\"https://telegra.ph/Oglyad-Beyerdynamic-MMX-100-Wireless-zruchna-j-vitrivala-garnіtura-mensh-nіzh-za-90-12-19\">Читати повністю українською</a>\n\nЗакрита бездротова гарнітура Beyerdynamic MMX 100 Wireless за £89 / €99 / $150 отримала дизайн дорожчої MMX 130, 40-мм динаміки та вагу 275 г. Пристрій підтримує підключення через 2.4 ГГц, Bluetooth 6.0 і кабель 3.5 мм, а батарея розрахована на 80 годин. З мінусів відзначають баг із автовимкненням і відсутність ПК-софту.\n\n🔗 <a href=\"https://www.digitalfoundry.net/reviews/beyerdynamic-mmx-100-wireless-headset-excellent-comfort-and-durability-for-under-p90\">Digital Foundry</a> · #ігри #Beyerdynamic",
+    "kind": "photo",
+    "link": "https://www.digitalfoundry.net/reviews/beyerdynamic-mmx-100-wireless-headset-excellent-comfort-and-durability-for-under-p90",
+    "orig": "Review: Beyerdynamic MMX 100 Wireless Headset: Excellent Comfort and Durability for Under £90"
+   }
+  ],
+  [
+   1797687183.682852,
+   9241,
+   "💾",
+   "GPT-6.3 Astra допомогла відновити доступ до ноутбука, заблокованого BitLocker після скидання BIOS",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>GPT-6.3 Astra допомогла відновити доступ до ноутбука, заблокованого BitLocker після скидання BIOS</b>\n\nОдин з розробників повідомив, що за допомогою моделі GPT-6.3 Astra зміг відновити доступ до ноутбука свого друга, який заблокувався після скидання налаштувань BIOS. З його слів, ШІ проаналізував старі оновлення Windows і визначив послідовність із 10 файлів, необхідних для відновлення попереднього стану системи безпеки.\n\n🔗 <a href=\"https://mezha.ua/news/gpt-6-3-astra-vidnovila-dostup-do-noutbuka-zablokovanogo-bitlocker-318423/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/gpt-6-3-astra-vidnovila-dostup-do-noutbuka-zablokovanogo-bitlocker-318423/",
+    "orig": "GPT-6.3 Astra допомогла відновити доступ до ноутбука, заблокованого BitLocker після скидання BIOS"
+   }
+  ],
+  [
+   1797687185.8818684,
+   9242,
+   "💾",
+   "Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "💾 <b>Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК</b>\n\nMicrosoft не збирається зупинятися на досягнутому в боротьбі з апетитами Windows 11. Компанія підтвердила, що у 2027 році система отримає ще одну хвилю оптимізацій пам’яті, а перші тестові збірки учасники програми Windows Insider побачать уже в січні. Для багатьох це важливо, адже 8 ГБ оперативної пам’яті досі стоять у мільйонах комп’ютерів.\n\n🔗 <a href=\"https://itc.ua/ua/novini/minus-1-7-gb-ram-windows-11-stane-legshoyu/\">ITC.ua</a> · #софт",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/minus-1-7-gb-ram-windows-11-stane-legshoyu/",
+    "orig": "Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10068,8 +10106,7 @@
    1797584485.5866032
   ],
   "games|Digital Foundry|https://www.digitalfoundry.net/feed": [
-   1797435452.4858425,
-   1797521636.5625796
+   1797687181.547964
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
    1797610356.819865,
@@ -10263,21 +10300,21 @@
    1797669154.376251
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
-   1797528683.7988296,
-   1797598950.4152517,
-   1797613595.9723282
+   1797613595.9723282,
+   1797687185.8820746
   ],
   "software|Mezha|https://mezha.ua/feed/": [
-   1797598701.5242019,
    1797616957.6733973,
    1797622281.7100022,
-   1797660076.9445567
+   1797660076.9445567,
+   1797687183.683063
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1797615150.4816012
   ]
  },
  "seen": {
+  "00290d62bac5c419": 1797687181.5479143,
   "0044b2d798f53690": 1796923875.1215577,
   "0063adb3397490bd": 1797109336.03178,
   "0068cf26591ee014": 1797454860.5623274,
@@ -11330,7 +11367,6 @@
   "7f0da2d75d146e67": 1797354055.6847894,
   "7f237c75876365a1": 1797465949.313692,
   "7f54199f24ceec73": 1796762005.7089338,
-  "7f8fe0f9b4bb1160": 1796477455.067623,
   "7f947b40c49b644d": 1796589055.3830798,
   "7fb60c4c44d388a3": 1797300269.472613,
   "7fb8a495b5d7dc6e": 1797384677.9824998,
@@ -11372,6 +11408,7 @@
   "83871ede4b352935": 1797215480.690034,
   "83e9eb2b493e5850": 1797595584.4487095,
   "83f0cabda33f9746": 1796709770.4561632,
+  "83f4f925c142ca59": 1797687183.6830163,
   "84134a858d8ab853": 1797546742.06767,
   "842d217b74062f3a": 1797406253.9025729,
   "8435e2136be350ed": 1797184933.2364566,
@@ -11406,7 +11443,6 @@
   "882d5d2f6eebe4c2": 1797609661.038305,
   "8850703f867b7c3d": 1797305591.6821039,
   "88580479620a2989": 1797528683.798783,
-  "886dd72da5f3ab1e": 1796477553.5713396,
   "8898dc1fb352feb7": 1797262588.8344204,
   "88c2cbe30e2d88df": 1796859080.150028,
   "88d35503096682a8": 1797107473.0057914,
@@ -11975,6 +12011,7 @@
   "cbd743cc939c5c5c": 1797334402.6167998,
   "cbdf08d0db56b52d": 1797451255.6620145,
   "cbe7848f7868c95a": 1797141783.1213336,
+  "cc1fb3f0f996ed7e": 1797687073.7051427,
   "cc265d0b2b3d7d83": 1797674827.053359,
   "cc91904f42b52f82": 1796808657.0623143,
   "ccadb5c786f51812": 1796740284.3917882,
@@ -11991,6 +12028,7 @@
   "cde64c27968683d6": 1796724086.9604578,
   "cde9ea4625624606": 1796598052.2213717,
   "ce09f2d86df3cc59": 1797545850.787824,
+  "ce156c217a003a93": 1797687185.882029,
   "ce5dcea1b62848f9": 1796515412.5433915,
   "ce76832b6e552fdf": 1796835669.3484952,
   "cec82e1f801a8824": 1797118326.4428184,
@@ -13613,7 +13651,7 @@
    "/Film": 18,
    "Bloomberg": 39,
    "Deadline": 21,
-   "Eurogamer": 3,
+   "Eurogamer": 4,
    "GameSpot": 4,
    "GamesIndustry.biz": 2,
    "IGN": 13,
@@ -13640,14 +13678,14 @@
    "DOU": 1,
    "DOU Gamedev": 6,
    "Deadline": 72,
-   "Digital Foundry": 2,
+   "Digital Foundry": 3,
    "Distorted Sound": 5,
    "Eurogamer": 9,
    "GamesIndustry.biz": 6,
    "GitHub Trending": 22,
    "Hugging Face": 5,
    "IGN": 15,
-   "ITC.ua": 47,
+   "ITC.ua": 48,
    "IndieWire": 13,
    "Insider Gaming": 18,
    "Kerrang!": 4,
@@ -13655,7 +13693,7 @@
    "Loudwire": 4,
    "Metal Hammer (Louder)": 25,
    "Metal Injection": 1,
-   "Mezha": 45,
+   "Mezha": 46,
    "Neformat": 8,
    "PC Gamer": 15,
    "Pitchfork": 1,
@@ -13673,8 +13711,8 @@
   },
   "translators": {
    "DeepL": 38,
-   "gemini-flash-latest": 65,
-   "gemini-flash-lite-latest": 160,
+   "gemini-flash-latest": 66,
+   "gemini-flash-lite-latest": 161,
    "gemma-4-26b-a4b-it": 86,
    "gemma-4-31b-it": 158
   },
@@ -13946,16 +13984,6 @@
    "",
    1797600686.510278
   ],
-  "q:6's lucia": [
-   0,
-   "",
-   1797514291.0850394
-  ],
-  "q:6's lucia caminos": [
-   0,
-   "",
-   1797514290.5053558
-  ],
   "q:90": [
    3070650,
    "群島物語 - 實習鍊金術士的 90 天之旅",
@@ -14121,6 +14149,31 @@
    "Besiege Together",
    1796950883.249063
   ],
+  "q:beyerdynamic": [
+   0,
+   "",
+   1797687112.3961346
+  ],
+  "q:beyerdynamic mmx": [
+   0,
+   "",
+   1797687111.840696
+  ],
+  "q:beyerdynamic mmx 100": [
+   0,
+   "",
+   1797687111.367423
+  ],
+  "q:beyerdynamic mmx 100 wireless": [
+   0,
+   "",
+   1797687110.8935542
+  ],
+  "q:beyerdynamic mmx 100 wireless headset": [
+   0,
+   "",
+   1797687110.4091122
+  ],
   "q:big walk": [
    1478500,
    "Big Walk",
@@ -14210,11 +14263,6 @@
    204450,
    "Call of Juarez: Gunslinger",
    1796909486.861949
-  ],
-  "q:caminos": [
-   0,
-   "",
-   1797514292.7004216
   ],
   "q:can officially": [
    0,
@@ -14471,40 +14519,10 @@
    "Dispatch",
    1796371285.1124709
   ],
-  "q:dlc gta": [
-   0,
-   "",
-   1797512486.2283602
-  ],
-  "q:dlc gta 6": [
-   0,
-   "",
-   1797512485.723713
-  ],
   "q:dmz": [
    2650890,
    "DMZ",
    1796205681.9571238
-  ],
-  "q:does dune": [
-   0,
-   "",
-   1797512496.1444287
-  ],
-  "q:does dune part": [
-   0,
-   "",
-   1797512495.646931
-  ],
-  "q:does dune part three": [
-   0,
-   "",
-   1797512495.1537051
-  ],
-  "q:does dune part three have": [
-   0,
-   "",
-   1797512494.6590636
   ],
   "q:don't pander": [
    0,
@@ -14551,50 +14569,10 @@
    "Drop Duchy",
    1796227374.187855
   ],
-  "q:dune": [
-   0,
-   "",
-   1797512494.152813
-  ],
-  "q:dune does": [
-   0,
-   "",
-   1797512493.5431032
-  ],
-  "q:dune does dune": [
-   0,
-   "",
-   1797512493.0512967
-  ],
-  "q:dune does dune part": [
-   0,
-   "",
-   1797512492.5569673
-  ],
-  "q:dune does dune part three": [
-   0,
-   "",
-   1797512492.0599413
-  ],
   "q:dune part": [
    0,
    "",
    1797519681.0303636
-  ],
-  "q:dune part three": [
-   0,
-   "",
-   1797512497.6249397
-  ],
-  "q:dune part three have": [
-   0,
-   "",
-   1797512497.134176
-  ],
-  "q:dune part three have a post credits": [
-   0,
-   "",
-   1797512496.6393828
   ],
   "q:dune part three'": [
    0,
@@ -14926,16 +14904,6 @@
    "",
    1797600685.9264338
   ],
-  "q:gta 6's lucia": [
-   0,
-   "",
-   1797514289.8882318
-  ],
-  "q:gta 6's lucia caminos": [
-   0,
-   "",
-   1797514289.3723865
-  ],
   "q:guild wars 3": [
    4743930,
    "Guild Wars 3™",
@@ -15040,11 +15008,6 @@
    0,
    "",
    1797573766.1843648
-  ],
-  "q:iconic": [
-   1133520,
-   "ICONIC",
-   1795095021.3312762
   ],
   "q:if steam": [
    0,
@@ -15176,11 +15139,6 @@
    "",
    1797589943.3244739
   ],
-  "q:latina": [
-   0,
-   "",
-   1797514293.206458
-  ],
   "q:legend of zelda": [
    0,
    "",
@@ -15200,16 +15158,6 @@
    2467240,
    "Lost Order",
    1797112888.164946
-  ],
-  "q:lucia": [
-   0,
-   "",
-   1797514292.192855
-  ],
-  "q:lucia caminos": [
-   0,
-   "",
-   1797514291.5981996
   ],
   "q:lumines arise": [
    2370000,
@@ -15310,6 +15258,21 @@
    3265250,
    "MindsEye",
    1795953836.2841492
+  ],
+  "q:mmx 100 wireless": [
+   0,
+   "",
+   1797687113.8260424
+  ],
+  "q:mmx 100 wireless headset": [
+   0,
+   "",
+   1797687113.351433
+  ],
+  "q:mmx 100 wireless headset excellent": [
+   0,
+   "",
+   1797687112.8732514
   ],
   "q:momento": [
    2474770,
@@ -15795,6 +15758,26 @@
    0,
    "",
    1797575555.149771
+  ],
+  "q:review beyerdynamic": [
+   0,
+   "",
+   1797687109.9137387
+  ],
+  "q:review beyerdynamic mmx": [
+   0,
+   "",
+   1797687109.44221
+  ],
+  "q:review beyerdynamic mmx 100": [
+   0,
+   "",
+   1797687108.9081569
+  ],
+  "q:review beyerdynamic mmx 100 wireless": [
+   0,
+   "",
+   1797687108.4249296
   ],
   "q:reward everybody": [
    0,
@@ -16563,13 +16546,10 @@
   1797649417.4007893,
   1797652893.5736578,
   1797658509.1669004,
-  1797669153.6591966
+  1797669153.6591966,
+  1797687180.9895926
  ],
  "titles": [
-  [
-   1797514318.2433457,
-   "GTA 6's Lucia Caminos shows us there is no one way to be Latina"
-  ],
   [
    1797514421.5892825,
    "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing"
@@ -17309,13 +17289,21 @@
   [
    1797685874.1464913,
    "The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch"
+  ],
+  [
+   1797687181.5479167,
+   "Review: Beyerdynamic MMX 100 Wireless Headset: Excellent Comfort and Durability for Under £90"
+  ],
+  [
+   1797687183.683018,
+   "GPT-6.3 Astra допомогла відновити доступ до ноутбука, заблокованого BitLocker після скидання BIOS"
+  ],
+  [
+   1797687185.8820312,
+   "Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК"
   ]
  ],
  "titles_uk": [
-  [
-   1797514318.243347,
-   "Люсія з GTA 6 стала важливою латиноамериканською героїнею для ігрової індустрії"
-  ],
   [
    1797514421.589283,
    "Creative Assembly показала геймплей за фракцію Eldar у Total War: Warhammer 40,000"
@@ -18055,6 +18043,18 @@
   [
    1797685874.1464925,
    "Трилогія сиквелів Star Wars офіційно повертається у 2027 році, але є нюанс"
+  ],
+  [
+   1797687181.5479174,
+   "Огляд Beyerdynamic MMX 100 Wireless: зручна й витривала гарнітура менш ніж за £90"
+  ],
+  [
+   1797687183.6830187,
+   "GPT-6.3 Astra допомогла відновити доступ до ноутбука, заблокованого BitLocker після скидання BIOS"
+  ],
+  [
+   1797687185.8820317,
+   "Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК"
   ]
  ],
  "ukrainian": {
