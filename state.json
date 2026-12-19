@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797700263.880145
+  }
+ },
  "daily_digest_date": "2026-12-18",
  "freebies": {
   "last_check": 1797699837.6426804,
@@ -48,31 +55,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-19 17:04 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-19 17:11 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797008640.784404,
-   8483,
-   "💾",
-   "Cloudflare випустила ШІ-інструмент для пошуку вразливостей у коді",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/cloudflare/security-audit-skill",
-    "orig": "cloudflare/security-audit-skill"
-   }
-  ],
   [
    1797010278.2120364,
    8484,
@@ -9142,7 +9135,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Джефф Янг ніколи не виступить із Megadeth через «токсичність» Дейва Мастейна</b>\n\nКолишній гітарист Megadeth Джефф Янг заявив, що не хоче повертатися до гурту, оскільки вважає Дейва Мастейна однією з найтоксичніших людей у світі. Музикант згадав роботу над альбомом So Far, So Good... So What! та причини свого відходу через зловживання речовинами в оточенні колективу.\n\n🔗 <a href=\"https://blabbermouth.net/news/ex-megadeth-guitarist-jeff-young-says-he-would-never-play-with-the-band-again-theres-no-benefit-in-it\">Blabbermouth</a> · #музика #Megadeth #KingsOfThrash",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/ex-megadeth-guitarist-jeff-young-says-he-would-never-play-with-the-band-again-theres-no-benefit-in-it",
     "orig": "Ex-MEGADETH Guitarist JEFF YOUNG Says He Would Never Play With The Band Again: 'There's No Benefit In It'"
@@ -10006,6 +9998,20 @@
     "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
     "orig": "OpenAI launches Skydive to let ChatGPT control computers via live video"
    }
+  ],
+  [
+   1797700301.8107343,
+   9255,
+   "🤖",
+   "Anthropic представила Rattle — мову на базі Rust із повною верифікацією коду",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Anthropic представила Rattle — мову на базі Rust із повною верифікацією коду</b>\n\nAnthropic випустила Rattle — натхненну Rust мову програмування, що математично доводить правильність коду аж до машинного рівня. Система покликана зробити безпечним софт, який створює ШІ, і компілюється значно швидше за Rust. Для демонстрації автори створили модель процесора, на якій запустили Linux та Doom.\n\n🔗 <a href=\"https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/\">The Decoder</a> · #ШІ #Anthropic",
+    "kind": "photo",
+    "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+    "orig": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10038,10 +10044,10 @@
    1797690676.8897743
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1797613588.2991831,
    1797615272.69669,
    1797625888.0050035,
-   1797699828.2642229
+   1797699828.2642229,
+   1797700301.8109896
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -11563,7 +11569,6 @@
   "9ad3dfdbb0f104f6": 1796909486.3359113,
   "9af34a0037b2a9ae": 1796871781.0034904,
   "9b32ba354bb9a96a": 1797202876.8463233,
-  "9b3c14bc10916b68": 1796490442.288478,
   "9b4c31fc216955ab": 1797415334.9573076,
   "9b7d703c2b3e4983": 1796972538.982721,
   "9ba1fb9d96511d0e": 1796538735.3836074,
@@ -11812,7 +11817,7 @@
   "b64fbbf0f33de57a": 1797271420.9654245,
   "b667cfbd24e3db90": 1797634886.1874013,
   "b6be213b38ec5690": 1797530267.5810897,
-  "b6db1c6178702a02": 1796490440.212736,
+  "b73383081be5f81b": 1797700301.8109465,
   "b787fc8b28885fb8": 1796684565.3781435,
   "b793dd2a3f7fc053": 1797285668.8326726,
   "b7b786f08b335747": 1797152511.5515532,
@@ -12844,7 +12849,7 @@
   ],
   "artists_checked": 1797696249.873503,
   "blocked_until": 1797694557.885763,
-  "cursor": 268,
+  "cursor": 278,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13657,14 +13662,14 @@
    "Rock Paper Shotgun": 11,
    "SteamDB": 1,
    "Stereogum": 5,
-   "The Decoder": 19,
+   "The Decoder": 20,
    "ThePRP": 7,
    "VGC": 5,
    "Variety": 30
   },
   "translators": {
    "DeepL": 38,
-   "gemini-flash-latest": 66,
+   "gemini-flash-latest": 67,
    "gemini-flash-lite-latest": 165,
    "gemma-4-26b-a4b-it": 88,
    "gemma-4-31b-it": 160
@@ -17271,6 +17276,10 @@
   [
    1797699828.2641816,
    "OpenAI launches Skydive to let ChatGPT control computers via live video"
+  ],
+  [
+   1797700301.8109481,
+   "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level"
   ]
  ],
  "titles_uk": [
@@ -18017,6 +18026,10 @@
   [
    1797699828.2641823,
    "OpenAI запускає Skydive: ChatGPT тепер керує комп'ютером через відео в реальному часі"
+  ],
+  [
+   1797700301.8109488,
+   "Anthropic представила Rattle — мову на базі Rust із повною верифікацією коду"
   ]
  ],
  "ukrainian": {
