@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797667297.515775
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797667274.9872205
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-18",
  "freebies": {
   "last_check": 1797665760.353863,
@@ -60,43 +47,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-19 08:03 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-19 08:32 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796977878.5394833,
-   8448,
-   "💾",
-   "30+ програм фінансування для miltech-стартапів. Суми, умови та дедлайни",
-   "DOU",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://dou.ua/lenta/articles/defense-tech-funding-programs/",
-    "orig": "30+ програм фінансування для miltech-стартапів. Суми, умови та дедлайни"
-   }
-  ],
-  [
-   1796977880.5196743,
-   8449,
-   "🎮",
-   "Amazon показав перші кадри третього сезону \"Фолаут\" / Fallout, реліз – влітку 2027 року",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/fallout-season-3-arrives-in-summer-318148/",
-    "orig": "Amazon показав перші кадри третього сезону \"Фолаут\" / Fallout, реліз – влітку 2027 року"
-   }
-  ],
   [
    1796979689.320523,
    8450,
@@ -9222,7 +9183,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>Siri знайде? Apple тестує новий пошук в Apple Music та App Store</b>\n\nApple працює над новим способом пошуку в Apple Music та App Store на базі ШІ.\n\n🔗 <a href=\"https://itc.ua/ua/novini/siri-znajde-apple-testuye-novyj-poshuk-v-apple-music-ta-app-store/\">ITC.ua</a> · #софт",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/siri-znajde-apple-testuye-novyj-poshuk-v-apple-music-ta-app-store/",
     "orig": "Siri знайде? Apple тестує новий пошук в Apple Music та App Store"
@@ -9236,7 +9196,6 @@
    "Product Hunt",
    {
     "also": [],
-    "caption": "💾 <b>Purrsuit — затишна 3D-гра про гладіння котів</b>\n\nУ гру можна грати разом із друзями\n\n🔗 <a href=\"https://www.producthunt.com/products/purrsuit-2\">Product Hunt</a> · #софт",
     "kind": "text",
     "link": "https://www.producthunt.com/products/purrsuit-2",
     "orig": "Purrsuit"
@@ -10072,6 +10031,34 @@
     "link": "https://github.com/fastrepl/anarlog",
     "orig": "fastrepl/anarlog"
    }
+  ],
+  [
+   1797669078.5681407,
+   9224,
+   "🎮",
+   "The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "🎮 <b>The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку</b>\n\nCD Projekt RED готує для The Witcher 4 не лише нових монстрів, а й переосмислення вже знайомих істот. Їхня зовнішність, поведінка та місця проживання зміняться під впливом Сполучення Сфер — події, яка відіграє важливу роль у сюжеті наступної частини серії.\n\n🔗 <a href=\"https://playua.net/the-witcher-4-otrymaye-novyh-monstriv-a-znajomi-chudovyska-zminyat-svoyu-povedinku/\">PlayUA</a> · #ігри",
+    "kind": "photo",
+    "link": "https://playua.net/the-witcher-4-otrymaye-novyh-monstriv-a-znajomi-chudovyska-zminyat-svoyu-povedinku/",
+    "orig": "The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку"
+   }
+  ],
+  [
+   1797669154.3760066,
+   9225,
+   "💾",
+   "NVIDIA представила відкритий фреймворк PhysicsNeMo для наукового ШІ",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>NVIDIA представила відкритий фреймворк PhysicsNeMo для наукового ШІ</b>\n📖 <a href=\"https://telegra.ph/NVIDIA-predstavila-vіdkritij-frejmvork-PhysicsNeMo-dlya-naukovogo-SHІ-12-19\">Читати повністю українською</a>\n\nNVIDIA відкрила вихідний код PhysicsNeMo — PyTorch-фреймворку для фізичного та наукового машинного навчання. Інструмент пропонує готові бібліотечні компоненти, рецепти наскрізного тренування моделей і підтримку бекендів CUDA 12 та 13. Також репозиторій містить експериментальні модулі та готові навички для ШІ-асистентів програмування.\n\n🔗 <a href=\"https://github.com/NVIDIA/physicsnemo\">GitHub Trending</a> · #софт #Nvidia #PyTorch",
+    "kind": "photo",
+    "link": "https://github.com/NVIDIA/physicsnemo",
+    "orig": "NVIDIA/physicsnemo"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10167,7 +10154,8 @@
    1797640445.3478692
   ],
   "games|PlayUA|https://playua.net/feed/": [
-   1797582715.2876139
+   1797582715.2876139,
+   1797669078.5683866
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
    1797595392.2106693,
@@ -10313,7 +10301,8 @@
    1797661983.240089,
    1797663803.4026766,
    1797665758.48919,
-   1797667402.3360085
+   1797667402.3360085,
+   1797669154.376251
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797528683.7988296,
@@ -10715,6 +10704,7 @@
   "2e530bfc6283f2b2": 1796765455.1464887,
   "2e5ebf33d4291bac": 1797231744.9620526,
   "2e648df20b4ffa34": 1796835696.1958175,
+  "2e785fd10fb07289": 1797669154.3762064,
   "2eaf74921069f006": 1796743879.6356559,
   "2ec3adc7607cf929": 1797400857.2542374,
   "2ec4a68247394282": 1797352254.3390694,
@@ -10816,7 +10806,6 @@
   "39abaac509d6d967": 1796864482.9867635,
   "3a21b04ed166d65b": 1796839261.3135087,
   "3a794b64c6970cc2": 1797082256.5652924,
-  "3a8053a45b00673f": 1796459514.8873749,
   "3a828f83d3420d77": 1797525083.0466228,
   "3a9a5773fc52176a": 1797501722.314862,
   "3ab2460565d2f5c0": 1797645661.8131177,
@@ -11066,6 +11055,7 @@
   "5a3121672f2fbaaf": 1797122007.1868367,
   "5a38c81d0fbc2d61": 1796920367.0186484,
   "5a433e920d5f06c2": 1797508881.8109355,
+  "5a5826b49d45c2ca": 1797669078.5683472,
   "5a5a5c31f36f818c": 1797606161.8212717,
   "5a90dd0a2877e939": 1797447659.9636943,
   "5a9fe601b12d97f5": 1796641391.3562949,
@@ -11872,7 +11862,6 @@
   "b64fbbf0f33de57a": 1797271420.9654245,
   "b667cfbd24e3db90": 1797634886.1874013,
   "b6be213b38ec5690": 1797530267.5810897,
-  "b6bf9489fbae7bd0": 1796459453.859783,
   "b6db1c6178702a02": 1796490440.212736,
   "b787fc8b28885fb8": 1796684565.3781435,
   "b793dd2a3f7fc053": 1797285668.8326726,
@@ -12277,7 +12266,6 @@
   "ea594c9e80f493dd": 1797318227.9717553,
   "ea9365aaf40a5383": 1796839406.622719,
   "eac9898cb5e6b401": 1797060887.6872554,
-  "eae1215a24bd5e80": 1796459475.8849251,
   "eb00a2f7b69706aa": 1797534061.4766543,
   "eb2ffbd49459cb43": 1796887873.3968048,
   "eb3ca2931f7bc537": 1797206559.6095908,
@@ -13690,7 +13678,7 @@
    "Distorted Sound": 5,
    "Eurogamer": 7,
    "GamesIndustry.biz": 6,
-   "GitHub Trending": 21,
+   "GitHub Trending": 22,
    "Hugging Face": 5,
    "IGN": 15,
    "ITC.ua": 45,
@@ -13705,7 +13693,7 @@
    "Neformat": 8,
    "PC Gamer": 14,
    "Pitchfork": 1,
-   "PlayUA": 9,
+   "PlayUA": 10,
    "Polygon": 28,
    "Product Hunt": 3,
    "Revolver": 1,
@@ -13719,7 +13707,7 @@
   },
   "translators": {
    "DeepL": 34,
-   "gemini-flash-latest": 62,
+   "gemini-flash-latest": 64,
    "gemini-flash-lite-latest": 155,
    "gemma-4-26b-a4b-it": 84,
    "gemma-4-31b-it": 154
@@ -16714,25 +16702,10 @@
   1797582712.5874593,
   1797649417.4007893,
   1797652893.5736578,
-  1797658509.1669004
+  1797658509.1669004,
+  1797669153.6591966
  ],
  "titles": [
-  [
-   1797494659.482971,
-   "Search Everything by Context.dev"
-  ],
-  [
-   1797494698.8357613,
-   "Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi’s Farewell Tour in Prime Video Documentary: ‘A Truly Precious Opportunity’ (EXCLUSIVE)"
-  ],
-  [
-   1797496294.130489,
-   "ШІ «воскресив» зірку «Віднесених вітром», і син актора це схвалив"
-  ],
-  [
-   1797496296.099114,
-   "Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1"
-  ],
   [
    1797498175.572976,
    "Ambani’s Streaming Unit to Widen Global Net as Diaspora Tunes In"
@@ -17480,25 +17453,17 @@
   [
    1797667402.3359709,
    "fastrepl/anarlog"
+  ],
+  [
+   1797669078.568349,
+   "The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку"
+  ],
+  [
+   1797669154.376208,
+   "NVIDIA/physicsnemo"
   ]
  ],
  "titles_uk": [
-  [
-   1797494659.4829717,
-   "Шукайте все за допомогою Context.dev"
-  ],
-  [
-   1797494698.8357623,
-   "Хірокадзу Корееда зняв документалку про прощальний тур Arashi для Prime Video"
-  ],
-  [
-   1797496294.1304898,
-   "ШІ «воскресив» зірку «Віднесених вітром», і син актора це схвалив"
-  ],
-  [
-   1797496296.0991147,
-   "Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1"
-  ],
   [
    1797498175.5729768,
    "Стрімінговий підрозділ JioStar вийде на глобальний ринок"
@@ -18246,6 +18211,14 @@
   [
    1797667402.3359716,
    "fastrepl/anarlog"
+  ],
+  [
+   1797669078.5683498,
+   "The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку"
+  ],
+  [
+   1797669154.3762088,
+   "NVIDIA представила відкритий фреймворк PhysicsNeMo для наукового ШІ"
   ]
  ],
  "ukrainian": {
