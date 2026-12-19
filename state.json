@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797692497.9227445
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797692476.337919
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-18",
  "freebies": {
   "last_check": 1797692501.9718587,
@@ -60,45 +47,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-19 14:06 UTC",
+  "at": "2026-12-19 15:34 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1,
-   "gemma-4-31b-it": 1
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797001303.2166228,
-   8475,
-   "🎮",
-   "Women-Led Games запускає гранти до $250 000 для студій під керівництвом жінок",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
-    "orig": "Women-Led Games platform launches grant program for women-led and majority-women studios"
-   }
-  ],
-  [
-   1797003211.9435136,
-   8476,
-   "🤖",
-   "Goldman Sachs може скоротити найм молодших банкірів через ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-may-hire-fewer-junior-bankers-due-to-ai-video",
-    "orig": "Goldman May Hire Fewer Junior Bankers Due to AI"
-   }
-  ],
   [
    1797003272.2879837,
    8477,
@@ -9181,7 +9141,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Steam не працює? Як перевірити статус серверів</b>\n🕹 <a href=\"https://store.steampowered.com/app/444410/\">Find Out</a> — 26,00₴\n\nІнструкція, як перевірити статус серверів Steam і дізнатися, чи працює сервіс прямо зараз\n\n🔗 <a href=\"https://insider-gaming.com/is-steam-down-now-server-status/\">Insider Gaming</a> · #ігри",
     "kind": "photo",
     "link": "https://insider-gaming.com/is-steam-down-now-server-status/",
     "orig": "Is Steam Down? Find Out If Steam Is Offline Now and Check Server Status"
@@ -9195,7 +9154,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Neurosis надихнулися на створення нового альбому</b>\n\nГурт Neurosis готує новий студійний альбом після неочікуваного релізу An Undying Love For A Burning World у березні. Гітарист і вокаліст Аарон Тернер уже має 20–30 ідей для рифів. Також музиканти запланували репетиції на весну та масштабний тур на 2027 рік.\n\n🔗 <a href=\"https://lambgoat.com/news/56424/neurosis-fell-inspired-to-continue-writing-new-material/\">Lambgoat</a> · #музика #Neurosis",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56424/neurosis-fell-inspired-to-continue-writing-new-material/",
     "orig": "Neurosis fell inspired to continue writing new material"
@@ -9209,7 +9167,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Ендрю Гарфілд зізнався, що зйомки у фільмі про ШІ без використання ШІ повернули йому смак до життя</b>\n\nГраючи одного з творців сучасного ШІ у стрічці Лука Гуаданьїно Artificial, дворазовий номінант на «Оскар» нагадав собі про красу людської природи. Раніше він розкритикував кіновиробництво на базі ШІ, яке, на його думку, «позбавляє радості бути людиною».\n\n🔗 <a href=\"https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
     "orig": "Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”"
@@ -10045,6 +10002,48 @@
     "link": "https://playua.net/chomu-sonik-najkrashha-gra-dlya-autystiv-rendaros-ua/",
     "orig": "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
    }
+  ],
+  [
+   1797694435.0188515,
+   9248,
+   "🎮",
+   "Вийшов новий трейлер 4 сезону Jujutsu Kaisen із натяком на дату виходу",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Вийшов новий трейлер 4 сезону Jujutsu Kaisen із натяком на дату виходу</b>\n\nThe Culling Game Part 2 вийде у жовтні 2027 року\n\n🔗 <a href=\"https://www.polygon.com/jujutsu-kaisen-season-4-release-date/\">Polygon</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
+    "orig": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer"
+   }
+  ],
+  [
+   1797694446.3260803,
+   9249,
+   "🎮",
+   "Call of Warfare 4 доступна безплатно цими вихідними",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Call of Warfare 4 доступна безплатно цими вихідними</b>\n🕹 <a href=\"https://store.steampowered.com/app/2000950/\">Call of Duty®: Modern Warfare®</a> — 638,00₴ (−75%)\n🕹 <a href=\"https://store.steampowered.com/app/2650890/\">DMZ</a> — 515,00₴\n\nГра Call of Duty: Modern Warfare 4 отримала безплатний доступ до 21 грудня. Гравці можуть випробувати вибрані мультиплеєрні плейлисти, повний режим DMZ та перші дві місії кампанії.\n\n🔗 <a href=\"https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz\">Eurogamer</a> · #ігри #CallOfDuty",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+    "orig": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
+   }
+  ],
+  [
+   1797694451.093386,
+   9250,
+   "🎮",
+   "Minecraft Dungeons вийшла на iPhone та iPad із усіма сюжетними доповненнями",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/1672970/\">Minecraft Dungeons</a> вийшла на iPhone та iPad із усіма сюжетними доповненнями</b>\n🕹 <a href=\"https://store.steampowered.com/app/1672970/\">Minecraft Dungeons</a> — 252,00₴ (−50%)\n\nСтудія Mojang випустила Minecraft Dungeons на мобільних пристроях Apple. Гра стала доступною для iPhone та iPad через шість років після початкового релізу на ПК і консолях. Версія для iOS коштує $6,99 і включає всі сюжетні доповнення. Для запуску проєкту потрібен щонайменше iPhone 13 або iPad із процесором A15.\n\n🔗 <a href=\"https://playua.net/minecraft-dungeons-vyjshla-na-iphone-ta-ipad-iz-usima-syuzhetnymy-dopovnennyamy/\">PlayUA</a> · #ігри",
+    "kind": "photo",
+    "link": "https://playua.net/minecraft-dungeons-vyjshla-na-iphone-ta-ipad-iz-usima-syuzhetnymy-dopovnennyamy/",
+    "orig": "Minecraft Dungeons вийшла на iPhone та iPad із усіма сюжетними доповненнями"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10098,7 +10097,8 @@
   "games|Eurogamer|https://www.eurogamer.net/feed": [
    1797610356.819865,
    1797681866.018053,
-   1797685563.2672768
+   1797685563.2672768,
+   1797694446.3263304
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796959972.5543349,
@@ -10137,15 +10137,16 @@
   "games|PlayUA|https://playua.net/feed/": [
    1797669078.5683866,
    1797672265.23214,
-   1797692500.4142406
+   1797692500.4142406,
+   1797694451.0936599
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1797606260.0469468,
    1797642098.0033677,
    1797642107.280549,
    1797647637.3785257,
    1797683685.0295568,
-   1797685874.1465406
+   1797685874.1465406,
+   1797694435.0191329
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797601052.7635708,
@@ -10349,6 +10350,7 @@
   "04726f2a62ec550e": 1796767333.717811,
   "0497d5e4cfabeab2": 1797640441.4939806,
   "04abb99ee50b3f7e": 1797658429.8838136,
+  "04cbf0f571ebf4c2": 1797694446.3262863,
   "04d6c8094aaf4539": 1797345073.882455,
   "05396c019b191d08": 1797354055.6847894,
   "05494bc35a43ae5c": 1796724427.7735298,
@@ -10927,7 +10929,6 @@
   "4c0f9a28648ff243": 1797608095.6607919,
   "4c19cf59bbb69d4f": 1796936636.1412334,
   "4c9c0155cf5c8b35": 1797589875.446188,
-  "4c9d75c0c3040321": 1796483057.8942118,
   "4cb5a9b6db33fe4e": 1796911256.4548666,
   "4cb8a3baf7b74952": 1796619978.8314176,
   "4d0136a1c89505a6": 1796846543.3417795,
@@ -10994,6 +10995,7 @@
   "542b4c9d10fdd4e5": 1796979674.8198636,
   "544856f8a87215ae": 1797325263.5861845,
   "54567582cd6205a3": 1797427859.6861656,
+  "5458b3f36163bdfc": 1797694435.0190818,
   "54a9411fddef3e49": 1796925724.941935,
   "54ac1df635883fc8": 1796695595.5707223,
   "54c4765c1ef2c022": 1797091367.831732,
@@ -11470,6 +11472,7 @@
   "8c302ea5a6e76964": 1797271286.045782,
   "8c4a2e3d8ed733b9": 1796602893.1873093,
   "8c78be2f483ca81f": 1797570205.7023287,
+  "8c9655e18223ab93": 1797694255.96789,
   "8cb89ae665976f69": 1797210152.6226237,
   "8cdfbdb117d60a87": 1797024731.1367455,
   "8cf2f96a57c920a8": 1797027036.7718062,
@@ -11716,7 +11719,6 @@
   "a6eeebc717f1bc6a": 1797053539.7718916,
   "a6f91bf7475b932c": 1796842945.5052814,
   "a6f9e4f9d0970401": 1797256858.6507392,
-  "a740bb6889959ae3": 1796483056.7476158,
   "a760bdf224d238bc": 1797426371.598725,
   "a797a71cd4a7d30c": 1797525100.819505,
   "a7be7d75f4f1b27b": 1797346919.963065,
@@ -11889,7 +11891,6 @@
   "bc1145819b312e50": 1797285904.326102,
   "bc1c7db981c2cf9b": 1797131082.5826263,
   "bca476fd34631d9d": 1796556776.9938352,
-  "bccfbaecd5b9f670": 1796484859.8093228,
   "bcf1a84fc0462b3f": 1796853910.4954805,
   "bd0de02420049924": 1797280256.918511,
   "bd1821fd6676aa54": 1796639747.8776877,
@@ -11932,6 +11933,7 @@
   "c25e33ffbddfeb2b": 1797247901.7932324,
   "c27bae7c5cc3217e": 1796688052.766058,
   "c289dc3d991e222b": 1796733608.0377784,
+  "c2c4f92350b01e4b": 1797694451.0935912,
   "c2f5005031b00446": 1796662888.6799972,
   "c302b4d92467874a": 1797237212.4625063,
   "c31cb9ae9b50b5d4": 1797222809.2846196,
@@ -13650,7 +13652,7 @@
    "IGN": 13,
    "ITC.ua": 1,
    "IndieWire": 2,
-   "Insider Gaming": 32,
+   "Insider Gaming": 33,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 3,
    "Mezha": 2,
@@ -13673,7 +13675,7 @@
    "Deadline": 72,
    "Digital Foundry": 3,
    "Distorted Sound": 5,
-   "Eurogamer": 9,
+   "Eurogamer": 10,
    "GamesIndustry.biz": 6,
    "GitHub Trending": 22,
    "Hugging Face": 5,
@@ -13690,8 +13692,8 @@
    "Neformat": 8,
    "PC Gamer": 16,
    "Pitchfork": 1,
-   "PlayUA": 12,
-   "Polygon": 30,
+   "PlayUA": 13,
+   "Polygon": 31,
    "Product Hunt": 3,
    "Revolver": 1,
    "Rock Paper Shotgun": 11,
@@ -13705,8 +13707,8 @@
   "translators": {
    "DeepL": 38,
    "gemini-flash-latest": 66,
-   "gemini-flash-lite-latest": 162,
-   "gemma-4-26b-a4b-it": 87,
+   "gemini-flash-lite-latest": 163,
+   "gemma-4-26b-a4b-it": 88,
    "gemma-4-31b-it": 159
   },
   "week": "2026-W51"
@@ -14231,6 +14233,11 @@
    0,
    "",
    1797633240.854235
+  ],
+  "q:call of duty modern warfare": [
+   2000950,
+   "Call of Duty®: Modern Warfare®",
+   1797694437.0405173
   ],
   "q:call of juarez gunslinger": [
    204450,
@@ -15027,6 +15034,36 @@
    "",
    1797550281.5175776
   ],
+  "q:jujutsu": [
+   0,
+   "",
+   1797694279.4207158
+  ],
+  "q:jujutsu kaisen": [
+   0,
+   "",
+   1797694278.8398776
+  ],
+  "q:jujutsu kaisen season": [
+   0,
+   "",
+   1797694278.3262548
+  ],
+  "q:jujutsu kaisen season 4": [
+   0,
+   "",
+   1797694277.8067386
+  ],
+  "q:jujutsu kaisen season 4 teases": [
+   0,
+   "",
+   1797694277.2381616
+  ],
+  "q:jujutsu kaisen season 4 teases its": [
+   0,
+   "",
+   1797694276.7012286
+  ],
   "q:jurassic": [
    0,
    "",
@@ -15056,6 +15093,36 @@
    0,
    "",
    1797546685.4546554
+  ],
+  "q:kaisen": [
+   0,
+   "",
+   1797694282.4219463
+  ],
+  "q:kaisen season": [
+   0,
+   "",
+   1797694281.9140253
+  ],
+  "q:kaisen season 4": [
+   0,
+   "",
+   1797694281.4191318
+  ],
+  "q:kaisen season 4 teases": [
+   0,
+   "",
+   1797694280.925921
+  ],
+  "q:kaisen season 4 teases its": [
+   0,
+   "",
+   1797694280.4244494
+  ],
+  "q:kaisen season 4 teases its release": [
+   0,
+   "",
+   1797694279.9224958
   ],
   "q:kicks off": [
    0,
@@ -15181,6 +15248,11 @@
    3265250,
    "MindsEye",
    1795953836.2841492
+  ],
+  "q:minecraft dungeons": [
+   1672970,
+   "Minecraft Dungeons",
+   1797694448.318926
   ],
   "q:mmx 100 wireless": [
    0,
@@ -16439,18 +16511,6 @@
  ],
  "titles": [
   [
-   1797519836.306201,
-   "'Dune: Part Three’ Ending Explained: What Really Happens to Paul and Chani"
-  ],
-  [
-   1797521495.7872248,
-   "NPU замінює відеокарти NVIDIA: DLSS 5 працює на Snapdragon X2 Elite"
-  ],
-  [
-   1797521636.562531,
-   "Review: Kioxia Exceria G3 SSD: A Great Value PCIe 5.0 Drive for Gaming"
-  ],
-  [
    1797523373.6786137,
    "Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military"
   ],
@@ -17185,21 +17245,21 @@
   [
    1797692500.4141822,
    "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
+  ],
+  [
+   1797694435.0190828,
+   "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer"
+  ],
+  [
+   1797694446.3262873,
+   "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
+  ],
+  [
+   1797694451.093593,
+   "Minecraft Dungeons вийшла на iPhone та iPad із усіма сюжетними доповненнями"
   ]
  ],
  "titles_uk": [
-  [
-   1797519836.3062022,
-   "Чим закінчується Dune: Part Three і що насправді стається з Paul та Chani"
-  ],
-  [
-   1797521495.7872262,
-   "NPU замінює відеокарти NVIDIA: DLSS 5 працює на Snapdragon X2 Elite"
-  ],
-  [
-   1797521636.562532,
-   "Огляд Kioxia Exceria G3 SSD: вигідний PCIe 5.0 накопичувач для ігор"
-  ],
   [
    1797523373.6786149,
    "Amazon продає хмарні технології «Walled Garden» ізраїльській армії"
@@ -17935,6 +17995,18 @@
   [
    1797692500.414183,
    "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
+  ],
+  [
+   1797694435.0190835,
+   "Вийшов новий трейлер 4 сезону Jujutsu Kaisen із натяком на дату виходу"
+  ],
+  [
+   1797694446.3262882,
+   "Call of Warfare 4 доступна безплатно цими вихідними"
+  ],
+  [
+   1797694451.0935934,
+   "Minecraft Dungeons вийшла на iPhone та iPad із усіма сюжетними доповненнями"
   ]
  ],
  "ukrainian": {
@@ -20535,7 +20607,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797690685.8567317,
+  "last_check": 1797694460.9109137,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
