@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797714121.7283857
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797714091.2438846
+  }
+ },
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797708684.537615,
@@ -10479,7 +10492,6 @@
   "1e7fb100a6b4ec02": 1796861085.0020618,
   "1e9af3c6ce64139d": 1797435055.15881,
   "1eadc8dbb238741d": 1796549453.7737978,
-  "1ef28fe8b0ead1d6": 1796502739.5806677,
   "1f0415e9591f2ff4": 1797348518.3730552,
   "1f3be6c74d7fc152": 1796574921.5730312,
   "1f4951b2b3938316": 1797462210.4044557,
@@ -12262,7 +12274,6 @@
   "f2e188c6c7f37e68": 1797456652.8519583,
   "f2e2612f9f22d94e": 1796713286.5757148,
   "f3053bb5cf6f74d9": 1796895144.2403278,
-  "f306a6f0b61a467e": 1796504452.7100775,
   "f30d77b82234c577": 1797003211.943735,
   "f3311d0b41fcfc6d": 1797064431.9205067,
   "f333460f88ce49a8": 1797667402.3359694,
@@ -20533,7 +20544,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797710486.3416219,
+  "last_check": 1797714129.6250021,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
