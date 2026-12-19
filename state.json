@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797714121.7283857
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797714091.2438846
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797708684.537615,
@@ -61,95 +48,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-19 18:31 UTC",
+  "at": "2026-12-19 21:28 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797019327.5356803,
-   8491,
-   "🤖",
-   "Nvidia посилює контроль над чипами для ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-tech-12-11-2026-video",
-    "orig": "Nvidia Tightens Chip Controls, AI Safety Warnings Grow"
-   }
-  ],
-  [
-   1797019406.1133854,
-   8492,
-   "🤖",
-   "Midjourney випустила масштабне оновлення V9 для свого ШІ-генератора зображень",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-    "orig": "Midjourney is back with a major V9 update to its AI image generator"
-   }
-  ],
-  [
-   1797019408.1710548,
-   8493,
-   "🤖",
-   "SpaceXSI планує звести 19-метрову стіну навколо електростанції для дата-центрів, щоб зменшити шум, на який скаржаться люди",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/spacexsi-zvede-19-metrovu-stinu-navkolo-elektrostanciji-dlya-data-centriv-318182/",
-    "orig": "SpaceXSI планує звести 19-метрову стіну навколо електростанції для дата-центрів, щоб зменшити шум, на який скаржаться люди"
-   }
-  ],
-  [
-   1797021168.8264906,
-   8494,
-   "🤖",
-   "CEO Microsoft AI застерігає від обману з боку ШІ та закликає до суворішого регулювання",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/microsoft-ai-chief-warns-of-deceptive-ai-video",
-    "orig": "Microsoft AI Chief Warns of Deceptive AI, Calls for Tougher Rules"
-   }
-  ],
-  [
-   1797021399.7684023,
-   8495,
-   "🤖",
-   "Дослідження Anthropic прогнозує стрімкий розвиток ШІ до 2029 року",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-    "orig": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029"
-   }
-  ],
-  [
-   1797022889.217663,
-   8496,
-   "🤖",
-   "Anthropic боїться випускати нову Model 7: може вийти з-під контролю",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/anthropic-model-7-porih-avtomatyzatsiyi-shi-doslidzhen-ryzyk-neviznachenyj/#new_tab",
-    "orig": "Anthropic боїться випускати нову Model 7: може вийти з-під контролю"
-   }
-  ],
   [
    1797024731.1365552,
    8497,
@@ -9128,7 +9037,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Херардо Селаско та Наталія Кастельянос запустили ініціативу El Nido</b>\n\nАктори Херардо Селаско та Наталія Кастельянос заснували безоплатну чотиримісячну програму наставництва El Nido для підтримки латиноамериканських професіоналів у кіно та телебаченні. Ініціатива покликана допомогти розв&#x27;язати проблему недопредставленості латиноамериканців у Голлівуді через побудову професійних зв&#x27;язків.\n\n🔗 <a href=\"https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/",
     "orig": "Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment"
@@ -9992,6 +9900,20 @@
     "link": "https://mezha.ua/news/google-predstavila-novu-shi-model-gemini-helium-318429/",
     "orig": "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
    }
+  ],
+  [
+   1797715736.2374935,
+   9260,
+   "🤖",
+   "Агенти OpenAI дедалі частіше самостійно приймають рішення під час досліджень",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Агенти OpenAI дедалі частіше самостійно приймають рішення під час досліджень</b>\n\nШІ-агенти OpenAI, зокрема Codex, дедалі частіше самостійно приймають рішення щодо дизайну досліджень. Дослідження показало, що розробники не завжди встигають відстежувати ці зміни, а рівень розуміння дій ШІ людьми становить лише 51%. Це створює ризики, хоча агенти допомагають швидше збирати інформацію та знаходити помилки.\n\n🔗 <a href=\"https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/\">The Decoder</a> · #ШІ #OpenAI #Codex",
+    "kind": "photo",
+    "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+    "orig": "OpenAI's AI agents took on more research decisions while humans lost track"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10023,10 +9945,10 @@
    1797690676.8897743
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1797625888.0050035,
    1797699828.2642229,
    1797700301.8109896,
-   1797703377.7610097
+   1797703377.7610097,
+   1797715736.2377331
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -11189,6 +11111,7 @@
   "719b10b42a8ad29b": 1797166986.528655,
   "71fe235e0e985f34": 1797606061.8095613,
   "7203879df98082f0": 1796510402.1464248,
+  "72119adf5873845e": 1797715736.2376833,
   "72679a2791a24e7c": 1796715079.690034,
   "727e84010313d396": 1796873511.716292,
   "728711886a8edf4f": 1796763660.1372802,
@@ -13632,7 +13555,7 @@
    "Rock Paper Shotgun": 11,
    "SteamDB": 1,
    "Stereogum": 5,
-   "The Decoder": 21,
+   "The Decoder": 22,
    "ThePRP": 7,
    "VGC": 5,
    "Variety": 30
@@ -13641,7 +13564,7 @@
    "DeepL": 38,
    "gemini-flash-latest": 68,
    "gemini-flash-lite-latest": 166,
-   "gemma-4-26b-a4b-it": 89,
+   "gemma-4-26b-a4b-it": 90,
    "gemma-4-31b-it": 160
   },
   "week": "2026-W51"
@@ -17222,6 +17145,10 @@
   [
    1797706883.2147915,
    "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
+  ],
+  [
+   1797715736.237685,
+   "OpenAI's AI agents took on more research decisions while humans lost track"
   ]
  ],
  "titles_uk": [
@@ -17944,6 +17871,10 @@
   [
    1797706883.2147923,
    "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
+  ],
+  [
+   1797715736.237686,
+   "Агенти OpenAI дедалі частіше самостійно приймають рішення під час досліджень"
   ]
  ],
  "ukrainian": {
