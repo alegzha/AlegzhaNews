@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797692497.9227445
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797692476.337919
+  }
+ },
  "daily_digest_date": "2026-12-18",
  "freebies": {
-  "last_check": 1797683686.6043491,
+  "last_check": 1797692501.9718587,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -60,45 +73,6 @@
   ]
  },
  "post_log": [
-  [
-   1796999831.7929392,
-   8472,
-   "🎮",
-   "Network N, видавець PCGamesN і Pocket Tactics, звільняє більшість редакції",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
-    "orig": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff"
-   }
-  ],
-  [
-   1796999975.3117094,
-   8473,
-   "💾",
-   "Спотові ціни на пам'ять DDR5 падають п'ятий тиждень поспіль",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
-    "orig": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…"
-   }
-  ],
-  [
-   1797001277.456407,
-   8474,
-   "💾",
-   "Оновлення SteamOS 3.9.8: виправлено ключові проблеми з обмеженням FPS",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/onovlennya-steamos-3-9-8-vypravleno-klyuchovi-problemy-z-obmezhennyam-fps/",
-    "orig": "Оновлення SteamOS 3.9.8: виправлено ключові проблеми з обмеженням FPS"
-   }
-  ],
   [
    1797001303.2166228,
    8475,
@@ -9194,7 +9168,6 @@
       "https://lambgoat.com/news/56425/vio-lences-sean-killian-involved-in-backstage-scuffle-post-show/"
      ]
     ],
-    "caption": "🤘 <b>Вокаліст Vio-lence Шон Кілліан потрапив у бійку за лаштунками</b>\n\nУ мережі поширюється відео фізичного конфлікту між вокалістом Vio-lence Шоном Кілліаном та працівником закладу. Після словесної перепалки чоловіки почали битися, після чого їх розняли присутні. Інцидент, ймовірно, стався під час туру Death Angel та Vio-lence, проте офіційних коментарів поки немає.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/18/news/footage-of-vio-lences-sean-killian-in-a-backstage-altercation-surfaces-online/\">ThePRP</a> · #музика #Violence #DeathAngel",
     "kind": "photo",
     "link": "https://www.theprp.com/2026/12/18/news/footage-of-vio-lences-sean-killian-in-a-backstage-altercation-surfaces-online/",
     "orig": "Footage Of Vio-lence’s Sean Killian In A Backstage Altercation Surfaces Online"
@@ -10058,6 +10031,20 @@
     "link": "https://mezha.ua/news/microsoft-priskorit-perehid-na-postkvantove-shifruvannya-cherez-shi-ataki-318426/",
     "orig": "Microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ШІ"
    }
+  ],
+  [
+   1797692500.4139905,
+   9247,
+   "🎮",
+   "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "🎮 <b>Чому Сонік — найкраща гра для аутистів? (Rendaros UA)</b>\n\n🔗 <a href=\"https://playua.net/chomu-sonik-najkrashha-gra-dlya-autystiv-rendaros-ua/\">PlayUA</a> · #ігри",
+    "kind": "photo",
+    "link": "https://playua.net/chomu-sonik-najkrashha-gra-dlya-autystiv-rendaros-ua/",
+    "orig": "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10149,7 +10136,8 @@
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1797669078.5683866,
-   1797672265.23214
+   1797672265.23214,
+   1797692500.4142406
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
    1797606260.0469468,
@@ -10734,7 +10722,6 @@
   "315d5749ef0e730e": 1797472320.9282367,
   "3171e715c8ffbdaa": 1796711478.7539184,
   "3195c6ee01451ab3": 1797623395.3618689,
-  "319b01967e903bab": 1796482854.7215474,
   "31fb5024ddce117a": 1797295176.860466,
   "325043ce4a6919c2": 1796860940.8960285,
   "32717e1e07f2d2a1": 1796785342.876668,
@@ -11343,7 +11330,6 @@
   "7b9760195bb96a00": 1796875372.2970881,
   "7ba1050e1b66ebbc": 1796565841.5798273,
   "7baeb43dc2d0000d": 1796589302.4474115,
-  "7bf0fb7e9d3f097a": 1796481236.7173796,
   "7c03b5b8206ff5c7": 1796778066.143071,
   "7c0d40769d2f382c": 1797379326.3070123,
   "7c1ba5292d2401bf": 1796603004.260813,
@@ -11441,6 +11427,7 @@
   "87456c8537e8b893": 1796749471.9967122,
   "875e5b4b2b92e1dd": 1797233483.7430716,
   "87a205fc4d503228": 1796884370.6299136,
+  "87da3c96032d6333": 1797692500.4141803,
   "87e04fc02f810cab": 1797422468.9196956,
   "8805de85d4106e0c": 1796916700.0042605,
   "882d5d2f6eebe4c2": 1797609661.038305,
@@ -12396,7 +12383,6 @@
   "f668f4e3fc1323e6": 1796817693.1165204,
   "f6828bc8ef36afe6": 1796911256.4548666,
   "f6b3e1f4174bde56": 1797636660.4279408,
-  "f6bbf1eeff18d41b": 1796481403.748231,
   "f6c93cd5158f58d4": 1797010355.8566928,
   "f6fb19a6f80229eb": 1796916694.9840076,
   "f735e085e969515f": 1797463851.6574934,
@@ -13704,7 +13690,7 @@
    "Neformat": 8,
    "PC Gamer": 16,
    "Pitchfork": 1,
-   "PlayUA": 11,
+   "PlayUA": 12,
    "Polygon": 30,
    "Product Hunt": 3,
    "Revolver": 1,
@@ -13885,11 +13871,6 @@
    "648800",
    "Raft",
    1797683477.9083548
-  ],
-  "q:007 first light": [
-   3768760,
-   "007 First Light",
-   1795100491.5252728
   ],
   "q:007 first light sequel": [
    0,
@@ -14556,26 +14537,6 @@
    "Drop Duchy",
    1796227374.187855
   ],
-  "q:dune part": [
-   0,
-   "",
-   1797519681.0303636
-  ],
-  "q:dune part three'": [
-   0,
-   "",
-   1797519680.526393
-  ],
-  "q:dune part three' ending": [
-   0,
-   "",
-   1797519680.0257585
-  ],
-  "q:dune part three' ending explained": [
-   0,
-   "",
-   1797519679.5239182
-  ],
   "q:dungeon crawler": [
    1873960,
    "Dungeon Crawler",
@@ -14935,11 +14896,6 @@
    4887250,
    "Hamlet",
    1796916686.7548854
-  ],
-  "q:hellscape": [
-   3654020,
-   "Hellscape",
-   1795098688.9220598
   ],
   "q:hexia": [
    1173730,
@@ -15481,26 +15437,6 @@
    "",
    1797573694.3125534
   ],
-  "q:part three'": [
-   0,
-   "",
-   1797519683.1289961
-  ],
-  "q:part three' ending": [
-   0,
-   "",
-   1797519682.6068673
-  ],
-  "q:part three' ending explained": [
-   0,
-   "",
-   1797519682.1071017
-  ],
-  "q:part three' ending explained what": [
-   0,
-   "",
-   1797519681.607276
-  ],
   "q:path of exile 2": [
    2694490,
    "Path of Exile 2",
@@ -15685,6 +15621,16 @@
    0,
    "",
    1797595398.3100266
+  ],
+  "q:rendaros": [
+   0,
+   "",
+   1797692499.201673
+  ],
+  "q:rendaros ua": [
+   0,
+   "",
+   1797692498.5834086
   ],
   "q:reportedly": [
    0,
@@ -16181,26 +16127,6 @@
    "Thief: The Dark Project Remastered",
    1796220084.380266
   ],
-  "q:three' ending": [
-   0,
-   "",
-   1797519685.1837711
-  ],
-  "q:three' ending explained": [
-   0,
-   "",
-   1797519684.6598594
-  ],
-  "q:three' ending explained what": [
-   0,
-   "",
-   1797519684.1560602
-  ],
-  "q:three' ending explained what really": [
-   0,
-   "",
-   1797519683.629409
-  ],
   "q:timberborn": [
    1062090,
    "Timberborn",
@@ -16512,10 +16438,6 @@
   1797687180.9895926
  ],
  "titles": [
-  [
-   1797519677.4451468,
-   "60% українців залучають ШІ до шопінгу – дослідження показало, наскільки точні його поради"
-  ],
   [
    1797519836.306201,
    "'Dune: Part Three’ Ending Explained: What Really Happens to Paul and Chani"
@@ -17259,13 +17181,13 @@
   [
    1797690676.889742,
    "Microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ШІ"
+  ],
+  [
+   1797692500.4141822,
+   "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
   ]
  ],
  "titles_uk": [
-  [
-   1797519677.4451478,
-   "60% українців залучають ШІ до шопінгу – дослідження показало, наскільки точні його поради"
-  ],
   [
    1797519836.3062022,
    "Чим закінчується Dune: Part Three і що насправді стається з Paul та Chani"
@@ -18009,6 +17931,10 @@
   [
    1797690676.8897426,
    "Microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ШІ"
+  ],
+  [
+   1797692500.414183,
+   "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
   ]
  ],
  "ukrainian": {
