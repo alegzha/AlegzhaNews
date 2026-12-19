@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797678087.3962324
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797678088.2198153
+  }
+ },
  "daily_digest_date": "2026-12-18",
  "freebies": {
   "last_check": 1797674997.3663476,
@@ -10014,7 +10027,12 @@
    "Warcraft отримає серіал, а за Halo знімуть повнометражний фільм",
    "PlayUA",
    {
-    "also": [],
+    "also": [
+     [
+      "Insider Gaming",
+      "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/"
+     ]
+    ],
     "caption": "🎮 <b>Warcraft отримає серіал, а за Halo знімуть повнометражний фільм</b>\n\nSkydance та Xbox готують одразу дві екранізації популярних ігрових франшиз. Всесвіт Warcraft стане основою нового серіалу, тоді як Halo отримає повнометражну кіноверсію. До роботи над обома проєктами планують залучити досвідчених голлівудських продюсерів. Серіал Warcraft продюсуватимуть Джонатан Нолан, Ліза Джой та Афіна Вікхем із Kilter Films.\n\n🔗 <a href=\"https://playua.net/warcraft-otrymaye-serial-a-za-halo-znimut-povnometrazhnyj-film/\">PlayUA</a> · #ігри",
     "kind": "photo",
     "link": "https://playua.net/warcraft-otrymaye-serial-a-za-halo-znimut-povnometrazhnyj-film/",
@@ -10687,6 +10705,7 @@
   "2d9879309b26a839": 1796648458.0119321,
   "2db06229215ba8bc": 1796612458.2917998,
   "2df8df67d9e5642c": 1797427900.9340515,
+  "2e0158f9858cb00f": 1797678090.3140757,
   "2e2518f42c467b62": 1797078685.4070423,
   "2e530bfc6283f2b2": 1796765455.1464887,
   "2e5ebf33d4291bac": 1797231744.9620526,
@@ -10695,6 +10714,7 @@
   "2eaf74921069f006": 1796743879.6356559,
   "2ec3adc7607cf929": 1797400857.2542374,
   "2ec4a68247394282": 1797352254.3390694,
+  "2ee0c696ee2a1881": 1797678075.4453015,
   "2f198dc0298f28fb": 1796688052.766058,
   "2f34f15dd83f6eed": 1796646731.6276867,
   "2f385c00235473a2": 1796889683.0566256,
@@ -13635,7 +13655,7 @@
    "/Film": 18,
    "Bloomberg": 39,
    "Deadline": 21,
-   "Eurogamer": 2,
+   "Eurogamer": 3,
    "GameSpot": 4,
    "GamesIndustry.biz": 2,
    "IGN": 13,
@@ -15448,26 +15468,6 @@
    "Muv-Luv",
    1795671135.071653
   ],
-  "q:name and suzume": [
-   0,
-   "",
-   1797503490.206322
-  ],
-  "q:name and suzume director": [
-   0,
-   "",
-   1797503489.7143207
-  ],
-  "q:name and suzume director's new": [
-   0,
-   "",
-   1797503489.223569
-  ],
-  "q:name and suzume director's new movie": [
-   0,
-   "",
-   1797503488.7320848
-  ],
   "q:need for speed": [
    1262540,
    "Need for Speed™",
@@ -16203,26 +16203,6 @@
    "SuperHero",
    1797420686.3157058
   ],
-  "q:suzume director's new": [
-   0,
-   "",
-   1797503492.2128966
-  ],
-  "q:suzume director's new movie": [
-   0,
-   "",
-   1797503491.678388
-  ],
-  "q:suzume director's new movie is": [
-   0,
-   "",
-   1797503491.1833858
-  ],
-  "q:suzume director's new movie is his": [
-   0,
-   "",
-   1797503490.696073
-  ],
   "q:symbiosis": [
    2874540,
    "Symbiosis",
@@ -16543,26 +16523,6 @@
    "",
    1797600683.5501966
   ],
-  "q:your name": [
-   0,
-   "",
-   1797503488.1519785
-  ],
-  "q:your name and suzume": [
-   0,
-   "",
-   1797503487.6290822
-  ],
-  "q:your name and suzume director": [
-   0,
-   "",
-   1797503487.1362448
-  ],
-  "q:your name and suzume director's new": [
-   0,
-   "",
-   1797503486.631545
-  ],
   "q:zelda": [
    0,
    "",
@@ -16619,14 +16579,6 @@
   1797669153.6591966
  ],
  "titles": [
-  [
-   1797503484.5138068,
-   "South Arcade: “We play these places and think, ‘Who signed off on us doing that? That’s mental!’”"
-  ],
-  [
-   1797503544.4481282,
-   "Your Name and Suzume Director's New Movie Is His Most Ambitious Ever"
-  ],
   [
    1797505305.2049448,
    "GTA 6’s NSFW Real Dimez Song Is Out Now, and The ‘True’ Lyrics Are Confirmed"
@@ -17373,14 +17325,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1797503484.5138073,
-   "Гурт South Arcade анонсував новий EP та масштабний тур"
-  ],
-  [
-   1797503544.4481292,
-   "Макото Шінкай анонсував новий амбітний фільм Window Between Us"
-  ],
   [
    1797505305.2049458,
    "Rockstar випустила трек гурту Real Dimez із GTA 6"
