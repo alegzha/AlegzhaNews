@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797687107.6368551
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797687085.4016037
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-18",
  "freebies": {
   "last_check": 1797683686.6043491,
@@ -60,44 +47,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-19 13:33 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-19 14:06 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-latest": 1,
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1796996028.2953794,
-   8469,
-   "🎮",
-   "Injustice 3 отримає 11 підтверджених бійців та DLC-пакет",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/injustice-3-roster-all-characters-fighters/",
-    "orig": "Injustice 3 Roster—All Characters & Fighters"
-   }
-  ],
-  [
-   1796997854.1108427,
-   8470,
-   "🎮",
-   "Hitman World of Assassination залучила 88 млн гравців, а продажі перевищили 28 млн копій",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
-    "orig": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold"
-   }
-  ],
   [
    1796997988.9072425,
    8471,
@@ -9188,7 +9150,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Семюел Л. Джексон дивується відсутності Nick Fury в Avengers: Endgame</b>\n\nСемюел Л. Джексон висловив здивування тим, що Nick Fury не брав участі в битві за Wakanda в Avengers: Endgame та в подіях Captain America: Civil War. Останнім разом персонаж з&#x27;являвся у The Marvels, а повернення актора очікується в Avengers: Secret Wars у 2027 році.\n\n🔗 <a href=\"https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/\">Deadline</a> · #кіно_і_серіали #Marvel #Avengers",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
     "orig": "Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?”"
@@ -9202,7 +9163,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Стала відома причина смерті зірки Hawaii Five-0 Чі Макбрайда</b>\n\nАктор Чі Макбрайд, відомий за ролями у Hawaii Five-0, Boston Public та Pushing Daisies, помер у віці 66 років. Причиною смерті стала артеріосклеротична серцево-судинна хвороба, яку визнали природною.\n\n🔗 <a href=\"https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/\">Deadline</a> · #кіно_і_серіали #HawaiiFive0",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/",
     "orig": "‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed"
@@ -9216,7 +9176,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>У Steam стався глобальний збій через початок зимового розпродажу</b>\n\nСервіс Steam припинив роботу для сотень тисяч користувачів по всьому світу невдовзі після старту зимового розпродажу. Користувачі скаржаться на проблеми з доступом до акаунтів та хмарними збереженнями.\n\n🔗 <a href=\"https://insider-gaming.com/steam-down-globally-winter-sale-starts/\">Insider Gaming</a> · #ігри #Steam",
     "kind": "photo",
     "link": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
     "orig": "Steam Goes Down Globally as Winter Sale Kicks Off"
@@ -10057,6 +10016,48 @@
     "link": "https://itc.ua/ua/novini/minus-1-7-gb-ram-windows-11-stane-legshoyu/",
     "orig": "Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК"
    }
+  ],
+  [
+   1797688965.2865477,
+   9243,
+   "🎬",
+   "Фінальний твіст у Dune: Part Three перегукується з іншим фільмом Дені Вільнева",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Фінальний твіст у Dune: Part Three перегукується з іншим фільмом Дені Вільнева</b>\n\nСцена наприкінці триквела нагадує ще одну стрічку режисера та, схоже, пояснює, чому він так прагнув зняти третю частину\n\n🔗 <a href=\"https://www.slashfilm.com/2339635/dune-part-three-climax-twist-mirror-denis-villeneuve-sci-fi-movie-blade-runner/\">/Film</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2339635/dune-part-three-climax-twist-mirror-denis-villeneuve-sci-fi-movie-blade-runner/",
+    "orig": "Dune: Part Three's Climax Twist Mirrors Another Denis Villeneuve Sci-Fi Movie"
+   }
+  ],
+  [
+   1797689103.6055882,
+   9244,
+   "🎬",
+   "Dune: Part Three змінить стосунки Пола та Чані порівняно з книгою",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Dune: Part Three змінить стосунки Пола та Чані порівняно з книгою</b>\n\nУ Dune: Part Three Денис Вільнёв змінить стосунки Пола Атрейдеса та Чані порівняно з книгою. Події розгорнуться через 19 років після другої частини, де Чані стане борчинею за свободу, а її діти Ганіма та Лето виступатимуть проти інтересів батька. Це суттєво відрізняє фільм від сюжету Dune Messiah.\n\n🔗 <a href=\"https://www.slashfilm.com/2335059/dune-part-three-paul-chani-relationship-book-changes-explained/\">/Film</a> · #кіно_і_серіали #Dune",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2335059/dune-part-three-paul-chani-relationship-book-changes-explained/",
+    "orig": "How Dune: Part Three Changes (And Improves) Paul And Chani's Relationship From The Book"
+   }
+  ],
+  [
+   1797689172.7770205,
+   9245,
+   "🎮",
+   "Директор Doom впевнений, що серія має потенціал для нових ігор",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Директор Doom впевнений, що серія має потенціал для нових ігор</b>\n\nГеймдиректор Гуго Мартін вважає, що Doom має потенціал для створення ще кількох частин із новими механіками бою. Керівник id Software Марті Стреттон зазначив, що наступна гра в серії може повернути багатокористувацький режим, якого бракувало в останніх проєктах.\n\n🔗 <a href=\"https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/\">PC Gamer</a> · #ігри #Doom #idSoftware",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+    "orig": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10142,10 +10143,10 @@
    1797681677.3786054
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1797600824.7701435,
    1797633383.1243029,
    1797640445.3478692,
-   1797683608.3060198
+   1797683608.3060198,
+   1797689172.7772582
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1797669078.5683866,
@@ -10174,7 +10175,9 @@
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1797633238.7865887,
    1797652893.9194021,
-   1797685609.996234
+   1797685609.996234,
+   1797688965.286792,
+   1797689103.6058376
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797458579.392129,
@@ -10433,6 +10436,7 @@
   "0ec7e6f4437899fb": 1797420897.72185,
   "0ee3e636633e2e13": 1796902337.0506206,
   "0f5281e8833651a9": 1797129134.0632875,
+  "0f685c6108f83eeb": 1797688854.6847367,
   "0f71c73cb2afc861": 1797291247.6647913,
   "0f74b3499450cf91": 1796918459.4864817,
   "0f9bbc307b8e8a52": 1796830607.1330402,
@@ -10658,6 +10662,7 @@
   "287e63e8793554cc": 1796675478.8974657,
   "28f2c2b1e822c32f": 1797601052.7635283,
   "28f997845a73567a": 1796976078.109278,
+  "290bb436ee9aedb9": 1797689103.6057951,
   "292da58229131800": 1797458579.39208,
   "29606409c62339e6": 1796920255.1204505,
   "29dff5be29915f2c": 1796931186.5607283,
@@ -11526,6 +11531,7 @@
   "9141eaa4846c5e54": 1797150782.9279573,
   "9143098f865716fa": 1796651179.2041068,
   "9158e49033271cc1": 1797633383.12426,
+  "9159021cc213c993": 1797688965.2867508,
   "91750c4664641583": 1797545848.2630744,
   "917988068a322bf9": 1797165170.6499403,
   "91ba2dbeeb6f4207": 1796511659.9793923,
@@ -11975,7 +11981,6 @@
   "c6509ad8b75a4b73": 1797338197.3001204,
   "c6b4a4dd271167c1": 1796738499.4799554,
   "c6b95fc145df589a": 1797442280.9686542,
-  "c6d5b968eeee2972": 1796479342.882415,
   "c6e69fca27523566": 1797265858.4090319,
   "c6eb6d1e758b214b": 1796949228.5033529,
   "c71b62238449c818": 1797211862.2592676,
@@ -12184,6 +12189,7 @@
   "e072d3e03d807c0d": 1797298349.6201622,
   "e086c1af1e766360": 1796866481.5344255,
   "e08cae2bed0ecfc7": 1797577262.85671,
+  "e0ac7fa758be7907": 1797688854.6847367,
   "e145575d049ae1bf": 1797500185.2058997,
   "e14b61a1e3b3416d": 1797116731.320522,
   "e156a5fdff1b76f7": 1797075110.0184479,
@@ -12228,6 +12234,7 @@
   "e510e63e2be74e8c": 1796914859.686235,
   "e5693805f207d28a": 1796945475.2318985,
   "e56ef79afe216956": 1796835669.3484952,
+  "e59e83cbbb0ae019": 1797689172.7772174,
   "e5aa7dc9942e3cfe": 1796754742.5697992,
   "e5ce0c335c868760": 1796655774.196595,
   "e5d47122a5a6a2a3": 1796799695.653146,
@@ -13648,7 +13655,7 @@
    "Халява": 9
   },
   "filtered": {
-   "/Film": 18,
+   "/Film": 19,
    "Bloomberg": 39,
    "Deadline": 21,
    "Eurogamer": 4,
@@ -13663,7 +13670,7 @@
    "Mezha": 2,
    "PC Gamer": 3,
    "PlayUA": 1,
-   "Polygon": 47,
+   "Polygon": 48,
    "Rock Paper Shotgun": 3,
    "The Decoder": 3,
    "ThePRP": 1,
@@ -13671,7 +13678,7 @@
    "Variety": 24
   },
   "sources": {
-   "/Film": 21,
+   "/Film": 23,
    "AIN.ua": 9,
    "Blabbermouth": 12,
    "Bloomberg": 49,
@@ -13695,7 +13702,7 @@
    "Metal Injection": 1,
    "Mezha": 46,
    "Neformat": 8,
-   "PC Gamer": 15,
+   "PC Gamer": 16,
    "Pitchfork": 1,
    "PlayUA": 11,
    "Polygon": 30,
@@ -13712,9 +13719,9 @@
   "translators": {
    "DeepL": 38,
    "gemini-flash-latest": 66,
-   "gemini-flash-lite-latest": 161,
-   "gemma-4-26b-a4b-it": 86,
-   "gemma-4-31b-it": 158
+   "gemini-flash-lite-latest": 162,
+   "gemma-4-26b-a4b-it": 87,
+   "gemma-4-31b-it": 159
   },
   "week": "2026-W51"
  },
@@ -13879,11 +13886,6 @@
    "Raft",
    1797683477.9083548
   ],
-  "q:000": [
-   0,
-   "",
-   1797514322.3886704
-  ],
   "q:007 first light": [
    3768760,
    "007 First Light",
@@ -13973,11 +13975,6 @@
    0,
    "",
    1797546790.284649
-  ],
-  "q:40": [
-   0,
-   "",
-   1797514321.8649805
   ],
   "q:6 tier": [
    0,
@@ -14404,11 +14401,6 @@
    "",
    1797608044.3398829
   ],
-  "q:creative assembly": [
-   0,
-   "",
-   1797514320.2416685
-  ],
   "q:critical role": [
    0,
    "",
@@ -14638,11 +14630,6 @@
    3629970,
    "Edgefield",
    1797163274.4487302
-  ],
-  "q:eldar": [
-   0,
-   "",
-   1797514322.9121115
   ],
   "q:embargo": [
    4760650,
@@ -16249,11 +16236,6 @@
    "Total War: WARHAMMER",
    1797514321.343216
   ],
-  "q:total war warhammer 40": [
-   0,
-   "",
-   1797514320.789122
-  ],
   "q:towards' a gta": [
    0,
    "",
@@ -16550,18 +16532,6 @@
   1797687180.9895926
  ],
  "titles": [
-  [
-   1797514421.5892825,
-   "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing"
-  ],
-  [
-   1797516085.3610191,
-   "Squadron 42 нарешті має дату релізу: коли вийде гра з Гемілом, Олдменом і Кавіллом"
-  ],
-  [
-   1797516282.5716677,
-   "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
-  ],
   [
    1797517877.3120208,
    "MAL’OPUS видасть українською офіційний роман-приквел Baldur’s Gate 3 про Астаріона"
@@ -17301,21 +17271,21 @@
   [
    1797687185.8820312,
    "Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК"
+  ],
+  [
+   1797688965.2867527,
+   "Dune: Part Three's Climax Twist Mirrors Another Denis Villeneuve Sci-Fi Movie"
+  ],
+  [
+   1797689103.6057968,
+   "How Dune: Part Three Changes (And Improves) Paul And Chani's Relationship From The Book"
+  ],
+  [
+   1797689172.7772186,
+   "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'"
   ]
  ],
  "titles_uk": [
-  [
-   1797514421.589283,
-   "Creative Assembly показала геймплей за фракцію Eldar у Total War: Warhammer 40,000"
-  ],
-  [
-   1797516085.3610203,
-   "Squadron 42 нарешті має дату релізу: коли вийде гра з Гемілом, Олдменом і Кавіллом"
-  ],
-  [
-   1797516282.571669,
-   "GTA 6 стала наймасштабнішим релізом відеоігор в історії США, підтягнувши за собою всю індустрію"
-  ],
   [
    1797517877.3120215,
    "MAL’OPUS видасть українською офіційний роман-приквел Baldur’s Gate 3 про Астаріона"
@@ -18055,6 +18025,18 @@
   [
    1797687185.8820317,
    "Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК"
+  ],
+  [
+   1797688965.2867532,
+   "Фінальний твіст у Dune: Part Three перегукується з іншим фільмом Дені Вільнева"
+  ],
+  [
+   1797689103.6057975,
+   "Dune: Part Three змінить стосунки Пола та Чані порівняно з книгою"
+  ],
+  [
+   1797689172.7772193,
+   "Директор Doom впевнений, що серія має потенціал для нових ігор"
   ]
  ],
  "ukrainian": {
