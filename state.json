@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797652878.3558521
+  }
+ },
  "daily_digest_date": "2026-12-18",
  "freebies": {
   "last_check": 1797651428.5005581,
@@ -47,15 +54,13 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-19 03:37 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-19 04:01 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 3
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -9226,7 +9231,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>ШІ знайшов найдавніший відомий судовий документ про Шекспіра та його борги, датований 1593 роком</b>\n\nПрофесор Каліфорнійського університету Бенджамін Брін за допомогою моделей Claude Fable 5.2 та GPT-Astra виявив раніше невідомий історикам судовий документ 1593 року, у якому згадуються Вільям Шекспір та актор Річард Бербедж. Обох судили за борг у розмірі 40 фунтів стерлінгів, ймовірно пов&#x27;язаний із закриттям театрів під час епідемії чуми.\n\n🔗 <a href=\"https://mezha.ua/news/ai-uncovers-shakespeare-debt-case-318391/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/ai-uncovers-shakespeare-debt-case-318391/",
     "orig": "ШІ знайшов найдавніший відомий судовий документ про Шекспіра та його борги, датований 1593 роком"
@@ -9240,7 +9244,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Anthropic навчила Claude диктувати текст в інші програми та перекладати живі розмови</b>\n\nAnthropic додала до Claude два голосові інструменти: «швидкий запис» (quick write) для диктування тексту в інші програми на комп’ютері та живий переклад розмов на смартфоні. Обидві функції — у бета-версії.\n\n🔗 <a href=\"https://highload.tech/uk/claude-quick-write-dyktuvannya-zhyvyj-pereklad/#new_tab\">ITC.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://highload.tech/uk/claude-quick-write-dyktuvannya-zhyvyj-pereklad/#new_tab",
     "orig": "Anthropic навчила Claude диктувати текст в інші програми та перекладати живі розмови"
@@ -10089,6 +10092,34 @@
     "link": "https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/",
     "orig": "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”"
    }
+  ],
+  [
+   1797652883.2998846,
+   9206,
+   "🤘",
+   "Святкова вечірка Metal Injection 2026 видалася на славу",
+   "Metal Injection",
+   {
+    "also": [],
+    "caption": "🤘 <b>Святкова вечірка Metal Injection 2026 видалася на славу</b>\n\nРестлінг, триб&#x27;ют Ozzy, друзі та все, чого варто очікувати від двіжу Metal Injection\n\n🔗 <a href=\"https://metalinjection.net/photos/metal-injection-holiday-rager-2026\">Metal Injection</a> · #музика",
+    "kind": "photo",
+    "link": "https://metalinjection.net/photos/metal-injection-holiday-rager-2026",
+    "orig": "Metal Injection's 2026 Holiday Rager Got Wild as Hell (Photos)"
+   }
+  ],
+  [
+   1797652893.9191513,
+   9207,
+   "🎬",
+   "Зв'язок між Avengers: Doomsday та Dune",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Зв&#x27;язок між Avengers: Doomsday та Dune</b>\n📖 <a href=\"https://telegra.ph/Zvyazok-mіzh-Avengers-Doomsday-ta-Dune-12-19\">Читати повністю українською</a>\n\nФільм Avengers: Doomsday та комікси Marvel про Бога-Імператора Дума мають чимало паралелей із творами Френка Герберта Dune. Сюжет Джонатана Гікмана надихався науковою фантастикою Герберта, зокрема темами таємних товариств та екологічними алегоріями.\n\n🔗 <a href=\"https://www.slashfilm.com/2349986/avengers-doomsday-dune-debt-influence/\">/Film</a> · #кіно_і_серіали #Marvel #Dune",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2349986/avengers-doomsday-dune-debt-influence/",
+    "orig": "Avengers: Doomsday Owes Dune A Larger Debt Than Anyone Wants To Admit"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10209,12 +10240,10 @@
    1797588193.314712
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1797555804.7257793,
-   1797557613.4168305,
-   1797559346.522833,
    1797570140.6601346,
    1797571927.7045004,
-   1797633238.7865887
+   1797633238.7865887,
+   1797652893.9194021
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797458579.392129,
@@ -10290,7 +10319,7 @@
    1797651406.6793191
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
-   1795244826.8845444
+   1797652883.3001213
   ],
   "music|MetalSucks|https://www.metalsucks.net/feed/": [
    1793223099.157012
@@ -11027,6 +11056,7 @@
   "52af458d32cb77fc": 1797429738.4441934,
   "52ed35975aced833": 1796823066.6209416,
   "52f5762544bb3dd0": 1796824877.7624407,
+  "53163d771414b235": 1797652893.9193597,
   "53a12cd2c6a5a8ad": 1797579076.0007613,
   "53c0e1e9dee9eab9": 1797598717.7005308,
   "53c925dd3dcc4e14": 1796637681.5699868,
@@ -11223,6 +11253,7 @@
   "69793e6c5b980747": 1796987044.6206603,
   "69880170675ea5d5": 1796520682.134259,
   "69974830916cc8db": 1796531643.981782,
+  "6997d2bc6abec72e": 1797652883.3000789,
   "69a45236d1267887": 1796689854.814379,
   "69b50e2b4ba72dda": 1796690192.267441,
   "69c7ffe50db5d92e": 1796720565.3229702,
@@ -11597,6 +11628,7 @@
   "954532095fb30021": 1797244256.507245,
   "9545b35209dde13e": 1797373854.8491201,
   "9562f788143eba6a": 1797357684.1239088,
+  "95a044565a6b6b8b": 1797652861.342429,
   "95cd7746b2eb5dd3": 1797321655.8454108,
   "9662565203df6259": 1797545780.3850868,
   "9665edd9ee2b99e7": 1797584485.586561,
@@ -13689,7 +13721,7 @@
    "Mezha": 2,
    "PC Gamer": 3,
    "PlayUA": 1,
-   "Polygon": 44,
+   "Polygon": 45,
    "Rock Paper Shotgun": 3,
    "The Decoder": 3,
    "ThePRP": 1,
@@ -13697,7 +13729,7 @@
    "Variety": 24
   },
   "sources": {
-   "/Film": 19,
+   "/Film": 20,
    "AIN.ua": 9,
    "Blabbermouth": 11,
    "Bloomberg": 48,
@@ -13718,6 +13750,7 @@
    "Lambgoat": 14,
    "Loudwire": 4,
    "Metal Hammer (Louder)": 24,
+   "Metal Injection": 1,
    "Mezha": 42,
    "Neformat": 8,
    "PC Gamer": 14,
@@ -13737,7 +13770,7 @@
   "translators": {
    "DeepL": 34,
    "gemini-flash-latest": 62,
-   "gemini-flash-lite-latest": 145,
+   "gemini-flash-lite-latest": 148,
    "gemma-4-26b-a4b-it": 79,
    "gemma-4-31b-it": 151
   },
@@ -14298,11 +14331,6 @@
    1067580,
    "Bonfire",
    1796722282.4064045
-  ],
-  "q:boss pierre hintze exits developer amid": [
-   0,
-   "",
-   1797478285.689037
   ],
   "q:build review process and backlog": [
    0,
@@ -15148,31 +15176,6 @@
    2806050,
    "Halo: Campaign Evolved",
    1797242477.8533053
-  ],
-  "q:halo studios": [
-   0,
-   "",
-   1797478282.023863
-  ],
-  "q:halo studios boss": [
-   0,
-   "",
-   1797478281.5243742
-  ],
-  "q:halo studios boss pierre": [
-   0,
-   "",
-   1797478280.970141
-  ],
-  "q:halo studios boss pierre hintze": [
-   0,
-   "",
-   1797478280.4458435
-  ],
-  "q:halo studios boss pierre hintze exits": [
-   0,
-   "",
-   1797478279.9511104
   ],
   "q:hamlet": [
    4887250,
@@ -16089,11 +16092,6 @@
    "",
    1797606164.7174885
   ],
-  "q:rpg": [
-   0,
-   "",
-   1797478291.3198664
-  ],
   "q:rpg alundra": [
    0,
    "",
@@ -16283,36 +16281,6 @@
    4260840,
    "STRANGER THAN HEAVEN",
    1795822342.216258
-  ],
-  "q:studios": [
-   0,
-   "",
-   1797478285.1993694
-  ],
-  "q:studios boss": [
-   0,
-   "",
-   1797478284.6922317
-  ],
-  "q:studios boss pierre": [
-   0,
-   "",
-   1797478284.1945205
-  ],
-  "q:studios boss pierre hintze": [
-   0,
-   "",
-   1797478283.662661
-  ],
-  "q:studios boss pierre hintze exits": [
-   0,
-   "",
-   1797478283.1777616
-  ],
-  "q:studios boss pierre hintze exits developer": [
-   0,
-   "",
-   1797478282.6635706
   ],
   "q:subnautica 2": [
    1962700,
@@ -16714,7 +16682,8 @@
   1797570140.2380202,
   1797577436.5633638,
   1797582712.5874593,
-  1797649417.4007893
+  1797649417.4007893,
+  1797652893.5736578
  ],
  "titles": [
   [
@@ -17468,6 +17437,14 @@
   [
    1797651419.5725057,
    "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”"
+  ],
+  [
+   1797652883.300081,
+   "Metal Injection's 2026 Holiday Rager Got Wild as Hell (Photos)"
+  ],
+  [
+   1797652893.9193614,
+   "Avengers: Doomsday Owes Dune A Larger Debt Than Anyone Wants To Admit"
   ]
  ],
  "titles_uk": [
@@ -18222,6 +18199,14 @@
   [
    1797651419.5725062,
    "Ніккі Глейзер надсилає квіти зіркам, над якими жартує на Golden Globe Awards"
+  ],
+  [
+   1797652883.3000817,
+   "Святкова вечірка Metal Injection 2026 видалася на славу"
+  ],
+  [
+   1797652893.9193618,
+   "Зв'язок між Avengers: Doomsday та Dune"
   ]
  ],
  "ukrainian": {
