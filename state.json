@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
    "sent": 0,
-   "since": 1797800676.09261
+   "since": 1797802293.337097
   }
  },
  "daily_digest_date": "2026-12-20",
@@ -56,57 +56,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 18:33 UTC",
+  "at": "2026-12-20 21:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797107473.005557,
-   8580,
-   "🤖",
-   "Гендиректор Anthropic розповів, що говорить зі своїм конем перед ухваленням важливих рішень",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/ceo-anthropic-govorit-zi-svojim-konem-pered-uhvalennyam-vazhlivih-rishen-318196/",
-    "orig": "Гендиректор Anthropic розповів, що говорить зі своїм конем перед ухваленням важливих рішень"
-   }
-  ],
-  [
-   1797109336.03155,
-   8581,
-   "🤖",
-   "Провідні ШІ-агенти не змогли отримати прибуток у реальному бізнес-тесті",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-    "orig": "Real-world business test shows leading AI agents still cannot turn a profit"
-   }
-  ],
-  [
-   1797109338.0152757,
-   8582,
-   "💾",
-   "Google відкрила бета-програму Android Auto для всіх користувачів на тлі розгортання редизайну",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/google-vidkrila-beta-programu-android-auto-dlya-vsih-bazhayuchih-318199/",
-    "orig": "Google відкрила бета-програму Android Auto для всіх користувачів на тлі розгортання редизайну"
-   }
-  ],
   [
    1797112884.9368317,
    8583,
@@ -9059,7 +9019,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Зендая надіслала Дені Вільньову епізод Euphoria, щоб отримати роль у Dune</b>\n\nЗендая надіслала Дені Вільньову перший епізод серіалу Euphoria, щоб довести здатність грати драматичні ролі після кар&#x27;єри в Disney. Це допомогло їй отримати роль Chani у трилогії Dune. Третя частина фільму щойно вийшла в прокат і зібрала $40 мільйонів за перший день.\n\n🔗 <a href=\"https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/\">Variety</a> · #кіно_і_серіали #Dune #Zendaya",
     "kind": "photo",
     "link": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
     "orig": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’"
@@ -9073,7 +9032,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Найкращі та найгірші битви у Avengers: Doomsday</b>\n\nТри найкращі бої у фільмі спираються на багаторічну історію персонажів, тоді як найгірші — включно з кульмінацією — виглядають як порожнє видовище без жодних ставок.\n\n🔗 <a href=\"https://www.polygon.com/avengers-doomsday-best-worst-fights/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
     "orig": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown"
@@ -9919,6 +9877,34 @@
     "link": "https://mezha.ua/news/oficiyni-posilannya-keychron-dlya-zavantazhennya-program-buli-zlamani-318442/",
     "orig": "Keychron попередила про шкідливе ПЗ у файлах, завантажених за офіційними посиланнями компанії"
    }
+  ],
+  [
+   1797802326.6400933,
+   9344,
+   "🤖",
+   "Професор Ніл Лоуренс: ШІ вже перевершує людей в абстрактному мисленні",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Професор Ніл Лоуренс: ШІ вже перевершує людей в абстрактному мисленні</b>\n\nПрофесор Кембридзького університету Ніл Лоуренс заявив, що машини вже здатні виконувати майже будь-яке дедуктивне мислення і перевершують людей. Водночас науковець закликав уряди припинити суперечки про геополітичні перегони та спрямувати ШІ на розв&#x27;язання реальних проблем — у медицині, освіті й кібербезпеці.\n\n🔗 <a href=\"https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+    "orig": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done"
+   }
+  ],
+  [
+   1797802328.5629056,
+   9345,
+   "💾",
+   "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження</b>\n\nНове дослідження виявило, що 42% сайтів із можливістю відхилити всі файли cookie для відстеження продовжують завантажувати відповідні служби навіть після відмови користувачів. Дослідження також показало, що більшість перевірених ресурсів мають недоліки в захисті та забезпеченні конфіденційності.\n\n🔗 <a href=\"https://mezha.ua/news/42-saytiv-zavantazhuyut-trekeri-navit-pislya-vidmovi-koristuvachiv-vid-cookie-318443/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/42-saytiv-zavantazhuyut-trekeri-navit-pislya-vidmovi-koristuvachiv-vid-cookie-318443/",
+    "orig": "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9950,10 +9936,10 @@
    1797787880.596679
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1797715736.2377331,
    1797789699.094942,
    1797791540.7513905,
-   1797791588.3760045
+   1797791588.3760045,
+   1797802326.6403093
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10175,8 +10161,8 @@
    1797687185.8820746
   ],
   "software|Mezha|https://mezha.ua/feed/": [
-   1797706883.2148342,
-   1797793278.5146167
+   1797793278.5146167,
+   1797802328.5631266
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1797755635.599518
@@ -10900,6 +10886,7 @@
   "57eb5c04d46a8c35": 1797377883.3386455,
   "57ebbc04910cf4f7": 1797010263.7766643,
   "5822c8cb694b467e": 1796839286.0261548,
+  "5842e584ce2050f5": 1797802259.7438984,
   "584498d143b294dc": 1797120373.0923538,
   "585e7a43c43c9fb5": 1797120112.482345,
   "58f082ecc0e70b46": 1797462054.9119391,
@@ -11413,7 +11400,6 @@
   "930dd1342c71cfa2": 1796918743.467308,
   "931cc794ff8c9436": 1797179785.7724886,
   "93231a89e2d2aa58": 1797276675.6893582,
-  "932e44ec8b38b230": 1796592654.8046324,
   "934736b26d99b259": 1797681866.0180194,
   "935089a67e6866cc": 1797159686.7954526,
   "936a725c953a0a15": 1797663693.02893,
@@ -11733,6 +11719,7 @@
   "b7b786f08b335747": 1797152511.5515532,
   "b7d483379e3f55fe": 1797400880.8699455,
   "b7ddbcb4da107578": 1797080531.4486558,
+  "b81a08f69960f1dc": 1797802328.563077,
   "b866bd3a161b6067": 1797697860.4375741,
   "b86ab784a22abae1": 1796769261.1667283,
   "b8e2d458f11ca8c2": 1797390368.1960495,
@@ -12268,6 +12255,7 @@
   "fa46d84b08b2dda3": 1797354055.6847894,
   "fa47168022f5c720": 1797725148.59127,
   "fa71ede8e0365187": 1797042811.2885797,
+  "fa7fa374477140f9": 1797802326.6402605,
   "fad3f620d659f243": 1797043033.6427364,
   "fb08c8c0c5b1c1e2": 1796841055.0016863,
   "fb520e2f9994c3b2": 1796679060.9484982,
@@ -13522,7 +13510,7 @@
    "Mezha": 2,
    "PC Gamer": 4,
    "PlayUA": 1,
-   "Polygon": 54,
+   "Polygon": 55,
    "Rock Paper Shotgun": 3,
    "The Decoder": 3,
    "ThePRP": 2,
@@ -13552,7 +13540,7 @@
    "Loudwire": 4,
    "Metal Hammer (Louder)": 29,
    "Metal Injection": 1,
-   "Mezha": 55,
+   "Mezha": 56,
    "Neformat": 8,
    "PC Gamer": 20,
    "Pitchfork": 1,
@@ -13563,14 +13551,14 @@
    "Rock Paper Shotgun": 14,
    "SteamDB": 1,
    "Stereogum": 7,
-   "The Decoder": 25,
+   "The Decoder": 26,
    "ThePRP": 10,
    "VGC": 5,
    "Variety": 36
   },
   "translators": {
    "DeepL": 40,
-   "gemini-flash-latest": 85,
+   "gemini-flash-latest": 86,
    "gemini-flash-lite-latest": 193,
    "gemma-4-26b-a4b-it": 106,
    "gemma-4-31b-it": 181
@@ -16240,10 +16228,6 @@
  ],
  "titles": [
   [
-   1797627993.8338914,
-   "China’s AI Advances Put US Chip Controls to the Test"
-  ],
-  [
    1797631449.6236098,
    "Music Industry Moves: Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis; BMG Announces Publishing Leadership for Americas; Warner Unveils Unified Sync Team"
   ],
@@ -16898,13 +16882,17 @@
   [
    1797793278.5145743,
    "Keychron попередила про шкідливе ПЗ у файлах, завантажених за офіційними посиланнями компанії"
+  ],
+  [
+   1797802326.6402621,
+   "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done"
+  ],
+  [
+   1797802328.5630782,
+   "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження"
   ]
  ],
  "titles_uk": [
-  [
-   1797627993.833892,
-   "Прогрес Китаю в галузі ШІ випробовує на міцність американський контроль над чипами"
-  ],
   [
    1797631449.623611,
    "Grammy відзначать Jimmy Jam & Terry Lewis, а BMG та Big Loud оновили керівництво"
@@ -17560,6 +17548,14 @@
   [
    1797793278.5145748,
    "Keychron попередила про шкідливе ПЗ у файлах, завантажених за офіційними посиланнями компанії"
+  ],
+  [
+   1797802326.6402628,
+   "Професор Ніл Лоуренс: ШІ вже перевершує людей в абстрактному мисленні"
+  ],
+  [
+   1797802328.5630789,
+   "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження"
   ]
  ],
  "ukrainian": {
@@ -20153,7 +20149,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797798696.173274,
+  "last_check": 1797802337.4840217,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
