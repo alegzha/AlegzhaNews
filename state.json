@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797750109.5859523
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -55,30 +61,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 06:36 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-20 07:04 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 2
+   "gemini-flash-lite-latest": 2,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797058921.6429074,
-   8540,
-   "🎮",
-   "Огляд Lofree Flow Lite 2: низькопрофільна механіка для комфортного тайпінгу",
-   "Digital Foundry",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.digitalfoundry.net/reviews/lofree-flow-lite-2-is-a-stylish-low-profile-mechanical-keyboard-that-does-one-thing-superbly-well",
-    "orig": "Review: Lofree Flow Lite 2 Is a Stylish Low-Profile Mechanical Keyboard That Does One Thing Superbly Well"
-   }
-  ],
   [
    1797059079.560436,
    8541,
@@ -9083,7 +9077,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК</b>\n\nMicrosoft не збирається зупинятися на досягнутому в боротьбі з апетитами Windows 11. Компанія підтвердила, що у 2027 році система отримає ще одну хвилю оптимізацій пам’яті, а перші тестові збірки учасники програми Windows Insider побачать уже в січні. Для багатьох це важливо, адже 8 ГБ оперативної пам’яті досі стоять у мільйонах комп’ютерів.\n\n🔗 <a href=\"https://itc.ua/ua/novini/minus-1-7-gb-ram-windows-11-stane-legshoyu/\">ITC.ua</a> · #софт",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/minus-1-7-gb-ram-windows-11-stane-legshoyu/",
     "orig": "Мінус 1,7 ГБ RAM: Windows 11 стане легшою для старих ПК"
@@ -9097,7 +9090,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Фінальний твіст у Dune: Part Three перегукується з іншим фільмом Дені Вільнева</b>\n\nСцена наприкінці триквела нагадує ще одну стрічку режисера та, схоже, пояснює, чому він так прагнув зняти третю частину\n\n🔗 <a href=\"https://www.slashfilm.com/2339635/dune-part-three-climax-twist-mirror-denis-villeneuve-sci-fi-movie-blade-runner/\">/Film</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2339635/dune-part-three-climax-twist-mirror-denis-villeneuve-sci-fi-movie-blade-runner/",
     "orig": "Dune: Part Three's Climax Twist Mirrors Another Denis Villeneuve Sci-Fi Movie"
@@ -9938,6 +9930,34 @@
     "link": "https://github.com/google/GNM",
     "orig": "google/GNM"
    }
+  ],
+  [
+   1797750220.0402362,
+   9305,
+   "🎮",
+   "Команда Riftbound змінить дизайн карт у другому році розробки",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>Команда Riftbound змінить дизайн карт у другому році розробки</b>\n\nРозробники Riftbound (TCG від Riot за мотивами League of Legends) планують змінити дизайн карт у другому році проєкту. Зокрема, команда працюватиме над балансуванням Legend та співвідношенням вартості сили юнітів.\n\n🔗 <a href=\"https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example\">IGN</a> · #ігри #Riftbound #LeagueOfLegends",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+    "orig": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example"
+   }
+  ],
+  [
+   1797750269.111765,
+   9306,
+   "💾",
+   "Вийшов Agentic Awesome Skills V22.8.0 із бібліотекою навичок для ШІ-агентів",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Вийшов Agentic Awesome Skills V22.8.0 із бібліотекою навичок для ШІ-агентів</b>\n📖 <a href=\"https://telegra.ph/Vijshov-Agentic-Awesome-Skills-V2280-іz-bіblіotekoyu-navichok-dlya-SHІ-agentіv-12-20\">Читати повністю українською</a>\n\nВийшов реліз V22.8.0 бібліотеки Agentic Awesome Skills, що містить понад 3873 навички для ШІ-агентів. AAS Core забезпечує локальну перевірку каталогу, вибір навичок агентом та перегляд планів.\n\n🔗 <a href=\"https://github.com/sickn33/agentic-awesome-skills\">GitHub Trending</a> · #софт #AI",
+    "kind": "photo",
+    "link": "https://github.com/sickn33/agentic-awesome-skills",
+    "orig": "sickn33/agentic-awesome-skills"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10001,10 +10021,9 @@
    1797602496.1391404
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
-   1797661918.2491226,
-   1797663693.028974,
    1797696245.3120677,
-   1797719539.9075391
+   1797719539.9075391,
+   1797750220.0404735
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796543409.2516217,
@@ -10181,11 +10200,11 @@
    1797591830.153952
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797663803.4026766,
    1797665758.48919,
    1797667402.3360085,
    1797669154.376251,
-   1797748614.1283476
+   1797748614.1283476,
+   1797750269.1120012
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797613595.9723282,
@@ -10563,7 +10582,6 @@
   "2bb507cef38429cc": 1796916657.887761,
   "2bd7e9d50f330c29": 1797100179.8917797,
   "2c0cb1247b33287e": 1797363081.2082393,
-  "2c1bf8fd36e03cb2": 1796540559.126591,
   "2c392364188162c5": 1796909541.700914,
   "2c410c7be36f89d1": 1797640924.6728587,
   "2c5829efb8a52851": 1797265858.4090319,
@@ -10743,7 +10761,6 @@
   "4202d90dffd8dcb1": 1796693517.7979238,
   "4217fe6055b0ed8c": 1796828458.2609634,
   "423ff5d9ae847a0b": 1797233483.197741,
-  "42d3c005ec9ea75c": 1796540622.8750734,
   "42fa750e8a3dfb62": 1796668258.3697958,
   "4341b0b748c48f2f": 1796801476.297607,
   "435640b3a043593a": 1796787554.2664545,
@@ -10934,6 +10951,7 @@
   "5a00ce2dd5f047da": 1797458590.2194734,
   "5a08d75cf0a4e704": 1797033839.1030455,
   "5a106eb4c1f10332": 1797219129.1953752,
+  "5a2381710fadc653": 1797750220.0404217,
   "5a2f23ca1ca26218": 1796882504.1488097,
   "5a3121672f2fbaaf": 1797122007.1868367,
   "5a38c81d0fbc2d61": 1796920367.0186484,
@@ -11400,6 +11418,7 @@
   "9055e6b87ead9943": 1797690676.8897405,
   "9080296097697050": 1796923854.1375887,
   "9090090876c278db": 1796900566.8831627,
+  "909786c7698d64c2": 1797750269.1119533,
   "90a59a0afd5193a6": 1797726812.1955674,
   "90be9be916b8ead9": 1796769215.1524806,
   "90bfd97067fdd492": 1797580921.2397454,
@@ -13563,9 +13582,9 @@
    "Distorted Sound": 5,
    "Eurogamer": 10,
    "GamesIndustry.biz": 6,
-   "GitHub Trending": 23,
+   "GitHub Trending": 24,
    "Hugging Face": 5,
-   "IGN": 17,
+   "IGN": 18,
    "ITC.ua": 48,
    "IndieWire": 13,
    "Insider Gaming": 18,
@@ -13593,8 +13612,8 @@
   "translators": {
    "DeepL": 38,
    "gemini-flash-latest": 71,
-   "gemini-flash-lite-latest": 180,
-   "gemma-4-26b-a4b-it": 100,
+   "gemini-flash-lite-latest": 182,
+   "gemma-4-26b-a4b-it": 101,
    "gemma-4-31b-it": 180
   },
   "week": "2026-W51"
@@ -14770,36 +14789,6 @@
    "",
    1797730439.9418678
   ],
-  "q:giftsplosion": [
-   0,
-   "",
-   1797575554.6624682
-  ],
-  "q:giftsplosion returns": [
-   0,
-   "",
-   1797575554.179999
-  ],
-  "q:giftsplosion returns with": [
-   0,
-   "",
-   1797575553.6965542
-  ],
-  "q:giftsplosion returns with free": [
-   0,
-   "",
-   1797575553.2002666
-  ],
-  "q:giftsplosion returns with free avatar": [
-   0,
-   "",
-   1797575552.7109056
-  ],
-  "q:giftsplosion returns with free avatar items": [
-   0,
-   "",
-   1797575552.2238958
-  ],
   "q:girls' frontline 2 exilium": [
    3347400,
    "GIRLS' FRONTLINE 2: EXILIUM",
@@ -15705,11 +15694,6 @@
    "Resident Evil Veronica",
    1796963502.4264681
   ],
-  "q:returns with free avatar items until": [
-   0,
-   "",
-   1797575555.149771
-  ],
   "q:review beyerdynamic": [
    0,
    "",
@@ -15745,6 +15729,36 @@
    "",
    1797681679.8652575
   ],
+  "q:riftbound": [
+   0,
+   "",
+   1797750112.716742
+  ],
+  "q:riftbound team": [
+   0,
+   "",
+   1797750112.1933346
+  ],
+  "q:riftbound team will": [
+   0,
+   "",
+   1797750111.740509
+  ],
+  "q:riftbound team will adjust": [
+   0,
+   "",
+   1797750111.2690976
+  ],
+  "q:riftbound team will adjust power": [
+   0,
+   "",
+   1797750110.778608
+  ],
+  "q:riftbound team will adjust power costs": [
+   0,
+   "",
+   1797750110.304517
+  ],
   "q:riki": [
    2832370,
    "RIKI",
@@ -15754,31 +15768,6 @@
    0,
    "",
    1797608044.8381722
-  ],
-  "q:roblox giftsplosion": [
-   0,
-   "",
-   1797575551.7390606
-  ],
-  "q:roblox giftsplosion returns": [
-   0,
-   "",
-   1797575551.2550752
-  ],
-  "q:roblox giftsplosion returns with": [
-   0,
-   "",
-   1797575550.7704344
-  ],
-  "q:roblox giftsplosion returns with free": [
-   0,
-   "",
-   1797575550.2834072
-  ],
-  "q:roblox giftsplosion returns with free avatar": [
-   0,
-   "",
-   1797575549.7983687
   ],
   "q:role's new": [
    0,
@@ -16050,6 +16039,26 @@
    "Tabletop Simulator",
    1796564113.5744703
   ],
+  "q:team will": [
+   0,
+   "",
+   1797750114.7643561
+  ],
+  "q:team will adjust": [
+   0,
+   "",
+   1797750114.0778804
+  ],
+  "q:team will adjust power": [
+   0,
+   "",
+   1797750113.6297393
+  ],
+  "q:team will adjust power costs": [
+   0,
+   "",
+   1797750113.1682253
+  ],
   "q:the odyssey": [
    516560,
    "The Odyssey",
@@ -16225,6 +16234,16 @@
    "",
    1797719485.1983166
   ],
+  "q:will adjust power costs": [
+   0,
+   "",
+   1797750115.7087774
+  ],
+  "q:will adjust power costs in second": [
+   0,
+   "",
+   1797750115.2549374
+  ],
   "q:will officially": [
    0,
    "",
@@ -16337,17 +16356,10 @@
   1797669153.6591966,
   1797687180.9895926,
   1797719748.9107804,
-  1797741124.0969875
+  1797741124.0969875,
+  1797750268.5649953
  ],
  "titles": [
-  [
-   1797577391.814398,
-   "AXL ROSE's Representative Explains Sydney Fan Altercation: A 'Physical Boundary Was Crossed'"
-  ],
-  [
-   1797577437.2218711,
-   "The New Rock + Metal Albums Out This Week"
-  ],
   [
    1797579096.021847,
    "Китайські геймери масово наймають африканців грати замість них у відеоігри"
@@ -17055,17 +17067,17 @@
   [
    1797748614.1283073,
    "google/GNM"
+  ],
+  [
+   1797750220.0404236,
+   "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example"
+  ],
+  [
+   1797750269.111955,
+   "sickn33/agentic-awesome-skills"
   ]
  ],
  "titles_uk": [
-  [
-   1797577391.8143988,
-   "Представник AXL ROSE пояснив конфликт із фанатом у Сіднеї порушенням особистих кордонів"
-  ],
-  [
-   1797577437.221872,
-   "Календар релізів рок- та метал-альбомів на цей тиждень"
-  ],
   [
    1797579096.021848,
    "Китайські геймери масово наймають африканців грати замість них у відеоігри"
@@ -17773,6 +17785,14 @@
   [
    1797748614.1283083,
    "Google представила GNM — екосистему параметричних 3D-моделей людини"
+  ],
+  [
+   1797750220.0404243,
+   "Команда Riftbound змінить дизайн карт у другому році розробки"
+  ],
+  [
+   1797750269.1119561,
+   "Вийшов Agentic Awesome Skills V22.8.0 із бібліотекою навичок для ШІ-агентів"
   ]
  ],
  "ukrainian": {
@@ -20373,7 +20393,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797746490.6219003,
+  "last_check": 1797750277.2600877,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
