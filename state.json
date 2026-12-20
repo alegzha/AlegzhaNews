@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797724917.6285813
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797724896.1629837
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797723237.0997102,
@@ -61,44 +48,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 00:34 UTC",
+  "at": "2026-12-20 01:04 UTC",
   "gemini_error": "",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-latest": 2,
-   "gemma-4-31b-it": 1
+   "gemma-4-31b-it": 3
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797035707.0444903,
-   8515,
-   "🎬",
-   "Члени Академії отримали бюлетені для першого голосування за Oscar",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/oscar-ballots-out-irwin-winkler-interview-notes-on-season-1237247314/",
-    "orig": "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’ Producer – Notes On The Season"
-   }
-  ],
-  [
-   1797037346.1984096,
-   8516,
-   "🎮",
-   "Роджер Крейг Сміт озвучить Batman в Injustice 3",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/",
-    "orig": "Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy"
-   }
-  ],
   [
    1797037495.4981616,
    8517,
@@ -9064,7 +9024,6 @@
       "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series"
      ]
     ],
-    "caption": "🎮 <b>Xbox та Skydance готують фільм Halo та серіал за Warcraft</b>\n\nКомпанії співпрацюють над створенням фільму за франшизою Halo та серіалу за Warcraft\n\n🔗 <a href=\"https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance\">IGN</a> · #ігри",
     "kind": "photo",
     "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
     "orig": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance"
@@ -9078,7 +9037,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Cinetic v3 автоматизує створення моушн-дизайну для ШІ-агентів</b>\n\nCinetic v3 — це навичка для ШІ-агентів, яка дозволяє автоматизувати створення моушн-дизайну: від написання сценарію та анімації до монтажу під музику. Користувач отримує не лише готовий відеофайл, а й код для його подальшого редагування.\n\n🔗 <a href=\"https://github.com/Leonxlnx/cinetic\">GitHub Trending</a> · #софт #Cinetic",
     "kind": "photo",
     "link": "https://github.com/Leonxlnx/cinetic",
     "orig": "Leonxlnx/cinetic"
@@ -9097,7 +9055,6 @@
       "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/"
      ]
     ],
-    "caption": "🎮 <b>Розробники <a href=\"https://store.steampowered.com/app/1794680/\">Vampire Survivors</a> несподівано випустили гру <a href=\"https://store.steampowered.com/app/5711280/\">Vampire Party</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/1794680/\">Vampire Survivors</a> — 59,00₴ (−25%)\n🕹 <a href=\"https://store.steampowered.com/app/5711280/\">Vampire Party</a> — безкоштовно\n\nСтудія Poncle несподівано випустила нову гру Vampire Party у Steam на честь п&#x27;ятиріччя Vampire Survivors. Проєкт доступний абсолютно безплатно, але забрати його можна лише до 20 грудня.\n\n🔗 <a href=\"https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam\">IGN</a> · #ігри #VampireSurvivors #Poncle",
     "kind": "photo",
     "link": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
     "orig": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam"
@@ -9927,6 +9884,48 @@
     "link": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
     "orig": "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”"
    }
+  ],
+  [
+   1797728534.949765,
+   9279,
+   "🤘",
+   "Емі Лі з Evanescence вірить у відродження живого мистецтва через засилля ШІ",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "🤘 <b>Емі Лі з Evanescence вірить у відродження живого мистецтва через засилля ШІ</b>\n\nФронтвумен Evanescence Емі Лі вважає, що надлишок контенту від ШІ призведе до «художнього ренесансу» та повернення людей до автентичного мистецтва й живих концертів. Музикантка також висловила невдоволення потворними промопостерами свого гурту, створеними штучним інтелектом.\n\n🔗 <a href=\"https://blabbermouth.net/news/evanescences-amy-lee-predicts-pendulum-swing-back-to-human-creativity-amid-a-i-overload\">Blabbermouth</a> · #музика #Evanescence",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/evanescences-amy-lee-predicts-pendulum-swing-back-to-human-creativity-amid-a-i-overload",
+    "orig": "EVANESCENCE's AMY LEE Predicts 'Pendulum Swing' Back To Human Creativity Amid A.I. Overload"
+   }
+  ],
+  [
+   1797728627.3039477,
+   9280,
+   "🎮",
+   "Кен Левін не бере активної участі в ремейку BioShock",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Кен Левін не бере активної участі в ремейку <a href=\"https://store.steampowered.com/app/4029400/\">BioShock</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/4029400/\">BioShock</a> — ще не вийшла\n\nРозробники Certain Affinity та Lightkeeper працюють над повним ремейком BioShock. Творець гри Кен Левін уточнив, що не бере активної участі в проєкті, а лише мав коротку розмову з 2K щодо можливих виправлень. Попри це, він із цікавістю чекає на результат.\n\n🔗 <a href=\"https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/\">PC Gamer</a> · #ігри #BioShock #2K",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+    "orig": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
+   }
+  ],
+  [
+   1797728681.4826934,
+   9281,
+   "🎬",
+   "Зендая надіслала Дені Вільньову епізод Euphoria, щоб отримати роль у Dune",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Зендая надіслала Дені Вільньову епізод Euphoria, щоб отримати роль у Dune</b>\n\nЗендая надіслала Дені Вільньову перший епізод серіалу Euphoria, щоб довести здатність грати драматичні ролі після кар&#x27;єри в Disney. Це допомогло їй отримати роль Chani у трилогії Dune. Третя частина фільму щойно вийшла в прокат і зібрала $40 мільйонів за перший день.\n\n🔗 <a href=\"https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/\">Variety</a> · #кіно_і_серіали #Dune #Zendaya",
+    "kind": "photo",
+    "link": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
+    "orig": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10012,10 +10011,10 @@
    1797681677.3786054
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1797640445.3478692,
    1797683608.3060198,
    1797689172.7772582,
-   1797723235.3012967
+   1797723235.3012967,
+   1797728627.304322
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1797669078.5683866,
@@ -10085,15 +10084,15 @@
    1797723130.8309457
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
-   1797636749.5789852,
    1797649417.920856,
-   1797674827.0534098
+   1797674827.0534098,
+   1797728681.4829538
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
-   1797640924.672903,
    1797658429.883851,
    1797717850.031448,
-   1797719686.0987866
+   1797719686.0987866,
+   1797728534.9500334
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797469307.5808055
@@ -10453,7 +10452,6 @@
   "20b52029e3604190": 1796744150.9644902,
   "20fc308d6051a9cc": 1796543409.2515674,
   "2101807c02b81d43": 1797215567.2068713,
-  "21032eb07fa2f59b": 1796518971.440982,
   "211175d1e11c456d": 1797318079.6680894,
   "211a1e41d111e70a": 1797138120.5397663,
   "21289d5813719373": 1797683608.3059738,
@@ -10842,6 +10840,7 @@
   "50a28e794acb4321": 1797345073.882455,
   "50b3cf67e842f61e": 1797526924.5513763,
   "50e3970c89ef50e3": 1796806878.7542663,
+  "50fd957fe2848a39": 1797728681.482912,
   "5107917487dad96d": 1797201188.397833,
   "51278864ce44a0a9": 1796637954.4986222,
   "516d4eab46b06c0c": 1797037266.7628617,
@@ -11007,7 +11006,6 @@
   "6462d47b70eff343": 1796668282.027537,
   "64966a5afffbb906": 1797141731.5051224,
   "64b0783f384a7c58": 1797255336.0567935,
-  "64c5cccfcb0a90f9": 1796518913.1056077,
   "64d6e1e72459d6f9": 1797444085.823393,
   "6505bcb40f630319": 1797665758.4891434,
   "6523fae5c1a9a17f": 1797580923.7684927,
@@ -11021,7 +11019,6 @@
   "6595e02b410bc268": 1797645711.247596,
   "6596e6a02f65901f": 1797354199.0660079,
   "65a16fa6e09b7b76": 1797595261.8167987,
-  "65a8af26b32e3f59": 1796517362.8287022,
   "65b6039e51610081": 1796828458.2609634,
   "65d89d4e29698fe7": 1797174063.1188273,
   "65ea8d19ca752c7b": 1797508882.2261193,
@@ -11030,7 +11027,6 @@
   "660d1bc95831a64d": 1796812383.5452957,
   "6619d6b128e5defa": 1796731284.3156176,
   "66571be9822449ef": 1796598296.7522686,
-  "665bdaa74b6e7384": 1796518857.0048225,
   "666779e4f744bdb5": 1796742291.642426,
   "66b46d3b2b6c41c2": 1796859139.1198902,
   "671cd8fd9c9e9468": 1796657542.7462769,
@@ -11197,6 +11193,7 @@
   "7a5299830f9502c5": 1797631449.6236074,
   "7a8338f833bf63c0": 1797022857.853912,
   "7a8c0a1b9ceee018": 1796542317.180001,
+  "7aba2ed7583474e1": 1797728455.6577852,
   "7ac367c03d548172": 1796668281.29063,
   "7ae08e556eb838a1": 1797615059.874876,
   "7af23a4a7268cf9c": 1797577437.2218692,
@@ -11219,6 +11216,7 @@
   "7d03893f15d7d9e2": 1796664676.2739203,
   "7d1f48988a5ee110": 1797417262.1726058,
   "7d33b24febd08c1a": 1797629459.723783,
+  "7d85d3e27467775b": 1797728534.94999,
   "7d8d82cd14743250": 1797332461.744416,
   "7dbc48e3401e126a": 1796681022.309515,
   "7de41dadaff680d4": 1796617876.9163194,
@@ -11641,6 +11639,7 @@
   "ad386f84f5185df5": 1797510686.3449414,
   "ad4cbdaeaaa763c5": 1797287477.4115458,
   "ad8d357d270131f1": 1796952730.2187498,
+  "adb127945a8fbc77": 1797728627.304274,
   "adcaf524c6fc793f": 1796634495.1755242,
   "add27e4740e6f9d6": 1797094883.6530964,
   "ae2a413defb3b951": 1797589935.8047342,
@@ -13513,7 +13512,7 @@
   "filtered": {
    "/Film": 21,
    "Bloomberg": 39,
-   "Deadline": 21,
+   "Deadline": 22,
    "Eurogamer": 4,
    "GameSpot": 4,
    "GamesIndustry.biz": 2,
@@ -13537,7 +13536,7 @@
   "sources": {
    "/Film": 25,
    "AIN.ua": 9,
-   "Blabbermouth": 14,
+   "Blabbermouth": 15,
    "Bloomberg": 51,
    "DOU": 1,
    "DOU Gamedev": 6,
@@ -13559,7 +13558,7 @@
    "Metal Injection": 1,
    "Mezha": 49,
    "Neformat": 8,
-   "PC Gamer": 17,
+   "PC Gamer": 18,
    "Pitchfork": 1,
    "PlayUA": 13,
    "Polygon": 31,
@@ -13571,14 +13570,14 @@
    "The Decoder": 22,
    "ThePRP": 7,
    "VGC": 5,
-   "Variety": 32
+   "Variety": 33
   },
   "translators": {
    "DeepL": 38,
    "gemini-flash-latest": 71,
    "gemini-flash-lite-latest": 171,
    "gemma-4-26b-a4b-it": 92,
-   "gemma-4-31b-it": 169
+   "gemma-4-31b-it": 172
   },
   "week": "2026-W51"
  },
@@ -13698,6 +13697,11 @@
    "Dressmaker",
    1796213044.2000058
   ],
+  "id:4029400": [
+   "4029400",
+   "BioShock",
+   1797728536.7197533
+  ],
   "id:4084710": [
    "4084710",
    "Rayman Legends Retold",
@@ -13712,6 +13716,11 @@
    "4139890",
    "TROLLHEIM: GNOMES",
    1796182342.1980808
+  ],
+  "id:4200960": [
+   "4200960",
+   "Thief: The Dark Project Remastered",
+   1797728536.6272066
   ],
   "id:4228810": [
    "4228810",
@@ -14127,6 +14136,11 @@
    0,
    "",
    1797633240.854235
+  ],
+  "q:but i'm": [
+   0,
+   "",
+   1797728538.289427
   ],
   "q:call of duty modern warfare": [
    2000950,
@@ -14963,6 +14977,11 @@
    "",
    1797694279.9224958
   ],
+  "q:ken levine": [
+   0,
+   "",
+   1797728537.2546232
+  ],
   "q:kicks off": [
    0,
    "",
@@ -14992,6 +15011,11 @@
    0,
    "",
    1797609920.791863
+  ],
+  "q:levine": [
+   0,
+   "",
+   1797728537.762293
   ],
   "q:like a dragon": [
    0,
@@ -15918,16 +15942,6 @@
    "",
    1797642099.9548867
   ],
-  "q:steam winter": [
-   0,
-   "",
-   1797554051.6352031
-  ],
-  "q:steam winter sale": [
-   0,
-   "",
-   1797554051.0062861
-  ],
   "q:stranger than heaven": [
    4260840,
    "STRANGER THAN HEAVEN",
@@ -16213,11 +16227,6 @@
    "",
    1797606090.8353572
   ],
-  "q:winter sale": [
-   0,
-   "",
-   1797554052.1513686
-  ],
   "q:winter sale kicks": [
    0,
    "",
@@ -16315,18 +16324,6 @@
   1797719748.9107804
  ],
  "titles": [
-  [
-   1797554087.3210406,
-   "6 underappreciated games to buy in the Steam Winter Sale"
-  ],
-  [
-   1797555804.7257426,
-   "Who Plays Doctor Doom's Wife In Avengers: Doomsday?"
-  ],
-  [
-   1797555847.900564,
-   "The ‘Michael’ Editor Explains How He Kept Audiences Engaged After Losing Half the Movie — Watch"
-  ],
   [
    1797557584.276333,
    "New trailer for Scorpions' Wind Of Change movie released"
@@ -17034,21 +17031,21 @@
   [
    1797726884.1746936,
    "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”"
+  ],
+  [
+   1797728534.949992,
+   "EVANESCENCE's AMY LEE Predicts 'Pendulum Swing' Back To Human Creativity Amid A.I. Overload"
+  ],
+  [
+   1797728627.3042765,
+   "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
+  ],
+  [
+   1797728681.4829137,
+   "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’"
   ]
  ],
  "titles_uk": [
-  [
-   1797554087.3210413,
-   "6 недооцінених ігор, які варто купити на зимовому розпродажі Steam"
-  ],
-  [
-   1797555804.7257433,
-   "Хто зіграє дружину Doctor Doom у Avengers: Doomsday"
-  ],
-  [
-   1797555847.9005644,
-   "Монтажер байопіка Michael розповів, як врятував фільм після втрати частини матеріалу"
-  ],
   [
    1797557584.276334,
    "Вийшов новий тизер байопіку Wind Of Change про гурт Scorpions"
@@ -17756,6 +17753,18 @@
   [
    1797726884.174694,
    "Творець Donnie Darko планує сиквел з оригінальним складом акторів"
+  ],
+  [
+   1797728534.9499927,
+   "Емі Лі з Evanescence вірить у відродження живого мистецтва через засилля ШІ"
+  ],
+  [
+   1797728627.3042777,
+   "Кен Левін не бере активної участі в ремейку BioShock"
+  ],
+  [
+   1797728681.482915,
+   "Зендая надіслала Дені Вільньову епізод Euphoria, щоб отримати роль у Dune"
   ]
  ],
  "ukrainian": {
@@ -20356,7 +20365,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797725157.2283814,
+  "last_check": 1797728690.5190587,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
