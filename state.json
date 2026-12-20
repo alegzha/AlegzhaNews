@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
    "sent": 0,
-   "since": 1797753680.7540796
+   "since": 1797755473.829588
   }
  },
  "daily_digest_date": "2026-12-19",
@@ -55,43 +55,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 08:04 UTC",
+  "at": "2026-12-20 08:36 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 2
+   "gemini-flash-latest": 2,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797064370.5650802,
-   8546,
-   "🤖",
-   "Джим Чанос обговорив Nvidia, ШІ та податок на багатство в етері Bloomberg",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video",
-    "orig": "Chanos Talks Nvidia, AI, & PE; Wealth Tax"
-   }
-  ],
-  [
-   1797064431.9202483,
-   8547,
-   "🤖",
-   "Акції ШІ-компаній відновлюють зростання на тлі падіння цін на нафту",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
-    "orig": "AI Stocks Rebound as Oil Prices Retreat"
-   }
-  ],
   [
    1797067925.1248543,
    8548,
@@ -9083,7 +9058,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Вийшов новий трейлер 4 сезону Jujutsu Kaisen із натяком на дату виходу</b>\n\nThe Culling Game Part 2 вийде у жовтні 2027 року\n\n🔗 <a href=\"https://www.polygon.com/jujutsu-kaisen-season-4-release-date/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
     "orig": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer"
@@ -9097,7 +9071,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Call of Warfare 4 доступна безплатно цими вихідними</b>\n🕹 <a href=\"https://store.steampowered.com/app/2000950/\">Call of Duty®: Modern Warfare®</a> — 638,00₴ (−75%)\n🕹 <a href=\"https://store.steampowered.com/app/2650890/\">DMZ</a> — 515,00₴\n\nГра Call of Duty: Modern Warfare 4 отримала безплатний доступ до 21 грудня. Гравці можуть випробувати вибрані мультиплеєрні плейлисти, повний режим DMZ та перші дві місії кампанії.\n\n🔗 <a href=\"https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz\">Eurogamer</a> · #ігри #CallOfDuty",
     "kind": "photo",
     "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
     "orig": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
@@ -9938,6 +9911,34 @@
     "link": "https://github.com/antirez/ds4",
     "orig": "antirez/ds4"
    }
+  ],
+  [
+   1797755635.5992281,
+   9311,
+   "💾",
+   "Tarry",
+   "Product Hunt",
+   {
+    "also": [],
+    "caption": "💾 <b>Tarry</b>\n\nПерсональний асистент, який запускає ШІ локально на вашому ПК\n\n🔗 <a href=\"https://www.producthunt.com/products/tarry\">Product Hunt</a> · #софт",
+    "kind": "text",
+    "link": "https://www.producthunt.com/products/tarry",
+    "orig": "Tarry"
+   }
+  ],
+  [
+   1797755762.6574748,
+   9312,
+   "💾",
+   "HexStrike AI: новий MCP-сервер відкриває ШІ понад 150 інструментів для пентесту",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>HexStrike AI: новий MCP-сервер відкриває ШІ понад 150 інструментів для пентесту</b>\n\nHexStrike AI MCP Agents дає змогу ШІ-агентам на кшталт Claude, GPT чи Copilot автономно запускати 150+ утиліт для автоматизованого тестування на проникнення, пошуку вразливостей, bug bounty та досліджень кібербезпеки, поєднуючи можливості LLM із реальними наступальними інструментами.\n\n🔗 <a href=\"https://github.com/0x4m4/hexstrike-ai\">GitHub Trending</a> · #софт",
+    "kind": "photo",
+    "link": "https://github.com/0x4m4/hexstrike-ai",
+    "orig": "0x4m4/hexstrike-ai"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10179,11 +10180,11 @@
    1797591830.153952
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797669154.376251,
    1797748614.1283476,
    1797750269.1120012,
    1797751974.3673248,
-   1797753876.5890393
+   1797753876.5890393,
+   1797755762.6577475
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797613595.9723282,
@@ -10196,7 +10197,7 @@
    1797706883.2148342
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
-   1797615150.4816012
+   1797755635.599518
   ]
  },
  "seen": {
@@ -10495,6 +10496,7 @@
   "23932852955c349a": 1797422492.2864184,
   "23e8bfc9c2166ea2": 1797483681.99273,
   "23f91945b56a5aba": 1797552224.1890156,
+  "240256e6786e1a22": 1797755635.5994694,
   "2445e57c922bd73d": 1797022889.2178588,
   "247a937b0eb81b63": 1797041294.591402,
   "248779ac849e0087": 1797440484.121827,
@@ -10859,6 +10861,7 @@
   "516d4eab46b06c0c": 1797037266.7628617,
   "518745e0a825ce85": 1797597087.6705332,
   "518e9d84a85f178b": 1797382949.5137525,
+  "519ff9d3faffb488": 1797755762.657701,
   "51e13d049eb1ab79": 1797616860.3689327,
   "520e6b18133d37f6": 1797559258.534456,
   "520e7e47fe21210a": 1797229942.056605,
@@ -11258,7 +11261,6 @@
   "80bdaf53f78144de": 1797003054.115037,
   "80f52843de2c954e": 1797519836.3061993,
   "81005e22e286df68": 1797377738.5269337,
-  "813170f1649a3c1b": 1796545921.6727188,
   "815624e12b456405": 1797400880.402476,
   "81581c9656c9802d": 1796848331.1719246,
   "817a11c3933ae3cf": 1796821355.9514065,
@@ -11363,7 +11365,6 @@
   "8cdfbdb117d60a87": 1797024731.1367455,
   "8cf2f96a57c920a8": 1797027036.7718062,
   "8cf7650ab2ea59f0": 1796672065.8067079,
-  "8d0f7eb65c5e1ba5": 1796545919.7780979,
   "8d218b4203a97644": 1797537663.9996874,
   "8d22611fc9258697": 1797595261.8167987,
   "8d2d7441a36d10dd": 1797409882.091887,
@@ -13562,7 +13563,7 @@
    "Distorted Sound": 5,
    "Eurogamer": 10,
    "GamesIndustry.biz": 6,
-   "GitHub Trending": 26,
+   "GitHub Trending": 27,
    "Hugging Face": 5,
    "IGN": 18,
    "ITC.ua": 48,
@@ -13579,7 +13580,7 @@
    "Pitchfork": 1,
    "PlayUA": 13,
    "Polygon": 34,
-   "Product Hunt": 3,
+   "Product Hunt": 4,
    "Revolver": 1,
    "Rock Paper Shotgun": 14,
    "SteamDB": 1,
@@ -13591,9 +13592,9 @@
   },
   "translators": {
    "DeepL": 38,
-   "gemini-flash-latest": 73,
+   "gemini-flash-latest": 75,
    "gemini-flash-lite-latest": 184,
-   "gemma-4-26b-a4b-it": 101,
+   "gemma-4-26b-a4b-it": 102,
    "gemma-4-31b-it": 180
   },
   "week": "2026-W51"
@@ -16372,14 +16373,6 @@
  ],
  "titles": [
   [
-   1797582713.0004046,
-   "UK rockers Tax The Heat call it quits after frustrating year. \"We have tried to make some magic happen but have continuously been greeted by a shut door\""
-  ],
-  [
-   1797582715.2875724,
-   "До восьми годин GeForce RTX 5080: повноцінна Path of Exile 2 має підтримку DLSS Super Resolution та NVIDIA Reflex"
-  ],
-  [
    1797584482.8202872,
    "Кінець Архіву Анни: найбільша у світі онлайн-бібліотека припинила роботу"
   ],
@@ -17086,17 +17079,17 @@
   [
    1797753876.5889971,
    "antirez/ds4"
+  ],
+  [
+   1797755635.5994713,
+   "Tarry"
+  ],
+  [
+   1797755762.657703,
+   "0x4m4/hexstrike-ai"
   ]
  ],
  "titles_uk": [
-  [
-   1797582713.0004053,
-   "Британський рок-гурт Tax The Heat оголосив про розпад"
-  ],
-  [
-   1797582715.2875733,
-   "До восьми годин GeForce RTX 5080: повноцінна Path of Exile 2 має підтримку DLSS Super Resolution та NVIDIA Reflex"
-  ],
   [
    1797584482.820288,
    "Кінець Архіву Анни: найбільша у світі онлайн-бібліотека припинила роботу"
@@ -17804,6 +17797,14 @@
   [
    1797753876.588998,
    "antirez представив DwarfStar для запуску великих ШІ-моделей на споживчому залізі"
+  ],
+  [
+   1797755635.5994725,
+   "Tarry"
+  ],
+  [
+   1797755762.6577036,
+   "HexStrike AI: новий MCP-сервер відкриває ШІ понад 150 інструментів для пентесту"
   ]
  ],
  "ukrainian": {
