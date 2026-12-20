@@ -1,5 +1,24 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797724917.6285813
+  },
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Distorted Sound» не працює",
+   "sent": 0,
+   "since": 1797724895.6717627
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797724896.1629837
+  }
+ },
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797723237.0997102,
@@ -48,56 +67,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-19 23:33 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-20 00:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 3
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797033839.1028337,
-   8510,
-   "🤘",
-   "Історія того, як Operation Ivy та Rancid популяризували ска-панк у США",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/bands-artists/how-no-doubt-rancid-sublime-spread-the-two-tone-gospel-to-the-world",
-    "orig": "How No Doubt, Rancid, Sublime, and a generation of US ska-punks spread the Two Tone gospel to the world"
-   }
-  ],
-  [
-   1797033923.892009,
-   8511,
-   "🤘",
-   "Of Malice підписали контракт із Papercut Recordings та випустили дебютний сингл Spineless",
-   "Lambgoat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://lambgoat.com/news/56329/of-malice-sign-to-papercut-recording-deliver-debut-single-spineless/",
-    "orig": "Of Malice sign to Papercut Recording, deliver debut single \"Spineless\""
-   }
-  ],
-  [
-   1797033925.955676,
-   8512,
-   "🤖",
-   "\"Це не спроба залякати\": Білл Гейтс закликав готуватись до щотижневих кібератак із ШІ",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/gates-warns-of-weekly-cyberattacks-318186/",
-    "orig": "\"Це не спроба залякати\": Білл Гейтс закликав готуватись до щотижневих кібератак із ШІ"
-   }
-  ],
   [
    1797035503.5170863,
    8513,
@@ -9045,7 +9027,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Low Light Films отримала права на світові продажі The Chain of Roses</b>\n▶️ <a href=\"https://youtu.be/Z3O6UIDtqVM\">Дивитися відео</a>\n\nLow Light Films отримала права на світові продажі кримінальної комедії The Chain of Roses за межами Японії. Стрічка розповідає про чоловіка та жінку, які прокинулися в наручниках без пам&#x27;яті та намагаються втекти від поліції й наркоторговців. У проєкті також знявся режисер Мііке Такаші.\n\n🔗 <a href=\"https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/\">Variety</a> · #кіно_і_серіали #TheChainOfRoses",
     "kind": "photo",
     "link": "https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/",
     "orig": "Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)"
@@ -9059,7 +9040,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Джон Буш готує другий альбом CATEGORY 7 та дебютний запис ELECTRIC SPAGHETTI</b>\n\nДжон Буш підтвердив, що метал-супергурт CATEGORY 7 уже працює над другим студійним альбомом і має три готові демоверсії. Також музикант планує випустити дебютний альбом свого сайд-проєкту ELECTRIC SPAGHETTI, що працює в стилях блюзу, кантрі та рок-н-ролу.\n\n🔗 <a href=\"https://blabbermouth.net/news/john-bush-confirms-category-7-is-working-on-second-album-discusses-release-plans-for-his-electric-spaghetti-project\">Blabbermouth</a> · #музика #Category7 #ElectricSpaghetti",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/john-bush-confirms-category-7-is-working-on-second-album-discusses-release-plans-for-his-electric-spaghetti-project",
     "orig": "JOHN BUSH Confirms CATEGORY 7 Is Working On Second Album, Discusses Release Plans For His ELECTRIC SPAGHETTI Project"
@@ -9073,7 +9053,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Neurosis повернулися з камбек-альбомом An Undying Love For A Burning World</b>\n📖 <a href=\"https://telegra.ph/Neurosis-povernulisya-z-kambek-albomom-An-Undying-Love-For-A-Burning-World-12-19\">Читати повністю українською</a>\n\nГурт Neurosis випустив дванадцятий студійний альбом An Undying Love For A Burning World, перший з 2016 року. До запису приєднався вокаліст Аарон Тернер з Isis, замінивши Скотта Келлі, який залишив колектив у 2019 році. У липні гурт відіграв перший за сім років концерт на фестивалі Fire In The Mountains.\n\n🔗 <a href=\"https://www.loudersound.com/music/albums/there-were-moments-where-we-werent-sure-we-should-or-could-neurosis-didnt-know-if-theyd-ever-return-after-the-darkest-period-of-their-career-instead-they-made-the-greatest-comeback-album-of-2026\">Metal Hammer (Louder)</a> · #музика #Neurosis",
     "kind": "photo",
     "link": "https://www.loudersound.com/music/albums/there-were-moments-where-we-werent-sure-we-should-or-could-neurosis-didnt-know-if-theyd-ever-return-after-the-darkest-period-of-their-career-instead-they-made-the-greatest-comeback-album-of-2026",
     "orig": "How Neurosis returned from the darkest period of their career to make the year’s greatest comeback album"
@@ -9913,6 +9892,48 @@
     "link": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
     "orig": "Persona 4 Revival's new graphics come with some beefy recommended hardware"
    }
+  ],
+  [
+   1797725055.0736723,
+   9274,
+   "🤘",
+   "Лу Рид потрапить до Songwriters Hall of Fame",
+   "Stereogum",
+   {
+    "also": [],
+    "caption": "🤘 <b>Лу Рид потрапить до Songwriters Hall of Fame</b>\n\n🔗 <a href=\"https://stereogum.com/2572910/lou-reed-will-be-inducted-into-songwriters-hall-of-fame/news/\">Stereogum</a> · #музика",
+    "kind": "photo",
+    "link": "https://stereogum.com/2572910/lou-reed-will-be-inducted-into-songwriters-hall-of-fame/news/",
+    "orig": "Lou Reed Will Be Inducted Into Songwriters Hall Of Fame"
+   }
+  ],
+  [
+   1797725145.4446435,
+   9275,
+   "🎬",
+   "Творець Boston Blue пояснив зміну актора на роль Arturo Muñoz",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Творець Boston Blue пояснив зміну актора на роль Arturo Muñoz</b>\n\nБрендон Сонньє пояснив, чому роль Arturo Muñoz у серіалі Boston Blue тепер виконуватиме Амаурі Ноласко замість Хуан Франсіско Вілья. Зміна актора зумовлена сюжетом: персонаж провів у в&#x27;язниці п&#x27;ять років, що зробило його характер жорсткішим. Ноласко, відомий за Prison Break, зіграє більш еволюціоновану версію героя.\n\n🔗 <a href=\"https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/\">Deadline</a> · #кіно_і_серіали #BostonBlue",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/",
+    "orig": "‘Boston Blue’ Creator Explains Casting Change As Amaury Nolasco Takes Role"
+   }
+  ],
+  [
+   1797725148.5911016,
+   9276,
+   "🎬",
+   "Зендея розповіла про роль матері підлітків у Dune: Part Three",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Зендея розповіла про роль матері підлітків у Dune: Part Three</b>\n\nУ фільмі Dune: Part Three станеться часовий стрибок на 17 років, через що героїня Зендеї Чані стане матір&#x27;ю підлітків-близнят. Акторка зізналася, що їй було легко грати матір, оскільки вона одразу відчула захист до юних колег по зйомках.\n\n🔗 <a href=\"https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/\">Deadline</a> · #кіно_і_серіали #Dune",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
+    "orig": "Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10042,8 +10063,6 @@
    1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797634939.7447882,
-   1797635000.791262,
    1797638797.853469,
    1797640441.49403,
    1797643982.5443304,
@@ -10053,7 +10072,9 @@
    1797656566.3204002,
    1797665622.7534685,
    1797674988.267432,
-   1797717685.4723504
+   1797717685.4723504,
+   1797725145.44486,
+   1797725148.5913172
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797683610.2488503
@@ -10129,9 +10150,7 @@
    1797397347.095635
   ],
   "music|Stereogum|https://www.stereogum.com/feed/": [
-   1797548606.7963681,
-   1797609918.6745062,
-   1797610360.9594667
+   1797725055.0739117
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
    1797634886.187447,
@@ -10377,6 +10396,7 @@
   "19e7482d4692d51d": 1796682691.6613944,
   "19f45e1bcc64f0e4": 1797607858.026748,
   "19f61640c263808a": 1796772654.1680071,
+  "19f9b3327157ddf2": 1797725145.44481,
   "1a01afe6b15e252e": 1797174318.7289088,
   "1a1c20375c4422dd": 1797136400.4764342,
   "1a67b5f8ba97cd32": 1796639453.676706,
@@ -10934,7 +10954,6 @@
   "5cf037560bbf1b8c": 1796859056.4266522,
   "5cfc61b640c510bc": 1797447767.2583094,
   "5d1c06987fdaf63a": 1796781830.4397056,
-  "5d34197b8f795ab6": 1796515452.4443123,
   "5d95b1f7afbb8b04": 1797618681.6782708,
   "5dabc24364a0e9dc": 1796691798.9752138,
   "5dc73f0fc120879a": 1797528658.3613665,
@@ -11300,6 +11319,7 @@
   "88c2cbe30e2d88df": 1796859080.150028,
   "88d35503096682a8": 1797107473.0057914,
   "88ea05ed7838c435": 1796648714.0052345,
+  "89094a760f1e52c2": 1797724917.7576733,
   "891283d8a015e64b": 1796842857.8773348,
   "8941b522a81537dc": 1796755409.1569686,
   "894ac3a12cd1ee39": 1797390085.397797,
@@ -11853,6 +11873,7 @@
   "ca34864f0f38ba42": 1797566710.576078,
   "ca55b7786fe5c46f": 1797008492.140908,
   "ca84e65d9878973f": 1796857278.4545016,
+  "ca996d1a29b57b7c": 1797725055.0738635,
   "cac196592bdc9687": 1797411657.2956285,
   "cb1896edefa216d2": 1796602893.1873093,
   "cb18b708f03f9f5a": 1796738453.929568,
@@ -11881,7 +11902,6 @@
   "cde9ea4625624606": 1796598052.2213717,
   "ce09f2d86df3cc59": 1797545850.787824,
   "ce156c217a003a93": 1797687185.882029,
-  "ce5dcea1b62848f9": 1796515412.5433915,
   "ce76832b6e552fdf": 1796835669.3484952,
   "cec82e1f801a8824": 1797118326.4428184,
   "cec8f38f562c8f9f": 1797368622.3964257,
@@ -11931,7 +11951,6 @@
   "d41cb98c070c8b1b": 1796564192.1830552,
   "d4215a8aa93bd392": 1796625080.5644739,
   "d42f6f85ae7caffe": 1797719749.2729294,
-  "d44f577a0f99aa09": 1796515514.657681,
   "d4bb70ca0c1fa986": 1797212051.5645342,
   "d4c9edfd0d16d702": 1797656566.3203542,
   "d51d4b85e4da6986": 1797222656.198933,
@@ -12264,6 +12283,7 @@
   "fa1adb0858d08b85": 1797253374.037106,
   "fa1cc33b4c8a34a0": 1796898781.1211371,
   "fa46d84b08b2dda3": 1797354055.6847894,
+  "fa47168022f5c720": 1797725148.59127,
   "fa71ede8e0365187": 1797042811.2885797,
   "fad3f620d659f243": 1797043033.6427364,
   "fb08c8c0c5b1c1e2": 1796841055.0016863,
@@ -13529,7 +13549,7 @@
    "Bloomberg": 51,
    "DOU": 1,
    "DOU Gamedev": 6,
-   "Deadline": 73,
+   "Deadline": 75,
    "Digital Foundry": 3,
    "Distorted Sound": 5,
    "Eurogamer": 10,
@@ -13555,7 +13575,7 @@
    "Revolver": 1,
    "Rock Paper Shotgun": 13,
    "SteamDB": 1,
-   "Stereogum": 5,
+   "Stereogum": 6,
    "The Decoder": 22,
    "ThePRP": 7,
    "VGC": 5,
@@ -13564,9 +13584,9 @@
   "translators": {
    "DeepL": 38,
    "gemini-flash-latest": 69,
-   "gemini-flash-lite-latest": 170,
-   "gemma-4-26b-a4b-it": 91,
-   "gemma-4-31b-it": 167
+   "gemini-flash-lite-latest": 171,
+   "gemma-4-26b-a4b-it": 92,
+   "gemma-4-31b-it": 168
   },
   "week": "2026-W51"
  },
@@ -14431,21 +14451,6 @@
    "Dungoku",
    1795734079.1025527
   ],
-  "q:dwayne": [
-   0,
-   "",
-   1797550280.9714015
-  ],
-  "q:dwayne johnson": [
-   0,
-   "",
-   1797550280.3076587
-  ],
-  "q:dwayne johnson would": [
-   0,
-   "",
-   1797550279.794672
-  ],
   "q:dying light": [
    239140,
    "Dying Light",
@@ -14905,11 +14910,6 @@
    0,
    "",
    1797606086.6972878
-  ],
-  "q:johnson would": [
-   0,
-   "",
-   1797550281.5175776
   ],
   "q:jujutsu": [
    0,
@@ -15726,26 +15726,6 @@
    "",
    1797600827.2537134
   ],
-  "q:run towards'": [
-   0,
-   "",
-   1797550283.7832558
-  ],
-  "q:run towards' a gta": [
-   0,
-   "",
-   1797550283.2288115
-  ],
-  "q:run towards' a gta movie": [
-   0,
-   "",
-   1797550282.6632347
-  ],
-  "q:run towards' a gta movie role": [
-   0,
-   "",
-   1797550282.1411083
-  ],
   "q:sale kicks": [
    0,
    "",
@@ -16071,21 +16051,6 @@
    "Total War: WARHAMMER",
    1797514321.343216
   ],
-  "q:towards' a gta": [
-   0,
-   "",
-   1797550285.337791
-  ],
-  "q:towards' a gta movie": [
-   0,
-   "",
-   1797550284.8305109
-  ],
-  "q:towards' a gta movie role": [
-   0,
-   "",
-   1797550284.2855103
-  ],
   "q:umurangi generation": [
    1223500,
    "Umurangi Generation",
@@ -16358,14 +16323,6 @@
   1797719748.9107804
  ],
  "titles": [
-  [
-   1797552219.6824734,
-   "‘The Gilded Age’ Hits Another Series High Viewership Ahead Of Season 4 Finale On HBO"
-  ],
-  [
-   1797552224.1890166,
-   "How ‘Digger’ Used Sound to Separate Its Two Worlds — Watch"
-  ],
   [
    1797554048.283377,
    "How One Obscure Hack Compromised Long List of Australian Brands"
@@ -17069,17 +17026,21 @@
   [
    1797723235.301242,
    "Persona 4 Revival's new graphics come with some beefy recommended hardware"
+  ],
+  [
+   1797725055.073865,
+   "Lou Reed Will Be Inducted Into Songwriters Hall Of Fame"
+  ],
+  [
+   1797725145.4448123,
+   "‘Boston Blue’ Creator Explains Casting Change As Amaury Nolasco Takes Role"
+  ],
+  [
+   1797725148.5912716,
+   "Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”"
   ]
  ],
  "titles_uk": [
-  [
-   1797552219.6824741,
-   "The Gilded Age встановив новий рекорд переглядів перед фіналом 4 сезону на HBO"
-  ],
-  [
-   1797552224.1890175,
-   "Як звуковий дизайн фільму Digger розмежовує два світи"
-  ],
   [
    1797554048.2833776,
    "Один маловідомий злам поставив під удар низку австралійських брендів"
@@ -17783,6 +17744,18 @@
   [
    1797723235.301243,
    "Оприлюднили системні вимоги Persona 4 Revival: для 60 FPS знадобиться RTX 3070Ti"
+  ],
+  [
+   1797725055.073866,
+   "Лу Рид потрапить до Songwriters Hall of Fame"
+  ],
+  [
+   1797725145.4448133,
+   "Творець Boston Blue пояснив зміну актора на роль Arturo Muñoz"
+  ],
+  [
+   1797725148.591272,
+   "Зендея розповіла про роль матері підлітків у Dune: Part Three"
   ]
  ],
  "ukrainian": {
@@ -20383,7 +20356,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797721499.6365142,
+  "last_check": 1797725157.2283814,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
