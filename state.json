@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797737510.0222666
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797737487.6156783
+  }
+ },
  "daily_digest_date": "2026-12-19",
  "freebies": {
-  "last_check": 1797730514.4921932,
+  "last_check": 1797737728.5174441,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -48,9 +61,9 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 03:03 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-20 03:35 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemma-4-26b-a4b-it": 1,
    "gemma-4-31b-it": 1
@@ -60,45 +73,6 @@
   ]
  },
  "post_log": [
-  [
-   1797044728.4110246,
-   8527,
-   "🎬",
-   "Денні Бойл використав ШІ для відтворення обличчя Маргарет Тетчер у фільмі Ink",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2344237/danny-boyle-ink-controversial-ai-decision-margaret-thatcher/",
-    "orig": "Danny Boyle's Ink Makes A Controversial AI Decision That Could Overshadow The Movie"
-   }
-  ],
-  [
-   1797046329.7206707,
-   8528,
-   "🤘",
-   "Guns N' Roses двічі переривали початок концерту через технічні проблеми",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/bands-artists/watch-guns-n-roses-suffer-every-bands-worst-nightmare-as-start-to-giant-stadium-show-twice-derailed-by-sound-failure",
-    "orig": "Watch Guns N' Roses suffer every band's worst onstage nightmare"
-   }
-  ],
-  [
-   1797046398.8047335,
-   8529,
-   "🎬",
-   "Брекін Мейєр розповів, чому Гарві Вайнштейн вирізав поцілунок у фільмі 54",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/breckin-meyer-harvey-weinstein-cut-ryan-phillippe-54-kiss-1237248877/",
-    "orig": "Breckin Meyer Explains Why Harvey Weinstein Cut His & Ryan Phillippe’s ’54’ On-Screen Kiss: “He Was Mad”"
-   }
-  ],
   [
    1797048260.9287162,
    8530,
@@ -9043,7 +9017,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🎮 <b>Вперше в історії EA: продовження <a href=\"https://store.steampowered.com/app/1426210/\">It Takes Two</a> перекладуть українською</b>\n🕹 <a href=\"https://store.steampowered.com/app/1426210/\">It Takes Two</a> — 199,00₴ (−80%)\n\nElectronic Arts нарешті заговорить українською. Продовження кооперативного хіта It Takes Two від Hazelight Studios отримає офіційний український переклад, і це буде перша гра EA з українською локалізацією. Студія підтвердила це списком мов, який опублікувала в соцмережі X.\n\n🔗 <a href=\"https://itc.ua/ua/novini/ea-prodovzhennya-it-takes-two-ukrayinskoyu/\">ITC.ua</a> · #ігри",
     "kind": "photo",
     "link": "https://itc.ua/ua/novini/ea-prodovzhennya-it-takes-two-ukrayinskoyu/",
     "orig": "Вперше в історії EA: продовження It Takes Two перекладуть українською"
@@ -9070,7 +9043,6 @@
       "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
      ]
     ],
-    "caption": "🎮 <b>Warcraft отримає серіал, а за Halo знімуть повнометражний фільм</b>\n\nSkydance та Xbox готують одразу дві екранізації популярних ігрових франшиз. Всесвіт Warcraft стане основою нового серіалу, тоді як Halo отримає повнометражну кіноверсію. До роботи над обома проєктами планують залучити досвідчених голлівудських продюсерів. Серіал Warcraft продюсуватимуть Джонатан Нолан, Ліза Джой та Афіна Вікхем із Kilter Films.\n\n🔗 <a href=\"https://playua.net/warcraft-otrymaye-serial-a-za-halo-znimut-povnometrazhnyj-film/\">PlayUA</a> · #ігри",
     "kind": "photo",
     "link": "https://playua.net/warcraft-otrymaye-serial-a-za-halo-znimut-povnometrazhnyj-film/",
     "orig": "Warcraft отримає серіал, а за Halo знімуть повнометражний фільм"
@@ -9901,6 +9873,34 @@
     "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
     "orig": "Pokémon Free-To-Play Game Officially Shutting Down in 2027"
    }
+  ],
+  [
+   1797737650.7838464,
+   9290,
+   "🤘",
+   "Wisdom In Chains представили новий трек Stay Right Here",
+   "ThePRP",
+   {
+    "also": [],
+    "caption": "🤘 <b>Wisdom In Chains представили новий трек Stay Right Here</b>\n🎧 Слухати: <a href=\"https://open.spotify.com/search/Wisdom%20In%20Chains%20Stay%20Right%20Here\">Spotify</a> · <a href=\"https://music.youtube.com/search?q=Wisdom%20In%20Chains%20Stay%20Right%20Here\">YouTube Music</a>\n\nТакож вже доступне передзамовлення їхнього нового альбому The Gospel\n\n🔗 <a href=\"https://www.theprp.com/2026/12/19/news/wisdom-in-chains-premiere-new-track-stay-right-here/\">ThePRP</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.theprp.com/2026/12/19/news/wisdom-in-chains-premiere-new-track-stay-right-here/",
+    "orig": "Wisdom In Chains Premiere New Track “Stay Right Here”"
+   }
+  ],
+  [
+   1797737726.8793972,
+   9291,
+   "🎬",
+   "Джастін Тімберлейк не мав права на фінальний монтаж своєї документальної серії",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Джастін Тімберлейк не мав права на фінальний монтаж своєї документальної серії</b>\n\nРежисер Фішер Стівенс заявив, що Джастін Тімберлейк не був задоволений першим переглядом документального серіалу Timberlake на Apple TV. Співак не мав права на фінальний монтаж і хотів видалити певні моменти, проте режисер відмовив. У проєкті обговорюються чутливі теми, зокрема дитяче насильство.\n\n🔗 <a href=\"https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/\">Variety</a> · #кіно_і_серіали #JustinTimberlake #AppleTV",
+    "kind": "photo",
+    "link": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
+    "orig": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10059,9 +10059,9 @@
    1797723130.8309457
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
-   1797649417.920856,
    1797674827.0534098,
-   1797728681.4829538
+   1797728681.4829538,
+   1797737726.8796086
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
    1797658429.883851,
@@ -10122,7 +10122,8 @@
   "music|ThePRP|https://www.theprp.com/feed/": [
    1797654684.718843,
    1797671010.3323834,
-   1797732121.8202245
+   1797732121.8202245,
+   1797737650.784075
   ],
   "software|AIN.ua|https://ain.ua/feed/": [
    1797510686.3449914
@@ -10384,6 +10385,7 @@
   "1c9d47a9794512b7": 1796567619.6190505,
   "1cca09142ff335cc": 1796736688.6807706,
   "1cdc00b086c2c588": 1797008462.3804414,
+  "1ce278a636bd0eda": 1797737726.8795636,
   "1cec9543ffb095bb": 1797440492.8385189,
   "1d1784aa48da61b9": 1797118271.3474016,
   "1d1cf238b47d5aab": 1796576479.841623,
@@ -10882,6 +10884,7 @@
   "591598bc4eca24aa": 1797492692.1357696,
   "596027904ac83326": 1797572087.9319513,
   "598c355f2853b038": 1797010263.7766643,
+  "59b849ba8f293129": 1797737650.7840304,
   "59e64096821433c7": 1797548606.7963145,
   "59eaf5243851b0d3": 1797309080.5735624,
   "59f79a1f0c17df3c": 1796576568.9024422,
@@ -10948,6 +10951,7 @@
   "60c942a3884bb08c": 1797199340.3357913,
   "6113d2f35cfb7b6d": 1796603091.5660024,
   "612895449b6ff48e": 1796873635.5288959,
+  "612ff3846fd30bdd": 1797737510.2285168,
   "614345acdbe74480": 1797525083.0466228,
   "61499953af80ece0": 1796778124.4528692,
   "615bf1d20ece82ba": 1797346973.169401,
@@ -11755,7 +11759,6 @@
   "bf197119616b9aeb": 1797651406.6792672,
   "bf26d317935ee3c1": 1797481950.021408,
   "bf2971c94afe5dfc": 1797091256.4124258,
-  "bf333c8767007958": 1796528022.1074872,
   "bf33acc97bbea1d6": 1796760151.3356295,
   "bf594cf602378a80": 1797384959.0705404,
   "bf6d7345d29d3c49": 1797500175.9537835,
@@ -12028,7 +12031,6 @@
   "e16e61cb5999436d": 1797346883.2620335,
   "e17682f064860c4d": 1797608043.760174,
   "e180258830a99cc6": 1796747460.8794703,
-  "e1c7a91593a4c4be": 1796528114.6988235,
   "e1e523343ab06f49": 1796904330.8492458,
   "e1e835263a741659": 1797671010.3323383,
   "e1f06fbd9455abf7": 1796828458.2609634,
@@ -12060,6 +12062,7 @@
   "e43c0072c33c2240": 1796837660.4791665,
   "e4965ae617654fd5": 1796850055.0421255,
   "e4a3f9f9ba067cbe": 1797341479.385828,
+  "e4adb5ed3112f972": 1797737475.1476645,
   "e4bd25026fc3e12e": 1797719686.0987163,
   "e4be4183d75a596f": 1796970653.3082497,
   "e4c8a61407cbf68b": 1797055333.9780688,
@@ -12260,6 +12263,7 @@
   "fc105bbed308ce37": 1797661983.2400618,
   "fc1ce1e0fbb2d91a": 1797269484.0516255,
   "fc32ad8664481207": 1796911256.4548666,
+  "fcaca55f2fdab642": 1797737475.1476645,
   "fcb3171f0da7876f": 1797321680.0884893,
   "fcc2f8f399decdd4": 1796900673.2765877,
   "fccc5fda76d15d91": 1796601772.945514,
@@ -13499,7 +13503,7 @@
    "Mezha": 2,
    "PC Gamer": 4,
    "PlayUA": 1,
-   "Polygon": 48,
+   "Polygon": 50,
    "Rock Paper Shotgun": 3,
    "The Decoder": 3,
    "ThePRP": 1,
@@ -13541,16 +13545,16 @@
    "SteamDB": 1,
    "Stereogum": 7,
    "The Decoder": 22,
-   "ThePRP": 8,
+   "ThePRP": 9,
    "VGC": 5,
-   "Variety": 33
+   "Variety": 34
   },
   "translators": {
    "DeepL": 38,
    "gemini-flash-latest": 71,
    "gemini-flash-lite-latest": 171,
-   "gemma-4-26b-a4b-it": 95,
-   "gemma-4-31b-it": 177
+   "gemma-4-26b-a4b-it": 96,
+   "gemma-4-31b-it": 178
   },
   "week": "2026-W51"
  },
@@ -16469,7 +16473,6 @@
   ]
  },
  "telegraph": [
-  1797649417.4007893,
   1797652893.5736578,
   1797658509.1669004,
   1797669153.6591966,
@@ -16477,22 +16480,6 @@
   1797719748.9107804
  ],
  "titles": [
-  [
-   1797563045.7058232,
-   "Aaron Taylor-Johnson Learned To “Walk On All Fours” For ‘Werwulf’, “Didn’t Speak A Single Word” For Six Weeks"
-  ],
-  [
-   1797563129.220618,
-   "Led Zeppelin and Stairway To Heaven: A comprehensive breakdown for guitar nerds"
-  ],
-  [
-   1797564734.874557,
-   "‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar"
-  ],
-  [
-   1797564739.7091894,
-   "Donnie Wahlberg Mourns Death Of ‘Blue Bloods’ Makeup Artist Nicole Cerro: “Truly A Special Person”"
-  ],
   [
    1797566710.5760796,
    "What Jeff Beck really thought of Jimi Hendrix, John McLaughlin, the Rolling Stones and Stevie Wonder"
@@ -17204,25 +17191,17 @@
   [
    1797735824.8569152,
    "Pokémon Free-To-Play Game Officially Shutting Down in 2027"
+  ],
+  [
+   1797737650.7840326,
+   "Wisdom In Chains Premiere New Track “Stay Right Here”"
+  ],
+  [
+   1797737726.8795664,
+   "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’"
   ]
  ],
  "titles_uk": [
-  [
-   1797563045.705824,
-   "Аарон Тейлор-Джонсон шість тижнів не розмовляв і ходив на чотирьох заради ролі у Werwulf"
-  ],
-  [
-   1797563129.2206187,
-   "Розбираємо гітарні секрети Stairway To Heaven від Led Zeppelin"
-  ],
-  [
-   1797564734.8745575,
-   "Тімоті Шаламе пожартував про те, що не виграв Оскар, у новому промо SNL"
-  ],
-  [
-   1797564739.70919,
-   "Померла візажистка Blue Bloods Ніколь Серро"
-  ],
   [
    1797566710.5760803,
    "Що Джефф Бек насправді думав про Джимі Хендрікса, Джона Маклафліна, Rolling Stones та Стіві Вандера"
@@ -17934,6 +17913,14 @@
   [
    1797735824.8569162,
    "Pokémon Unite закриється у 2027 році"
+  ],
+  [
+   1797737650.784033,
+   "Wisdom In Chains представили новий трек Stay Right Here"
+  ],
+  [
+   1797737726.8795671,
+   "Джастін Тімберлейк не мав права на фінальний монтаж своєї документальної серії"
   ]
  ],
  "ukrainian": {
