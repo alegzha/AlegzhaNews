@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797748289.2918606
+  }
+ },
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797744839.3609836,
@@ -48,69 +55,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 06:01 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-20 06:36 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-26b-a4b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797055333.9778533,
-   8536,
-   "🤘",
-   "Pioneer Works визнала «грубу помилку» через співпрацю з Palantir",
-   "Stereogum",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://stereogum.com/2536588/pioneer-works-shares-statement-on-grave-misstep-of-palantir-party-as-community-members-protest/news/",
-    "orig": "Pioneer Works Shares Statement On “Grave Misstep” Of Palantir Party As Community Members Protest"
-   }
-  ],
-  [
-   1797055372.806738,
-   8537,
-   "🎮",
-   "Amazon готує екранізацію класичної франшизи ToeJam & Earl",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/amazons-toejam-earl-movie-gets-a-writer-director/",
-    "orig": "Amazon’s ToeJam & Earl Movie Gets a Writer-Director"
-   }
-  ],
-  [
-   1797057138.6833973,
-   8538,
-   "🎮",
-   "Palworld стала безкоштовною у Steam на вихідні",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
-    "orig": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time"
-   }
-  ],
-  [
-   1797057270.2837641,
-   8539,
-   "🎮",
-   "Андерса Вейрганга позбавили 15 очок на турнірі FC Pro Open 27",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/",
-    "orig": "Vejrgang Deducted All Points in FC Pro Open 27 Group Stages"
-   }
-  ],
   [
    1797058921.6429074,
    8540,
@@ -9102,7 +9057,6 @@
    "Digital Foundry",
    {
     "also": [],
-    "caption": "🎮 <b>Огляд Beyerdynamic MMX 100 Wireless: зручна й витривала гарнітура менш ніж за £<a href=\"https://store.steampowered.com/app/3070650/\">90</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/3070650/\">群島物語 - 實習鍊金術士的 90 天之旅</a> — 196,00₴ (−20%)\n📖 <a href=\"https://telegra.ph/Oglyad-Beyerdynamic-MMX-100-Wireless-zruchna-j-vitrivala-garnіtura-mensh-nіzh-za-90-12-19\">Читати повністю українською</a>\n\nЗакрита бездротова гарнітура Beyerdynamic MMX 100 Wireless за £89 / €99 / $150 отримала дизайн дорожчої MMX 130, 40-мм динаміки та вагу 275 г. Пристрій підтримує підключення через 2.4 ГГц, Bluetooth 6.0 і кабель 3.5 мм, а батарея розрахована на 80 годин. З мінусів відзначають баг із автовимкненням і відсутність ПК-софту.\n\n🔗 <a href=\"https://www.digitalfoundry.net/reviews/beyerdynamic-mmx-100-wireless-headset-excellent-comfort-and-durability-for-under-p90\">Digital Foundry</a> · #ігри #Beyerdynamic",
     "kind": "photo",
     "link": "https://www.digitalfoundry.net/reviews/beyerdynamic-mmx-100-wireless-headset-excellent-comfort-and-durability-for-under-p90",
     "orig": "Review: Beyerdynamic MMX 100 Wireless Headset: Excellent Comfort and Durability for Under £90"
@@ -9116,7 +9070,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>GPT-6.3 Astra допомогла відновити доступ до ноутбука, заблокованого BitLocker після скидання BIOS</b>\n\nОдин з розробників повідомив, що за допомогою моделі GPT-6.3 Astra зміг відновити доступ до ноутбука свого друга, який заблокувався після скидання налаштувань BIOS. З його слів, ШІ проаналізував старі оновлення Windows і визначив послідовність із 10 файлів, необхідних для відновлення попереднього стану системи безпеки.\n\n🔗 <a href=\"https://mezha.ua/news/gpt-6-3-astra-vidnovila-dostup-do-noutbuka-zablokovanogo-bitlocker-318423/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/gpt-6-3-astra-vidnovila-dostup-do-noutbuka-zablokovanogo-bitlocker-318423/",
     "orig": "GPT-6.3 Astra допомогла відновити доступ до ноутбука, заблокованого BitLocker після скидання BIOS"
@@ -9957,6 +9910,34 @@
     "link": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
     "orig": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”"
    }
+  ],
+  [
+   1797748548.8757422,
+   9303,
+   "🎬",
+   "Тімоті Шаламе закликав уряд встановити запобіжники для ШІ, щоб «ми всі не померли»",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Тімоті Шаламе закликав уряд встановити запобіжники для ШІ, щоб «ми всі не померли»</b>\n\nПід час фінальних титрів Saturday Night Live, коли до Тімоті Шаламе приєдналися актори з Dune, він скористався можливістю висловитися з важливої теми.\n\n🔗 <a href=\"https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
+    "orig": "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”"
+   }
+  ],
+  [
+   1797748614.1281908,
+   9304,
+   "💾",
+   "Google представила GNM — екосистему параметричних 3D-моделей людини",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Google представила GNM — екосистему параметричних 3D-моделей людини</b>\n\nGoogle представила GNM — екосистему параметричних статистичних моделей людини для комп&#x27;ютерного зору та генеративного ШІ. Проєкт включає високоточну 3D-модель голови GNM Head та інструментарій GNM Prediction. Екосистема має відкритий вихідний код і доступна за ліцензією Apache 2.0 для комерційного та некоммерційного використання.\n\n🔗 <a href=\"https://github.com/google/GNM\">GitHub Trending</a> · #софт #Google #GNM",
+    "kind": "photo",
+    "link": "https://github.com/google/GNM",
+    "orig": "google/GNM"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10097,7 +10078,8 @@
    1797739463.4809084,
    1797742973.440662,
    1797743909.7107697,
-   1797746481.2711062
+   1797746481.2711062,
+   1797748548.8759959
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797683610.2488503
@@ -10199,11 +10181,11 @@
    1797591830.153952
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797661983.240089,
    1797663803.4026766,
    1797665758.48919,
    1797667402.3360085,
-   1797669154.376251
+   1797669154.376251,
+   1797748614.1283476
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797613595.9723282,
@@ -10237,6 +10219,7 @@
   "0110eaacb423d714": 1796924037.180796,
   "0121eedb7bee0f17": 1797004889.023639,
   "0161eb05420e1938": 1797726788.9139812,
+  "017cb2dbd6755957": 1797748548.8759437,
   "01c2c49852cdb78c": 1796684693.4750164,
   "0214d1bea078d8c9": 1797076908.5590107,
   "0214dc314bcd61ba": 1797197458.7821732,
@@ -10636,6 +10619,7 @@
   "3171e715c8ffbdaa": 1796711478.7539184,
   "3195c6ee01451ab3": 1797623395.3618689,
   "31fb5024ddce117a": 1797295176.860466,
+  "3203b1a7de55e0b4": 1797748614.1283062,
   "325043ce4a6919c2": 1796860940.8960285,
   "32717e1e07f2d2a1": 1796785342.876668,
   "32989bcc647fbc30": 1797229942.0560987,
@@ -10859,7 +10843,6 @@
   "4f5c854db18e1c6f": 1796952782.627962,
   "4f7a605d33164aee": 1796835669.3484952,
   "4f84b9a6dd4289e3": 1797211974.4849958,
-  "4f8f2f3fcc9d55a9": 1796538767.472676,
   "4f9803ec1b6c26b0": 1796630509.8538609,
   "4fc1c86782675581": 1797260649.7227652,
   "4fd2cc89ad01d2aa": 1796850227.3639684,
@@ -11273,7 +11256,6 @@
   "7fe90d7f3a83f6d5": 1797265858.4090319,
   "8024c076b355307b": 1797114921.0469792,
   "803fd80c4e418d1a": 1797633509.307758,
-  "807213fdf3b36d21": 1796536968.3021214,
   "8084e4454748dc65": 1797512860.6708486,
   "80b2fe8d64be3a43": 1797179481.143903,
   "80bdaf53f78144de": 1797003054.115037,
@@ -11515,7 +11497,6 @@
   "9b32ba354bb9a96a": 1797202876.8463233,
   "9b4c31fc216955ab": 1797415334.9573076,
   "9b7d703c2b3e4983": 1796972538.982721,
-  "9ba1fb9d96511d0e": 1796538735.3836074,
   "9baffc6c461e51f3": 1797521476.3524296,
   "9beafaa682e5845d": 1797019256.6029534,
   "9bf1c0dc354005f9": 1797633238.7865422,
@@ -11830,7 +11811,6 @@
   "c030a1d96f7a4333": 1797359614.8275898,
   "c06510ca97f4ed87": 1797598701.5241518,
   "c0b49c8204ae02f4": 1797545022.9077282,
-  "c0d8f91af238bf7f": 1796537019.9463058,
   "c0e1dfd395f0168f": 1796846454.394005,
   "c113320623643a54": 1797352379.0770683,
   "c140b0eb369c2187": 1797078662.2869072,
@@ -11924,7 +11904,6 @@
   "ccb8e2ae148d382d": 1797420658.8619552,
   "ccbd23f7e358a10c": 1797206602.1125922,
   "cd0825f4a2430426": 1797003054.115037,
-  "cd301236154d5676": 1796538676.9844854,
   "cdb4babb41337207": 1796596254.5217898,
   "cdbbfedbc6514b99": 1797087654.471236,
   "cdc54b59e3b121fd": 1797125633.950916,
@@ -13579,12 +13558,12 @@
    "Bloomberg": 51,
    "DOU": 1,
    "DOU Gamedev": 6,
-   "Deadline": 81,
+   "Deadline": 82,
    "Digital Foundry": 3,
    "Distorted Sound": 5,
    "Eurogamer": 10,
    "GamesIndustry.biz": 6,
-   "GitHub Trending": 22,
+   "GitHub Trending": 23,
    "Hugging Face": 5,
    "IGN": 17,
    "ITC.ua": 48,
@@ -13615,7 +13594,7 @@
    "DeepL": 38,
    "gemini-flash-latest": 71,
    "gemini-flash-lite-latest": 180,
-   "gemma-4-26b-a4b-it": 98,
+   "gemma-4-26b-a4b-it": 100,
    "gemma-4-31b-it": 180
   },
   "week": "2026-W51"
@@ -13945,11 +13924,6 @@
    0,
    "",
    1797600684.2338383
-  ],
-  "q:ai is mandatory": [
-   0,
-   "",
-   1797573693.823345
   ],
   "q:ai pilled": [
    0,
@@ -14471,16 +14445,6 @@
    "DMZ",
    1796205681.9571238
   ],
-  "q:don't pander": [
-   0,
-   "",
-   1797573768.1156833
-  ],
-  "q:don't pander to them'": [
-   0,
-   "",
-   1797573767.6420949
-  ],
   "q:doom": [
    379720,
    "DOOM",
@@ -14585,11 +14549,6 @@
    4760650,
    "Embargo",
    1795613575.2611945
-  ],
-  "q:employees 'ai": [
-   0,
-   "",
-   1797573699.2461305
   ],
   "q:eve online": [
    8500,
@@ -14970,26 +14929,6 @@
    3814680,
    "Huntsman",
    1796225486.544252
-  ],
-  "q:i don": [
-   0,
-   "",
-   1797573765.706804
-  ],
-  "q:i don't": [
-   0,
-   "",
-   1797573767.1471317
-  ],
-  "q:i don't pander": [
-   0,
-   "",
-   1797573766.6612258
-  ],
-  "q:i don't pander to them'": [
-   0,
-   "",
-   1797573766.1843648
   ],
   "q:if steam": [
    0,
@@ -15531,40 +15470,10 @@
    "Palworld",
    1797429689.9306319
   ],
-  "q:pander": [
-   0,
-   "",
-   1797573769.064294
-  ],
-  "q:pander to them'": [
-   0,
-   "",
-   1797573768.5934887
-  ],
   "q:paradox interactive": [
    0,
    "",
    1797593485.8377256
-  ],
-  "q:paradox reportedly": [
-   0,
-   "",
-   1797573695.7599647
-  ],
-  "q:paradox reportedly tells": [
-   0,
-   "",
-   1797573695.288586
-  ],
-  "q:paradox reportedly tells employees": [
-   0,
-   "",
-   1797573694.8095171
-  ],
-  "q:paradox reportedly tells employees 'ai": [
-   0,
-   "",
-   1797573694.3125534
   ],
   "q:path of exile 2": [
    2694490,
@@ -15781,26 +15690,6 @@
    "",
    1797692498.5834086
   ],
-  "q:reportedly": [
-   0,
-   "",
-   1797573697.8128307
-  ],
-  "q:reportedly tells": [
-   0,
-   "",
-   1797573697.3349683
-  ],
-  "q:reportedly tells employees": [
-   0,
-   "",
-   1797573696.856216
-  ],
-  "q:reportedly tells employees 'ai": [
-   0,
-   "",
-   1797573696.3707466
-  ],
   "q:reshine": [
    4253570,
    "Reshine",
@@ -15851,26 +15740,6 @@
    "",
    1797602498.7318347
   ],
-  "q:rgg boss masayoshi": [
-   0,
-   "",
-   1797573771.0095646
-  ],
-  "q:rgg boss masayoshi yokoyama": [
-   0,
-   "",
-   1797573770.5185084
-  ],
-  "q:rgg boss masayoshi yokoyama sparks": [
-   0,
-   "",
-   1797573770.0258572
-  ],
-  "q:rgg boss masayoshi yokoyama sparks backlash": [
-   0,
-   "",
-   1797573769.5379832
-  ],
   "q:rgg studio": [
    0,
    "",
@@ -15910,26 +15779,6 @@
    0,
    "",
    1797575549.7983687
-  ],
-  "q:rockstar teams": [
-   0,
-   "",
-   1797575486.3416195
-  ],
-  "q:rockstar teams up": [
-   0,
-   "",
-   1797575485.8570337
-  ],
-  "q:rockstar teams up with": [
-   0,
-   "",
-   1797575485.37369
-  ],
-  "q:rockstar teams up with sideshow": [
-   0,
-   "",
-   1797575484.8663855
   ],
   "q:role's new": [
    0,
@@ -16201,36 +16050,6 @@
    "Tabletop Simulator",
    1796564113.5744703
   ],
-  "q:teams up": [
-   0,
-   "",
-   1797575488.2850668
-  ],
-  "q:teams up with": [
-   0,
-   "",
-   1797575487.8011684
-  ],
-  "q:teams up with sideshow": [
-   0,
-   "",
-   1797575487.3188353
-  ],
-  "q:teams up with sideshow for gta": [
-   0,
-   "",
-   1797575486.8245597
-  ],
-  "q:tells employees": [
-   0,
-   "",
-   1797573698.768304
-  ],
-  "q:tells employees 'ai": [
-   0,
-   "",
-   1797573698.292318
-  ],
   "q:the odyssey": [
    516560,
    "The Odyssey",
@@ -16305,26 +16124,6 @@
    0,
    "",
    1797696083.9606473
-  ],
-  "q:up with": [
-   0,
-   "",
-   1797575490.3341417
-  ],
-  "q:up with sideshow": [
-   0,
-   "",
-   1797575489.8208323
-  ],
-  "q:up with sideshow for gta": [
-   0,
-   "",
-   1797575489.329213
-  ],
-  "q:up with sideshow for gta 6": [
-   0,
-   "",
-   1797575488.8452618
   ],
   "q:vampire party": [
    5711280,
@@ -16541,22 +16340,6 @@
   1797741124.0969875
  ],
  "titles": [
-  [
-   1797573763.7121224,
-   "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy"
-  ],
-  [
-   1797574042.084522,
-   "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans"
-  ],
-  [
-   1797575547.811461,
-   "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open"
-  ],
-  [
-   1797575557.2033331,
-   "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December"
-  ],
   [
    1797577391.814398,
    "AXL ROSE's Representative Explains Sydney Fan Altercation: A 'Physical Boundary Was Crossed'"
@@ -17264,25 +17047,17 @@
   [
    1797746481.2710695,
    "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”"
+  ],
+  [
+   1797748548.8759453,
+   "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”"
+  ],
+  [
+   1797748614.1283073,
+   "google/GNM"
   ]
  ],
  "titles_uk": [
-  [
-   1797573763.7121232,
-   "Paradox зобов'язала співробітників використовувати ШІ після скандалу з Crusader Kings 3"
-  ],
-  [
-   1797574042.0845225,
-   "«Я не підлаштовуюся під них» — керівник RGG Масайоші Йокояма викликав хвилю обурення своїми коментарями щодо прихильниць якудзи"
-  ],
-  [
-   1797575547.8114622,
-   "Rockstar та Sideshow випустять колекційні предмети до GTA 6 — відкрито список реєстрації"
-  ],
-  [
-   1797575557.2033339,
-   "У Roblox повертається святкова подія Giftsplosion із безплатними речами"
-  ],
   [
    1797577391.8143988,
    "Представник AXL ROSE пояснив конфликт із фанатом у Сіднеї порушенням особистих кордонів"
@@ -17990,6 +17765,14 @@
   [
    1797746481.27107,
    "Майкл Че розіграв Коліна Джоста під час фінального Weekend Update у SNL"
+  ],
+  [
+   1797748548.875946,
+   "Тімоті Шаламе закликав уряд встановити запобіжники для ШІ, щоб «ми всі не померли»"
+  ],
+  [
+   1797748614.1283083,
+   "Google представила GNM — екосистему параметричних 3D-моделей людини"
   ]
  ],
  "ukrainian": {
