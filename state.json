@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797753680.7540796
+  }
+ },
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797751975.914951,
@@ -48,56 +55,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 07:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-20 08:04 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemini-flash-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797060887.6870782,
-   8543,
-   "🎬",
-   "Рецензія на Bad Day: Кемерон Діаз не витягнула хаотичну комедію Netflix",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993/",
-    "orig": "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy"
-   }
-  ],
-  [
-   1797062521.8253531,
-   8544,
-   "💾",
-   "GPT-6.3 Astra",
-   "Product Hunt",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.producthunt.com/products/openai",
-    "orig": "GPT-6.3 Astra"
-   }
-  ],
-  [
-   1797062559.085857,
-   8545,
-   "🎬",
-   "Режисер фільму Musk назвав Ілона Маска «перевертнем» через спробу відхреститися від MAGA",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/musk-documentary-director-alex-gibney-interview-1237248754/",
-    "orig": "‘Musk’ Director Alex Gibney On Elon’s Attempt To Deny He Was Ever MAGA: “He’s A Shape Shifter, He’s A Trickster”"
-   }
-  ],
   [
    1797064370.5650802,
    8546,
@@ -9089,7 +9057,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>Microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ШІ</b>\n\nMicrosoft планує захистити свої ключові продукти та сервіси за допомогою постквантових криптографічних методів до кінця 2027 року. Раніше компанія розраховувала завершити цей перехід до 2029-го. Прискорення пов&#x27;язане з побоюваннями, що розвиток ШІ може допомогти зловмисникам зламувати сучасні системи шифрування.\n\n🔗 <a href=\"https://mezha.ua/news/microsoft-priskorit-perehid-na-postkvantove-shifruvannya-cherez-shi-ataki-318426/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/microsoft-priskorit-perehid-na-postkvantove-shifruvannya-cherez-shi-ataki-318426/",
     "orig": "Microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ШІ"
@@ -9103,7 +9070,6 @@
    "PlayUA",
    {
     "also": [],
-    "caption": "🎮 <b>Чому Сонік — найкраща гра для аутистів? (Rendaros UA)</b>\n\n🔗 <a href=\"https://playua.net/chomu-sonik-najkrashha-gra-dlya-autystiv-rendaros-ua/\">PlayUA</a> · #ігри",
     "kind": "photo",
     "link": "https://playua.net/chomu-sonik-najkrashha-gra-dlya-autystiv-rendaros-ua/",
     "orig": "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
@@ -9944,6 +9910,34 @@
     "link": "https://github.com/HiveForensics-AI/knolo-core",
     "orig": "HiveForensics-AI/knolo-core"
    }
+  ],
+  [
+   1797753857.1337118,
+   9309,
+   "🎬",
+   "Тімоті Шаламе закликав обмежити ШІ під час емоційної промови на SNL",
+   "IndieWire",
+   {
+    "also": [],
+    "caption": "🎬 <b>Тімоті Шаламе закликав обмежити ШІ під час емоційної промови на SNL</b>\n\nЗірка Dune: Part Three учетверте став ведучим Saturday Night Live та присвятив свій виступ критиці штучного інтелекту.\n\n🔗 <a href=\"https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/\">IndieWire</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/",
+    "orig": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’"
+   }
+  ],
+  [
+   1797753876.588756,
+   9310,
+   "💾",
+   "antirez представив DwarfStar для запуску великих ШІ-моделей на споживчому залізі",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>antirez представив DwarfStar для запуску великих ШІ-моделей на споживчому залізі</b>\n\nDwarfStar — це компактний нативний рушій інференсу, оптимізований під роботу з моделями DeepSeek V4, Mistral, GLM та Qwen на Metal, CUDA й ROCm. Проєкт використовує напрацювання й формати екосистеми llama.cpp. Його мета — забезпечити роботу відкритих нейромереж на ноутбуках із 128 ГБ пам&#x27;яті та споживчих робочих станціях.\n\n🔗 <a href=\"https://github.com/antirez/ds4\">GitHub Trending</a> · #софт #DeepSeek",
+    "kind": "photo",
+    "link": "https://github.com/antirez/ds4",
+    "orig": "antirez/ds4"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10091,9 +10085,7 @@
    1797683610.2488503
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
-   1797570205.7023551,
-   1797571976.260824,
-   1797654690.6137457
+   1797753857.133997
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1797667298.5204618
@@ -10187,12 +10179,11 @@
    1797591830.153952
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797665758.48919,
-   1797667402.3360085,
    1797669154.376251,
    1797748614.1283476,
    1797750269.1120012,
-   1797751974.3673248
+   1797751974.3673248,
+   1797753876.5890393
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797613595.9723282,
@@ -10473,7 +10464,6 @@
   "20937c809864f692": 1797224560.3647418,
   "20aa4d4474bbabfa": 1797471633.240105,
   "20b52029e3604190": 1796744150.9644902,
-  "20fc308d6051a9cc": 1796543409.2515674,
   "2101807c02b81d43": 1797215567.2068713,
   "211175d1e11c456d": 1797318079.6680894,
   "211a1e41d111e70a": 1797138120.5397663,
@@ -10508,7 +10498,6 @@
   "2445e57c922bd73d": 1797022889.2178588,
   "247a937b0eb81b63": 1797041294.591402,
   "248779ac849e0087": 1797440484.121827,
-  "24a6e44e4112d445": 1796544103.2169297,
   "256e5b71d928ce91": 1797683610.2488074,
   "256f9303abdb6dcb": 1797462363.4101126,
   "2595c86262305356": 1797298306.0289874,
@@ -10790,6 +10779,7 @@
   "477361028624db29": 1797649289.3279827,
   "4777bae5ea9b20e7": 1797467538.664805,
   "478ef434c3878d22": 1797293026.1524913,
+  "4794ac2497e33efa": 1797753701.2521675,
   "47a34ec862d5a00c": 1797613595.9722922,
   "47c3357710a3916b": 1796614331.6456976,
   "4826f21b55ba746c": 1797505254.5093272,
@@ -10952,6 +10942,7 @@
   "5adcdf7e6eefe9c6": 1797332897.1994112,
   "5af096ce7060882b": 1797355867.7189624,
   "5b204e06c4aea062": 1797494659.482969,
+  "5b3937b8361e9010": 1797753876.5889952,
   "5b3d3230d8d1af62": 1796688146.7715275,
   "5b4da393c00d1833": 1796806853.54604,
   "5b56b2cb23925f0d": 1796927455.00093,
@@ -11707,6 +11698,7 @@
   "b138a4640b0ed78f": 1797400944.7590547,
   "b154d2d727d2e757": 1797035481.5235972,
   "b168e981e5e4c05e": 1797395483.3093116,
+  "b1b822374988a7c3": 1797753857.1339517,
   "b1b9567fcd4f9418": 1797336088.298908,
   "b1d98399cc37419b": 1796974354.7113867,
   "b25313b76cf1c9c3": 1797719539.907492,
@@ -13570,11 +13562,11 @@
    "Distorted Sound": 5,
    "Eurogamer": 10,
    "GamesIndustry.biz": 6,
-   "GitHub Trending": 25,
+   "GitHub Trending": 26,
    "Hugging Face": 5,
    "IGN": 18,
    "ITC.ua": 48,
-   "IndieWire": 13,
+   "IndieWire": 14,
    "Insider Gaming": 18,
    "Kerrang!": 4,
    "Lambgoat": 18,
@@ -13599,7 +13591,7 @@
   },
   "translators": {
    "DeepL": 38,
-   "gemini-flash-latest": 71,
+   "gemini-flash-latest": 73,
    "gemini-flash-lite-latest": 184,
    "gemma-4-26b-a4b-it": 101,
    "gemma-4-31b-it": 180
@@ -16380,18 +16372,6 @@
  ],
  "titles": [
   [
-   1797579179.6921647,
-   "commaai/openpilot"
-  ],
-  [
-   1797580921.2397466,
-   "Anthropic відкрила каталог із сотнями біологічних гіпотез ШІ: за їх перевірку обіцяють до $100 млн"
-  ],
-  [
-   1797580923.7684946,
-   "Anthropic запустила нові голосові функції у Claude: що змінилося"
-  ],
-  [
    1797582713.0004046,
    "UK rockers Tax The Heat call it quits after frustrating year. \"We have tried to make some magic happen but have continuously been greeted by a shut door\""
   ],
@@ -17098,21 +17078,17 @@
   [
    1797751974.3672798,
    "HiveForensics-AI/knolo-core"
+  ],
+  [
+   1797753857.1339533,
+   "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’"
+  ],
+  [
+   1797753876.5889971,
+   "antirez/ds4"
   ]
  ],
  "titles_uk": [
-  [
-   1797579179.6921651,
-   "openpilot — операційна система для робототехніки"
-  ],
-  [
-   1797580921.2397473,
-   "Anthropic відкрила каталог із сотнями біологічних гіпотез ШІ: за їх перевірку обіцяють до $100 млн"
-  ],
-  [
-   1797580923.7684956,
-   "Anthropic запустила нові голосові функції у Claude: що змінилося"
-  ],
   [
    1797582713.0004053,
    "Британський рок-гурт Tax The Heat оголосив про розпад"
@@ -17820,6 +17796,14 @@
   [
    1797751974.3672812,
    "Вийшов оновлений фреймворк Knolo для обміну знаннями між ШІ-агентами"
+  ],
+  [
+   1797753857.133954,
+   "Тімоті Шаламе закликав обмежити ШІ під час емоційної промови на SNL"
+  ],
+  [
+   1797753876.588998,
+   "antirez представив DwarfStar для запуску великих ШІ-моделей на споживчому залізі"
   ]
  ],
  "ukrainian": {
@@ -20420,7 +20404,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797750277.2600877,
+  "last_check": 1797753885.0997298,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
