@@ -1,5 +1,24 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797741115.1761348
+  },
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → 404 Client Error: Not Found for url: https://distortedsoundmag.com/feed/",
+   "label": "Джерело «Distorted Sound» не працює",
+   "sent": 0,
+   "since": 1797741093.183452
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797741093.7045002
+  }
+ },
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797737728.5174441,
@@ -48,36 +67,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 04:04 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-20 04:33 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 3
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797050016.2491577,
-   8531,
-   "🎬",
-   "Hulu скасував пілот серіалу за мотивами The Cable Guy",
-   "Variety",
-   {
-    "also": [
-     [
-      "Deadline",
-      "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
-    "orig": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)"
-   }
-  ],
   [
    1797051689.3414178,
    8532,
@@ -9056,7 +9056,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>Китайський політик Ван застерігає від безконтрольного розвитку штучного інтелекту та конкуренції</b>\n\nМіністр закордонних справ Китаю Ван І висловив застереження щодо неконтрольованого розвитку штучного інтелекту та конкуренції в цій сфері, а також закликав до посилення міжнародних запобіжних заходів для усунення ризиків, пов’язаних із цією технологією.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition\">Bloomberg</a> · #ШІ",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
     "orig": "China’s Wang Warns Against Unchecked AI Development, Competition"
@@ -9070,7 +9069,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🎮 <b>Найпопулярніші ігри Steam 2026 року</b>\n\n2026 рік добігає кінця, великих ігрових релізів вже не буде, тож можна починати підбивати підсумки. Як зазвичай, пропонуємо подивитися, які ігри зібрали найбільшу аудиторію Steam цього року, тобто стали найпопулярнішими серед ПК гравців\n\n🔗 <a href=\"https://mezha.ua/articles/naypopulyarnishi-igri-steam-2026-roku-318368/\">Mezha</a> · #ігри",
     "kind": "photo",
     "link": "https://mezha.ua/articles/naypopulyarnishi-igri-steam-2026-roku-318368/",
     "orig": "Найпопулярніші ігри Steam 2026 року"
@@ -9901,6 +9899,34 @@
     "link": "https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127/",
     "orig": "Caleb Hearon Wants Actors To Stop Getting “Psychotic Paychecks,” Urges Studios To Be “More Generous” With Crew “Or It Will All Die”"
    }
+  ],
+  [
+   1797741124.4174275,
+   9294,
+   "🎬",
+   "Хлоя Грейс Морец воює з гремліном у маловідомому горор-фільмі Shadow in the Cloud",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Хлоя Грейс Морец воює з гремліном у маловідомому горор-фільмі Shadow in the Cloud</b>\n📖 <a href=\"https://telegra.ph/Hloya-Grejs-Morec-voyuye-z-gremlіnom-u-malovіdomomu-goror-fіlmі-Shadow-in-the-Cloud-12-20\">Читати повністю українською</a>\n\nФільм Shadow in the Cloud 2020 року з Хлоєю Грейс Морец у головній ролі розповідає про капітана Мод Гарретт, яка на борту бомбардувальника B-17 під час Другої світової війни змушена протистояти не лише ворогам, а й монструозному гремліну. Стрічка режисерки Розанни Лінґ отримала якісні рецензії, але залишилася непоміченою через пандемію.\n\n🔗 <a href=\"https://www.slashfilm.com/2347917/chloe-grace-moretz-2020-horror-movie-shadow-in-the-cloud/\">/Film</a> · #кіно_і_серіали #ShadowInTheCloud",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2347917/chloe-grace-moretz-2020-horror-movie-shadow-in-the-cloud/",
+    "orig": "Chloë Grace Moretz's 2020 Horror Movie With A Bonkers Premise Flew Under The Radar"
+   }
+  ],
+  [
+   1797741218.6478314,
+   9295,
+   "🤘",
+   "Гедді Лі з Rush назвав гурт Angine de Poitrine неймовірним",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Гедді Лі з Rush назвав гурт Angine de Poitrine неймовірним</b>\n\nВокаліст Rush Гедді Лі високо оцінив канадський мат-рок-дует Angine de Poitrine, назвавши їхню творчість захопливою та унікальною. Також музиканти розповіли про успіх свого туру та майбутні концерти.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/i-think-theyre-great-i-love-them-rush-star-geddy-lee-is-addicted-to-fellow-canadians-angine-de-poitrine\">Metal Hammer (Louder)</a> · #музика #Rush #AngineDePoitrine",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/i-think-theyre-great-i-love-them-rush-star-geddy-lee-is-addicted-to-fellow-canadians-angine-de-poitrine",
+    "orig": "Rush star Geddy Lee is addicted to fellow Canadians Angine de Poitrine"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10018,12 +10044,12 @@
    1797588193.314712
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1797652893.9194021,
    1797685609.996234,
    1797688965.286792,
    1797689103.6058376,
    1797719749.2729843,
-   1797721356.367976
+   1797721356.367976,
+   1797741124.4176378
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797458579.392129,
@@ -10094,7 +10120,8 @@
   "music|Metal Hammer (Louder)|https://www.loudersound.com/feeds/all": [
    1797658509.6693168,
    1797723188.4745245,
-   1797739423.9001796
+   1797739423.9001796,
+   1797741218.6480455
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1797652883.3001213
@@ -11049,6 +11076,7 @@
   "6bf45c962188fac8": 1797514318.2433436,
   "6c0372989393d4e9": 1797456673.6232755,
   "6c0f58b0c58573d4": 1797039156.970004,
+  "6c1480285361e22c": 1797741124.4176002,
   "6c2d893f77142bb4": 1797597060.2514174,
   "6c526cc04f313e7e": 1797328939.2227712,
   "6c5ab70ed5b22cf7": 1796704221.4454904,
@@ -11457,7 +11485,6 @@
   "9bf737da36339115": 1797276652.4849148,
   "9bf76568d3a9a3c7": 1797501798.1635754,
   "9bf93eea8314bedd": 1797456652.8519583,
-  "9bfa3fe2d0ae0123": 1796531545.3187969,
   "9c12f37111e00922": 1797075057.219737,
   "9c1756b8f763e3fd": 1797458481.9112427,
   "9c1b850d935da79e": 1796751299.8557625,
@@ -12272,6 +12299,7 @@
   "fe517e5430fda057": 1797528658.3613665,
   "fe7b6a9292719fc8": 1797031881.753613,
   "fef351dbbd381cda": 1796857560.334365,
+  "ff0778a30586a19a": 1797741218.6479967,
   "ff506e855d38b93a": 1796651275.6727355,
   "ff6255440399efa7": 1797226443.0179548,
   "ff63c7d37f72bdf2": 1797323482.508524,
@@ -13507,7 +13535,7 @@
    "Variety": 25
   },
   "sources": {
-   "/Film": 25,
+   "/Film": 26,
    "AIN.ua": 9,
    "Blabbermouth": 15,
    "Bloomberg": 51,
@@ -13527,7 +13555,7 @@
    "Kerrang!": 4,
    "Lambgoat": 18,
    "Loudwire": 4,
-   "Metal Hammer (Louder)": 27,
+   "Metal Hammer (Louder)": 28,
    "Metal Injection": 1,
    "Mezha": 49,
    "Neformat": 8,
@@ -13548,7 +13576,7 @@
   "translators": {
    "DeepL": 38,
    "gemini-flash-latest": 71,
-   "gemini-flash-lite-latest": 171,
+   "gemini-flash-lite-latest": 174,
    "gemma-4-26b-a4b-it": 97,
    "gemma-4-31b-it": 179
   },
@@ -16469,21 +16497,13 @@
   ]
  },
  "telegraph": [
-  1797652893.5736578,
   1797658509.1669004,
   1797669153.6591966,
   1797687180.9895926,
-  1797719748.9107804
+  1797719748.9107804,
+  1797741124.0969875
  ],
  "titles": [
-  [
-   1797566710.5760796,
-   "What Jeff Beck really thought of Jimi Hendrix, John McLaughlin, the Rolling Stones and Stevie Wonder"
-  ],
-  [
-   1797566752.575404,
-   "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’"
-  ],
   [
    1797568502.711791,
    "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’"
@@ -17203,17 +17223,17 @@
   [
    1797739463.4808724,
    "Caleb Hearon Wants Actors To Stop Getting “Psychotic Paychecks,” Urges Studios To Be “More Generous” With Crew “Or It Will All Die”"
+  ],
+  [
+   1797741124.417602,
+   "Chloë Grace Moretz's 2020 Horror Movie With A Bonkers Premise Flew Under The Radar"
+  ],
+  [
+   1797741218.647999,
+   "Rush star Geddy Lee is addicted to fellow Canadians Angine de Poitrine"
   ]
  ],
  "titles_uk": [
-  [
-   1797566710.5760803,
-   "Що Джефф Бек насправді думав про Джимі Хендрікса, Джона Маклафліна, Rolling Stones та Стіві Вандера"
-  ],
-  [
-   1797566752.5754046,
-   "Джастін Тімберлейк про розповідь Брітні Спірс про аборт у мемуарах"
-  ],
   [
    1797568502.7117915,
    "Хто вижив у \"Avengers: Doomsday\" та готується до \"Secret Wars\""
@@ -17933,6 +17953,14 @@
   [
    1797739463.4808736,
    "Калеб Хірон закликав студії платити більше технічному персоналу замість зірок"
+  ],
+  [
+   1797741124.4176028,
+   "Хлоя Грейс Морец воює з гремліном у маловідомому горор-фільмі Shadow in the Cloud"
+  ],
+  [
+   1797741218.648,
+   "Гедді Лі з Rush назвав гурт Angine de Poitrine неймовірним"
   ]
  ],
  "ukrainian": {
