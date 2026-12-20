@@ -1,10 +1,16 @@
 {
  "alerts": {
-  "src:music|ThePRP|https://www.theprp.com/feed/": {
-   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ThePRP» не працює",
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
    "sent": 0,
-   "since": 1797794653.3881366
+   "since": 1797795098.5345244
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797795077.1252427
   }
  },
  "daily_digest_date": "2026-12-20",
@@ -11129,7 +11135,6 @@
   "72c5de9fc3469bf9": 1797080456.3669481,
   "72c7913b00e56260": 1796815856.5000846,
   "72cb62dbf198454b": 1797262447.2937286,
-  "72ec8b8b26b9d6f9": 1796585453.852829,
   "73284e569ad00af3": 1797751892.5772974,
   "734c17ea0124fd51": 1797339667.2690547,
   "734cc6f42474081a": 1797438657.576743,
@@ -12755,7 +12760,7 @@
   ],
   "artists_checked": 1797784293.4243743,
   "blocked_until": 1797782709.4740653,
-  "cursor": 35,
+  "cursor": 45,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -16245,10 +16250,6 @@
  ],
  "titles": [
   [
-   1797622281.7099524,
-   "Користувачам Windows 11 може знадобитися перевстановлення ОС, щоб позбутися проблем з оновленням – Microsoft"
-  ],
-  [
    1797623395.3618703,
    "ШІ-колонка OpenAI дебютує навесні 2027 року й коштуватиме понад $300 – ЗМІ"
   ],
@@ -16926,10 +16927,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1797622281.7099535,
-   "Користувачам Windows 11 може знадобитися перевстановлення ОС, щоб позбутися проблем з оновленням – Microsoft"
-  ],
   [
    1797623395.361871,
    "ШІ-колонка OpenAI дебютує навесні 2027 року й коштуватиме понад $300 – ЗМІ"
@@ -20198,7 +20195,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797791597.1145604,
+  "last_check": 1797795105.7508764,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
