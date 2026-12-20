@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|ThePRP|https://www.theprp.com/feed/": {
-   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ThePRP» не працює",
-   "sent": 0,
-   "since": 1797802293.337097
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797800679.72382,
@@ -56,43 +49,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 21:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "at": "2026-12-20 22:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemma-4-26b-a4b-it": 3
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797112884.9368317,
-   8583,
-   "🎬",
-   "Розі О'Доннелл повернулася жити до США після переїзду в Ірландію",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/",
-    "orig": "Rosie O’Donnell Returns To United States After Irish Interlude: “I’m Back And I’m Staying”"
-   }
-  ],
-  [
-   1797112898.5610254,
-   8584,
-   "🎮",
-   "Сценарист Final Fantasy Tactics розповів про політичні теми у Lost Order",
-   "Rock Paper Shotgun",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
-    "orig": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\""
-   }
-  ],
   [
    1797114846.334166,
    8585,
@@ -9045,7 +9012,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/4115450/\">Phantom Blade Zero</a> отримає фізичне видання на PS5 у 2027 році</b>\n🕹 <a href=\"https://store.steampowered.com/app/4115450/\">Phantom Blade Zero</a> — 2 249,00₴\n\nS-Game підтвердили вихід Phantom Blade Zero на дисках для PS5 у 2027 році. Буде доступно три версії: Standard за $59.99, Deluxe за $69.99 та Ultimate зі SteelBook. Усі видання міститимуть реальний диск, а не лише код активації.\n\n🔗 <a href=\"https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/\">Polygon</a> · #ігри #PhantomBladeZero #SGame",
     "kind": "photo",
     "link": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
     "orig": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027"
@@ -9059,7 +9025,6 @@
    "ThePRP",
    {
     "also": [],
-    "caption": "🤘 <b>Gallows натякають на повернення у березні</b>\n\nГурт Gallows підтвердив анонс, що відбудеться 17 березня, після появи загадкової реклами в Лондоні. Фанати припускають можливе возз&#x27;єднання з колишнім фронтменом Френком Картером, який незабаром залишить Sex Pistols.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/19/news/gallows-are-once-again-teasing-an-apparent-comeback-for-march/\">ThePRP</a> · #музика #Gallows",
     "kind": "photo",
     "link": "https://www.theprp.com/2026/12/19/news/gallows-are-once-again-teasing-an-apparent-comeback-for-march/",
     "orig": "Gallows Are Once Again Teasing An Apparent Comeback For March"
@@ -9073,7 +9038,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>All Out War скасували виступ на This Is Hardcore через сімейні обставини</b>\n\nГурт All Out War повідомив у Instagram про скасування свого виступу на фестивалі This Is Hardcore через медичну надзвичайну ситуацію в родині. Музиканти сподіваються повернутися до заходу у 2027 році.\n\n🔗 <a href=\"https://lambgoat.com/news/56443/all-out-war-cancel-this-is-hardcore-appearance-due-to-family-medical-emergency/\">Lambgoat</a> · #музика #AllOutWar #ThisIsHardcore",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56443/all-out-war-cancel-this-is-hardcore-appearance-due-to-family-medical-emergency/",
     "orig": "All Out War cancel This Is Hardcore appearance due to family medical emergency"
@@ -9905,6 +9869,48 @@
     "link": "https://mezha.ua/news/42-saytiv-zavantazhuyut-trekeri-navit-pislya-vidmovi-koristuvachiv-vid-cookie-318443/",
     "orig": "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження"
    }
+  ],
+  [
+   1797804116.973756,
+   9346,
+   "🎮",
+   "Epic Games заборонить використовувати свій контент для навчання ШІ",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Epic Games заборонить використовувати свій контент для навчання ШІ</b>\n\nEpic Games оновлює умови використання, які набудуть чинності 21 січня 2027 року. Нові правила забороняють використовувати код та контент компанії як вхідні дані для будь-яких програм генеративного ШІ. Це викликало дискусії, оскільки сама компанія та її CEO Тім Суїні активно впроваджують ШІ у свої продукти.\n\n🔗 <a href=\"https://www.polygon.com/epic-games-terms-of-service-update-ai-training/\">Polygon</a> · #ігри #EpicGames",
+    "kind": "photo",
+    "link": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+    "orig": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist"
+   }
+  ],
+  [
+   1797804194.2204075,
+   9347,
+   "🎬",
+   "Тімоті Шаламе закликав запровадити правила для ШІ, а політики США підтримали його ініціативу",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Тімоті Шаламе закликав запровадити правила для ШІ, а політики США підтримали його ініціативу</b>\n\nПід час виступу на SNL Тімоті Шаламе закликав уряд запровадити правила для ШІ. Його слова підтримали американські сенатори та представники Конгресу, зокрема Елізабет Воррен і Чак Шумер. Політики наголошують на необхідності термінового регулювання технології для уникнення ризиків.\n\n🔗 <a href=\"https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/\">Deadline</a> · #кіно_і_серіали #SNL",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/",
+    "orig": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”"
+   }
+  ],
+  [
+   1797804337.3516712,
+   9348,
+   "🎬",
+   "Avengers: Doomsday б'є касові рекорди та встановлює нові межі",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Avengers: Doomsday б&#x27;є касові рекорди та встановлює нові межі</b>\n\nAvengers: Doomsday від Disney та Marvel Studios мав усі шанси побити рекорди завдяки поєднанню Avengers, Fantastic Four, Thunderbolts та X-Men у війні мультивсесвіту проти Dr. Doom. Ось актуальні показники, які ми будемо оновлювати.\n\n🔗 <a href=\"https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+    "orig": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10002,12 +10008,12 @@
    1797780684.9963424
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1797694435.0191329,
    1797730434.2000608,
    1797730512.9075346,
    1797735824.8569553,
    1797771754.0697577,
-   1797773552.633841
+   1797773552.633841,
+   1797804116.974012
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797717954.0710237,
@@ -10035,9 +10041,6 @@
    1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797665622.7534685,
-   1797674988.267432,
-   1797717685.4723504,
    1797725145.44486,
    1797725148.5913172,
    1797726884.1747408,
@@ -10046,7 +10049,9 @@
    1797742973.440662,
    1797743909.7107697,
    1797746481.2711062,
-   1797748548.8759959
+   1797748548.8759959,
+   1797804194.220654,
+   1797804337.3519268
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797683610.2488503
@@ -10389,7 +10394,6 @@
   "1c0a3cf1b57bd78c": 1797307503.5296695,
   "1c1ae8602d3ed7a9": 1796904337.8787792,
   "1c44d92cb58afae1": 1797026904.4172626,
-  "1c4d1b71c780f254": 1796592849.6290689,
   "1c8b365e23469c7d": 1796967159.6358273,
   "1c9581938ac0df88": 1797634939.7447317,
   "1cca09142ff335cc": 1796736688.6807706,
@@ -10590,6 +10594,7 @@
   "32a1d8c5de00442d": 1797219070.8686395,
   "333653ce1df1ec31": 1797158033.194282,
   "33662e6284fb3faf": 1796650260.566094,
+  "33665656f8f373e5": 1797804057.37727,
   "338c5bbdf532a0af": 1796731591.6084967,
   "3397a02b1225d493": 1797535860.0579023,
   "33a26992b9d91530": 1797422493.8679144,
@@ -10686,6 +10691,7 @@
   "3f7ce9c2e8b5402f": 1797071526.2248793,
   "3fcf8f4726f6497a": 1796826747.7654128,
   "4006d10608100a50": 1796614260.2743967,
+  "4031a9daa95b9e3a": 1797804076.0858648,
   "4031b758c5289baf": 1796891634.8988104,
   "405801d3c1fa8d39": 1797498099.755789,
   "4098de5f961160ac": 1796900489.0126758,
@@ -11035,7 +11041,6 @@
   "68cfe627e838ece6": 1797638797.8534238,
   "68edba25c630dc6b": 1797345090.9589436,
   "693eb7b3ade1a94d": 1797397347.0955753,
-  "694827791f107f75": 1796594617.564674,
   "694e9cdd9d489f16": 1796657453.9172704,
   "695c27d999874758": 1797075111.5197265,
   "6963cc0cf6cc0d8b": 1796824854.225804,
@@ -11068,6 +11073,7 @@
   "6c0f58b0c58573d4": 1797039156.970004,
   "6c1480285361e22c": 1797741124.4176002,
   "6c2d893f77142bb4": 1797597060.2514174,
+  "6c4a11453e5eb483": 1797804194.2206113,
   "6c526cc04f313e7e": 1797328939.2227712,
   "6c5ab70ed5b22cf7": 1796704221.4454904,
   "6c5bd6e105ba76e5": 1796691835.1815436,
@@ -11076,7 +11082,6 @@
   "6cd79d6347db79b4": 1796909539.5540178,
   "6d476f32b49baa68": 1796736668.0865276,
   "6d6d9612186aa50d": 1796972475.4213314,
-  "6d829cda78f354f6": 1796594613.6437128,
   "6daea70f1b2c57f0": 1796596750.5006557,
   "6dc4d97b7fa20e5a": 1796650311.6801467,
   "6de28c0165a610c2": 1796643054.9643984,
@@ -11843,6 +11848,7 @@
   "c903d3c8adde710e": 1796866431.249584,
   "c90e9290a02ab1eb": 1797469307.5807607,
   "c96e6d1f060feb57": 1796996028.2955801,
+  "c977dc4d0737f0a8": 1797804076.0868666,
   "c9cd6b6f5590f4a2": 1797242520.5390737,
   "c9e5d8244d3e4536": 1797212121.5011363,
   "c9edb294c1582b15": 1796994078.1066298,
@@ -11892,6 +11898,7 @@
   "d00b326600796d32": 1797395556.8709617,
   "d03309000bd30db8": 1797519677.445145,
   "d06f027d2cecfa7d": 1797240727.9181,
+  "d07dc51f030cf2cf": 1797804337.3518853,
   "d097c9c645ae77b3": 1796999975.3119416,
   "d0f9c1a345eacc6d": 1797568711.6456316,
   "d0faeffcf7c661af": 1797267690.148482,
@@ -11923,6 +11930,7 @@
   "d3268ac8f2f6c9d4": 1796699026.7781208,
   "d399cdb32f66161a": 1797559346.5227807,
   "d40994b6d03d5aa5": 1796835669.3484952,
+  "d40e3946f5c7aca1": 1797804116.973969,
   "d4215a8aa93bd392": 1796625080.5644739,
   "d42f6f85ae7caffe": 1797719749.2729294,
   "d4bb70ca0c1fa986": 1797212051.5645342,
@@ -12171,7 +12179,6 @@
   "f1162e2aec657c0f": 1796965280.692274,
   "f151c99e73f28119": 1796797954.6181605,
   "f18118c7761b529b": 1797296521.8996973,
-  "f1afe314bfbba187": 1796594544.1372242,
   "f1bf6547dee40cf9": 1797338244.1865082,
   "f1c00942386820a4": 1797464062.8171477,
   "f1c8dafbba760f04": 1796778168.1604602,
@@ -13488,82 +13495,17 @@
   }
  },
  "stats": {
-  "extra": {
-   "Вішліст Steam": 5,
-   "Українська локалізація": 2,
-   "Халява": 11
-  },
   "filtered": {
-   "/Film": 25,
-   "Bloomberg": 39,
-   "Deadline": 22,
-   "Eurogamer": 4,
-   "GameSpot": 4,
-   "GamesIndustry.biz": 2,
-   "IGN": 14,
-   "ITC.ua": 1,
-   "IndieWire": 2,
-   "Insider Gaming": 34,
-   "Loudwire": 3,
-   "Metal Hammer (Louder)": 5,
-   "Metal Injection": 1,
-   "Mezha": 2,
-   "PC Gamer": 4,
-   "PlayUA": 1,
-   "Polygon": 55,
-   "Rock Paper Shotgun": 3,
-   "The Decoder": 3,
-   "ThePRP": 2,
-   "VGC": 17,
-   "Variety": 25
+   "Polygon": 1
   },
   "sources": {
-   "/Film": 29,
-   "AIN.ua": 9,
-   "Blabbermouth": 15,
-   "Bloomberg": 51,
-   "DOU": 1,
-   "DOU Gamedev": 6,
-   "Deadline": 82,
-   "Digital Foundry": 4,
-   "Distorted Sound": 5,
-   "Eurogamer": 13,
-   "GamesIndustry.biz": 6,
-   "GitHub Trending": 30,
-   "Hugging Face": 5,
-   "IGN": 19,
-   "ITC.ua": 48,
-   "IndieWire": 15,
-   "Insider Gaming": 19,
-   "Kerrang!": 4,
-   "Lambgoat": 18,
-   "Loudwire": 4,
-   "Metal Hammer (Louder)": 29,
-   "Metal Injection": 1,
-   "Mezha": 56,
-   "Neformat": 8,
-   "PC Gamer": 20,
-   "Pitchfork": 1,
-   "PlayUA": 16,
-   "Polygon": 36,
-   "Product Hunt": 4,
-   "Revolver": 1,
-   "Rock Paper Shotgun": 14,
-   "SteamDB": 1,
-   "Stereogum": 7,
-   "The Decoder": 26,
-   "ThePRP": 10,
-   "VGC": 5,
-   "Variety": 36
+   "Deadline": 2,
+   "Polygon": 1
   },
   "translators": {
-   "DeepL": 40,
-   "gemini-flash-latest": 86,
-   "gemini-flash-lite-latest": 193,
-   "gemma-4-26b-a4b-it": 106,
-   "gemma-4-31b-it": 181
+   "gemma-4-26b-a4b-it": 3
   },
-  "week": "2026-W51"
+  "week": "2026-W52"
  },
  "steam": {
   "id:1110100": [
@@ -14026,6 +13968,16 @@
    "Baldur's Gate 3",
    1795280647.9798372
   ],
+  "q:ban ai training on its": [
+   0,
+   "",
+   1797804083.629167
+  ],
+  "q:ban ai training on its products": [
+   0,
+   "",
+   1797804082.9988883
+  ],
   "q:battleground": [
    1339790,
    "Battleground",
@@ -14411,6 +14363,21 @@
    "Embargo",
    1795613575.2611945
   ],
+  "q:epic games set": [
+   0,
+   "",
+   1797804077.9475276
+  ],
+  "q:epic games set to ban": [
+   0,
+   "",
+   1797804077.2444236
+  ],
+  "q:epic games set to ban ai": [
+   0,
+   "",
+   1797804076.6904333
+  ],
   "q:eve online": [
    8500,
    "EVE Online",
@@ -14600,6 +14567,26 @@
    0,
    "",
    1797735750.9095383
+  ],
+  "q:games set": [
+   0,
+   "",
+   1797804080.3393693
+  ],
+  "q:games set to ban": [
+   0,
+   "",
+   1797804079.783046
+  ],
+  "q:games set to ban ai": [
+   0,
+   "",
+   1797804079.0766425
+  ],
+  "q:games set to ban ai training": [
+   0,
+   "",
+   1797804078.4928348
   ],
   "q:garry's mod": [
    4000,
@@ -15686,6 +15673,21 @@
    "",
    1797685616.84453
   ],
+  "q:set to ban": [
+   0,
+   "",
+   1797804082.1589158
+  ],
+  "q:set to ban ai": [
+   0,
+   "",
+   1797804081.45163
+  ],
+  "q:set to ban ai training": [
+   0,
+   "",
+   1797804080.927031
+  ],
   "q:skate": [
    3354750,
    "skate.",
@@ -16227,14 +16229,6 @@
   1797777137.992389
  ],
  "titles": [
-  [
-   1797631449.6236098,
-   "Music Industry Moves: Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis; BMG Announces Publishing Leadership for Americas; Warner Unveils Unified Sync Team"
-  ],
-  [
-   1797631452.007019,
-   "LYKHO випустив перший EP за три роки"
-  ],
   [
    1797633238.786544,
    "Samuel L. Jackson Isn't Happy About Nick Fury's Avengers: Doomsday Absence"
@@ -16890,17 +16884,21 @@
   [
    1797802328.5630782,
    "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження"
+  ],
+  [
+   1797804116.9739707,
+   "Epic Games Set to Ban AI Training on Its Products in Ironic Twist"
+  ],
+  [
+   1797804194.220613,
+   "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”"
+  ],
+  [
+   1797804337.3518867,
+   "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones"
   ]
  ],
  "titles_uk": [
-  [
-   1797631449.623611,
-   "Grammy відзначать Jimmy Jam & Terry Lewis, а BMG та Big Loud оновили керівництво"
-  ],
-  [
-   1797631452.00702,
-   "LYKHO випустив перший EP за три роки"
-  ],
   [
    1797633238.7865448,
    "Семюел Л. Джексон обурений відсутністю Ніка Ф'юрі у фільмі Avengers: Doomsday"
@@ -17556,6 +17554,18 @@
   [
    1797802328.5630789,
    "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження"
+  ],
+  [
+   1797804116.9739714,
+   "Epic Games заборонить використовувати свій контент для навчання ШІ"
+  ],
+  [
+   1797804194.220614,
+   "Тімоті Шаламе закликав запровадити правила для ШІ, а політики США підтримали його ініціативу"
+  ],
+  [
+   1797804337.3518877,
+   "Avengers: Doomsday б'є касові рекорди та встановлює нові межі"
   ]
  ],
  "ukrainian": {
