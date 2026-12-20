@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797760910.3512375
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797760887.8261118
+  }
+ },
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797759258.8724349,
@@ -48,11 +61,12 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 09:34 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-latest",
+  "at": "2026-12-20 10:04 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
@@ -9115,7 +9129,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Anthropic представила Rattle — мову на базі Rust із повною верифікацією коду</b>\n\nAnthropic випустила Rattle — натхненну Rust мову програмування, що математично доводить правильність коду аж до машинного рівня. Система покликана зробити безпечним софт, який створює ШІ, і компілюється значно швидше за Rust. Для демонстрації автори створили модель процесора, на якій запустили Linux та Doom.\n\n🔗 <a href=\"https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/\">The Decoder</a> · #ШІ #Anthropic",
     "kind": "photo",
     "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
     "orig": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level"
@@ -9129,7 +9142,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Мультиагентні системи ШІ потерпають від бюрократії та стадної поведінки</b>\n\nДослідження Anthropic показало, що групи ШІ-агентів часто не здатні ефективно співпрацювати, навіть коли кожна модель окремо ухвалює розумні рішення. Системи стикаються з суто людськими вадами: марнуванням ресурсів, бюрократією та стадною поведінкою. Висновки базуються на аналізі 50 000 сесій Claude Code із субагентами.\n\n🔗 <a href=\"https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/\">The Decoder</a> · #ШІ #Anthropic",
     "kind": "photo",
     "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
     "orig": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows"
@@ -9970,6 +9982,34 @@
     "link": "https://github.com/immich-app/immich",
     "orig": "immich-app/immich"
    }
+  ],
+  [
+   1797760921.7206516,
+   9317,
+   "🎮",
+   "Голова Ryu Ga Gotoku виправдався за слова про фанаток",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>Голова Ryu Ga Gotoku виправдався за слова про фанаток</b>\n\nКерівник студії Ryu Ga Gotoku Масайосі Йокояма публічно відповів на хвилю обурення після своєї скандальної заяви про те, що він «не проти», якщо жінки покинуть спільноту Yakuza.\n\n🔗 <a href=\"https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left\">IGN</a> · #ігри #Yakuza #RyuGaGotoku",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+    "orig": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left"
+   }
+  ],
+  [
+   1797761081.7399251,
+   9318,
+   "💾",
+   "Vibe-Trading представив інструменти для автоматизованого трейдингу та ШІ-досліджень",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Vibe-Trading представив інструменти для автоматизованого трейдингу та ШІ-досліджень</b>\n\nVibe-Trading випустив оновлення v0.1.21 з переробленим рушієм для досліджень і трейдингу. Інструмент дозволяє створювати команди ШІ-агентів для аналізу ринків, проводити бектестинг та використовувати тіньові рахунки для перевірки стратегій.\n\n🔗 <a href=\"https://github.com/HKUDS/Vibe-Trading\">GitHub Trending</a> · #софт #VibeTrading",
+    "kind": "photo",
+    "link": "https://github.com/HKUDS/Vibe-Trading",
+    "orig": "HKUDS/Vibe-Trading"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10035,7 +10075,8 @@
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
    1797696245.3120677,
    1797719539.9075391,
-   1797750220.0404735
+   1797750220.0404735,
+   1797760921.7208717
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796543409.2516217,
@@ -10217,7 +10258,8 @@
    1797753876.5890393,
    1797755762.6577475,
    1797757643.2009542,
-   1797759257.0427468
+   1797759257.0427468,
+   1797761081.74014
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797613595.9723282,
@@ -10789,6 +10831,7 @@
   "44d77c9f8905a13e": 1796992281.5655813,
   "44f7fd9b118cdcae": 1796830254.2795079,
   "45085e7579b181b8": 1796644888.5586565,
+  "4541bab6d9308e74": 1797761081.7400923,
   "45682759e0de2a64": 1797265858.4090319,
   "45a23eb9e09084c7": 1797424284.1944067,
   "45cc02733f1cebab": 1796686316.5299425,
@@ -12015,6 +12058,7 @@
   "d71a422476e42938": 1797312742.8092866,
   "d76961b7ca81aa02": 1797507342.840936,
   "d772ba40764adbac": 1797654690.6136968,
+  "d779737f1c82406e": 1797760921.7208261,
   "d7df4da877a41360": 1797374215.9866307,
   "d7e9d48e24067f39": 1797759257.0427039,
   "d85441496cbfa1e0": 1796661054.6544354,
@@ -12072,7 +12116,6 @@
   "dd3f69a46b57d4ef": 1796942157.2007916,
   "dd69effbc60b9936": 1797345205.917391,
   "dd93a308573a70e2": 1796713281.0193613,
-  "dda40bb9b00f475b": 1796551251.610959,
   "ddf94fa82a45083d": 1796700749.0286076,
   "de118b0e0d9ff78d": 1797645661.8131177,
   "de46b27bb979de02": 1797201119.5794506,
@@ -13599,9 +13642,9 @@
    "Distorted Sound": 5,
    "Eurogamer": 10,
    "GamesIndustry.biz": 6,
-   "GitHub Trending": 29,
+   "GitHub Trending": 30,
    "Hugging Face": 5,
-   "IGN": 18,
+   "IGN": 19,
    "ITC.ua": 48,
    "IndieWire": 14,
    "Insider Gaming": 18,
@@ -13629,9 +13672,9 @@
   "translators": {
    "DeepL": 39,
    "gemini-flash-latest": 77,
-   "gemini-flash-lite-latest": 184,
+   "gemini-flash-lite-latest": 185,
    "gemma-4-26b-a4b-it": 102,
-   "gemma-4-31b-it": 180
+   "gemma-4-31b-it": 181
   },
   "week": "2026-W51"
  },
@@ -13866,20 +13909,10 @@
    "",
    1797696085.576912
   ],
-  "q:20": [
-   0,
-   "",
-   1797586332.1001847
-  ],
   "q:2022": [
    1807750,
    "封神榜2022",
    1795530682.3093562
-  ],
-  "q:2026": [
-   0,
-   "",
-   1797586331.0489838
   ],
   "q:2027": [
    0,
@@ -13890,11 +13923,6 @@
    0,
    "",
    1797600687.0390236
-  ],
-  "q:205m": [
-   0,
-   "",
-   1797586331.5642717
   ],
   "q:26": [
    0,
@@ -14110,11 +14138,6 @@
    2457220,
    "Avowed",
    1796006252.665044
-  ],
-  "q:awards 2026": [
-   0,
-   "",
-   1797586330.4390738
   ],
   "q:back 4 blood": [
    924970,
@@ -14795,16 +14818,6 @@
    0,
    "",
    1797735748.236882
-  ],
-  "q:game awards": [
-   0,
-   "",
-   1797586329.9375825
-  ],
-  "q:game awards 2026": [
-   0,
-   "",
-   1797586329.4154193
   ],
   "q:game of thrones": [
    208730,
@@ -15691,11 +15704,6 @@
    "",
    1797600826.7622197
   ],
-  "q:ps6": [
-   0,
-   "",
-   1797588087.3530166
-  ],
   "q:queen's domain": [
    1799840,
    "Queen's Domain",
@@ -16066,6 +16074,31 @@
    "STRANGER THAN HEAVEN",
    1795822342.216258
   ],
+  "q:studio head": [
+   0,
+   "",
+   1797760916.2529502
+  ],
+  "q:studio head responds": [
+   0,
+   "",
+   1797760915.8011105
+  ],
+  "q:studio head responds after": [
+   0,
+   "",
+   1797760915.351075
+  ],
+  "q:studio head responds after stirring": [
+   0,
+   "",
+   1797760914.9044237
+  ],
+  "q:studio head responds after stirring controversy": [
+   0,
+   "",
+   1797760914.4543514
+  ],
   "q:subnautica 2": [
    1962700,
    "Subnautica 2",
@@ -16336,6 +16369,11 @@
    "",
    1797636686.4164348
   ],
+  "q:wouldn": [
+   0,
+   "",
+   1797760911.1060429
+  ],
   "q:wuthering waves": [
    3513350,
    "Wuthering Waves",
@@ -16345,6 +16383,36 @@
    5166490,
    "Y2K",
    1796592677.8911834
+  ],
+  "q:yakuza": [
+   0,
+   "",
+   1797760913.9451704
+  ],
+  "q:yakuza studio": [
+   0,
+   "",
+   1797760913.4032323
+  ],
+  "q:yakuza studio head": [
+   0,
+   "",
+   1797760912.9488227
+  ],
+  "q:yakuza studio head responds": [
+   0,
+   "",
+   1797760912.496293
+  ],
+  "q:yakuza studio head responds after": [
+   0,
+   "",
+   1797760912.0265965
+  ],
+  "q:yakuza studio head responds after stirring": [
+   0,
+   "",
+   1797760911.577652
   ],
   "q:year in review": [
    0,
@@ -16422,14 +16490,6 @@
   1797751973.5190055
  ],
  "titles": [
-  [
-   1797588085.1962433,
-   "Doom запустили на вимикачі світла – гра працює локально і керується через сенсорний екран"
-  ],
-  [
-   1797588193.3146725,
-   "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs"
-  ],
   [
    1797589935.8047366,
    "Anthropic’s UK Workers Averaged About £1.2 Million in Pay"
@@ -17137,17 +17197,17 @@
   [
    1797759257.0427058,
    "immich-app/immich"
+  ],
+  [
+   1797760921.7208276,
+   "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left"
+  ],
+  [
+   1797761081.7400942,
+   "HKUDS/Vibe-Trading"
   ]
  ],
  "titles_uk": [
-  [
-   1797588085.196244,
-   "Doom запустили на вимикачі світла – гра працює локально і керується через сенсорний екран"
-  ],
-  [
-   1797588193.3146734,
-   "Sony поки не поспішає з випуском PS6 через дефіцит памʼяті та зростання витрат"
-  ],
   [
    1797589935.804737,
    "Співробітники Anthropic у Британії отримали в середньому £1.2 млн"
@@ -17855,6 +17915,14 @@
   [
    1797759257.0427067,
    "Immich — потужний self-hosted сервіс для керування фото та відео"
+  ],
+  [
+   1797760921.7208285,
+   "Голова Ryu Ga Gotoku виправдався за слова про фанаток"
+  ],
+  [
+   1797761081.740095,
+   "Vibe-Trading представив інструменти для автоматизованого трейдингу та ШІ-досліджень"
   ]
  ],
  "ukrainian": {
