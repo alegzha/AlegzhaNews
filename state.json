@@ -1,24 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797741115.1761348
-  },
-  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
-   "detail": "https://distortedsoundmag.com/feed/ → 404 Client Error: Not Found for url: https://distortedsoundmag.com/feed/",
-   "label": "Джерело «Distorted Sound» не працює",
-   "sent": 0,
-   "since": 1797741093.183452
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797741093.7045002
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-19",
  "freebies": {
   "last_check": 1797737728.5174441,
@@ -67,43 +48,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 04:33 UTC",
+  "at": "2026-12-20 05:03 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 3
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797051689.3414178,
-   8532,
-   "🎬",
-   "Nickelodeon анонсувала симулятор життя Nickelodeon Cozy Adventures",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/",
-    "orig": "Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)"
-   }
-  ],
-  [
-   1797051745.40433,
-   8533,
-   "🎬",
-   "Beyond Fest відмовиться показувати фільми, створені ШІ, називаючи це «творчою крадіжкою»",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
-    "orig": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”"
-   }
-  ],
   [
    1797053539.7716649,
    8534,
@@ -9082,7 +9038,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Бос RGG Studio не проти, якщо жіноча аудиторія Like a Dragon зникне</b>\n\nМасайоші Йокояма заявив, що не змінюватиме серію Like a Dragon, щоб догодити жінкам, і йому буде «нормально», якщо вони перестануть грати в ці ігри\n\n🔗 <a href=\"https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans\">Eurogamer</a> · #ігри",
     "kind": "photo",
     "link": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
     "orig": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
@@ -9096,7 +9051,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Популярний симулятор виживання <a href=\"https://store.steampowered.com/app/648800/\">Raft</a> отримає перше велике доповнення</b>\n🕹 <a href=\"https://store.steampowered.com/app/648800/\">Raft</a> — 288,00₴ (−33%)\n\nRedbeet Interactive запрошує гравців дослідити локацію The Deep на початку наступного року.\n\n🔗 <a href=\"https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/\">PC Gamer</a> · #ігри",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
     "orig": "Four years since it left early access, popular survival sim Raft is getting its first expansion"
@@ -9445,7 +9399,12 @@
    "NVIDIA посилила контроль за орендою ШІ-прискорювачів через ризик віддаленого доступу китайських компаній",
    "Mezha",
    {
-    "also": [],
+    "also": [
+     [
+      "Deadline",
+      "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/"
+     ]
+    ],
     "caption": "🤖 <b>NVIDIA посилила контроль за орендою ШІ-прискорювачів через ризик віддаленого доступу китайських компаній</b>\n\nNVIDIA запровадила додаткові вимоги до постачальників хмарних обчислень для ШІ, щоб запобігти віддаленому доступу китайських компаній до передових ШІ-прискорювачів. Нові правила зобов&#x27;язують постачальників перевіряти кінцевих користувачів обчислювальних потужностей і повідомляти NVIDIA про можливі порушення експортних обмежень США.\n\n🔗 <a href=\"https://mezha.ua/news/nvidia-vvodit-dodatkovi-perevirki-orendariv-jiji-ai-priskoryuvachiv-318432/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/nvidia-vvodit-dodatkovi-perevirki-orendariv-jiji-ai-priskoryuvachiv-318432/",
@@ -9927,6 +9886,34 @@
     "link": "https://www.loudersound.com/bands-artists/i-think-theyre-great-i-love-them-rush-star-geddy-lee-is-addicted-to-fellow-canadians-angine-de-poitrine",
     "orig": "Rush star Geddy Lee is addicted to fellow Canadians Angine de Poitrine"
    }
+  ],
+  [
+   1797742927.8524168,
+   9296,
+   "🤘",
+   "Power Trip та Nails додали два концерти до північноамериканського туру",
+   "ThePRP",
+   {
+    "also": [],
+    "caption": "🤘 <b>Power Trip та Nails додали два концерти до північноамериканського туру</b>\n\nPower Trip та Nails додали два нові концерти до свого спільного туру Північною Америкою навесні 2027 року. Нові дати — 30 березня у Нью-Йорку та 17 квітня в Ріно. У турі також візьмуть участь 200 Stab Wounds, Crossspitter та Steel Bearing Hand.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/19/news/two-dates-added-to-power-trip-nails-200-stab-wounds-etc-north-american-tour/\">ThePRP</a> · #музика #PowerTrip #Nails",
+    "kind": "photo",
+    "link": "https://www.theprp.com/2026/12/19/news/two-dates-added-to-power-trip-nails-200-stab-wounds-etc-north-american-tour/",
+    "orig": "Two Dates Added To Power Trip, Nails, 200 Stab Wounds, Etc. North American Tour"
+   }
+  ],
+  [
+   1797742973.440387,
+   9297,
+   "🎬",
+   "Тімоті Шаламе провів останній випуск Saturday Night Live цього року",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Тімоті Шаламе провів останній випуск Saturday Night Live цього року</b>\n\nПід час вступного монологу Тімоті Шаламе на Saturday Night Live з&#x27;явилися Тіна Фей, Джейсон Момоа та Майкл Б. Джордан. Актор пожартував про поразку на «Оскарі», інцидент на матчі Knicks та власний фан-клуб.\n\n🔗 <a href=\"https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/\">Deadline</a> · #кіно_і_серіали #SaturdayNightLive",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/",
+    "orig": "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10056,7 +10043,6 @@
    1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797656566.3204002,
    1797665622.7534685,
    1797674988.267432,
    1797717685.4723504,
@@ -10064,7 +10050,8 @@
    1797725148.5913172,
    1797726884.1747408,
    1797733954.955066,
-   1797739463.4809084
+   1797739463.4809084,
+   1797742973.440662
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797683610.2488503
@@ -10144,10 +10131,10 @@
    1797735745.941153
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
-   1797654684.718843,
    1797671010.3323834,
    1797732121.8202245,
-   1797737650.784075
+   1797737650.784075,
+   1797742927.8526888
   ],
   "software|AIN.ua|https://ain.ua/feed/": [
    1797510686.3449914
@@ -10563,6 +10550,7 @@
   "2df8df67d9e5642c": 1797427900.9340515,
   "2e0158f9858cb00f": 1797678090.3140757,
   "2e2518f42c467b62": 1797078685.4070423,
+  "2e430fa87e8f6601": 1797742973.4406166,
   "2e530bfc6283f2b2": 1796765455.1464887,
   "2e5ebf33d4291bac": 1797231744.9620526,
   "2e648df20b4ffa34": 1796835696.1958175,
@@ -10777,6 +10765,7 @@
   "48e2323d9000979b": 1796648878.3280642,
   "48f515fc47266e0d": 1797622260.5644426,
   "492f81bbfade8c5e": 1796672063.7197814,
+  "495168e0b55037f6": 1797742927.8526437,
   "49536a7d4ec90cdc": 1797334254.903074,
   "4962f6472fc0c035": 1797521495.787223,
   "498397b5a4f345e1": 1797078686.1386256,
@@ -10865,7 +10854,6 @@
   "53df503c69b8926f": 1797672262.2971532,
   "53fe7a0d5ff30966": 1796729609.1255667,
   "540778ca161a23b0": 1797449467.2910576,
-  "542219b92e3fe1d9": 1796533318.0967638,
   "542b4c9d10fdd4e5": 1796979674.8198636,
   "544856f8a87215ae": 1797325263.5861845,
   "54567582cd6205a3": 1797427859.6861656,
@@ -10970,6 +10958,7 @@
   "600588e571397045": 1797602501.1450257,
   "60331a259af1808e": 1797175855.981526,
   "60455f2cb52b9350": 1797339667.2690547,
+  "607f6aa3157a96ba": 1797742883.7578957,
   "6082e5a745191ae7": 1796733060.1934762,
   "60c942a3884bb08c": 1797199340.3357913,
   "6113d2f35cfb7b6d": 1796603091.5660024,
@@ -11049,7 +11038,6 @@
   "6963cc0cf6cc0d8b": 1796824854.225804,
   "6975908ce681c0e2": 1797057270.283989,
   "69793e6c5b980747": 1796987044.6206603,
-  "69974830916cc8db": 1796531643.981782,
   "6997d2bc6abec72e": 1797652883.3000789,
   "69a45236d1267887": 1796689854.814379,
   "69b50e2b4ba72dda": 1796690192.267441,
@@ -11146,7 +11134,6 @@
   "752e470f39c7ff03": 1797602457.1212723,
   "7534fea7411433cb": 1797598859.303089,
   "753904fe2cf94d4e": 1796635854.3695993,
-  "754c104e05ab77cb": 1796533314.2053154,
   "7558e731238dec69": 1797586369.281663,
   "756dfeb62e3a6304": 1797132721.1467597,
   "758d27ded187c4c4": 1797208369.1433046,
@@ -12007,7 +11994,6 @@
   "dc2157ca9f502ba5": 1797420658.8619552,
   "dc24a4fc90b2bbcd": 1797422468.9196956,
   "dc2a1ce4d72fb05c": 1796990546.0202298,
-  "dc9a264fc8b742d2": 1796533261.6358242,
   "dc9b36ca990579ba": 1797053575.470583,
   "dcb15de260f3018e": 1796994255.683923,
   "dcbbe7aa4a994ba0": 1797338202.2878618,
@@ -13541,7 +13527,7 @@
    "Bloomberg": 51,
    "DOU": 1,
    "DOU Gamedev": 6,
-   "Deadline": 78,
+   "Deadline": 79,
    "Digital Foundry": 3,
    "Distorted Sound": 5,
    "Eurogamer": 10,
@@ -13569,15 +13555,15 @@
    "SteamDB": 1,
    "Stereogum": 7,
    "The Decoder": 22,
-   "ThePRP": 9,
+   "ThePRP": 10,
    "VGC": 5,
    "Variety": 34
   },
   "translators": {
    "DeepL": 38,
    "gemini-flash-latest": 71,
-   "gemini-flash-lite-latest": 174,
-   "gemma-4-26b-a4b-it": 97,
+   "gemini-flash-lite-latest": 175,
+   "gemma-4-26b-a4b-it": 98,
    "gemma-4-31b-it": 179
   },
   "week": "2026-W51"
@@ -16505,18 +16491,6 @@
  ],
  "titles": [
   [
-   1797568502.711791,
-   "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’"
-  ],
-  [
-   1797568711.6456337,
-   "‘Avengers: Doomsday’ Russos On Robert Downey Jr.’s “Fine Line” Portrayal As Hero & Villain; Also Who’s More Evil: Thanos Or Doom?"
-  ],
-  [
-   1797570140.6601052,
-   "What Happens To Patrick Stewart's Professor X In Avengers: Doomsday?"
-  ],
-  [
    1797570205.7023296,
    "‘Josephine’ Editing Leaned Into the Unscripted to Capture an 8-Year-Old’s Traumatized Descent — Watch"
   ],
@@ -17231,21 +17205,17 @@
   [
    1797741218.647999,
    "Rush star Geddy Lee is addicted to fellow Canadians Angine de Poitrine"
+  ],
+  [
+   1797742927.8526456,
+   "Two Dates Added To Power Trip, Nails, 200 Stab Wounds, Etc. North American Tour"
+  ],
+  [
+   1797742973.440619,
+   "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan"
   ]
  ],
  "titles_uk": [
-  [
-   1797568502.7117915,
-   "Хто вижив у \"Avengers: Doomsday\" та готується до \"Secret Wars\""
-  ],
-  [
-   1797568711.6456344,
-   "Брати Руссо можуть встановити новий рекорд касових зборів із Avengers: Doomsday"
-  ],
-  [
-   1797570140.660106,
-   "Professor X загине в Avengers: Doomsday"
-  ],
   [
    1797570205.7023299,
    "Фільм Josephine здобув Grand Jury Prize на Sundance Film Festival"
@@ -17961,6 +17931,14 @@
   [
    1797741218.648,
    "Гедді Лі з Rush назвав гурт Angine de Poitrine неймовірним"
+  ],
+  [
+   1797742927.8526468,
+   "Power Trip та Nails додали два концерти до північноамериканського туру"
+  ],
+  [
+   1797742973.44062,
+   "Тімоті Шаламе провів останній випуск Saturday Night Live цього року"
   ]
  ],
  "ukrainian": {
@@ -18741,8 +18719,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797719761.5305636,
-  "with_uk": 102
+  "last_check": 1797742992.7253816,
+  "with_uk": 104
  },
  "weekly_releases_week": "2026-W51",
  "wishlist": {
@@ -20561,7 +20539,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797739472.388563,
+  "last_check": 1797742982.3473043,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
