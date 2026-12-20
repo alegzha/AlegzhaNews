@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797768082.4526534
+  }
+ },
  "daily_digest_date": "2026-12-19",
  "freebies": {
-  "last_check": 1797759258.8724349,
+  "last_check": 1797768431.9237192,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -48,69 +55,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-20 11:03 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-20 12:07 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-latest": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797075107.9959571,
-   8551,
-   "🎮",
-   "Продажі 007 First Light перевищили 5 мільйонів копій",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
-    "orig": "007 First Light tops 5 million sales"
-   }
-  ],
-  [
-   1797075110.0182304,
-   8552,
-   "🎬",
-   "Тонка лінія між мучеництвом і тиранією. Огляд фільму \"Дюна: Частина третя\" / Dune: Part Three",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/reviews/oglyad-filmu-dyuna-chastina-tretya-dune-part-three-318189/",
-    "orig": "Тонка лінія між мучеництвом і тиранією. Огляд фільму \"Дюна: Частина третя\" / Dune: Part Three"
-   }
-  ],
-  [
-   1797076872.4099116,
-   8553,
-   "💾",
-   "Диспетчер завдань Windows 11 бреше про частоту процесора: що не так",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/dyspetcher-zavdan-windows-11-breshe-pro-chastotu/",
-    "orig": "Диспетчер завдань Windows 11 бреше про частоту процесора: що не так"
-   }
-  ],
-  [
-   1797076908.5587826,
-   8554,
-   "🎮",
-   "Внутрішнє опитування показало падіння довіри працівників Xbox до керівництва",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
-    "orig": "Xbox employees' confidence in leadership is falling, according to leaked internal survey"
-   }
-  ],
   [
    1797078686.1383762,
    8555,
@@ -9128,7 +9084,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen</b>\n\nGoogle представила нову модель Gemini Helium, розроблену для швидкого виконання великої кількості завдань із меншими витратами обчислювальних ресурсів. Вона перевершує попередню Hydrogen у програмуванні, логічному мисленні та роботі ШІ-агентів, а також забезпечує менші затримки й нижчу вартість використання.\n\n🔗 <a href=\"https://mezha.ua/news/google-predstavila-novu-shi-model-gemini-helium-318429/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/google-predstavila-novu-shi-model-gemini-helium-318429/",
     "orig": "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
@@ -9142,7 +9097,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Агенти OpenAI дедалі частіше самостійно приймають рішення під час досліджень</b>\n\nШІ-агенти OpenAI, зокрема Codex, дедалі частіше самостійно приймають рішення щодо дизайну досліджень. Дослідження показало, що розробники не завжди встигають відстежувати ці зміни, а рівень розуміння дій ШІ людьми становить лише 51%. Це створює ризики, хоча агенти допомагають швидше збирати інформацію та знаходити помилки.\n\n🔗 <a href=\"https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/\">The Decoder</a> · #ШІ #OpenAI #Codex",
     "kind": "photo",
     "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
     "orig": "OpenAI's AI agents took on more research decisions while humans lost track"
@@ -9988,6 +9942,34 @@
     "link": "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
     "orig": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody"
    }
+  ],
+  [
+   1797768427.250298,
+   9320,
+   "🎮",
+   "Голова Like a Dragon вибачився перед фанатами: серія й далі робитиме ігри для «дорослих чоловіків»",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Голова Like a Dragon вибачився перед фанатами: серія й далі робитиме ігри для «дорослих чоловіків»</b>\n\nКерівник RGG Studio Масайоші Йокояма приніс вибачення шанувальникам, яких обурили його нещодавні коментарі щодо гравців-жінок у грі «Like a Dragon», водночас ще раз наголосивши, що серія й надалі буде орієнтована на «дорослих чоловіків».\n\n🔗 <a href=\"https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans\">Eurogamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+    "orig": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
+   }
+  ],
+  [
+   1797768430.3588495,
+   9321,
+   "🎬",
+   "Homo ex machina: культові серіали про гігантських роботів",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎬 <b>Homo ex machina: культові серіали про гігантських роботів</b>\n\nЯпонські серіали про величезних роботів – окремий жанр, який динамічно розвивається вже 70 років. Згадуємо найбільш знакові, культові аніме про мехів та їхніх пілотів.\n\n🔗 <a href=\"https://mezha.ua/articles/kultovi-seriali-pro-gigantskih-robotiv-318411/\">Mezha</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://mezha.ua/articles/kultovi-seriali-pro-gigantskih-robotiv-318411/",
+    "orig": "Homo ex machina: культові серіали про гігантських роботів"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10037,10 +10019,9 @@
    1797687181.547964
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1797610356.819865,
-   1797681866.018053,
    1797685563.2672768,
-   1797694446.3263304
+   1797694446.3263304,
+   1797768427.2505357
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796959972.5543349,
@@ -10139,7 +10120,7 @@
    1797753857.133997
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
-   1797667298.5204618
+   1797768430.3590896
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
    1797721359.8520246,
@@ -10388,6 +10369,7 @@
   "107d33d4809a50e8": 1797363159.7434242,
   "10a8811904c8d9ed": 1797642098.0033238,
   "1132de1158927f8e": 1797651419.5725033,
+  "1163149502605a85": 1797768430.3590395,
   "11667ed44f4544c8": 1796625078.6204188,
   "119c83824778906c": 1797458570.2404354,
   "1200026809085b91": 1796772654.1680071,
@@ -11232,6 +11214,7 @@
   "763a8ca18930b116": 1797454963.7666929,
   "76608378b6647553": 1797366800.5184052,
   "7677d408ff276a10": 1797483738.4591525,
+  "7689e6831e455879": 1797768427.2504907,
   "76a68ecebb59a175": 1796866255.8289676,
   "76dc72eb832fdf1f": 1796844654.0804853,
   "76fdc510528240b3": 1797525083.0466228,
@@ -11840,7 +11823,6 @@
   "bbf0a33fafeb44d4": 1797610356.819826,
   "bc1145819b312e50": 1797285904.326102,
   "bc1c7db981c2cf9b": 1797131082.5826263,
-  "bca476fd34631d9d": 1796556776.9938352,
   "bcf1a84fc0462b3f": 1796853910.4954805,
   "bd0de02420049924": 1797280256.918511,
   "bd1821fd6676aa54": 1796639747.8776877,
@@ -13618,7 +13600,7 @@
    "Deadline": 82,
    "Digital Foundry": 3,
    "Distorted Sound": 5,
-   "Eurogamer": 10,
+   "Eurogamer": 11,
    "GamesIndustry.biz": 6,
    "GitHub Trending": 30,
    "Hugging Face": 5,
@@ -13631,7 +13613,7 @@
    "Loudwire": 4,
    "Metal Hammer (Louder)": 29,
    "Metal Injection": 1,
-   "Mezha": 50,
+   "Mezha": 51,
    "Neformat": 8,
    "PC Gamer": 18,
    "Pitchfork": 1,
@@ -13648,8 +13630,8 @@
    "Variety": 36
   },
   "translators": {
-   "DeepL": 39,
-   "gemini-flash-latest": 77,
+   "DeepL": 40,
+   "gemini-flash-latest": 78,
    "gemini-flash-lite-latest": 186,
    "gemma-4-26b-a4b-it": 102,
    "gemma-4-31b-it": 181
@@ -14062,11 +14044,6 @@
    "",
    1797751888.738217
   ],
-  "q:assassin's creed black flag resynced": [
-   3751950,
-   "Assassin's Creed Black Flag Resynced",
-   1795176082.297677
-  ],
   "q:astario": [
    1520340,
    "Astario",
@@ -14261,36 +14238,6 @@
    1578650,
    "Citizen Sleeper",
    1795703476.533429
-  ],
-  "q:clair": [
-   0,
-   "",
-   1797595285.8457258
-  ],
-  "q:clair obscur": [
-   0,
-   "",
-   1797595285.2432804
-  ],
-  "q:clair obscur fans": [
-   0,
-   "",
-   1797595284.73009
-  ],
-  "q:clair obscur fans swear": [
-   0,
-   "",
-   1797595284.2344813
-  ],
-  "q:clair obscur fans swear they've": [
-   0,
-   "",
-   1797595283.721931
-  ],
-  "q:clair obscur fans swear they've figured": [
-   0,
-   "",
-   1797595283.2225358
   ],
   "q:coinflict": [
    4938940,
@@ -14827,6 +14774,11 @@
    "GOTY",
    1796979692.4558406
   ],
+  "q:grown men": [
+   0,
+   "",
+   1797768086.4673502
+  ],
   "q:gta 6 tier": [
    0,
    "",
@@ -14946,11 +14898,6 @@
    4266320,
    "Injustice™ 3",
    1796994076.4323487
-  ],
-  "q:interactive": [
-   0,
-   "",
-   1797593486.4584904
   ],
   "q:into the breach": [
    590380,
@@ -15446,11 +15393,6 @@
    1623730,
    "Palworld",
    1797429689.9306319
-  ],
-  "q:paradox interactive": [
-   0,
-   "",
-   1797593485.8377256
   ],
   "q:path of exile 2": [
    2694490,
@@ -16404,18 +16346,6 @@
  ],
  "titles": [
   [
-   1797593567.835017,
-   "ФБР не змогло, а ШІ зміг: документи Епштейна склали з 10 000 клаптиків"
-  ],
-  [
-   1797595392.2106206,
-   "Clair Obscur Fans Swear They’ve Figured Out the Expedition 33 Sequel"
-  ],
-  [
-   1797595584.4487112,
-   "Anthony Mackie Remembers Patrick Stewart"
-  ],
-  [
    1797597085.6525855,
    "ШІ знайшов найдавніший відомий судовий документ про Шекспіра та його борги, датований 1593 роком"
   ],
@@ -17106,21 +17036,17 @@
   [
    1797764591.7163057,
    "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody"
+  ],
+  [
+   1797768427.2504928,
+   "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
+  ],
+  [
+   1797768430.359042,
+   "Homo ex machina: культові серіали про гігантських роботів"
   ]
  ],
  "titles_uk": [
-  [
-   1797593567.835018,
-   "ФБР не змогло, а ШІ зміг: документи Епштейна склали з 10 000 клаптиків"
-  ],
-  [
-   1797595392.2106216,
-   "Фанати Clair Obscur вигадали теорії щодо продовження Expedition 33"
-  ],
-  [
-   1797595584.4487119,
-   "Ентоні Маккі згадує Патріка Стюарта"
-  ],
   [
    1797597085.6525862,
    "ШІ знайшов найдавніший відомий судовий документ про Шекспіра та його борги, датований 1593 роком"
@@ -17812,6 +17738,14 @@
   [
    1797764591.716307,
    "Тімоті Шаламе та Піт Девідсон відродили реп-дует Xan Mob на SNL"
+  ],
+  [
+   1797768427.2504938,
+   "Голова Like a Dragon вибачився перед фанатами: серія й далі робитиме ігри для «дорослих чоловіків»"
+  ],
+  [
+   1797768430.3590426,
+   "Homo ex machina: культові серіали про гігантських роботів"
   ]
  ],
  "ukrainian": {
