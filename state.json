@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797865308.1535177
+  },
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1797865306.2409368
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
-  "last_check": 1797856589.504725,
+  "last_check": 1797865374.0633404,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -48,56 +61,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 14:31 UTC",
+  "at": "2026-12-21 15:02 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797172464.2220857,
-   8648,
-   "🎮",
-   "«GZDoom офіційно мертвий»: репозиторій популярного сорс-порту Doom на GitHub заархівували",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
-    "orig": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split"
-   }
-  ],
-  [
-   1797174145.418153,
-   8649,
-   "🎮",
-   "Амбіції Disney у геймінгу викликали занепокоєння щодо безпеки дітей",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-13/disney-s-gaming-ambitions-raise-child-safety-concerns-video",
-    "orig": "Disney’s Gaming Ambitions Raise Child Safety Concerns"
-   }
-  ],
-  [
-   1797174167.253837,
-   8650,
-   "💾",
-   "Apple готує найбільший запуск продуктів до 20-річчя iPhone",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
-    "orig": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday"
-   }
-  ],
   [
    1797174318.7287083,
    8651,
@@ -9191,7 +9165,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Брати Руссо давали суперечливі вказівки на зйомках Avengers: Doomsday</b>\n\nСебастіан Стен і Летіша Райт розповіли, що постановники Джо й Ентоні Руссо нерідко давали протилежні настанови на майданчику Avengers: Doomsday, радячи не слухати одне одного. Актори навчилися балансувати між їхніми баченнями. Попри це, стрічка встановила історичний рекорд домашнього прокату, зібравши $365 млн за дебютний вікенд.\n\n🔗 <a href=\"https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/\">Variety</a> · #кіно_і_серіали #AvengersDoomsday #Marvel",
     "kind": "photo",
     "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
     "orig": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’"
@@ -9205,7 +9178,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Том Круз підтримав «Dunesday» подвійним кіносеансом</b>\n\nТом Круз відвідав кінотеатри на прем&#x27;єрних вихідних «Dunesday», підтримавши одночасний релиза блокбастерів Avengers: Doomsday та Dune: Part Three. Спільний запуск фільмів встановив рекорд бокс-офісу, причому Doomsday зібрав $975 млн, а Dune 3 — $181 млн у всьому світі.\n\n🔗 <a href=\"https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/\">Deadline</a> · #кіно_і_серіали #TomCruise #Avengers",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
     "orig": "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”"
@@ -10061,6 +10033,34 @@
     "link": "https://itc.ua/ua/novini/amd-adrenalin-26-12-1-video-bug/",
     "orig": "Драйвер AMD, що мав лагодити YouTube, поламав відео на Radeon"
    }
+  ],
+  [
+   1797865313.1173542,
+   9425,
+   "🤖",
+   "Amazon інтегрує ШІ-асистента від стартапу Instinct для покупок у своєму магазині",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Amazon інтегрує ШІ-асистента від стартапу Instinct для покупок у своєму магазині</b>\n\nAmazon дозволить штучному інтелекту стартапу Instinct допомагати користувачам купувати товари в інтернет-магазині. Це серйозна зміна політики компанії після місяців блокування та відхилення ботів від інших провайдерів.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct\">Bloomberg</a> · #ШІ #Amazon #Instinct",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+    "orig": "Amazon Teams Up With AI Personal Assistant Startup Instinct"
+   }
+  ],
+  [
+   1797865372.469394,
+   9426,
+   "🤘",
+   "Jazz-pop дует Fievel Is Glauque оголосив про розпад",
+   "Pitchfork",
+   {
+    "also": [],
+    "caption": "🤘 <b>Jazz-pop дует Fievel Is Glauque оголосив про розпад</b>\n\nДжаз-поп дует Fievel Is Glauque припиняє своє існування. Учасники гурту Зак Філліпс та Ма Клеман повідомили, що невидана музика поки що не вийде через зливи в мережу їхніх майбутніх релізів.\n\n🔗 <a href=\"https://pitchfork.com/story/fievel-is-glauque-break-up/\">Pitchfork</a> · #музика #FievelIsGlauque",
+    "kind": "photo",
+    "link": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
+    "orig": "Fievel Is Glauque Break Up"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10068,7 +10068,8 @@
    1797580923.768537
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797854504.0904865
+   1797854504.0904865,
+   1797865313.1175919
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797012082.6539314
@@ -10270,7 +10271,7 @@
    1797631452.0070717
   ],
   "music|Pitchfork|https://pitchfork.com/feed/feed-news/rss": [
-   1797294720.4238133
+   1797865372.4696188
   ],
   "music|Revolver|https://www.revolvermag.com/rss.xml": [
    1797397347.095635
@@ -10411,7 +10412,6 @@
   "0c1830f053b9a5b6": 1796751057.8681452,
   "0c1d296b804b6fc1": 1797860201.8076856,
   "0c8f0751aa92aefc": 1797365044.1836333,
-  "0c94216719ff0320": 1796655772.1515067,
   "0c9706da7c948c8e": 1796833883.648966,
   "0c9c960ec335c453": 1797287481.5504677,
   "0cb527cc0d09e56c": 1796893331.8963006,
@@ -10960,6 +10960,7 @@
   "50304b6e44a1d218": 1796986936.2998688,
   "5040663568442fe5": 1797863465.3106227,
   "504e11933489d5c1": 1796976078.1088119,
+  "50720c664e20e96a": 1797865310.9802976,
   "5077c515a1752b3c": 1796839261.3135087,
   "5083d6eb7ed016f9": 1797503481.5038652,
   "50a28e794acb4321": 1797345073.882455,
@@ -11636,7 +11637,6 @@
   "9dc4500d40d6fbde": 1797517854.4694626,
   "9e277ca1015fd1c1": 1796668284.1893322,
   "9e2c64a5ccb7f5bd": 1796740288.513175,
-  "9e40124ff42280d1": 1796653914.669671,
   "9e69f831fd23a869": 1797357655.4411507,
   "9e7b4dbbe9b75058": 1797705054.5224578,
   "9e82d712d3765d24": 1797638703.934138,
@@ -11826,6 +11826,7 @@
   "b3353cde5d7fcf6c": 1796853907.237724,
   "b37df10b7b131aeb": 1797850884.949286,
   "b3d6f6032f57d9ab": 1797618794.8427298,
+  "b3ecb1bdd276536f": 1797865313.117544,
   "b3ef0c474a5f0897": 1797329200.7151155,
   "b3fef23eb75bb233": 1797181339.9266355,
   "b429ec46124fee56": 1796785409.4911366,
@@ -12187,7 +12188,6 @@
   "e219715b5b05b7bb": 1797611557.5389607,
   "e249b3476e717f9a": 1797273056.342754,
   "e252a19d2477fdc7": 1797093052.010336,
-  "e256378a87b0a3af": 1796655659.2654045,
   "e25847822f3edb32": 1797451255.6620145,
   "e27a28e5dc6e1388": 1797179843.0454683,
   "e2a8425a19f84ade": 1797472902.489046,
@@ -12260,6 +12260,7 @@
   "ea9365aaf40a5383": 1796839406.622719,
   "eac9898cb5e6b401": 1797060887.6872554,
   "eb00a2f7b69706aa": 1797534061.4766543,
+  "eb084dd76321495f": 1797865372.469571,
   "eb2ffbd49459cb43": 1796887873.3968048,
   "eb3ca2931f7bc537": 1797206559.6095908,
   "eb48e7be12ef5721": 1797152454.176103,
@@ -13639,7 +13640,7 @@
   "sources": {
    "/Film": 3,
    "Blabbermouth": 3,
-   "Bloomberg": 1,
+   "Bloomberg": 2,
    "DOU Gamedev": 2,
    "Deadline": 14,
    "Distorted Sound": 1,
@@ -13656,6 +13657,7 @@
    "Metal Injection": 1,
    "Mezha": 3,
    "PC Gamer": 3,
+   "Pitchfork": 1,
    "Polygon": 4,
    "Rock Paper Shotgun": 1,
    "ThePRP": 1,
@@ -13665,7 +13667,7 @@
   "translators": {
    "DeepL": 16,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 29,
+   "gemini-flash-lite-latest": 31,
    "gemma-4-26b-a4b-it": 17,
    "gemma-4-31b-it": 12
   },
@@ -15637,16 +15639,6 @@
    "Red Dead Redemption 2",
    1795968222.8051455
   ],
-  "q:rendaros": [
-   0,
-   "",
-   1797692499.201673
-  ],
-  "q:rendaros ua": [
-   0,
-   "",
-   1797692498.5834086
-  ],
   "q:reshine": [
    4253570,
    "Reshine",
@@ -16295,60 +16287,48 @@
  },
  "tag_hints": {
   "Mezha": [
-   "amd",
-   "anthropic",
-   "claude",
-   "delta",
-   "fire point",
-   "fp-1",
-   "intel",
-   "nvidia",
+   "byd",
+   "formula 1",
+   "gta 6",
+   "kongsberg",
+   "mezha.ua",
    "openai",
-   "starlink",
-   "боєприпаси",
-   "бізнес",
-   "відеокарти",
-   "військовослужбовці",
-   "військові технології",
-   "генштаб",
-   "гранатомет",
-   "далекобійна зброя",
-   "дюна: частина третя",
-   "дія",
+   "rheinmetall",
+   "uklon",
+   "авто",
+   "безпілотники",
+   "блоги",
+   "блоки живлення",
+   "бпла",
+   "велика британія",
+   "військова допомога",
+   "дбж",
+   "дрони",
    "залізо",
-   "зброя",
-   "зсу",
-   "київстар",
-   "крим",
-   "кримський міст",
-   "кіно",
-   "месники",
-   "месники: сходження доктора дума",
-   "міни",
+   "межа",
    "новини",
    "оборонка",
+   "опк",
+   "підсумки 2026",
+   "росія",
    "сили оборони",
-   "статті",
-   "супутниковий зв'язок",
-   "технології",
+   "софт",
+   "ударні безпілотники",
    "україна",
+   "українська рада зброярів",
    "український опк",
-   "цифровізація",
+   "формула-1",
    "штучний інтелект",
-   "ігри",
-   "історія"
+   "ші-агенти",
+   "єс",
+   "ігри"
   ]
  },
  "telegraph": [
-  1797777137.992389,
   1797813249.1254587,
   1797847412.7430308
  ],
  "titles": [
-  [
-   1797692500.4141822,
-   "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
-  ],
   [
    1797694435.0190828,
    "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer"
@@ -17024,13 +17004,17 @@
   [
    1797863495.8156538,
    "Драйвер AMD, що мав лагодити YouTube, поламав відео на Radeon"
+  ],
+  [
+   1797865313.1175458,
+   "Amazon Teams Up With AI Personal Assistant Startup Instinct"
+  ],
+  [
+   1797865372.4695725,
+   "Fievel Is Glauque Break Up"
   ]
  ],
  "titles_uk": [
-  [
-   1797692500.414183,
-   "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
-  ],
   [
    1797694435.0190835,
    "Вийшов новий трейлер 4 сезону Jujutsu Kaisen із натяком на дату виходу"
@@ -17706,6 +17690,14 @@
   [
    1797863495.8156548,
    "Драйвер AMD, що мав лагодити YouTube, поламав відео на Radeon"
+  ],
+  [
+   1797865313.1175468,
+   "Amazon інтегрує ШІ-асистента від стартапу Instinct для покупок у своєму магазині"
+  ],
+  [
+   1797865372.4695733,
+   "Jazz-pop дует Fievel Is Glauque оголосив про розпад"
   ]
  ],
  "ukrainian": {
