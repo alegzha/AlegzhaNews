@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1797850202.9632874
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797849394.755889,
@@ -55,32 +48,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 11:07 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-21 11:33 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797161532.6963916,
-   8638,
-   "🤖",
-   "Нове доведення гіпотези Рімана від OpenAI назвали «психоделічним сном надлюдського ШІ»",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-    "orig": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\""
-   }
-  ],
   [
    1797163308.962226,
    8639,
@@ -9143,7 +9121,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Epic Games заборонить використовувати свій контент для навчання ШІ</b>\n\nEpic Games оновлює умови використання, які набудуть чинності 21 січня 2027 року. Нові правила забороняють використовувати код та контент компанії як вхідні дані для будь-яких програм генеративного ШІ. Це викликало дискусії, оскільки сама компанія та її CEO Тім Суїні активно впроваджують ШІ у свої продукти.\n\n🔗 <a href=\"https://www.polygon.com/epic-games-terms-of-service-update-ai-training/\">Polygon</a> · #ігри #EpicGames",
     "kind": "photo",
     "link": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
     "orig": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist"
@@ -9157,7 +9134,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Тімоті Шаламе закликав запровадити правила для ШІ, а політики США підтримали його ініціативу</b>\n\nПід час виступу на SNL Тімоті Шаламе закликав уряд запровадити правила для ШІ. Його слова підтримали американські сенатори та представники Конгресу, зокрема Елізабет Воррен і Чак Шумер. Політики наголошують на необхідності термінового регулювання технології для уникнення ризиків.\n\n🔗 <a href=\"https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/\">Deadline</a> · #кіно_і_серіали #SNL",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/",
     "orig": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”"
@@ -10013,6 +9989,34 @@
     "link": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
     "orig": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86"
    }
+  ],
+  [
+   1797852780.3397973,
+   9411,
+   "🎮",
+   "Розробники Splitgate відмовляються від живих сервісів на користь інді-ігор",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>Розробники <a href=\"https://store.steampowered.com/app/677620/\">Splitgate</a> відмовляються від живих сервісів на користь інді-ігор</b>\n🕹 <a href=\"https://store.steampowered.com/app/677620/\">Splitgate</a> — безкоштовно\n\nСтудія 1047 Games припиняє роботу над багатокористувацькими живими сервісами заради дешевих інді-ігор з одноразовою купівлею. Команда зменшилася до 25 людей, тому нові проєкти не потребуватимуть серверних витрат чи мільйонних продажів.\n\n🔗 <a href=\"https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies\">GamesIndustry.biz</a> · #ігри #Splitgate #1047Games",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+    "orig": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies"
+   }
+  ],
+  [
+   1797852789.1261556,
+   9412,
+   "🎮",
+   "Кліфф Блезінскі каже, що більшість розробників використовують ШІ, але бояться в цьому зізнатися",
+   "VGC",
+   {
+    "also": [],
+    "caption": "🎮 <b>Кліфф Блезінскі каже, що більшість розробників використовують ШІ, але бояться в цьому зізнатися</b>\n\nДизайнер Gears of War заявив, що назад дороги вже немає\n\n🔗 <a href=\"https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/\">VGC</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+    "orig": "Cliff Bleszinski says the vast majority of devs he knows use AI but it’s ‘a scarlet letter’ so nobody admits it"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10072,7 +10076,8 @@
    1797851233.9341621
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
-   1797849393.2066967
+   1797849393.2066967,
+   1797852780.3400576
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
    1797696245.3120677,
@@ -10127,7 +10132,8 @@
    1797372136.5473738
   ],
   "games|VGC|https://www.videogameschronicle.com/feed/": [
-   1797850940.3130767
+   1797850940.3130767,
+   1797852789.1264048
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1797773498.8116207,
@@ -11059,6 +11065,7 @@
   "607f6aa3157a96ba": 1797742883.7578957,
   "6082e5a745191ae7": 1796733060.1934762,
   "60c942a3884bb08c": 1797199340.3357913,
+  "60ca0b1c966f5dba": 1797852780.3400111,
   "612895449b6ff48e": 1796873635.5288959,
   "612ff3846fd30bdd": 1797737510.2285168,
   "614345acdbe74480": 1797525083.0466228,
@@ -11173,7 +11180,6 @@
   "6d476f32b49baa68": 1796736668.0865276,
   "6d6d9612186aa50d": 1796972475.4213314,
   "6dc4d97b7fa20e5a": 1796650311.6801467,
-  "6de28c0165a610c2": 1796643054.9643984,
   "6e86ed8314800d5f": 1797438856.8887675,
   "6e9ab2017c4ec693": 1797730434.2000167,
   "6ec4d62002d7f059": 1797546786.1481118,
@@ -11425,6 +11431,7 @@
   "8c78be2f483ca81f": 1797570205.7023287,
   "8c9655e18223ab93": 1797694255.96789,
   "8cb89ae665976f69": 1797210152.6226237,
+  "8cc4c87f8c2c1ccd": 1797852789.126361,
   "8cdfbdb117d60a87": 1797024731.1367455,
   "8ce61130928248c4": 1797833110.507194,
   "8cf2f96a57c920a8": 1797027036.7718062,
@@ -11707,7 +11714,6 @@
   "aa0b5b717d10279e": 1796823066.6209416,
   "aa176b48b386c8b6": 1797260457.0922458,
   "aa17d618a128f7e7": 1796889678.521222,
-  "aa41ea5eb90890fc": 1796643054.9643984,
   "aa450ab777165783": 1796686478.255703,
   "aa58e53eca77cb55": 1796779856.7417705,
   "aaae9a633aacd18e": 1796792555.5803566,
@@ -12269,6 +12275,7 @@
   "f1dd475e8d44183a": 1797337861.1473515,
   "f1f472e9b9df68db": 1796997854.1110904,
   "f1f6f0b9359f0173": 1797076872.410131,
+  "f1fab4f444d72529": 1797852695.5985582,
   "f204836ffec02d24": 1797442259.8693404,
   "f21b7697bf1fc4e1": 1796809022.3207567,
   "f2222f81445dde91": 1796999457.8167262,
@@ -13594,7 +13601,7 @@
    "Deadline": 14,
    "Eurogamer": 1,
    "GameSpot": 1,
-   "GamesIndustry.biz": 1,
+   "GamesIndustry.biz": 2,
    "GitHub Trending": 6,
    "ITC.ua": 4,
    "IndieWire": 1,
@@ -13607,13 +13614,13 @@
    "PC Gamer": 2,
    "Polygon": 4,
    "ThePRP": 1,
-   "VGC": 1,
+   "VGC": 2,
    "Variety": 5
   },
   "translators": {
    "DeepL": 11,
    "gemini-flash-latest": 4,
-   "gemini-flash-lite-latest": 22,
+   "gemini-flash-lite-latest": 24,
    "gemma-4-26b-a4b-it": 17,
    "gemma-4-31b-it": 12
   },
@@ -13840,6 +13847,16 @@
    "",
    1797777270.5371141
   ],
+  "q:1047": [
+   0,
+   "",
+   1797852696.7199228
+  ],
+  "q:1047 games": [
+   0,
+   "",
+   1797852696.2201815
+  ],
   "q:15": [
    0,
    "",
@@ -13959,6 +13976,11 @@
    3070650,
    "群島物語 - 實習鍊金術士的 90 天之旅",
    1797332480.0306056
+  ],
+  "q:a scarlet letter": [
+   0,
+   "",
+   1797852782.333803
   ],
   "q:about it": [
    0,
@@ -14175,6 +14197,11 @@
    "Blade Runner: Enhanced Edition",
    1795597292.9836895
   ],
+  "q:bleszinski": [
+   0,
+   "",
+   1797852783.2851512
+  ],
   "q:blight survival": [
    1774880,
    "Blight: Survival",
@@ -14234,6 +14261,11 @@
    0,
    "",
    1797850209.7163637
+  ],
+  "q:cliff bleszinski": [
+   0,
+   "",
+   1797852782.8079956
   ],
   "q:coinflict": [
    4938940,
@@ -17099,6 +17131,14 @@
   [
    1797851233.934122,
    "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86"
+  ],
+  [
+   1797852780.3400133,
+   "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies"
+  ],
+  [
+   1797852789.1263628,
+   "Cliff Bleszinski says the vast majority of devs he knows use AI but it’s ‘a scarlet letter’ so nobody admits it"
   ]
  ],
  "titles_uk": [
@@ -17789,6 +17829,14 @@
   [
    1797851233.9341228,
    "Ланс Генріксен, зірка фільму «Чужі» та голос адмірала Хакетта у серіалі «Mass Effect», помер у віці 86 років"
+  ],
+  [
+   1797852780.3400147,
+   "Розробники Splitgate відмовляються від живих сервісів на користь інді-ігор"
+  ],
+  [
+   1797852789.126364,
+   "Кліфф Блезінскі каже, що більшість розробників використовують ШІ, але бояться в цьому зізнатися"
   ]
  ],
  "ukrainian": {
