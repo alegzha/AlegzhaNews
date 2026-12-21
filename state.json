@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797856310.1514933
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797856288.6845167
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
-  "last_check": 1797849394.755889,
+  "last_check": 1797856589.504725,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -48,43 +61,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 12:02 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "at": "2026-12-21 12:36 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797163308.962226,
-   8639,
-   "🎮",
-   "Phasmophobia отримала оновлену мапу 42 Edgefield Road та святковий івент із Крампусом",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-    "orig": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus"
-   }
-  ],
-  [
-   1797165169.1480799,
-   8640,
-   "🎮",
-   "The Witcher 4 зібрала 1 мільйон вишлістів за добу після трейлера з Леді Гагою",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-    "orig": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal"
-   }
-  ],
   [
    1797166986.5284507,
    8641,
@@ -9173,7 +9161,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Gentle Mates перемагають на Project Blender 2026 Phase 3</b>\n\nСклад Gentle Mates по Valorant переміг Eintracht Frankfurt з рахунком 3:1 у фіналі Project Blender 2026 Phase 3. Попри успіх, гравець kozzy не зможе взяти участь у VCT 2027 EMEA Kickoff через вікові обмеження. Команді доведеться шукати заміну на старт сезону.\n\n🔗 <a href=\"https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3/\">Insider Gaming</a> · #ігри #Valorant #GentleMates",
     "kind": "photo",
     "link": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3/",
     "orig": "Gentle Mates Win Project Blender 2026 Phase 3"
@@ -9192,7 +9179,6 @@
       "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/"
      ]
     ],
-    "caption": "🎬 <b>Бозома Сейнт Джон з Real Housewives of Beverly Hills отримала важкі травми після падіння з 3-го поверху</b>\n\nЗірка Real Housewives of Beverly Hills Бозома Сейнт Джон отримала серйозні пошкодження всього тіла, впавши з третього поверху вілли під час медового місяця. Причиною став розбитий скляний поручень сходив, після чого жінку доставили вертольотом до реанімації для проведення операції.\n\n🔗 <a href=\"https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/\">Deadline</a> · #кіно_і_серіали #RHOBH",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/",
     "orig": "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon"
@@ -10043,6 +10029,34 @@
     "link": "https://gamedev.dou.ua/news/it-takes-another-two-ukrainian-localization/",
     "orig": "It Takes Another Two стане першою грою від EA, яка отримає офіційну українську локалізацію."
    }
+  ],
+  [
+   1797856311.75629,
+   9415,
+   "🎮",
+   "«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎮 <b>«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника</b>\n\nРозробник Rozz Games, який понад п’ять років робив ретро-гонки SPGP Super Polygon Grand Prix, оголосив, що піде з ігрової індустрії. Причина в безкоштовному клоні гри, який хтось зробив за допомогою ChatGPT і виклав на GitHub.\n\n🔗 <a href=\"https://itc.ua/ua/novini/indie-dev-quits-chatgpt-clone-spgp/\">ITC.ua</a> · #ігри",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/indie-dev-quits-chatgpt-clone-spgp/",
+    "orig": "«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника"
+   }
+  ],
+  [
+   1797856587.9584966,
+   9416,
+   "🎮",
+   "Головні юридичні тренди геймдеву на 2027 рік: від піратських ШІ-портів до тиску на віртуальні валюти",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>Головні юридичні тренди геймдеву на 2027 рік: від піратських ШІ-портів до тиску на віртуальні валюти</b>\n\nНа початку 2026 року ми зробили кілька прогнозів щодо правових тенденцій, які, на нашу думку, спостерігатимуться в ігровій індустрії протягом наступного року. Тепер, через 12 місяців, настав час підбити підсумки щодо точності цих прогнозів, щоб з’ясувати, у чому ми мали рацію (+), а в чому помилилися (-).\n\n🔗 <a href=\"https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review\">GamesIndustry.biz</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
+    "orig": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10100,7 +10114,8 @@
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
    1797849393.2066967,
-   1797852780.3400576
+   1797852780.3400576,
+   1797856587.9587255
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
    1797696245.3120677,
@@ -10114,7 +10129,8 @@
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
    1797836474.6391046,
-   1797847289.859242
+   1797847289.859242,
+   1797856311.7565534
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1797780770.9252203,
@@ -10682,7 +10698,6 @@
   "2ecb26061cec1417": 1797734034.3244379,
   "2ee0c696ee2a1881": 1797678075.4453015,
   "2f198dc0298f28fb": 1796688052.766058,
-  "2f34f15dd83f6eed": 1796646731.6276867,
   "2f385c00235473a2": 1796889683.0566256,
   "2f4944f38f562eb2": 1796749330.8262243,
   "2f58b22e6937ec87": 1797033659.8222911,
@@ -10704,6 +10719,7 @@
   "312d9a6b693cafbe": 1797489073.366172,
   "315b1944e606573b": 1797093454.4654481,
   "315d5749ef0e730e": 1797472320.9282367,
+  "316b1eee3f1f729d": 1797856587.958678,
   "3171e715c8ffbdaa": 1796711478.7539184,
   "3195c6ee01451ab3": 1797623395.3618689,
   "31d38762f38f0ccc": 1797825737.5617268,
@@ -11354,7 +11370,6 @@
   "815624e12b456405": 1797400880.402476,
   "81581c9656c9802d": 1796848331.1719246,
   "817a11c3933ae3cf": 1796821355.9514065,
-  "81954b06968994f6": 1796645174.4094496,
   "819f30a45fa8645f": 1797386533.7447772,
   "81b6e95d01a55246": 1797683477.8047905,
   "81d972ce0d8bd080": 1796913142.487456,
@@ -11551,11 +11566,13 @@
   "966a22887b092e92": 1797327074.2323723,
   "968cb82c93b8a06e": 1797303749.6228309,
   "96a0c3425a9a55c0": 1797825811.8582838,
+  "96abb202a3caf748": 1797856311.7565072,
   "96b95fe1f109e2a2": 1797454902.9335492,
   "96df87eff45a1ddd": 1797294661.0944533,
   "96ecbc32a90490dc": 1797611529.018962,
   "970dd2e4a8aa7def": 1797744677.0183632,
   "97304d085f6678a1": 1796871722.3291564,
+  "9732178303a76ade": 1797856310.2777023,
   "975de5cd7006e6e6": 1796880671.4492736,
   "97730d130a7e7079": 1797543090.1832933,
   "97861dd126070f7c": 1796985077.4035404,
@@ -11639,7 +11656,6 @@
   "9facdbff02ce3a4a": 1797611460.284706,
   "9fb872bed9134b53": 1797816851.1155746,
   "9fbec47492580c80": 1797413486.46135,
-  "9ff75953d9ae9341": 1796646669.515073,
   "a00186dcb9417cb1": 1796686256.5997152,
   "a005a433a1e642ce": 1797814927.3032076,
   "a00b3ee1b5901404": 1796995875.5794804,
@@ -12040,7 +12056,6 @@
   "d25b1fd483047469": 1797033925.9558806,
   "d2928a288034105d": 1797413532.509855,
   "d2ac373c69f45b03": 1796704256.9017835,
-  "d2ac848889566721": 1796646688.7762256,
   "d2ca577e4393d831": 1796819676.7719069,
   "d2f94c5eb36b20cb": 1797123713.191199,
   "d3151bd01279503b": 1796979738.3933399,
@@ -13623,9 +13638,9 @@
    "Deadline": 14,
    "Eurogamer": 1,
    "GameSpot": 1,
-   "GamesIndustry.biz": 2,
+   "GamesIndustry.biz": 3,
    "GitHub Trending": 6,
-   "ITC.ua": 4,
+   "ITC.ua": 5,
    "IndieWire": 1,
    "Insider Gaming": 3,
    "Kerrang!": 1,
@@ -13640,9 +13655,9 @@
    "Variety": 5
   },
   "translators": {
-   "DeepL": 11,
+   "DeepL": 12,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 24,
+   "gemini-flash-lite-latest": 25,
    "gemma-4-26b-a4b-it": 17,
    "gemma-4-31b-it": 12
   },
@@ -13919,6 +13934,11 @@
    "封神榜2022",
    1795530682.3093562
   ],
+  "q:2027": [
+   0,
+   "",
+   1797856313.7840366
+  ],
   "q:24": [
    0,
    "",
@@ -13953,6 +13973,11 @@
    0,
    "",
    1797759085.6630688
+  ],
+  "q:5": [
+   0,
+   "",
+   1797856310.8116617
   ],
   "q:500": [
    0,
@@ -14258,6 +14283,11 @@
    2651130,
    "Canceled",
    1795997170.536263
+  ],
+  "q:chatgpt": [
+   0,
+   "",
+   1797856311.3778353
   ],
   "q:citizen sleeper": [
    1578650,
@@ -14573,11 +14603,6 @@
    444410,
    "Find Out",
    1797638491.3780851
-  ],
-  "q:fine": [
-   0,
-   "",
-   1797681679.386851
   ],
   "q:firefight": [
    500190,
@@ -15734,11 +15759,6 @@
    "",
    1797683612.7139995
   ],
-  "q:rgg studio": [
-   0,
-   "",
-   1797681679.8652575
-  ],
   "q:riftbound": [
    0,
    "",
@@ -16013,11 +16033,6 @@
    1340720,
    "State of Decay 3",
    1796301129.7795641
-  ],
-  "q:steam 2026": [
-   0,
-   "",
-   1797681676.9088745
   ],
   "q:steam deck": [
    1675200,
@@ -16409,6 +16424,11 @@
    "",
    1797760911.577652
   ],
+  "q:year in review": [
+   0,
+   "",
+   1797856314.2821739
+  ],
   "q:yooka laylee": [
    360830,
    "Yooka-Laylee",
@@ -16422,46 +16442,48 @@
  },
  "tag_hints": {
   "Mezha": [
+   "amd",
    "anthropic",
-   "chatgpt",
    "claude",
    "delta",
    "fire point",
    "fp-1",
-   "mazda",
-   "mazda cx-90",
-   "monobank",
+   "intel",
+   "nvidia",
    "openai",
-   "samsung",
-   "war&sanctions",
-   "авто",
+   "starlink",
    "боєприпаси",
    "бізнес",
+   "відеокарти",
    "військовослужбовці",
    "військові технології",
    "генштаб",
    "гранатомет",
-   "гур",
    "далекобійна зброя",
+   "дюна: частина третя",
+   "дія",
+   "залізо",
    "зброя",
    "зсу",
-   "компоненти зброї",
-   "крилаті ракети",
+   "київстар",
    "крим",
    "кримський міст",
    "кіно",
+   "месники",
+   "месники: сходження доктора дума",
    "міни",
    "новини",
    "оборонка",
    "сили оборони",
-   "смартфони",
-   "софт",
    "статті",
-   "тест-драйв",
+   "супутниковий зв'язок",
    "технології",
    "україна",
+   "український опк",
    "цифровізація",
-   "штучний інтелект"
+   "штучний інтелект",
+   "ігри",
+   "історія"
   ]
  },
  "telegraph": [
@@ -16471,22 +16493,6 @@
   1797847412.7430308
  ],
  "titles": [
-  [
-   1797681866.0180209,
-   "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
-  ],
-  [
-   1797683608.3059762,
-   "Four years since it left early access, popular survival sim Raft is getting its first expansion"
-  ],
-  [
-   1797683610.2488089,
-   "Сиквели на $1,5 млрд — у смітник? Кемерон хоче свій «Термінатор 3»"
-  ],
-  [
-   1797683685.0295174,
-   "'Pluribus' Season 2 Will 'Reward Everybody's Patience,' Creator Says"
-  ],
   [
    1797685563.267228,
    "An Outlast movie is once again in the works"
@@ -17166,25 +17172,17 @@
   [
    1797854507.8618617,
    "It Takes Another Two стане першою грою від EA, яка отримає офіційну українську локалізацію."
+  ],
+  [
+   1797856311.7565088,
+   "«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника"
+  ],
+  [
+   1797856587.9586794,
+   "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review"
   ]
  ],
  "titles_uk": [
-  [
-   1797681866.0180213,
-   "Бос RGG Studio не проти, якщо жіноча аудиторія Like a Dragon зникне"
-  ],
-  [
-   1797683608.3059769,
-   "Популярний симулятор виживання Raft отримає перше велике доповнення"
-  ],
-  [
-   1797683610.24881,
-   "Сиквели на $1,5 млрд — у смітник? Кемерон хоче свій «Термінатор 3»"
-  ],
-  [
-   1797683685.0295181,
-   "Вінс Гілліган пообіцяв, що другий сезон Pluribus вартий очікування"
-  ],
   [
    1797685563.267229,
    "Фільм Outlast знову в розробці"
@@ -17864,6 +17862,14 @@
   [
    1797854507.8618624,
    "It Takes Another Two стане першою грою від EA, яка отримає офіційну українську локалізацію."
+  ],
+  [
+   1797856311.7565098,
+   "«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника"
+  ],
+  [
+   1797856587.9586804,
+   "Головні юридичні тренди геймдеву на 2027 рік: від піратських ШІ-портів до тиску на віртуальні валюти"
   ]
  ],
  "ukrainian": {
