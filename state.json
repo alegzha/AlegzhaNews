@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797816719.344179
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797816696.6090617
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797815080.4236953,
@@ -48,44 +61,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 01:04 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-21 01:34 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1,
-   "gemma-4-31b-it": 2
+   "gemini-flash-lite-latest": 2,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797123914.492547,
-   8602,
-   "🎬",
-   "Авторка You Deserve Each Other заявила, що фільм не є справжньою адаптацією її книги",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/you-deserve-each-other-author-not-true-adaptation-1237248990/",
-    "orig": "‘You Deserve Each Other’ Author Says Rom-Com Is “Not A True Adaptation”: “Almost Everything Of Mine Was Erased”"
-   }
-  ],
-  [
-   1797125633.9507396,
-   8603,
-   "🤘",
-   "Челсі Вулф розповіла про відьомство та новий альбом The Dark",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/bands-artists/interviews/chelsea-wolfe-the-dark-album-interview",
-    "orig": "“I put photos of my ancestors on my altar, make offerings to them. It feels like a personal family séance”: Chelsea Wolfe on witchcraft, magic and stepping out of the darkness"
-   }
-  ],
   [
    1797125800.3778126,
    8604,
@@ -9043,7 +9030,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Майкл Че розіграв Коліна Джоста під час фінального Weekend Update у SNL</b>\n\nПід час фінального випуску Weekend Update на SNL Майкл Че розіграв свого колегу Коліна Джоста, підсунувши йому чарку міцного алкоголю прямо в ефірі. Джост випив напій і жартома попросив глядачів не розповідати про це FCC.\n\n🔗 <a href=\"https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/\">Deadline</a> · #кіно_і_серіали #SNL",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
     "orig": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”"
@@ -9057,7 +9043,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Тімоті Шаламе закликав уряд встановити запобіжники для ШІ, щоб «ми всі не померли»</b>\n\nПід час фінальних титрів Saturday Night Live, коли до Тімоті Шаламе приєдналися актори з Dune, він скористався можливістю висловитися з важливої теми.\n\n🔗 <a href=\"https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
     "orig": "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”"
@@ -9071,7 +9056,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Google представила GNM — екосистему параметричних 3D-моделей людини</b>\n\nGoogle представила GNM — екосистему параметричних статистичних моделей людини для комп&#x27;ютерного зору та генеративного ШІ. Проєкт включає високоточну 3D-модель голови GNM Head та інструментарій GNM Prediction. Екосистема має відкритий вихідний код і доступна за ліцензією Apache 2.0 для комерційного та некоммерційного використання.\n\n🔗 <a href=\"https://github.com/google/GNM\">GitHub Trending</a> · #софт #Google #GNM",
     "kind": "photo",
     "link": "https://github.com/google/GNM",
     "orig": "google/GNM"
@@ -9907,6 +9891,48 @@
     "link": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
     "orig": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'"
    }
+  ],
+  [
+   1797816851.11539,
+   9368,
+   "🤘",
+   "The Devil Wears Prada проведуть аукціон підписаної ключки для допомоги пораненому члену команди",
+   "Lambgoat",
+   {
+    "also": [],
+    "caption": "🤘 <b>The Devil Wears Prada проведуть аукціон підписаної ключки для допомоги пораненому члену команди</b>\n\nThe Devil Wears Prada поділилися в соцмережах посиланням на GoFundMe, щоб допомогти пораненому члену своєї команди...\n\n🔗 <a href=\"https://lambgoat.com/news/56445/the-devil-wears-prada-to-auction-signed-hockey-stick-to-help-injured-crew-member/\">Lambgoat</a> · #музика",
+    "kind": "photo",
+    "link": "https://lambgoat.com/news/56445/the-devil-wears-prada-to-auction-signed-hockey-stick-to-help-injured-crew-member/",
+    "orig": "The Devil Wears Prada to auction signed hockey stick to help injured crew member"
+   }
+  ],
+  [
+   1797816856.280639,
+   9369,
+   "🎮",
+   "Класичні ігри з PS1 виходять у Steam без згадки оригінальних творців",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Класичні ігри з PS1 виходять у Steam без згадки оригінальних творців</b>\n\nУ Steam з&#x27;явилися неанонсовані порти класичних ігор з PS1, зокрема Team Buddies та Alundra, без згадки оригінальних творців та Sony. Гравці звинувачують розробників у низькій якості, використанні ШІ для текстур і заміні катсцен.\n\n🔗 <a href=\"https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/\">PC Gamer</a> · #ігри #Steam #Sony",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+    "orig": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports"
+   }
+  ],
+  [
+   1797816859.9469733,
+   9370,
+   "🎬",
+   "Зірка серіалу Harry Potter Джанет МакТір висловилася на підтримку трансгендерної спільноти",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Зірка серіалу Harry Potter Джанет МакТір висловилася на підтримку трансгендерної спільноти</b>\n\nДжанет МакТір, яка зіграє професорку Мінерву МакГонеґел у майбутньому серіалі Harry Potter від HBO, заявила про глибоку підтримку трансгендерної спільноти на тлі суперечливих поглядів авторки книжок Джоан Роулінг. Актриса зазначила, що погодилася на роль через любов до оригінальних історій та персонажів.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/\">Variety</a> · #кіно_і_серіали #HarryPotter",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
+    "orig": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9996,7 +10022,8 @@
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1797770098.5771039,
    1797777276.8725076,
-   1797815078.7926276
+   1797815078.7926276,
+   1797816856.2808528
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1797694451.0936599,
@@ -10068,9 +10095,9 @@
    1797813335.3633614
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
-   1797728681.4829538,
    1797737726.8796086,
-   1797764591.7163503
+   1797764591.7163503,
+   1797816859.9472346
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
    1797728534.9500334,
@@ -10090,10 +10117,9 @@
    1797813018.07661
   ],
   "music|Lambgoat|https://feeds.feedburner.com/LambgoatcomNewsHeadlines": [
-   1797660167.6117542,
-   1797726812.1956189,
    1797732182.4976382,
-   1797734034.3244834
+   1797734034.3244834,
+   1797816851.1156209
   ],
   "music|Loudwire|https://loudwire.com/feed/": [
    1797546786.1481607,
@@ -10225,7 +10251,6 @@
   "062e57fd546b980a": 1796887875.2599359,
   "066bc63b581ae799": 1797276936.3628428,
   "06a85df138b6f6c5": 1797643886.95766,
-  "06aab6b94b48c310": 1796607171.0643613,
   "06d042d027ed2699": 1797546793.4294798,
   "06dfdfb84166d1bb": 1797231742.8883064,
   "06e963772d71e116": 1796628682.2199183,
@@ -10500,7 +10525,6 @@
   "27f1749772f40b47": 1797339685.2882779,
   "27f923056cdd2c6a": 1797456810.397926,
   "27fb298de25d0b3b": 1797625863.2497227,
-  "280892f4637cd23c": 1796605797.0006201,
   "281268967b231c2a": 1796863137.9624486,
   "283e0b1eedac589b": 1797616955.6650083,
   "285314a26385ef71": 1797372077.3590484,
@@ -10922,6 +10946,7 @@
   "5b4da393c00d1833": 1796806853.54604,
   "5b56b2cb23925f0d": 1796927455.00093,
   "5b76319f5e9ba2e3": 1796834187.8970299,
+  "5bb7a3840e7896a1": 1797816859.9471838,
   "5bee3e8c5ec445e8": 1797237210.3450634,
   "5bfd35571979a660": 1797496296.099112,
   "5bfd4adf1e0b0a84": 1797364881.4514458,
@@ -10952,6 +10977,7 @@
   "5f5e6767377f4c49": 1797399316.3922057,
   "5f73f1778af38d80": 1797656646.962396,
   "5f9ef9f8fb7c411e": 1796688111.6616213,
+  "5f9f416fb484324a": 1797816856.280806,
   "5f9f59468c9ad725": 1796657453.9172704,
   "5fcdd247aad2488e": 1797300078.5865362,
   "5fd212b8af0ea99d": 1796736668.0865276,
@@ -11380,7 +11406,6 @@
   "9177b448dae0ff85": 1797807748.2960112,
   "917988068a322bf9": 1797165170.6499403,
   "91c85bb271c75c75": 1797460347.6409898,
-  "91c9bc39de1053e3": 1796605513.637853,
   "91d64d1321cbb2f0": 1797796877.3637962,
   "91f25bb73689731a": 1797285832.923882,
   "91f7abfb661c9d90": 1797220942.8133967,
@@ -11507,6 +11532,7 @@
   "9f3dcad964d22986": 1797031855.0509648,
   "9f8c667ccea002f6": 1797266063.2868903,
   "9facdbff02ce3a4a": 1797611460.284706,
+  "9fb872bed9134b53": 1797816851.1155746,
   "9fbec47492580c80": 1797413486.46135,
   "9ff75953d9ae9341": 1796646669.515073,
   "a00186dcb9417cb1": 1796686256.5997152,
@@ -11612,7 +11638,6 @@
   "aafe96da93afb818": 1796736988.4753187,
   "ab4ad00285b4d8b3": 1797280256.918511,
   "ab52ef58976be065": 1796945673.2480135,
-  "ab5a3bd9f7e4db9b": 1796607128.0501423,
   "ab6175e06134aef1": 1796722426.0333297,
   "ab6bb7592aa7a978": 1797319948.5819874,
   "ab786d71b22ed5d2": 1797555847.9005628,
@@ -11671,7 +11696,6 @@
   "b1b9567fcd4f9418": 1797336088.298908,
   "b1d98399cc37419b": 1796974354.7113867,
   "b25313b76cf1c9c3": 1797719539.907492,
-  "b2716430230835f3": 1796607056.5162287,
   "b27522341d0ad8a7": 1797618846.9612737,
   "b28f42a347e4d42c": 1797813249.4357133,
   "b2a3c8fcef571eb3": 1797426237.1006298,
@@ -13498,15 +13522,16 @@
    "Deadline": 7,
    "Insider Gaming": 2,
    "Kerrang!": 1,
+   "Lambgoat": 1,
    "Metal Hammer (Louder)": 2,
-   "PC Gamer": 1,
+   "PC Gamer": 2,
    "Polygon": 1,
-   "Variety": 2
+   "Variety": 3
   },
   "translators": {
    "gemini-flash-latest": 3,
-   "gemini-flash-lite-latest": 4,
-   "gemma-4-26b-a4b-it": 6,
+   "gemini-flash-lite-latest": 6,
+   "gemma-4-26b-a4b-it": 7,
    "gemma-4-31b-it": 9
   },
   "week": "2026-W52"
@@ -13607,6 +13632,11 @@
    "Persona 4 Revival ",
    1797723190.2561567
   ],
+  "id:3521810": [
+   "3521810",
+   "Team Buddies",
+   1797816852.7992501
+  ],
   "id:3692660": [
    "3692660",
    "The New Flesh",
@@ -13697,6 +13727,11 @@
    "Arkham Horror: The Card Game",
    1796610758.4258888
   ],
+  "id:5678890": [
+   "5678890",
+   "Alundra",
+   1797816852.8855898
+  ],
   "id:5711280": [
    "5711280",
    "Vampire Party",
@@ -13761,21 +13796,6 @@
    0,
    "",
    1797771684.0766075
-  ],
-  "q:26": [
-   0,
-   "",
-   1797642086.7916648
-  ],
-  "q:26 marvel": [
-   0,
-   "",
-   1797642086.300167
-  ],
-  "q:26 marvel heroes": [
-   0,
-   "",
-   1797642085.8055265
   ],
   "q:3": [
    0,
@@ -13922,26 +13942,6 @@
    "Astario",
    1795561379.4096308
   ],
-  "q:avengers": [
-   0,
-   "",
-   1797642089.229789
-  ],
-  "q:avengers doomsday": [
-   0,
-   "",
-   1797642085.2444997
-  ],
-  "q:avengers doomsday'": [
-   0,
-   "",
-   1797642088.6920562
-  ],
-  "q:avengers doomsday' left": [
-   0,
-   "",
-   1797642088.2425811
-  ],
   "q:avengers doomsday's 3": [
    0,
    "",
@@ -14081,26 +14081,6 @@
    204450,
    "Call of Juarez: Gunslinger",
    1796909486.861949
-  ],
-  "q:can officially": [
-   0,
-   "",
-   1797642105.0763133
-  ],
-  "q:can officially claim": [
-   0,
-   "",
-   1797642104.624557
-  ],
-  "q:can officially claim a cozy": [
-   0,
-   "",
-   1797642104.1724737
-  ],
-  "q:can officially claim a cozy sim": [
-   0,
-   "",
-   1797642103.7144313
   ],
   "q:canceled": [
    2651130,
@@ -14281,21 +14261,6 @@
    0,
    "",
    1797730290.1453805
-  ],
-  "q:doomsday'": [
-   0,
-   "",
-   1797642090.6340768
-  ],
-  "q:doomsday' left": [
-   0,
-   "",
-   1797642090.16422
-  ],
-  "q:doomsday' left on the sidelines": [
-   0,
-   "",
-   1797642089.6895642
   ],
   "q:doomsday's 3": [
    0,
@@ -15007,6 +14972,11 @@
    "Lost Order",
    1797112888.164946
   ],
+  "q:low effort vibe coded": [
+   0,
+   "",
+   1797816853.4239814
+  ],
   "q:lumines arise": [
    2370000,
    "Lumines Arise",
@@ -15031,16 +15001,6 @@
    1363080,
    "Manor Lords",
    1796133749.9107058
-  ],
-  "q:marvel": [
-   0,
-   "",
-   1797642087.7905593
-  ],
-  "q:marvel heroes": [
-   0,
-   "",
-   1797642087.2604542
   ],
   "q:marvel rivals": [
    2767030,
@@ -15357,26 +15317,6 @@
    "Piranha",
    1795332674.1649597
   ],
-  "q:players can": [
-   0,
-   "",
-   1797642103.2380707
-  ],
-  "q:players can officially": [
-   0,
-   "",
-   1797642102.7672477
-  ],
-  "q:players can officially claim": [
-   0,
-   "",
-   1797642102.294942
-  ],
-  "q:players can officially claim a cozy": [
-   0,
-   "",
-   1797642101.84295
-  ],
   "q:pluribus": [
    0,
    "",
@@ -15456,6 +15396,11 @@
    5120160,
    "Proximity",
    1795568495.30679
+  ],
+  "q:ps1": [
+   0,
+   "",
+   1797816853.9290376
   ],
   "q:queen's domain": [
    1799840,
@@ -15786,26 +15731,6 @@
    1675200,
    "Steam Deck",
    1796081478.3368351
-  ],
-  "q:steam players": [
-   0,
-   "",
-   1797642101.3368526
-  ],
-  "q:steam players can": [
-   0,
-   "",
-   1797642100.8753958
-  ],
-  "q:steam players can officially": [
-   0,
-   "",
-   1797642100.4032996
-  ],
-  "q:steam players can officially claim": [
-   0,
-   "",
-   1797642099.9548867
   ],
   "q:stranger than heaven": [
    4260840,
@@ -16228,14 +16153,6 @@
   1797813249.1254587
  ],
  "titles": [
-  [
-   1797643886.9576614,
-   "Memoriam deliver lyric video for latest single \"March Of Time\" from impending new LP"
-  ],
-  [
-   1797643982.5442843,
-   "Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment"
-  ],
   [
    1797645711.2475975,
    "Gorgasm announce first album in 12 years is complete, due in early 2027"
@@ -16887,17 +16804,21 @@
   [
    1797815078.7925837,
    "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'"
+  ],
+  [
+   1797816851.115576,
+   "The Devil Wears Prada to auction signed hockey stick to help injured crew member"
+  ],
+  [
+   1797816856.280808,
+   "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports"
+  ],
+  [
+   1797816859.947186,
+   "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’"
   ]
  ],
  "titles_uk": [
-  [
-   1797643886.957662,
-   "Memoriam випустили новий сингл March Of Time з фінального альбому"
-  ],
-  [
-   1797643982.5442855,
-   "Херардо Селаско та Наталія Кастельянос запустили ініціативу El Nido"
-  ],
   [
    1797645711.247599,
    "Gorgasm записали перший альбом за 12 років"
@@ -17549,6 +17470,18 @@
   [
    1797815078.7925844,
    "Hooded Horse не вважає інших видавців стратегій своїми суперниками"
+  ],
+  [
+   1797816851.115577,
+   "The Devil Wears Prada проведуть аукціон підписаної ключки для допомоги пораненому члену команди"
+  ],
+  [
+   1797816856.2808084,
+   "Класичні ігри з PS1 виходять у Steam без згадки оригінальних творців"
+  ],
+  [
+   1797816859.9471865,
+   "Зірка серіалу Harry Potter Джанет МакТір висловилася на підтримку трансгендерної спільноти"
   ]
  ],
  "ukrainian": {
@@ -20142,7 +20075,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797813348.4791572,
+  "last_check": 1797816868.7743676,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
