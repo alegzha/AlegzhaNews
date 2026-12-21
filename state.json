@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797831112.8616133
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797831090.2700315
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797831472.2332814,
@@ -61,44 +48,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 05:38 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-21 06:06 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-31b-it": 2
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797141731.504956,
-   8621,
-   "🤘",
-   "Історія створення культового альбому Slayer Reign In Blood",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/music/albums/lets-be-brutal-evil-and-dark-the-epic-story-behind-the-album-that-changed-metal-forever",
-    "orig": "“Let’s be brutal, evil and dark”: The epic story behind the 1986 thrash album that rewired metal forever"
-   }
-  ],
-  [
-   1797141783.1211653,
-   8622,
-   "🎬",
-   "Мік Джеггер та Роберт Де Ніро зіграли батьків Марії в скетчі SNL",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
-    "orig": "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch As Mary’s Bickering Mother"
-   }
-  ],
   [
    1797143517.0362635,
    8623,
@@ -9061,7 +9021,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🎬 <b>Homo ex machina: культові серіали про гігантських роботів</b>\n\nЯпонські серіали про величезних роботів – окремий жанр, який динамічно розвивається вже 70 років. Згадуємо найбільш знакові, культові аніме про мехів та їхніх пілотів.\n\n🔗 <a href=\"https://mezha.ua/articles/kultovi-seriali-pro-gigantskih-robotiv-318411/\">Mezha</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://mezha.ua/articles/kultovi-seriali-pro-gigantskih-robotiv-318411/",
     "orig": "Homo ex machina: культові серіали про гігантських роботів"
@@ -9075,7 +9034,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Arrowhead виправить проблеми зі стратагемами та капсулами у <a href=\"https://store.steampowered.com/app/553850/\">Helldivers 2</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/553850/\">HELLDIVERS™ 2</a> — 899,00₴ (−25%)\n📖 <a href=\"https://telegra.ph/Arrowhead-vipravit-problemi-zі-stratagemami-ta-kapsulami-u-Helldivers-2-12-20\">Читати повністю українською</a>\n\nРозробники Helldivers 2 пояснили, що відскоки стратагемів і збої в керуванні пекельними капсулами виникли через старі захисні механіки, які перевантажили гру. Студія готує комплексну переробку систем. Якщо викликати стратагем буде неможливо, гравцям пояснять причину помилки та одразу скинуть кулдаун для повторного кидка.\n\n🔗 <a href=\"https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/\">PC Gamer</a> · #ігри #Helldivers2 #ArrowheadGameStudios",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
     "orig": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'"
@@ -9935,6 +9893,34 @@
     "link": "https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/",
     "orig": "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline"
    }
+  ],
+  [
+   1797833110.5069833,
+   9387,
+   "🎬",
+   "Комік Уба Батлер став принцом Камбоджі, щоб висміяти аристократію",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Комік Уба Батлер став принцом Камбоджі, щоб висміяти аристократію</b>\n\nУ серіалі HBO «Scams for a Better Tomorrow» комік Уба Батлер розповів, як став принцом Камбоджі через шлюб за довіреністю з принцесою Сома Нородом. Використовуючи цей статус, він потрапив на прийом після коронації короля Чарльза III та отримував особливі привілеї в Мексиці й США.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/\">Variety</a> · #кіно_і_серіали #HBO",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/",
+    "orig": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia"
+   }
+  ],
+  [
+   1797833191.3680289,
+   9388,
+   "🤘",
+   "Gallows возз'єдналися з Френком Картером і випустили два нові сингли",
+   "ThePRP",
+   {
+    "also": [],
+    "caption": "🤘 <b>Gallows возз&#x27;єдналися з Френком Картером і випустили два нові сингли</b>\n\nБританський хардкор-панк гурт Gallows возз&#x27;єднався з вокалістом Френком Картером, припинивши перерву, що тривала з 2019 року. Колектив випустив два нові сингли «CHAOS» та «ROT» і анонсував концерт у лондонській O2 Academy Brixton, який відбудеться 17 березня.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/20/news/gallows-officially-reunite-with-frank-carter-debut-two-new-tracks-alongside-comeback-show-announcement/\">ThePRP</a> · #музика #Gallows",
+    "kind": "photo",
+    "link": "https://www.theprp.com/2026/12/20/news/gallows-officially-reunite-with-frank-carter-debut-two-new-tracks-alongside-comeback-show-announcement/",
+    "orig": "Gallows Officially Reunite With Frank Carter, Debut Two New Tracks Alongside Comeback Show Announcement"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10095,9 +10081,9 @@
    1797768430.3590896
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1797744837.745559,
    1797813026.426838,
-   1797813335.3633614
+   1797813335.3633614,
+   1797833110.5072381
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1797764591.7163503,
@@ -10157,10 +10143,7 @@
    1797735745.941153
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
-   1797671010.3323834,
-   1797732121.8202245,
-   1797737650.784075,
-   1797742927.8526888
+   1797833191.3682826
   ],
   "software|AIN.ua|https://ain.ua/feed/": [
    1797510686.3449914
@@ -10269,6 +10252,7 @@
   "0876c9c2b39765c7": 1797095121.696289,
   "08995a3202ed83a7": 1796940080.2609167,
   "08b5727aeda309dc": 1797037495.4983747,
+  "08e0bffa07e2cc06": 1797833191.3682392,
   "08e27e371a122c9e": 1796635854.3695993,
   "08f0cf2c8b794182": 1796977878.539665,
   "08f81eed8945d5cb": 1796734858.747385,
@@ -10804,7 +10788,6 @@
   "4ad01de4d11526ff": 1796782021.7929075,
   "4ae1c5723ab31baf": 1796682652.6053643,
   "4ae2b560437cb960": 1797310887.9035428,
-  "4aed9ba8c7edd687": 1796623275.9996607,
   "4aff7db928cd1cdc": 1797267788.87892,
   "4b1026ef0877eade": 1797530251.3670428,
   "4b5b8a06f7f713a5": 1797559513.8401716,
@@ -11355,6 +11338,7 @@
   "8c9655e18223ab93": 1797694255.96789,
   "8cb89ae665976f69": 1797210152.6226237,
   "8cdfbdb117d60a87": 1797024731.1367455,
+  "8ce61130928248c4": 1797833110.507194,
   "8cf2f96a57c920a8": 1797027036.7718062,
   "8cf7650ab2ea59f0": 1796672065.8067079,
   "8d218b4203a97644": 1797537663.9996874,
@@ -12224,7 +12208,6 @@
   "f4dd309e7c106f86": 1796976077.679306,
   "f4dd5dc881636f42": 1797815078.7925816,
   "f4ddab3ab34e56d0": 1797170478.4646692,
-  "f4e875adc0a0bf48": 1796623481.9971614,
   "f4f16de6a0fab1b0": 1797256858.6507392,
   "f50f41bf2c2b5a4f": 1797197476.306308,
   "f5160a167e079457": 1797190254.4109895,
@@ -13523,14 +13506,15 @@
    "Metal Hammer (Louder)": 4,
    "PC Gamer": 2,
    "Polygon": 3,
-   "Variety": 4
+   "ThePRP": 1,
+   "Variety": 5
   },
   "translators": {
    "DeepL": 2,
    "gemini-flash-latest": 3,
    "gemini-flash-lite-latest": 18,
    "gemma-4-26b-a4b-it": 12,
-   "gemma-4-31b-it": 9
+   "gemma-4-31b-it": 11
   },
   "week": "2026-W52"
  },
@@ -14194,11 +14178,6 @@
    2507950,
    "Delta Force",
    1795676526.9791408
-  ],
-  "q:deltarune": [
-   1671210,
-   "DELTARUNE",
-   1795239218.6696758
   ],
   "q:denshattack": [
    2524850,
@@ -16271,14 +16250,6 @@
  ],
  "titles": [
   [
-   1797660076.9445114,
-   "Samsung і NVIDIA додадуть підтримку HDR10+ Gaming та HDR10+ Adaptive до хмарного ігрового сервісу GeForce Now"
-  ],
-  [
-   1797660167.6117115,
-   "Taake announce Asia tour hitting Indonesia, Taiwan, Japan and more this February"
-  ],
-  [
    1797661918.2490947,
    "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance"
   ],
@@ -16933,17 +16904,17 @@
   [
    1797831463.8045416,
    "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline"
+  ],
+  [
+   1797833110.5071957,
+   "How a Comedian Scammed the Monarchy and Became Prince of Cambodia"
+  ],
+  [
+   1797833191.368241,
+   "Gallows Officially Reunite With Frank Carter, Debut Two New Tracks Alongside Comeback Show Announcement"
   ]
  ],
  "titles_uk": [
-  [
-   1797660076.9445124,
-   "Samsung і NVIDIA додадуть підтримку HDR10+ Gaming та HDR10+ Adaptive до хмарного ігрового сервісу GeForce Now"
-  ],
-  [
-   1797660167.6117122,
-   "Taake анонсували тур Азією на лютий 2027 року"
-  ],
   [
    1797661918.2490954,
    "Xbox та Skydance готують фільм Halo та серіал за Warcraft"
@@ -17599,6 +17570,14 @@
   [
    1797831463.8045423,
    "Зірка The Gilded Age Синтія Ніксон про заборонене кохання Ади у четвертому сезоні"
+  ],
+  [
+   1797833110.5071967,
+   "Комік Уба Батлер став принцом Камбоджі, щоб висміяти аристократію"
+  ],
+  [
+   1797833191.368242,
+   "Gallows возз'єдналися з Френком Картером і випустили два нові сингли"
   ]
  ],
  "ukrainian": {
