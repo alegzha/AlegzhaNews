@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797874300.3297255
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797872539.2428286,
@@ -47,30 +54,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 17:02 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-21 17:33 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797181339.9264414,
-   8661,
-   "💾",
-   "libredesk — відкритий self-hosted сервіс підтримки для пошти, чату та WhatsApp",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/abhinavxd/libredesk",
-    "orig": "abhinavxd/libredesk"
-   }
-  ],
   [
    1797184933.236335,
    8662,
@@ -9151,7 +9145,6 @@
       "https://www.loudersound.com/bands-artists/gallows-reunite-with-frank-carter-share-new-songs-chaos-and-rot-announce-london-show"
      ]
     ],
-    "caption": "🤘 <b>Класичний склад Gallows анонсував концерти в Лондоні та випустив дві нові пісні</b>\n\nКласичний склад гурту Gallows, зокрема вокаліст Frank Carter і гітаристи Steph Carter та Laurent, повертається на сцену.\n\n🔗 <a href=\"https://lambgoat.com/news/56446/gallows-classic-lineup-announce-london-uk-show-share-two-new-songs/\">Lambgoat</a> · #музика",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56446/gallows-classic-lineup-announce-london-uk-show-share-two-new-songs/",
     "orig": "Gallows’ classic lineup announce London, UK show, share two new songs"
@@ -9170,7 +9163,6 @@
       "https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/"
      ]
     ],
-    "caption": "🎬 <b>Шоуранери The Gilded Age розібрали фінал 4 сезону</b>\n\nШоуранери The Gilded Age Джуліан Феллоуз та Соня Ворфілд прокоментували фінал четвертого сезону серіалу. У серії завершилася сюжетна лінія шлюбу Marian Brook та Larry Russell, а також з&#x27;явився новий персонаж у виконанні Пітера Галлахера. HBO вже підтвердила продовження шоу у п&#x27;ятому сезоні.\n\n🔗 <a href=\"https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/\">IndieWire</a> · #кіно_і_серіали #TheGildedAge #HBO",
     "kind": "photo",
     "link": "https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/",
     "orig": "‘The Gilded Age’ Showrunners Break Down the Season 4 Finale: From George’s Confrontation to Marian’s Revelation"
@@ -10016,6 +10008,34 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-21/ai-wealth-fuels-private-jet-boom-video",
     "orig": "AI Wealth Fuels Private Jet Boom"
    }
+  ],
+  [
+   1797874304.395175,
+   9436,
+   "🤖",
+   "Позов звинувачує Meta у піратському розповсюдженні 82 ТіБ книг з Anna’s Archive: компанія роздавала торенти",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>Позов звинувачує Meta у піратському розповсюдженні 82 ТіБ книг з Anna’s Archive: компанія роздавала торенти</b>\n\nЗгідно з позовом правовласників, Meta не тільки незаконно використовувала книги Anna’s Archive для навчання ШІ, але й причетна до їхнього піратського розповсюдження через роздавання завантажених торентів.\n\n🔗 <a href=\"https://mezha.ua/news/pozov-zvinuvachuye-meta-u-piratskomu-rozpovsyudzhenni-knig-z-anna-s-archive-318477/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/pozov-zvinuvachuye-meta-u-piratskomu-rozpovsyudzhenni-knig-z-anna-s-archive-318477/",
+    "orig": "Позов звинувачує Meta у піратському розповсюдженні 82 ТіБ книг з Anna’s Archive: компанія роздавала торенти"
+   }
+  ],
+  [
+   1797874398.2213912,
+   9437,
+   "🤖",
+   "NVIDIA Isaac Sim отримав підтримку API Microduck для розробки роботів",
+   "Hugging Face",
+   {
+    "also": [],
+    "caption": "🤖 <b>NVIDIA Isaac Sim отримав підтримку API Microduck для розробки роботів</b>\n\nNVIDIA Isaac Sim отримав підтримку нативних API Microduck, що дозволяє розробникам тестувати роботів у симуляції. Завдяки Jetson Orin Nano та моделям NVIDIA Cosmos і Nemotron 3.5 Bolt можна створювати агентів для навігації й розуміння оточення. Це забезпечує єдиний інтерфейс для керування як фізичним, так і симульованим роботом.\n\n🔗 <a href=\"https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck\">Hugging Face</a> · #ШІ #NVIDIA #Microduck",
+    "kind": "photo",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "orig": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10033,17 +10053,15 @@
    1797870686.8013268
   ],
   "ai|Hugging Face|https://huggingface.co/blog/feed.xml": [
-   1797530382.186011,
-   1797536152.0735664
+   1797874398.2215753
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
    1797867082.9780939
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1797780772.9109964,
-   1797787880.596679,
    1797838287.2128625,
-   1797867085.0159655
+   1797867085.0159655,
+   1797874304.3953943
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797789699.094942,
@@ -10482,7 +10500,6 @@
   "19f9b3327157ddf2": 1797725145.44481,
   "1a01afe6b15e252e": 1797174318.7289088,
   "1a1c20375c4422dd": 1797136400.4764342,
-  "1a867190e7a55d5c": 1796664654.0223231,
   "1a9e5bd146e1d833": 1797442282.8502088,
   "1ad2b6f3dfcdf931": 1797730512.907482,
   "1aea67b66f3ecbef": 1797597085.6525836,
@@ -10769,7 +10786,6 @@
   "3c93363facfa4925": 1796742069.4661865,
   "3ca1ded7c4b52b96": 1797658509.6692877,
   "3ceabe18a369dfb0": 1797402858.0283058,
-  "3cf91b97eae4f72f": 1796664654.0223231,
   "3d0626c77a5ac997": 1796789012.42543,
   "3d11ad9fcdc16faa": 1796911432.6743402,
   "3d36a55a94e34dae": 1797021056.695262,
@@ -10906,7 +10922,6 @@
   "4e4f29221356d326": 1797780684.9962947,
   "4e5bda04622e914b": 1797588085.1962414,
   "4e7167cb2ae24d3b": 1797757643.2009077,
-  "4e76f6d45e7401d7": 1796664692.003026,
   "4efb20f5ba455d51": 1797834919.3385484,
   "4f00ef8b63f0f9b7": 1797010263.7766643,
   "4f4e54b2d938c45a": 1797019406.1136277,
@@ -11303,7 +11318,6 @@
   "7c665d8a60b2a565": 1797143517.036492,
   "7cd48f30b0c6170a": 1796763683.317208,
   "7ce929de10255349": 1796905860.441282,
-  "7d03893f15d7d9e2": 1796664676.2739203,
   "7d1f48988a5ee110": 1797417262.1726058,
   "7d33b24febd08c1a": 1797629459.723783,
   "7d85d3e27467775b": 1797728534.94999,
@@ -11632,7 +11646,6 @@
   "a1b4e6d329444d28": 1797813026.4267783,
   "a211aa01d7cc2196": 1797543174.982309,
   "a287eff7d01a4903": 1797066052.962477,
-  "a2b00044801a377b": 1796664654.0223231,
   "a2c59f8c8f7cbd35": 1797015663.5904236,
   "a2c8277978341662": 1797476521.4501994,
   "a30593ee6f113b1e": 1796949262.1277907,
@@ -12045,6 +12058,7 @@
   "d6aaa2ff1f4db8f2": 1796733096.8313317,
   "d6eca0fa50046592": 1797069673.087889,
   "d6ece7994dac9d64": 1796913497.3465154,
+  "d7185ea5b9e127b4": 1797874398.2215302,
   "d719463976794b14": 1796857256.1407425,
   "d71a422476e42938": 1797312742.8092866,
   "d76961b7ca81aa02": 1797507342.840936,
@@ -12165,6 +12179,7 @@
   "e3ce6dc6cbd64341": 1796720567.3497388,
   "e3df5d94f65e3f9c": 1797721356.3679345,
   "e3f7aa357e00d371": 1796754653.3880837,
+  "e40c3624a2a7f326": 1797874304.3953454,
   "e43c0072c33c2240": 1796837660.4791665,
   "e4965ae617654fd5": 1796850055.0421255,
   "e4a3f9f9ba067cbe": 1797341479.385828,
@@ -12837,7 +12852,7 @@
   ],
   "artists_checked": 1797872543.9262493,
   "blocked_until": 1797870753.0877903,
-  "cursor": 76,
+  "cursor": 86,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13612,6 +13627,7 @@
    "GameSpot": 1,
    "GamesIndustry.biz": 3,
    "GitHub Trending": 6,
+   "Hugging Face": 1,
    "ITC.ua": 8,
    "IndieWire": 1,
    "Insider Gaming": 3,
@@ -13619,7 +13635,7 @@
    "Lambgoat": 2,
    "Metal Hammer (Louder)": 4,
    "Metal Injection": 1,
-   "Mezha": 5,
+   "Mezha": 6,
    "PC Gamer": 4,
    "Pitchfork": 1,
    "Polygon": 4,
@@ -13632,7 +13648,7 @@
    "DeepL": 16,
    "gemini-flash-latest": 5,
    "gemini-flash-lite-latest": 31,
-   "gemma-4-26b-a4b-it": 19,
+   "gemma-4-26b-a4b-it": 20,
    "gemma-4-31b-it": 14
   },
   "week": "2026-W52"
@@ -14123,11 +14139,6 @@
    "Back 4 Blood",
    1796727742.1664753
   ],
-  "q:baldur's gate 3": [
-   1086940,
-   "Baldur's Gate 3",
-   1795280647.9798372
-  ],
   "q:ban ai training on its": [
    0,
    "",
@@ -14347,11 +14358,6 @@
    3898620,
    "Dark Knight",
    1796783627.6330988
-  ],
-  "q:darkest dungeon 2": [
-   1940340,
-   "Darkest Dungeon® II",
-   1795280655.7063913
   ],
   "q:delta force": [
    2507950,
@@ -16126,16 +16132,15 @@
  },
  "tag_hints": {
   "Mezha": [
-   "byd",
    "chatgpt",
-   "formula 1",
+   "meta",
    "nothing",
    "openai",
    "osint",
+   "torrent",
    "uklon",
    "windows",
    "youtube",
-   "авто",
    "безпілотники",
    "блоки живлення",
    "бпла",
@@ -16149,6 +16154,7 @@
    "новини",
    "оборонка",
    "платформи",
+   "піратство",
    "ракети",
    "росія",
    "сили оборони",
@@ -16156,7 +16162,6 @@
    "софт",
    "ударні безпілотники",
    "україна",
-   "формула-1",
    "штучний інтелект"
   ]
  },
@@ -16165,14 +16170,6 @@
   1797847412.7430308
  ],
  "titles": [
-  [
-   1797699828.2641816,
-   "OpenAI launches Skydive to let ChatGPT control computers via live video"
-  ],
-  [
-   1797700301.8109481,
-   "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level"
-  ],
   [
    1797703377.7609653,
    "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows"
@@ -16860,17 +16857,17 @@
   [
    1797872537.3503947,
    "AI Wealth Fuels Private Jet Boom"
+  ],
+  [
+   1797874304.3953466,
+   "Позов звинувачує Meta у піратському розповсюдженні 82 ТіБ книг з Anna’s Archive: компанія роздавала торенти"
+  ],
+  [
+   1797874398.221532,
+   "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
   ]
  ],
  "titles_uk": [
-  [
-   1797699828.2641823,
-   "OpenAI запускає Skydive: ChatGPT тепер керує комп'ютером через відео в реальному часі"
-  ],
-  [
-   1797700301.8109488,
-   "Anthropic представила Rattle — мову на базі Rust із повною верифікацією коду"
-  ],
   [
    1797703377.760966,
    "Мультиагентні системи ШІ потерпають від бюрократії та стадної поведінки"
@@ -17558,6 +17555,14 @@
   [
    1797872537.350396,
    "Статки від ШІ спричинили бум приватних джетів"
+  ],
+  [
+   1797874304.3953476,
+   "Позов звинувачує Meta у піратському розповсюдженні 82 ТіБ книг з Anna’s Archive: компанія роздавала торенти"
+  ],
+  [
+   1797874398.2215333,
+   "NVIDIA Isaac Sim отримав підтримку API Microduck для розробки роботів"
   ]
  ],
  "ukrainian": {
@@ -20151,7 +20156,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797870744.9598384,
+  "last_check": 1797874407.61358,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
