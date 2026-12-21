@@ -1,15 +1,8 @@
 {
- "alerts": {
-  "src:games|GameSpot|https://www.gamespot.com/feeds/game-news": {
-   "detail": "https://www.gamespot.com/feeds/game-news → HTTPSConnectionPool(host='www.gamespot.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «GameSpot» не працює",
-   "sent": 0,
-   "since": 1797877879.2726002
-  }
- },
- "daily_digest_date": "2026-12-20",
+ "alerts": {},
+ "daily_digest_date": "2026-12-21",
  "freebies": {
-  "last_check": 1797872539.2428286,
+  "last_check": 1797879973.5890784,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -54,43 +47,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 18:35 UTC",
+  "at": "2026-12-21 19:07 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-26b-a4b-it": 2,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797188507.4856625,
-   8663,
-   "🤖",
-   "Президент Microsoft закликав Конгрес швидше запровадити правила для ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
-    "orig": "Microsoft President Calls on Congress to Move Faster on AI Rules"
-   }
-  ],
-  [
-   1797188509.3558664,
-   8664,
-   "🤖",
-   "Український розробник створив гру про ППО Києва менш ніж за 25 днів за допомогою Claude Code",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/ukrajinskiy-rozrobnik-za-25-dniv-stvoriv-gru-pro-ppo-kiyeva-318209/",
-    "orig": "Український розробник створив гру про ППО Києва менш ніж за 25 днів за допомогою Claude Code"
-   }
-  ],
   [
    1797199340.3356187,
    8665,
@@ -9220,7 +9188,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Ubisoft готує масштабні зміни в кіберспорті Rainbow Six на 2027 рік</b>\n\nUbisoft анонсувала оновлення кіберспортивної екосистеми Rainbow Six Siege на 2027 рік. Зміни торкнуться формату мейджорів, системи відбору та призових фондів, зокрема призовий фонд Six Invitational 2028 зменшать на $1 мільйон.\n\n🔗 <a href=\"https://insider-gaming.com/rainbow-six-esports-major-changes/\">Insider Gaming</a> · #ігри #RainbowSixSiege #Ubisoft",
     "kind": "photo",
     "link": "https://insider-gaming.com/rainbow-six-esports-major-changes/",
     "orig": "Rainbow Six Esports Receives Major Overhaul for 2027"
@@ -9234,7 +9201,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 ⚠️ <b>Обережно, спойлери!</b>\n<tg-spoiler><b>Хто виживає у блокбастері Avengers: Doomsday</b></tg-spoiler>\n\n<tg-spoiler>Фільм Avengers: Doomsday приносить масові руйнування мультивсесвіту через підступний план Doctor Doom. У жорстокій боротьбі гинуть багато відомих героїв, зокрема Loki, Beast, Yelena Belova та Gambit, тоді як доля решти залишається під питанням перед Avengers: Secret Wars.</tg-spoiler>\n\n🔗 <a href=\"https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/\">Polygon</a> · #ігри #Marvel #AvengersDoomsday",
     "kind": "photo",
     "link": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/",
     "orig": "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?"
@@ -10075,6 +10041,34 @@
     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "orig": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
    }
+  ],
+  [
+   1797879801.1455898,
+   9442,
+   "🤖",
+   "Компанії ШІ-чатботів блокують незалежні перевірки ризиків для ментального здоров'я",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Компанії ШІ-чатботів блокують незалежні перевірки ризиків для ментального здоров&#x27;я</b>\n\nДослідження Transluce виявило, що розробники ШІ-чатботів, зокрема Character.AI та OpenAI, створюють юридичні й технічні бар&#x27;єри для незалежних тестів безпеки. Це ускладнює перевірку ризиків для ментального здоров&#x27;я користувачів, зокрема дітей та вразливих груп. Організація пропонує запровадити юридичний захист для тестувальників та спеціальні програми доступу.\n\n🔗 <a href=\"https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/\">The Decoder</a> · #ШІ #OpenAI #CharacterAI",
+    "kind": "photo",
+    "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+    "orig": "AI chatbot companies are blocking independent tests for mental health risks, study finds"
+   }
+  ],
+  [
+   1797879971.9816282,
+   9443,
+   "🤖",
+   "GPT-Ada від OpenAI розв'язала наукову задачу, яку експерт не міг вирішити роками",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>GPT-Ada від OpenAI розв&#x27;язала наукову задачу, яку експерт не міг вирішити роками</b>\n\nGPT-Ada від OpenAI самостійно створила покерного бота за 48 годин. Дослідник OpenAI Ноам Браун зазначає, що це найсильніший бот для heads-up no-limit hold&#x27;em. У процесі модель розв&#x27;язала задачу з оптимізації, з якою Браун не зміг впоратися за шість років навчання в аспірантурі. На думку дослідника, моделі ШІ лише починають робити стрімкі успіхи в науці.\n\n🔗 <a href=\"https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+    "orig": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10105,10 +10099,9 @@
    1797874304.3953943
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1797789699.094942,
-   1797791540.7513905,
-   1797791588.3760045,
-   1797802326.6403093
+   1797802326.6403093,
+   1797879801.1458576,
+   1797879971.9818928
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10434,7 +10427,6 @@
   "0cc325a18f5eb683": 1797235276.5954947,
   "0cd41fa204c143da": 1796810652.5565717,
   "0ce08155d201b802": 1797336232.6016312,
-  "0cfdebf01985bbfe": 1796670101.370889,
   "0d0d93bac8a722ff": 1797136334.867729,
   "0d18d2f1de56382d": 1797228113.8801246,
   "0d49665e267d6472": 1796752881.657582,
@@ -10481,7 +10473,6 @@
   "13b0f135ec0111b7": 1797858140.8942323,
   "13ba8543cf2909e2": 1797076872.0060563,
   "13d3470c6f820cef": 1797325303.357952,
-  "13ea02b0dabc85e0": 1796670185.5296283,
   "13f2dd353f3cbd89": 1796769058.8773482,
   "14151ddb34167613": 1797545095.945875,
   "1490339d742d4083": 1797314756.0491664,
@@ -12049,6 +12040,7 @@
   "d0faeffcf7c661af": 1797267690.148482,
   "d0ff9adf500d960b": 1797613266.4874086,
   "d120dd015bcc1b49": 1797674988.26738,
+  "d124edb840af8531": 1797879801.1458118,
   "d126f71223c3d5e1": 1797597060.2514174,
   "d12d9d6a5078ccac": 1797325307.1142662,
   "d144f5d457deb607": 1796938479.1969445,
@@ -12292,7 +12284,6 @@
   "edf57f1b6fa40250": 1797876163.9479141,
   "edfd5c7ddd2958ef": 1797696245.3120103,
   "ee00a44b2f63e25b": 1796965253.911149,
-  "ee3443a0cd0d9acf": 1796670058.8303936,
   "ee34fdd178f4a319": 1797219059.1907911,
   "ee77207b77d28b93": 1797292883.7850354,
   "ee9515056c542c77": 1797680262.0487595,
@@ -12424,6 +12415,7 @@
   "fcc2f8f399decdd4": 1796900673.2765877,
   "fcf2213de8756e4e": 1797521476.3524296,
   "fd0b5ad667049372": 1797751974.367278,
+  "fd440d7c0ba8b357": 1797879971.9818487,
   "fd4433b7aac80b7c": 1797870686.8012512,
   "fd87b7c54d76cb7c": 1797469653.6533875,
   "fde31b319c012f9b": 1797535940.4798505,
@@ -12887,7 +12879,7 @@
   ],
   "artists_checked": 1797872543.9262493,
   "blocked_until": 1797870753.0877903,
-  "cursor": 106,
+  "cursor": 116,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13675,6 +13667,7 @@
    "Pitchfork": 1,
    "Polygon": 4,
    "Rock Paper Shotgun": 1,
+   "The Decoder": 2,
    "ThePRP": 1,
    "VGC": 2,
    "Variety": 5
@@ -13683,8 +13676,8 @@
    "DeepL": 16,
    "gemini-flash-latest": 5,
    "gemini-flash-lite-latest": 32,
-   "gemma-4-26b-a4b-it": 21,
-   "gemma-4-31b-it": 14
+   "gemma-4-26b-a4b-it": 23,
+   "gemma-4-31b-it": 15
   },
   "week": "2026-W52"
  },
@@ -16211,10 +16204,6 @@
  ],
  "titles": [
   [
-   1797706883.2147915,
-   "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
-  ],
-  [
    1797715736.237685,
    "OpenAI's AI agents took on more research decisions while humans lost track"
   ],
@@ -16913,13 +16902,17 @@
   [
    1797878109.8555694,
    "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+  ],
+  [
+   1797879801.1458135,
+   "AI chatbot companies are blocking independent tests for mental health risks, study finds"
+  ],
+  [
+   1797879971.9818504,
+   "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
   ]
  ],
  "titles_uk": [
-  [
-   1797706883.2147923,
-   "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
-  ],
   [
    1797715736.237686,
    "Агенти OpenAI дедалі частіше самостійно приймають рішення під час досліджень"
@@ -17619,6 +17612,14 @@
   [
    1797878109.8555698,
    "LFM3 працює до 4,5 раза швидше на ноутбуках і телефонах завдяки драфтерам DFlash2"
+  ],
+  [
+   1797879801.1458144,
+   "Компанії ШІ-чатботів блокують незалежні перевірки ризиків для ментального здоров'я"
+  ],
+  [
+   1797879971.9818513,
+   "GPT-Ada від OpenAI розв'язала наукову задачу, яку експерт не міг вирішити роками"
   ]
  ],
  "ukrainian": {
