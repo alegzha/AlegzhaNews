@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797847279.8457644
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797840499.841516,
@@ -48,14 +55,13 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 09:44 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-21 10:03 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -9122,7 +9128,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>Викиди 130 нових газових електростанцій для дата-центрів ШІ у США можуть зрівнятися з усіма викидами Канади за 2024 рік</b>\n\nУ США зростає кількість проєктів газових електростанцій, призначених для забезпечення електроенергією дата-центрів штучного інтелекту. За даними EIP, наразі запропоновано 130 таких об&#x27;єктів, сукупні викиди яких можуть зрівнятися із загальним обсягом викидів Канади за 2024 рік.\n\n🔗 <a href=\"https://mezha.ua/news/u-ssha-pobuduyut-130-gazovih-elektrostanciy-dlya-ai-datacentriv-318440/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/u-ssha-pobuduyut-130-gazovih-elektrostanciy-dlya-ai-datacentriv-318440/",
     "orig": "Викиди 130 нових газових електростанцій для дата-центрів ШІ у США можуть зрівнятися з усіма викидами Канади за 2024 рік"
@@ -9136,7 +9141,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Технокомпанії використовують умови обслуговування для блокування незалежних тестів ШІ</b>\n\nДослідники Стенфордського університету проаналізували тисячі угод користувача та виявили пункти, які ускладнюють незалежне тестування якості й безпеки ШІ або обмежують публікацію результатів. Навіть за легального використання ПЗ правила часто обмежують можливості незалежної оцінки.\n\n🔗 <a href=\"https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/\">The Decoder</a> · #ШІ #AI #Stanford",
     "kind": "photo",
     "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
     "orig": "Tech companies are using terms of service to block independent AI tests"
@@ -9987,6 +9991,34 @@
     "link": "https://github.com/openhackai/OpenHack",
     "orig": "openhackai/OpenHack"
    }
+  ],
+  [
+   1797847289.8589745,
+   9404,
+   "🎮",
+   "Бонд повернеться: IO Interactive офіційно анонсувала продовження 007 First Light",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎮 <b>Бонд повернеться: IO Interactive офіційно анонсувала продовження <a href=\"https://store.steampowered.com/app/3768760/\">007 First Light</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/3768760/\">007 First Light</a> — 799,00₴ (−50%)\n\nIO Interactive і Amazon MGM Studios офіційно анонсували продовження 007 First Light. Перша частина розійшлася тиражем понад 5 млн копій.\n\n🔗 <a href=\"https://itc.ua/ua/novini/007-first-light-sekvel-oficijno-anonsovano/\">ITC.ua</a> · #ігри",
+    "kind": "photo",
+    "link": "https://itc.ua/ua/novini/007-first-light-sekvel-oficijno-anonsovano/",
+    "orig": "Бонд повернеться: IO Interactive офіційно анонсувала продовження 007 First Light"
+   }
+  ],
+  [
+   1797847413.2842808,
+   9405,
+   "💾",
+   "VoiceStudio пропонує локальну генерацію голосу й музики",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>VoiceStudio пропонує локальну генерацію голосу й музики</b>\n📖 <a href=\"https://telegra.ph/VoiceStudio-proponuye-lokalnu-generacіyu-golosu-j-muziki-12-21\">Читати повністю українською</a>\n\nПроєкт VoiceStudio дозволяє створювати локальні треки й генерувати голос на власній апаратній частині без потреби в обліковому записі. Застосунок працює на Windows, Linux, macOS, Android та iOS із підтримкою різних двигунів і прискорень для GPU.\n\n🔗 <a href=\"https://github.com/debpalash/VoiceStudio\">GitHub Trending</a> · #софт #AI",
+    "kind": "photo",
+    "link": "https://github.com/debpalash/VoiceStudio",
+    "orig": "debpalash/VoiceStudio"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10061,7 +10093,8 @@
    1796618000.575837
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
-   1797836474.6391046
+   1797836474.6391046,
+   1797847289.859242
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1797780770.9252203,
@@ -10232,7 +10265,8 @@
    1797840490.6611967,
    1797841904.1638646,
    1797843823.1205554,
-   1797846284.9508839
+   1797846284.9508839,
+   1797847413.2845445
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797840115.3537102
@@ -10468,6 +10502,7 @@
   "1c4bc6bcf6ae7e34": 1797820484.8156164,
   "1c8b365e23469c7d": 1796967159.6358273,
   "1c9581938ac0df88": 1797634939.7447317,
+  "1c9d47a9794512b7": 1797847413.2844975,
   "1cca09142ff335cc": 1796736688.6807706,
   "1cdc00b086c2c588": 1797008462.3804414,
   "1ce278a636bd0eda": 1797737726.8795636,
@@ -10921,7 +10956,6 @@
   "539901f8d93daace": 1797697860.4375741,
   "53a12cd2c6a5a8ad": 1797579076.0007613,
   "53c0e1e9dee9eab9": 1797598717.7005308,
-  "53c925dd3dcc4e14": 1796637681.5699868,
   "53d6d4d0734f81d9": 1797586254.3766866,
   "53df503c69b8926f": 1797672262.2971532,
   "53fe7a0d5ff30966": 1796729609.1255667,
@@ -11022,7 +11056,6 @@
   "5eba25ebba32ef12": 1797661918.249093,
   "5edf7590d9f0f9b7": 1797530267.581219,
   "5ef9dbff067d6ab2": 1797537948.1067548,
-  "5f0a43bd89cd60c0": 1796637685.7879455,
   "5f5e6767377f4c49": 1797399316.3922057,
   "5f73f1778af38d80": 1797656646.962396,
   "5f9ef9f8fb7c411e": 1796688111.6616213,
@@ -11224,6 +11257,7 @@
   "7677d408ff276a10": 1797483738.4591525,
   "7689e6831e455879": 1797768427.2504907,
   "76a68ecebb59a175": 1796866255.8289676,
+  "76d23ae5ea7608bc": 1797847289.8591945,
   "76d7306d7339a0f9": 1797793256.1710143,
   "76dc72eb832fdf1f": 1796844654.0804853,
   "76fdc510528240b3": 1797525083.0466228,
@@ -11566,7 +11600,6 @@
   "9d110a9f87ec3ca0": 1796922234.1627283,
   "9d1a8cb783300f84": 1796895090.7679994,
   "9d1af512e0aa93bf": 1797813339.2534866,
-  "9d24ecd9b0828796": 1796637662.2941484,
   "9d48d8c88e8913c5": 1797733954.95499,
   "9dc4500d40d6fbde": 1797517854.4694626,
   "9e277ca1015fd1c1": 1796668284.1893322,
@@ -12068,7 +12101,6 @@
   "dcb15de260f3018e": 1796994255.683923,
   "dcbbe7aa4a994ba0": 1797338202.2878618,
   "dcbd000d9e2d1861": 1797660167.6117098,
-  "dccf67b0283599c8": 1796637687.6643012,
   "dcdef2f6d0ff4d84": 1797240654.0736055,
   "dcebaa73e10eebc1": 1796761853.6855972,
   "dd219ead61639052": 1797424371.3358612,
@@ -13566,8 +13598,8 @@
    "DOU Gamedev": 1,
    "Deadline": 14,
    "Eurogamer": 1,
-   "GitHub Trending": 5,
-   "ITC.ua": 2,
+   "GitHub Trending": 6,
+   "ITC.ua": 3,
    "IndieWire": 1,
    "Insider Gaming": 3,
    "Kerrang!": 1,
@@ -13583,7 +13615,7 @@
   "translators": {
    "DeepL": 7,
    "gemini-flash-latest": 3,
-   "gemini-flash-lite-latest": 19,
+   "gemini-flash-lite-latest": 21,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 12
   },
@@ -13799,6 +13831,11 @@
    0,
    "",
    1797770101.1420405
+  ],
+  "q:007 first light": [
+   3768760,
+   "007 First Light",
+   1797847288.005351
   ],
   "q:10": [
    0,
@@ -14820,10 +14857,50 @@
    "Injustice™ 3",
    1796994076.4323487
   ],
+  "q:interactive": [
+   0,
+   "",
+   1797847287.5467784
+  ],
+  "q:interactive 007": [
+   0,
+   "",
+   1797847286.9964633
+  ],
+  "q:interactive 007 first": [
+   0,
+   "",
+   1797847286.524565
+  ],
+  "q:interactive 007 first light": [
+   0,
+   "",
+   1797847286.0302658
+  ],
   "q:into the breach": [
    590380,
    "Into the Breach",
    1796592678.3589385
+  ],
+  "q:io interactive": [
+   0,
+   "",
+   1797847285.5831401
+  ],
+  "q:io interactive 007": [
+   0,
+   "",
+   1797847285.1215184
+  ],
+  "q:io interactive 007 first": [
+   0,
+   "",
+   1797847284.6325264
+  ],
+  "q:io interactive 007 first light": [
+   0,
+   "",
+   1797847284.1644926
   ],
   "q:is kicking off 2027": [
    0,
@@ -16153,10 +16230,12 @@
  },
  "tag_hints": {
   "Mezha": [
+   "anthropic",
    "chatgpt",
+   "claude",
+   "delta",
    "fire point",
    "fp-1",
-   "keychron",
    "mazda",
    "mazda cx-90",
    "monobank",
@@ -16164,23 +16243,26 @@
    "samsung",
    "war&sanctions",
    "авто",
+   "військові технології",
+   "генштаб",
    "гур",
    "далекобійна зброя",
-   "дата-центри",
-   "екологія",
+   "зсу",
    "компоненти зброї",
    "крилаті ракети",
    "крим",
    "кримський міст",
-   "кібератаки",
    "кібербезпека",
    "кіно",
    "новини",
    "оборонка",
+   "сили оборони",
    "смартфони",
    "софт",
    "статті",
    "тест-драйв",
+   "технології",
+   "цифровізація",
    "штучний інтелект",
    "інтернет"
   ]
@@ -16188,7 +16270,8 @@
  "telegraph": [
   1797770098.1006718,
   1797777137.992389,
-  1797813249.1254587
+  1797813249.1254587,
+  1797847412.7430308
  ],
  "titles": [
   [
@@ -16858,6 +16941,14 @@
   [
    1797846284.950846,
    "openhackai/OpenHack"
+  ],
+  [
+   1797847289.8591964,
+   "Бонд повернеться: IO Interactive офіційно анонсувала продовження 007 First Light"
+  ],
+  [
+   1797847413.2844994,
+   "debpalash/VoiceStudio"
   ]
  ],
  "titles_uk": [
@@ -17528,6 +17619,14 @@
   [
    1797846284.9508467,
    "openhackai/OpenHack"
+  ],
+  [
+   1797847289.8591971,
+   "Бонд повернеться: IO Interactive офіційно анонсувала продовження 007 First Light"
+  ],
+  [
+   1797847413.2845006,
+   "VoiceStudio пропонує локальну генерацію голосу й музики"
   ]
  ],
  "ukrainian": {
