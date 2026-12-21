@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797876119.902578
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -54,8 +60,8 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 17:33 UTC",
-  "gemini_error": "",
+  "at": "2026-12-21 18:02 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemma-4-26b-a4b-it": 1
@@ -65,19 +71,6 @@
   ]
  },
  "post_log": [
-  [
-   1797184933.236335,
-   8662,
-   "🤖",
-   "Nvidia представила Nanolize: ШІ-агенти переписують роздутий софт із нуля",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-    "orig": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch"
-   }
-  ],
   [
    1797188507.4856625,
    8663,
@@ -9176,7 +9169,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Пітер Галлахер приєднався до акторського складу 5 сезону The Gilded Age</b>\n\nПісля несподіваної появи у фіналі 4 сезону серіалу The Gilded Age Пітер Галлахер повернеться до проєкту в 5 сезоні на повний сезон. Актор зіграє Джеймса Віллоубі, вдівця, який переїжджає по сусідству з героїнями Крістін Баранскі та Синтії Ніксон.\n\n🔗 <a href=\"https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/\">Deadline</a> · #кіно_і_серіали #TheGildedAge",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/",
     "orig": "Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia Nixon"
@@ -9190,7 +9182,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Last In Line працюють над новим альбомом із поки що неанонсованим вокалістом</b>\n\nБасист Phil Soussan розповів, що гурт уже накидав чимало ідей для четвертого студійника і планує розпочати запис наступними місяцями\n\n🔗 <a href=\"https://blabbermouth.net/news/last-in-line-is-working-on-new-album-with-as-yet-unannounced-singer-we-came-up-with-a-couple-of-dozen-embryonic-ideas\">Blabbermouth</a> · #музика",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/last-in-line-is-working-on-new-album-with-as-yet-unannounced-singer-we-came-up-with-a-couple-of-dozen-embryonic-ideas",
     "orig": "LAST IN LINE Is Working On New Album With As-Yet-Unannounced Singer: 'We Came Up With A Couple Of Dozen Embryonic Ideas'"
@@ -10036,6 +10027,34 @@
     "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "orig": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
    }
+  ],
+  [
+   1797876120.6941102,
+   9438,
+   "💾",
+   "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "💾 <b>Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили</b>\n\nНезалежний розробник ігор Pavel запустив нейронний рендеринг NVIDIA DLSS 5 у власноруч створеному браузері MegaBrowser.\n\n🔗 <a href=\"https://itc.ua/ua/novini/rozrobnyk-zapustyv-dlss-5-u-vlasnomu-brauzeri-u-nvidia-pohvalyly/\">ITC.ua</a> · #софт",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/rozrobnyk-zapustyv-dlss-5-u-vlasnomu-brauzeri-u-nvidia-pohvalyly/",
+    "orig": "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили"
+   }
+  ],
+  [
+   1797876163.9478014,
+   9439,
+   "💾",
+   "Китайські хакери зламали лінію анонімних повідомлень Intercept",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "💾 <b>Китайські хакери зламали лінію анонімних повідомлень Intercept</b>\n\nКитайські хакери таємно отримали контроль над конфіденційною лінією повідомлень американського медіа Intercept і видавали себе за журналістів, щоб отримати доступ до секретних урядових документів. Про це у понеділок повідомило розслідувальне видання Hewa Network.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-21/chinese-hackers-hijacked-intercept-s-tip-line-researchers-say\">Bloomberg</a> · #софт",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-hackers-hijacked-intercept-s-tip-line-researchers-say",
+    "orig": "Chinese Hackers Hijacked Intercept’s Tip Line, Researchers Say"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10265,10 +10284,7 @@
    1797174167.2540483
   ],
   "software|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797618794.8427763,
-   1797618846.9613173,
-   1797623503.425007,
-   1797699734.3442307
+   1797876163.9479575
   ],
   "software|DOU|https://dou.ua/feed/": [
    1797591830.153952
@@ -10284,7 +10300,8 @@
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797840115.3537102,
-   1797863495.815697
+   1797863495.815697,
+   1797876120.6943214
   ],
   "software|Mezha|https://mezha.ua/feed/": [
    1797793278.5146167,
@@ -10544,7 +10561,6 @@
   "1fc3de495b7556d9": 1797467533.832161,
   "1fc79a8e8da0e9f8": 1796873556.0391755,
   "1fc7c6d516e28b56": 1796879080.8421335,
-  "1fcb4e1a90fcf0f1": 1796666510.0293446,
   "1fd834cd8d18c5be": 1797417316.4419017,
   "20322bccf3f25764": 1797368454.0869906,
   "203a35d03ae1aa3e": 1797545402.1358697,
@@ -11393,6 +11409,7 @@
   "865f23044dc77464": 1796767495.7663875,
   "865f9615eb612a2b": 1796909462.5328798,
   "86978b17ad88c5fc": 1796672036.7544327,
+  "86cbdac3a223a05e": 1797876120.6942742,
   "87194db991f2e52d": 1796697126.7551713,
   "871cdb4d47786fc6": 1796792553.51268,
   "873da43a636e5bd0": 1797472898.1826944,
@@ -12254,6 +12271,7 @@
   "ed96181f836aacff": 1796742165.909067,
   "edacf34cb7c08d1f": 1796823187.6515238,
   "edca8340f067f785": 1797170532.1638722,
+  "edf57f1b6fa40250": 1797876163.9479141,
   "edfd5c7ddd2958ef": 1797696245.3120103,
   "ee00a44b2f63e25b": 1796965253.911149,
   "ee3443a0cd0d9acf": 1796670058.8303936,
@@ -12327,7 +12345,6 @@
   "f570d49243ef714e": 1797485684.6947057,
   "f57480635c57e8f5": 1797122050.022349,
   "f581162d498725cf": 1796943931.1326647,
-  "f5a249b3afd562d4": 1796666507.8916283,
   "f5a917f5699e05ff": 1797554087.3210382,
   "f5ea6de3ef44a624": 1797251481.5113425,
   "f61ba3a554145fac": 1796886198.2974362,
@@ -12852,7 +12869,7 @@
   ],
   "artists_checked": 1797872543.9262493,
   "blocked_until": 1797870753.0877903,
-  "cursor": 86,
+  "cursor": 96,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13618,7 +13635,7 @@
   "sources": {
    "/Film": 3,
    "Blabbermouth": 3,
-   "Bloomberg": 5,
+   "Bloomberg": 6,
    "DOU": 1,
    "DOU Gamedev": 2,
    "Deadline": 14,
@@ -13628,7 +13645,7 @@
    "GamesIndustry.biz": 3,
    "GitHub Trending": 6,
    "Hugging Face": 1,
-   "ITC.ua": 8,
+   "ITC.ua": 9,
    "IndieWire": 1,
    "Insider Gaming": 3,
    "Kerrang!": 2,
@@ -13648,7 +13665,7 @@
    "DeepL": 16,
    "gemini-flash-latest": 5,
    "gemini-flash-lite-latest": 31,
-   "gemma-4-26b-a4b-it": 20,
+   "gemma-4-26b-a4b-it": 21,
    "gemma-4-31b-it": 14
   },
   "week": "2026-W52"
@@ -16141,6 +16158,7 @@
    "uklon",
    "windows",
    "youtube",
+   "аеростат",
    "безпілотники",
    "блоки живлення",
    "бпла",
@@ -16149,6 +16167,7 @@
    "дрони",
    "дія",
    "залізо",
+   "звʼязок",
    "кримський міст",
    "кіберборошно",
    "новини",
@@ -16156,11 +16175,11 @@
    "платформи",
    "піратство",
    "ракети",
+   "реб",
    "росія",
    "сили оборони",
    "смартфони",
    "софт",
-   "ударні безпілотники",
    "україна",
    "штучний інтелект"
   ]
@@ -16865,6 +16884,14 @@
   [
    1797874398.221532,
    "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+  ],
+  [
+   1797876120.6942766,
+   "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили"
+  ],
+  [
+   1797876163.9479163,
+   "Chinese Hackers Hijacked Intercept’s Tip Line, Researchers Say"
   ]
  ],
  "titles_uk": [
@@ -17563,6 +17590,14 @@
   [
    1797874398.2215333,
    "NVIDIA Isaac Sim отримав підтримку API Microduck для розробки роботів"
+  ],
+  [
+   1797876120.6942775,
+   "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили"
+  ],
+  [
+   1797876163.9479167,
+   "Китайські хакери зламали лінію анонімних повідомлень Intercept"
   ]
  ],
  "ukrainian": {
@@ -18343,7 +18378,7 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797854527.0680656,
+  "last_check": 1797876174.821601,
   "with_uk": 104
  },
  "weekly_releases_week": "2026-W52",
