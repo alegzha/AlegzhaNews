@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797840114.8876197
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797840093.3768656
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
-  "last_check": 1797831472.2332814,
+  "last_check": 1797840499.841516,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -48,30 +61,15 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 07:33 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
-  "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
-  },
+  "at": "2026-12-21 08:08 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": null,
+  "gemini_models_used": {},
   "used": [
-   "Gemini"
+   "DeepL"
   ]
  },
  "post_log": [
-  [
-   1797148938.3480294,
-   8627,
-   "🎬",
-   "У Weekend Update на SNL висміяли Беньяміна Нетаньягу",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/",
-    "orig": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu"
-   }
-  ],
   [
    1797150782.9277873,
    8628,
@@ -9060,7 +9058,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Sony не поспішає з випуском PlayStation 6</b>\n\nCEO Sony Хірокі Тотокі заявив, що перехід до наступного покоління консолей зараз не є пріоритетом компанії. PlayStation 5 демонструє високі продажі, досягнувши позначки у 100 мільйонів пристроїв. Sony не планує агресивно просувати нове залізо, поки поточна платформа залишається успішною.\n\n🔗 <a href=\"https://www.polygon.com/patch-notes-ps6-sony-delay-holiday-2026/\">Polygon</a> · #ігри #Sony #PlayStation",
     "kind": "photo",
     "link": "https://www.polygon.com/patch-notes-ps6-sony-delay-holiday-2026/",
     "orig": "Sony Just Gave Us the Best Christmas Present: No PS6"
@@ -9074,7 +9071,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Тім Свіні вважає поради Kotaku щодо ШІ шляхетними до руїни для розробників</b>\n\nГенеральний директор Epic Games Тім Свіні заявив, що поради Kotaku щодо штучного інтелекту призведуть розробників до краху. Це сталося після того, як колишній топменеджер Epic назвав критикиню головного креативного директора компанії представниками «натовпу з низьким IQ».\n\n🔗 <a href=\"https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq\">Eurogamer</a> · #ігри",
     "kind": "photo",
     "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
     "orig": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\""
@@ -9088,7 +9084,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Навіщо у всесвіті Star Trek потрібні кораблі класу California</b>\n📖 <a href=\"https://telegra.ph/Navіshcho-u-vsesvіtі-Star-Trek-potrіbnі-korablі-klasu-California-12-20\">Читати повністю українською</a>\n\nКораблі класу California, як-от USS Cerritos із мультсеріалу Star Trek: Lower Decks, створені для так званого «другого контакту». Їхні екіпажі займаються нудною логістикою та бюрократією після першої зустрічі з новими цивілізаціями. Менш престижний статус цих суден підкреслюють і їхні назви на честь непоказних містечок Каліфорнії.\n\n🔗 <a href=\"https://www.slashfilm.com/2346064/star-trek-california-class-starships-explained/\">/Film</a> · #кіно_і_серіали #StarTrek",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2346064/star-trek-california-class-starships-explained/",
     "orig": "Second Contact: Star Trek's California Class Starships Explained"
@@ -9934,6 +9929,48 @@
     "link": "https://github.com/ag-ui-protocol/ag-ui",
     "orig": "ag-ui-protocol/ag-ui"
    }
+  ],
+  [
+   1797840115.3534782,
+   9394,
+   "💾",
+   "Бесплатна утиліта усуває проблеми з продуктивністю відеокарт NVIDIA laptop",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "💾 <b>Бесплатна утиліта усуває проблеми з продуктивністю відеокарт NVIDIA laptop</b>\n\nНезалежний розробник SimphiweGithub випустив безплатну утиліту, яка відновлює продуктивність відеокарт NVIDIA з проблемами, пов’язаними з обмеженням потужності.\n\n🔗 <a href=\"https://itc.ua/ua/novini/besplatna-utylita-usuvaye-problemy-z-produktyvnistyu-videokart-nvidia-laptop/\">ITC.ua</a> · #софт",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/besplatna-utylita-usuvaye-problemy-z-produktyvnistyu-videokart-nvidia-laptop/",
+    "orig": "Бесплатна утиліта усуває проблеми з продуктивністю відеокарт NVIDIA laptop"
+   }
+  ],
+  [
+   1797840117.2665298,
+   9395,
+   "🎬",
+   "\"Промпт нічому не вчить\": Дені Вільнев не використовував ШІ у \"Дюні 3\"",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎬 <b>&quot;Промпт нічому не вчить&quot;: Дені Вільнев не використовував ШІ у &quot;Дюні 3&quot;</b>\n\nДені Вільнев підтвердив, що під час створення &quot;Дюни: Частина третя&quot; не використовував генеративний ШІ, хоча у фільмі багато традиційної комп&#x27;ютерної графіки. Режисер не засуджує колег за роботу з новою технологією, але вважає, що промпти не можуть замінити навчання, людський досвід і спільний творчий пошук на знімальному майданчику.\n\n🔗 <a href=\"https://mezha.ua/news/dune-3-no-ai-318446/\">Mezha</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/dune-3-no-ai-318446/",
+    "orig": "\"Промпт нічому не вчить\": Дені Вільнев не використовував ШІ у \"Дюні 3\""
+   }
+  ],
+  [
+   1797840490.660978,
+   9396,
+   "💾",
+   "1jehuang/jcode",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>1jehuang/jcode</b>\n\nВисокопродуктивний фреймворк для кодуючих агентів, написаний на Rust, призначений для ресурсоємних робочих процесів розробки з використанням багатьох агентів https://jcode.sh jcode Високопродуктивні кодуючі агенти. Паралельне виконання агентів за допомогою одного спільного фонового процесу. Демонстрація продуктивності jcode (швидкість 1x) Встановлення # macOS та Linux curl -fsSL https://jcode.sh/install | bash Windows: Відкрийте PowerShell (не Git Bash) і виконайте: irm https://jcode.sh/install.ps1 | iex jcode Інсталятор вибере x64 або…\n\n🔗 <a href=\"https://github.com/1jehuang/jcode\">GitHub Trending</a> · #софт",
+    "kind": "photo",
+    "link": "https://github.com/1jehuang/jcode",
+    "orig": "1jehuang/jcode"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10091,7 +10128,8 @@
    1797822152.2528927
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
-   1797768430.3590896
+   1797768430.3590896,
+   1797840117.266738
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
    1797813026.426838,
@@ -10174,16 +10212,15 @@
    1797591830.153952
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797753876.5890393,
    1797755762.6577475,
    1797757643.2009542,
    1797759257.0427468,
    1797761081.74014,
-   1797838396.8442678
+   1797838396.8442678,
+   1797840490.6611967
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
-   1797613595.9723282,
-   1797687185.8820746
+   1797840115.3537102
   ],
   "software|Mezha|https://mezha.ua/feed/": [
    1797793278.5146167,
@@ -10724,6 +10761,7 @@
   "41d81587906c5391": 1796994400.1047277,
   "41e2b870e5c48b46": 1797476489.812917,
   "4202d90dffd8dcb1": 1796693517.7979238,
+  "4210052d578d1042": 1797840078.748647,
   "4217fe6055b0ed8c": 1796828458.2609634,
   "423ff5d9ae847a0b": 1797233483.197741,
   "42fa750e8a3dfb62": 1796668258.3697958,
@@ -10828,7 +10866,6 @@
   "4f5c854db18e1c6f": 1796952782.627962,
   "4f7a605d33164aee": 1796835669.3484952,
   "4f84b9a6dd4289e3": 1797211974.4849958,
-  "4f9803ec1b6c26b0": 1796630509.8538609,
   "4fc1c86782675581": 1797260649.7227652,
   "4fd2cc89ad01d2aa": 1796850227.3639684,
   "4ff27c4319ae1059": 1797134543.2163756,
@@ -11619,6 +11656,7 @@
   "a9763a78bd6a5796": 1797546661.1588244,
   "a99508c1ba88ffc7": 1797244643.1065261,
   "a9b4b0505f8290d0": 1797188452.6184168,
+  "a9b9c6188abf7a73": 1797840115.3536525,
   "a9d12dd9c46dab25": 1797033923.8921933,
   "a9e085b07e6478c7": 1797584459.0903022,
   "a9e858ff8b4e35f5": 1797318078.6195195,
@@ -11657,7 +11695,6 @@
   "ae86bf1f98f6140d": 1797715877.742205,
   "ae8f11384d2e63de": 1796808657.0623143,
   "ae97bf6022e77f79": 1797611460.284706,
-  "aeb3c9e3ee425625": 1796630624.9118848,
   "aeb7a3dc673784bb": 1797706883.21479,
   "aec60262f212478f": 1796688052.766058,
   "aef3a2e56c49496b": 1796907814.812744,
@@ -11905,6 +11942,7 @@
   "cf8c82effca00aec": 1797330682.3099093,
   "cf8d09f2ccce4203": 1796963537.0761511,
   "cfaa36bfd52da3f4": 1797440458.3694355,
+  "cff9304b649dea54": 1797840117.2666929,
   "cffca111865df626": 1796960017.0391257,
   "d00b326600796d32": 1797395556.8709617,
   "d03309000bd30db8": 1797519677.445145,
@@ -12202,6 +12240,7 @@
   "f30d77b82234c577": 1797003211.943735,
   "f3311d0b41fcfc6d": 1797064431.9205067,
   "f333460f88ce49a8": 1797667402.3359694,
+  "f33d1256eee47635": 1797840490.661151,
   "f35602003571bd2d": 1797580862.5393977,
   "f369f1cff0483035": 1796733060.1934762,
   "f37c8d3979801734": 1796727738.5375428,
@@ -12286,7 +12325,6 @@
   "fcc2f8f399decdd4": 1796900673.2765877,
   "fcf2213de8756e4e": 1797521476.3524296,
   "fd0b5ad667049372": 1797751974.367278,
-  "fd6bbc762f5cc3c5": 1796630626.8717976,
   "fd87b7c54d76cb7c": 1797469653.6533875,
   "fde31b319c012f9b": 1797535940.4798505,
   "fe190b4ddbb1aa75": 1796814056.1931837,
@@ -13501,7 +13539,7 @@
  },
  "stats": {
   "filtered": {
-   "Bloomberg": 2,
+   "Bloomberg": 3,
    "IGN": 1,
    "Polygon": 2
   },
@@ -13509,22 +13547,22 @@
    "/Film": 3,
    "Blabbermouth": 2,
    "Deadline": 14,
-   "GitHub Trending": 1,
-   "ITC.ua": 1,
+   "GitHub Trending": 2,
+   "ITC.ua": 2,
    "IndieWire": 1,
    "Insider Gaming": 3,
    "Kerrang!": 1,
    "Lambgoat": 2,
    "Metal Hammer (Louder)": 4,
    "Metal Injection": 1,
-   "Mezha": 1,
+   "Mezha": 2,
    "PC Gamer": 2,
    "Polygon": 3,
    "ThePRP": 1,
    "Variety": 5
   },
   "translators": {
-   "DeepL": 2,
+   "DeepL": 4,
    "gemini-flash-latest": 3,
    "gemini-flash-lite-latest": 18,
    "gemma-4-26b-a4b-it": 14,
@@ -16107,67 +16145,44 @@
  "tag_hints": {
   "Mezha": [
    "iris-t",
-   "konami",
+   "keychron",
+   "mazda",
+   "mazda cx-90",
    "openai",
    "osint",
+   "war&sanctions",
+   "авто",
    "аналітика",
-   "аніме",
-   "безпілотники",
    "бпла",
-   "вмс",
-   "генштаб",
+   "гур",
    "дата-центри",
-   "дослідження",
    "екологія",
-   "кримський міст",
+   "компоненти зброї",
+   "крилаті ракети",
    "кібератаки",
+   "кібербезпека",
    "кіно",
    "математика",
    "наука",
-   "нептун",
    "новини",
    "німеччина",
    "оборонка",
    "ппо",
-   "підводні човни",
-   "ракета",
-   "ракети",
-   "роботи",
    "росія",
-   "серіали",
+   "софт",
    "статті",
-   "сша",
-   "технології",
+   "тест-драйв",
    "україна",
-   "фламінго",
-   "флот",
    "штучний інтелект",
-   "ігри"
+   "інтернет"
   ]
  },
  "telegraph": [
-  1797751973.5190055,
   1797770098.1006718,
   1797777137.992389,
   1797813249.1254587
  ],
  "titles": [
-  [
-   1797665622.7534251,
-   "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start – Box Office Update"
-  ],
-  [
-   1797665758.4891453,
-   "unitycatalog/unitycatalog"
-  ],
-  [
-   1797667298.5204298,
-   "Нуар, якого не вистачало великій анімації. Огляд мультфільму \"Рей Ганн\" / Ray Gunn"
-  ],
-  [
-   1797667402.3359709,
-   "fastrepl/anarlog"
-  ],
   [
    1797669078.568349,
    "The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку"
@@ -16819,25 +16834,21 @@
   [
    1797838396.8441813,
    "ag-ui-protocol/ag-ui"
+  ],
+  [
+   1797840115.3536546,
+   "Бесплатна утиліта усуває проблеми з продуктивністю відеокарт NVIDIA laptop"
+  ],
+  [
+   1797840117.266695,
+   "\"Промпт нічому не вчить\": Дені Вільнев не використовував ШІ у \"Дюні 3\""
+  ],
+  [
+   1797840490.6611528,
+   "1jehuang/jcode"
   ]
  ],
  "titles_uk": [
-  [
-   1797665622.753426,
-   "Збори фільму Avengers: Doomsday на старті можуть сягнути $380 млн"
-  ],
-  [
-   1797665758.489146,
-   "Вийшов оновлений прототип Unity Catalog з підтримкою AI та агентами"
-  ],
-  [
-   1797667298.5204306,
-   "Нуар, якого не вистачало великій анімації. Огляд мультфільму \"Рей Ганн\" / Ray Gunn"
-  ],
-  [
-   1797667402.3359716,
-   "fastrepl/anarlog"
-  ],
   [
    1797669078.5683498,
    "The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку"
@@ -17489,6 +17500,18 @@
   [
    1797838396.8441823,
    "Представлено AG-UI 1.0 — відкритий протокол для підключення ШІ-агентів до застосунків"
+  ],
+  [
+   1797840115.3536553,
+   "Бесплатна утиліта усуває проблеми з продуктивністю відеокарт NVIDIA laptop"
+  ],
+  [
+   1797840117.2666957,
+   "\"Промпт нічому не вчить\": Дені Вільнев не використовував ШІ у \"Дюні 3\""
+  ],
+  [
+   1797840490.6611536,
+   "1jehuang/jcode"
   ]
  ],
  "ukrainian": {
@@ -18272,7 +18295,7 @@
   "last_check": 1797831481.601346,
   "with_uk": 104
  },
- "weekly_releases_week": "2026-W51",
+ "weekly_releases_week": "2026-W52",
  "wishlist": {
   "apps": {
    "1016800": {
@@ -20082,7 +20105,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797836483.3501778,
+  "last_check": 1797840499.2130377,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
