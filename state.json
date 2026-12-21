@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797831112.8616133
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797831090.2700315
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
-  "last_check": 1797824050.6481783,
+  "last_check": 1797831472.2332814,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -48,44 +61,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 05:06 UTC",
+  "at": "2026-12-21 05:38 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797139889.5714061,
-   8619,
-   "🤖",
-   "Сі Цзіньпін застерігає від ризиків у сфері ШІ на тлі протистояння Китаю та США",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
-    "orig": "AI Bust Threat Gets Xi’s Attention as China Faces Off Against US"
-   }
-  ],
-  [
-   1797139964.2369065,
-   8620,
-   "🎬",
-   "Роберт Де Ніро в SNL розкритикував Трампа: «Він руйнує цю країну»",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308/",
-    "orig": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’"
-   }
-  ],
   [
    1797141731.504956,
    8621,
@@ -9048,7 +9035,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Тімоті Шаламе та Піт Девідсон відродили реп-дует Xan Mob на SNL</b>\n\nТімоті Шаламе та Піт Девідсон возз&#x27;єдналися в образах реперів-гумористів під час пародії на шоу Actors on Actors у програмі Saturday Night Live. Шаламе зіграв актора-новачка, який пояснює акторську майстерність через хіп-хоп, а згодом запросив на сцену свого колишнього колегу по дуету.\n\n🔗 <a href=\"https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/\">Variety</a> · #кіно_і_серіали #TimotheeChalamet #PeteDavidson",
     "kind": "photo",
     "link": "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
     "orig": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody"
@@ -9062,7 +9048,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Голова Like a Dragon вибачився перед фанатами: серія й далі робитиме ігри для «дорослих чоловіків»</b>\n\nКерівник RGG Studio Масайоші Йокояма приніс вибачення шанувальникам, яких обурили його нещодавні коментарі щодо гравців-жінок у грі «Like a Dragon», водночас ще раз наголосивши, що серія й надалі буде орієнтована на «дорослих чоловіків».\n\n🔗 <a href=\"https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans\">Eurogamer</a> · #ігри",
     "kind": "photo",
     "link": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
     "orig": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
@@ -9922,6 +9907,34 @@
     "link": "https://www.loudersound.com/music/tracks-singles/classic-rock-tracks-of-the-week-december-21-2026",
     "orig": "Classic Rock Tracks Of The Week: December 21, 2026"
    }
+  ],
+  [
+   1797831457.4191206,
+   9385,
+   "🎬",
+   "Блейк Рітсон розповідає про несподіваний фінал 4-го сезону серіалу «Позолочена епоха» для Оскара, про пошук кохання в «Лавандовому шлюбі» та про можливу бісексуальність свого персонажа",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Блейк Рітсон розповідає про несподіваний фінал 4-го сезону серіалу «Позолочена епоха» для Оскара, про пошук кохання в «Лавандовому шлюбі» та про можливу бісексуальність свого персонажа</b>\n\nУВАГА, СПОЙЛЕР: Нижче розкриваються основні сюжетні повороти фіналу 4-го сезону серіалу «Позолочений вік» під назвою «Розбий скло». Блейк Рітсон все ще перебував на хвилі успіху, коли минулого тижня дав інтерв’ю виданню Deadline про фінал 4-го сезону популярного історичного драматичного серіалу HBO «Позолочений вік», у якому він втілює на екрані персонажа Оскара…\n\n🔗 <a href=\"https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/",
+    "orig": "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexuality"
+   }
+  ],
+  [
+   1797831463.804371,
+   9386,
+   "🎬",
+   "Зірка The Gilded Age Синтія Ніксон про заборонене кохання Ади у четвертому сезоні",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Зірка The Gilded Age Синтія Ніксон про заборонене кохання Ади у четвертому сезоні</b>\n\nУ фіналі четвертого сезону серіалу The Gilded Age героїня Синтії Ніксон Ада та доктор Реджинальд Гарріс вирішують припинити свої стосунки через суспільні заборони на міжрасові романси в США у 1880-х роках. Шоуранерка Соня Ворфілд зазначила, що обрала саме відкриту до нового досвіду Аду для цієї сюжетної лінії.\n\n🔗 <a href=\"https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/\">Deadline</a> · #кіно_і_серіали #TheGildedAge",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/",
+    "orig": "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10054,8 +10067,6 @@
    1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797742973.440662,
-   1797743909.7107697,
    1797746481.2711062,
    1797748548.8759959,
    1797804194.220654,
@@ -10068,7 +10079,9 @@
    1797818615.6776917,
    1797822158.546648,
    1797824041.1319358,
-   1797827594.0712333
+   1797827594.0712333,
+   1797831457.419358,
+   1797831463.8045852
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797683610.2488503
@@ -10803,7 +10816,6 @@
   "4c19cf59bbb69d4f": 1796936636.1412334,
   "4c9c0155cf5c8b35": 1797589875.446188,
   "4cb5a9b6db33fe4e": 1796911256.4548666,
-  "4cb8a3baf7b74952": 1796619978.8314176,
   "4d0136a1c89505a6": 1796846543.3417795,
   "4d2fcb82766073b5": 1797199491.2753277,
   "4d4a3cc1aa9a054b": 1797460346.9151256,
@@ -11235,6 +11247,7 @@
   "7fb8a495b5d7dc6e": 1797384677.9824998,
   "7fe90d7f3a83f6d5": 1797265858.4090319,
   "8024c076b355307b": 1797114921.0469792,
+  "8037d64d95e64c31": 1797831457.4193108,
   "803fd80c4e418d1a": 1797633509.307758,
   "8084e4454748dc65": 1797512860.6708486,
   "80b2fe8d64be3a43": 1797179481.143903,
@@ -11700,7 +11713,6 @@
   "b42f2f282c68cc2b": 1797242528.5230384,
   "b4321d43b01d347b": 1797046398.8049529,
   "b4762a068e719704": 1796962075.7811294,
-  "b482b8af625ebe30": 1796621509.6219273,
   "b4c185c26e45910e": 1796755388.4621072,
   "b4c4d88536834518": 1797418988.6605325,
   "b4d650e67beddf57": 1796706211.4494586,
@@ -11842,6 +11854,7 @@
   "c6eb6d1e758b214b": 1796949228.5033529,
   "c71b62238449c818": 1797211862.2592676,
   "c7500b91110ac8e1": 1797078851.0123374,
+  "c7c51096e9d49a18": 1797831463.8045397,
   "c7d119363cede0ac": 1796715190.5412052,
   "c7e420642c909fac": 1796684470.059071,
   "c7fc05c10c7e114a": 1797699658.497657,
@@ -12167,7 +12180,6 @@
   "efc341e23c5c74c8": 1796635922.3087726,
   "efca40e30d3bd0ca": 1796693597.6351695,
   "efe0e84c6d1fe5b7": 1796780078.5246205,
-  "efee4ae7d4155244": 1796621505.4969351,
   "eff460606acf5db3": 1797521476.3524296,
   "f04830f8e09fc8c5": 1796817660.758108,
   "f0714a8b6109b6f4": 1797116456.7436688,
@@ -13503,7 +13515,7 @@
   "sources": {
    "/Film": 3,
    "Blabbermouth": 2,
-   "Deadline": 11,
+   "Deadline": 13,
    "IndieWire": 1,
    "Insider Gaming": 3,
    "Kerrang!": 1,
@@ -13514,8 +13526,9 @@
    "Variety": 4
   },
   "translators": {
+   "DeepL": 2,
    "gemini-flash-latest": 3,
-   "gemini-flash-lite-latest": 17,
+   "gemini-flash-lite-latest": 18,
    "gemma-4-26b-a4b-it": 12,
    "gemma-4-31b-it": 9
   },
@@ -16258,14 +16271,6 @@
  ],
  "titles": [
   [
-   1797658429.883815,
-   "JOHN BUSH Confirms CATEGORY 7 Is Working On Second Album, Discusses Release Plans For His ELECTRIC SPAGHETTI Project"
-  ],
-  [
-   1797658509.6692896,
-   "How Neurosis returned from the darkest period of their career to make the year’s greatest comeback album"
-  ],
-  [
    1797660076.9445114,
    "Samsung і NVIDIA додадуть підтримку HDR10+ Gaming та HDR10+ Adaptive до хмарного ігрового сервісу GeForce Now"
   ],
@@ -16920,17 +16925,17 @@
   [
    1797829563.462566,
    "Classic Rock Tracks Of The Week: December 21, 2026"
+  ],
+  [
+   1797831457.419313,
+   "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexuality"
+  ],
+  [
+   1797831463.8045416,
+   "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline"
   ]
  ],
  "titles_uk": [
-  [
-   1797658429.8838158,
-   "Джон Буш готує другий альбом CATEGORY 7 та дебютний запис ELECTRIC SPAGHETTI"
-  ],
-  [
-   1797658509.6692903,
-   "Neurosis повернулися з камбек-альбомом An Undying Love For A Burning World"
-  ],
   [
    1797660076.9445124,
    "Samsung і NVIDIA додадуть підтримку HDR10+ Gaming та HDR10+ Adaptive до хмарного ігрового сервісу GeForce Now"
@@ -17586,6 +17591,14 @@
   [
    1797829563.4625666,
    "Класичний рок тижня: добірка на 21 грудня 2026"
+  ],
+  [
+   1797831457.4193134,
+   "Блейк Рітсон розповідає про несподіваний фінал 4-го сезону серіалу «Позолочена епоха» для Оскара, про пошук кохання в «Лавандовому шлюбі» та про можливу бісексуальність свого персонажа"
+  ],
+  [
+   1797831463.8045423,
+   "Зірка The Gilded Age Синтія Ніксон про заборонене кохання Ади у четвертому сезоні"
   ]
  ],
  "ukrainian": {
@@ -18366,7 +18379,7 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797809771.07924,
+  "last_check": 1797831481.601346,
   "with_uk": 104
  },
  "weekly_releases_week": "2026-W51",
@@ -20179,7 +20192,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797827602.997893,
+  "last_check": 1797831472.1555686,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
