@@ -1,11 +1,5 @@
 {
  "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797840114.8876197
-  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -61,12 +55,14 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 08:08 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": null,
-  "gemini_models_used": {},
+  "at": "2026-12-21 08:31 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_models_used": {
+   "gemini-flash-lite-latest": 1
+  },
   "used": [
-   "DeepL"
+   "Gemini"
   ]
  },
  "post_log": [
@@ -9097,7 +9093,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Анджела Бассетт знялася у забутому хоррор-сиквелі 90-х із Бредом Дуріфом із Chucky</b>\n\nОднією з причин, чому цей хоррор-сиквел із 90-х виглядає напрочуд цікавим, є чудовий акторський склад, до якого увійшли Анджела Бассетт, Бред Дуріф (відомий за Chucky) та інші\n\n🔗 <a href=\"https://www.slashfilm.com/2346748/critters-4-angela-bassett-chucky-brad-dourif-90s-horror-sequel/\">/Film</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2346748/critters-4-angela-bassett-chucky-brad-dourif-90s-horror-sequel/",
     "orig": "Angela Bassett Starred Alongside Chucky's Brad Dourif In A Forgotten '90s Horror Sequel"
@@ -9111,7 +9106,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Розробники Renegade X випустили безкоштовний шутер Firestorm за мотивами Tiberian Sun</b>\n🕹 <a href=\"https://store.steampowered.com/app/2229890/\">Command &amp; Conquer Renegade™</a>\n\nСтудія Totem Arts випустила Firestorm — безкоштовний проєкт для 48 гравців, що поєднує елементи шутера від першої особи та стратегії у всесвіті Command &amp; Conquer. Гра натхненна Tiberian Sun і пропонує масштабні битви між GDI та NOD із будівництвом баз, повітряними боями та сучасним геймплеєм.\n\n🔗 <a href=\"https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/\">PC Gamer</a> · #ігри #CommandAndConquer #TotemArts",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
     "orig": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious"
@@ -9971,6 +9965,34 @@
     "link": "https://github.com/1jehuang/jcode",
     "orig": "1jehuang/jcode"
    }
+  ],
+  [
+   1797841893.8173466,
+   9398,
+   "💾",
+   "ChatGPT навчиться керувати застосунками Samsung – асистента можна буде викликати голосом",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>ChatGPT навчиться керувати застосунками Samsung – асистента можна буде викликати голосом</b>\n\nOpenAI працює над інтеграцією ChatGPT зі смартфонами Samsung Galaxy, яка дозволить викликати ШІ-асистента голосовою командою &quot;Hey ChatGPT&quot;. Крім того, він може отримати доступ до системних застосунків Samsung, щоб перевіряти календар, шукати фотографії, налаштовувати будильники та керувати нагадуваннями.\n\n🔗 <a href=\"https://mezha.ua/news/hey-chatgpt-for-samsung-galaxy-is-coming-318445/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/hey-chatgpt-for-samsung-galaxy-is-coming-318445/",
+    "orig": "ChatGPT навчиться керувати застосунками Samsung – асистента можна буде викликати голосом"
+   }
+  ],
+  [
+   1797841904.1636667,
+   9399,
+   "💾",
+   "Google випустила фреймворк Harness2 для ШІ-агентів",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Google випустила фреймворк Harness2 для ШІ-агентів</b>\n\nGoogle Research представила Harness2 — плагін-фреймворк для рекурсивного вдосконалення ШІ-агентів у відкритому світі. Система оптимізує промпти, пам&#x27;ять, інструменти та навички моделей без зміни їхніх ваг, демонструючи приріст продуктивності на бенчмарках.\n\n🔗 <a href=\"https://github.com/google-research/harness2\">GitHub Trending</a> · #софт #Google #AI",
+    "kind": "photo",
+    "link": "https://github.com/google-research/harness2",
+    "orig": "google-research/harness2"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10217,14 +10239,16 @@
    1797759257.0427468,
    1797761081.74014,
    1797838396.8442678,
-   1797840490.6611967
+   1797840490.6611967,
+   1797841904.1638646
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797840115.3537102
   ],
   "software|Mezha|https://mezha.ua/feed/": [
    1797793278.5146167,
-   1797802328.5631266
+   1797802328.5631266,
+   1797841893.8175418
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1797755635.599518
@@ -11561,7 +11585,6 @@
   "9ee12e346d08bb98": 1797359547.873646,
   "9efc7e2451ef8dc5": 1797213727.2085056,
   "9f13721b35dfde10": 1797406298.7628877,
-  "9f1aeec883a0404d": 1796632277.2515666,
   "9f3770653d109866": 1797487289.1348987,
   "9f3dcad964d22986": 1797031855.0509648,
   "9f55f41278b3670f": 1797827594.0711884,
@@ -11634,6 +11657,7 @@
   "a6e046307d473c6f": 1796774625.1839056,
   "a6edff64324d2a35": 1797444085.8229382,
   "a6eeebc717f1bc6a": 1797053539.7718916,
+  "a6f637d138a71bfd": 1797841904.1638265,
   "a6f91bf7475b932c": 1796842945.5052814,
   "a6f9e4f9d0970401": 1797256858.6507392,
   "a760bdf224d238bc": 1797426371.598725,
@@ -11718,7 +11742,6 @@
   "b04221dd8a0bb39e": 1797699828.2641802,
   "b049d437c8accc94": 1797566752.575402,
   "b053bf55a6ee877b": 1797301924.5461774,
-  "b066dbccce45e3ea": 1796632275.3682725,
   "b0a6b5808b9b2964": 1796835669.3484952,
   "b0bc5e5e48bc472d": 1797235462.4137292,
   "b0cda72bcd90f0f7": 1797001254.2583535,
@@ -11868,6 +11891,7 @@
   "c4764ac37ccdddc8": 1796825015.2250621,
   "c49fb6ef92e76070": 1797332461.744416,
   "c4c61aa5c95ee8f3": 1797454902.9348235,
+  "c4ebd33e7f5b4ff6": 1797841893.8175056,
   "c4ec6805aa677c10": 1797228212.997826,
   "c4f3b97d990a9bf7": 1796983254.6415575,
   "c50ff20e5aab473f": 1797174145.4183269,
@@ -13547,7 +13571,7 @@
    "/Film": 3,
    "Blabbermouth": 2,
    "Deadline": 14,
-   "GitHub Trending": 2,
+   "GitHub Trending": 3,
    "ITC.ua": 2,
    "IndieWire": 1,
    "Insider Gaming": 3,
@@ -13555,7 +13579,7 @@
    "Lambgoat": 2,
    "Metal Hammer (Louder)": 4,
    "Metal Injection": 1,
-   "Mezha": 2,
+   "Mezha": 3,
    "PC Gamer": 2,
    "Polygon": 3,
    "ThePRP": 1,
@@ -13564,7 +13588,7 @@
   "translators": {
    "DeepL": 4,
    "gemini-flash-latest": 3,
-   "gemini-flash-lite-latest": 18,
+   "gemini-flash-lite-latest": 19,
    "gemma-4-26b-a4b-it": 14,
    "gemma-4-31b-it": 12
   },
@@ -16144,12 +16168,13 @@
  },
  "tag_hints": {
   "Mezha": [
-   "iris-t",
+   "chatgpt",
    "keychron",
    "mazda",
    "mazda cx-90",
    "openai",
    "osint",
+   "samsung",
    "war&sanctions",
    "авто",
    "аналітика",
@@ -16165,14 +16190,12 @@
    "математика",
    "наука",
    "новини",
-   "німеччина",
    "оборонка",
-   "ппо",
    "росія",
+   "смартфони",
    "софт",
    "статті",
    "тест-драйв",
-   "україна",
    "штучний інтелект",
    "інтернет"
   ]
@@ -16183,10 +16206,6 @@
   1797813249.1254587
  ],
  "titles": [
-  [
-   1797669078.568349,
-   "The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку"
-  ],
   [
    1797669154.376208,
    "NVIDIA/physicsnemo"
@@ -16846,13 +16865,17 @@
   [
    1797840490.6611528,
    "1jehuang/jcode"
+  ],
+  [
+   1797841893.8175068,
+   "ChatGPT навчиться керувати застосунками Samsung – асистента можна буде викликати голосом"
+  ],
+  [
+   1797841904.1638284,
+   "google-research/harness2"
   ]
  ],
  "titles_uk": [
-  [
-   1797669078.5683498,
-   "The Witcher 4 отримає нових монстрів, а знайомі чудовиська змінять свою поведінку"
-  ],
   [
    1797669154.3762088,
    "NVIDIA представила відкритий фреймворк PhysicsNeMo для наукового ШІ"
@@ -17512,6 +17535,14 @@
   [
    1797840490.6611536,
    "1jehuang/jcode"
+  ],
+  [
+   1797841893.8175075,
+   "ChatGPT навчиться керувати застосунками Samsung – асистента можна буде викликати голосом"
+  ],
+  [
+   1797841904.1638293,
+   "Google випустила фреймворк Harness2 для ШІ-агентів"
   ]
  ],
  "ukrainian": {
