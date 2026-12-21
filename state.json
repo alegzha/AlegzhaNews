@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797888712.3451855
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797888689.591752
+  }
+ },
  "daily_digest_date": "2026-12-21",
  "freebies": {
   "last_check": 1797887371.849701,
@@ -10914,6 +10927,7 @@
   "40c9b773789f35f0": 1796981514.0547705,
   "40e6915f487a4cf2": 1797456652.8519583,
   "411a8eb638372b8d": 1796988812.7326245,
+  "411f4f687038fdbb": 1797888677.6211445,
   "4123021a2b845ce5": 1797197458.7821732,
   "4128d3fda8ce36c5": 1796886359.591795,
   "41466bc60056f4e5": 1796724058.9034905,
@@ -12470,7 +12484,6 @@
   "fa7fa374477140f9": 1797802326.6402605,
   "fad3f620d659f243": 1797043033.6427364,
   "fb08c8c0c5b1c1e2": 1796841055.0016863,
-  "fb520e2f9994c3b2": 1796679060.9484982,
   "fb81bbda1d6fb7f5": 1797435055.15881,
   "fbabc9636902c193": 1797784281.3898637,
   "fbbe186702bb8642": 1797867085.015922,
@@ -12951,8 +12964,8 @@
    "0A7d0PJxaLO7CGI94ht6PX"
   ],
   "artists_checked": 1797872543.9262493,
-  "blocked_until": 1797870753.0877903,
-  "cursor": 166,
+  "blocked_until": 1797959003.0263374,
+  "cursor": 168,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13711,7 +13724,7 @@
    "IGN": 4,
    "Insider Gaming": 1,
    "Loudwire": 1,
-   "Polygon": 6,
+   "Polygon": 7,
    "The Decoder": 2,
    "VGC": 1
   },
@@ -16275,14 +16288,6 @@
  ],
  "titles": [
   [
-   1797715736.237685,
-   "OpenAI's AI agents took on more research decisions while humans lost track"
-  ],
-  [
-   1797715877.742206,
-   "NVIDIA посилила контроль за орендою ШІ-прискорювачів через ризик віддаленого доступу китайських компаній"
-  ],
-  [
    1797717685.4723046,
    "Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life”"
   ],
@@ -17004,14 +17009,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1797715736.237686,
-   "Агенти OpenAI дедалі частіше самостійно приймають рішення під час досліджень"
-  ],
-  [
-   1797715877.7422073,
-   "NVIDIA посилила контроль за орендою ШІ-прискорювачів через ризик віддаленого доступу китайських компаній"
-  ],
   [
    1797717685.4723053,
    "Віллі Гайст попрощався з шоу Morning Joe після двох десятиліть роботи"
