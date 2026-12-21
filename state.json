@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797813116.3970203
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797813094.9929473
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797807970.4471855,
@@ -48,57 +61,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 00:30 UTC",
+  "at": "2026-12-21 00:35 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-31b-it": 1
+   "gemini-flash-latest": 3,
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797121921.9412005,
-   8597,
-   "🎮",
-   "CD Projekt Red додала 18 моддерів до титрів Cyberpunk 2077 у патчі 2.51",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-    "orig": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits"
-   }
-  ],
-  [
-   1797122007.186728,
-   8598,
-   "🤖",
-   "Ентоні Албаніз обговорить кібератаки з лідерами ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
-    "orig": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders"
-   }
-  ],
-  [
-   1797122050.02217,
-   8599,
-   "🎬",
-   "Джо Карнахан написав сценарій Bad Boys 5 за 3,5 тижня за допомогою ШІ",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
-    "orig": "Joe Carnahan Says AI Was “Invaluable” In Writing ‘Bad Boys 5’ In Less Than A Month, But Acknowledges “The Danger” Of AI"
-   }
-  ],
   [
    1797123713.1910038,
    8600,
@@ -9025,7 +8999,6 @@
    "ThePRP",
    {
     "also": [],
-    "caption": "🤘 <b>Power Trip та Nails додали два концерти до північноамериканського туру</b>\n\nPower Trip та Nails додали два нові концерти до свого спільного туру Північною Америкою навесні 2027 року. Нові дати — 30 березня у Нью-Йорку та 17 квітня в Ріно. У турі також візьмуть участь 200 Stab Wounds, Crossspitter та Steel Bearing Hand.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/19/news/two-dates-added-to-power-trip-nails-200-stab-wounds-etc-north-american-tour/\">ThePRP</a> · #музика #PowerTrip #Nails",
     "kind": "photo",
     "link": "https://www.theprp.com/2026/12/19/news/two-dates-added-to-power-trip-nails-200-stab-wounds-etc-north-american-tour/",
     "orig": "Two Dates Added To Power Trip, Nails, 200 Stab Wounds, Etc. North American Tour"
@@ -9044,7 +9017,6 @@
       "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/"
      ]
     ],
-    "caption": "🎬 <b>Тімоті Шаламе провів останній випуск Saturday Night Live цього року</b>\n\nПід час вступного монологу Тімоті Шаламе на Saturday Night Live з&#x27;явилися Тіна Фей, Джейсон Момоа та Майкл Б. Джордан. Актор пожартував про поразку на «Оскарі», інцидент на матчі Knicks та власний фан-клуб.\n\n🔗 <a href=\"https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/\">Deadline</a> · #кіно_і_серіали #SaturdayNightLive",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/",
     "orig": "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan"
@@ -9058,7 +9030,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Шість бродвейських постановки закриваються одразу після новорічних свят</b>\n\nОдразу шість бродвейських шоу завершують свої покази одразу після новорічних вихідних. Серед постановки, що закриваються, — мюзикл &amp; Juliet, святкове шоу Blue Man Group, радіовистава It&#x27;s A Wonderful Life: A Live Radio Play та ілюзійне шоу Now You See Me Live.\n\n🔗 <a href=\"https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/",
     "orig": "Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions"
@@ -9894,6 +9865,48 @@
     "link": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
     "orig": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’"
    }
+  ],
+  [
+   1797813249.4355373,
+   9359,
+   "🤘",
+   "Девід Еллефсон пояснив, чому в MEGADETH було складно працювати з Дейвом Мастейном",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "🤘 <b>Девід Еллефсон пояснив, чому в MEGADETH було складно працювати з Дейвом Мастейном</b>\n📖 <a href=\"https://telegra.ph/Devіd-Ellefson-poyasniv-chomu-v-MEGADETH-bulo-skladno-pracyuvati-z-Dejvom-Mastejnom-12-21\">Читати повністю українською</a>\n\nКолишній бас-гітарист MEGADETH Девід Еллефсон розповів про творчу динаміку в гурті у 1990-х роках. За його словами, давні образи й амбіції Дейва Мастейна ускладнювали співпрацю, хоча саме командна робота принесла колективу найбільший успіх. Найбільш згуртованим альбомом того періоду музикант назвав Youthanasia 1994 року.\n\n🔗 <a href=\"https://blabbermouth.net/news/david-ellefson-on-why-it-was-difficult-to-collaborate-in-megadeth-dave-mustaine-had-this-axe-to-grind-this-chip-on-his-shoulder\">Blabbermouth</a> · #музика #Megadeth",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/david-ellefson-on-why-it-was-difficult-to-collaborate-in-megadeth-dave-mustaine-had-this-axe-to-grind-this-chip-on-his-shoulder",
+    "orig": "DAVID ELLEFSON On Why It Was Difficult To Collaborate In MEGADETH: DAVE MUSTAINE 'Had This Axe To Grind, This Chip On His Shoulder'"
+   }
+  ],
+  [
+   1797813335.3631425,
+   9360,
+   "🎬",
+   "Брати Руссо давали суперечливі вказівки на зйомках Avengers: Doomsday",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Брати Руссо давали суперечливі вказівки на зйомках Avengers: Doomsday</b>\n\nСебастіан Стен і Летіша Райт розповіли, що постановники Джо й Ентоні Руссо нерідко давали протилежні настанови на майданчику Avengers: Doomsday, радячи не слухати одне одного. Актори навчилися балансувати між їхніми баченнями. Попри це, стрічка встановила історичний рекорд домашнього прокату, зібравши $365 млн за дебютний вікенд.\n\n🔗 <a href=\"https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/\">Variety</a> · #кіно_і_серіали #AvengersDoomsday #Marvel",
+    "kind": "photo",
+    "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+    "orig": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’"
+   }
+  ],
+  [
+   1797813339.2533157,
+   9361,
+   "🎬",
+   "Том Круз підтримав «Dunesday» подвійним кіносеансом",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Том Круз підтримав «Dunesday» подвійним кіносеансом</b>\n\nТом Круз відвідав кінотеатри на прем&#x27;єрних вихідних «Dunesday», підтримавши одночасний релиза блокбастерів Avengers: Doomsday та Dune: Part Three. Спільний запуск фільмів встановив рекорд бокс-офісу, причому Doomsday зібрав $975 млн, а Dune 3 — $181 млн у всьому світі.\n\n🔗 <a href=\"https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/\">Deadline</a> · #кіно_і_серіали #TomCruise #Avengers",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
+    "orig": "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10025,9 +10038,6 @@
    1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797725145.44486,
-   1797725148.5913172,
-   1797726884.1747408,
    1797733954.955066,
    1797739463.4809084,
    1797742973.440662,
@@ -10038,7 +10048,8 @@
    1797804337.3519268,
    1797805898.791536,
    1797806018.9382014,
-   1797807748.2960553
+   1797807748.2960553,
+   1797813339.2535322
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797683610.2488503
@@ -10052,7 +10063,8 @@
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
    1797744837.745559,
-   1797813026.426838
+   1797813026.426838,
+   1797813335.3633614
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1797728681.4829538,
@@ -10060,10 +10072,8 @@
    1797764591.7163503
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
-   1797658429.883851,
-   1797717850.031448,
-   1797719686.0987866,
-   1797728534.9500334
+   1797728534.9500334,
+   1797813249.4357586
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797469307.5808055
@@ -10163,7 +10173,6 @@
   "0044b2d798f53690": 1796923875.1215577,
   "0063adb3397490bd": 1797109336.03178,
   "0068cf26591ee014": 1797454860.5623274,
-  "007341931ad5a18f": 1796603627.6889856,
   "008ac7650efe4444": 1797035573.3631058,
   "00ad5b534755b4bd": 1797188452.6184168,
   "00bd9b477b9dab7d": 1796826922.1204534,
@@ -10739,6 +10748,7 @@
   "47722be76438ef01": 1796905860.441282,
   "477361028624db29": 1797649289.3279827,
   "4777bae5ea9b20e7": 1797467538.664805,
+  "47839022cc7c6b09": 1797813335.3633184,
   "478ef434c3878d22": 1797293026.1524913,
   "4794ac2497e33efa": 1797753701.2521675,
   "47a34ec862d5a00c": 1797613595.9722922,
@@ -11294,6 +11304,7 @@
   "8a1a61dba7b1ceec": 1796817696.352788,
   "8a2ec60564158231": 1796767257.6860518,
   "8a7b8e753e94c23e": 1796931134.8930848,
+  "8a7f7066954fc29a": 1797813116.5224147,
   "8aa81367e9199ba0": 1796976097.5398846,
   "8afab09e7a610d9a": 1797588060.737753,
   "8b2006d2e136cf46": 1797332461.744416,
@@ -11475,6 +11486,7 @@
   "9ccceed5e16e7ccb": 1796970681.7986414,
   "9d110a9f87ec3ca0": 1796922234.1627283,
   "9d1a8cb783300f84": 1796895090.7679994,
+  "9d1af512e0aa93bf": 1797813339.2534866,
   "9d24ecd9b0828796": 1796637662.2941484,
   "9d48d8c88e8913c5": 1797733954.95499,
   "9dc4500d40d6fbde": 1797517854.4694626,
@@ -11659,6 +11671,7 @@
   "b25313b76cf1c9c3": 1797719539.907492,
   "b2716430230835f3": 1796607056.5162287,
   "b27522341d0ad8a7": 1797618846.9612737,
+  "b28f42a347e4d42c": 1797813249.4357133,
   "b2a3c8fcef571eb3": 1797426237.1006298,
   "b2d442c644a216b7": 1796884414.7217548,
   "b2f2e3e24ee2a0d7": 1797645885.1315484,
@@ -11996,7 +12009,6 @@
   "de80e35aba942247": 1797348677.3246043,
   "dec4b90e69228f3f": 1796864455.938559,
   "def0860b4a938ee0": 1797604623.1634784,
-  "def426047d5b7c29": 1796603626.1872678,
   "df07820a091c5e7a": 1796954577.6437814,
   "df0f36de06462b33": 1797316309.4559233,
   "df1778d0fe0023a3": 1797625885.013263,
@@ -13479,15 +13491,17 @@
   },
   "sources": {
    "/Film": 2,
-   "Deadline": 5,
+   "Blabbermouth": 1,
+   "Deadline": 6,
    "Insider Gaming": 1,
    "Kerrang!": 1,
    "Metal Hammer (Louder)": 2,
    "Polygon": 1,
-   "Variety": 1
+   "Variety": 2
   },
   "translators": {
-   "gemini-flash-lite-latest": 3,
+   "gemini-flash-latest": 3,
+   "gemini-flash-lite-latest": 4,
    "gemma-4-26b-a4b-it": 5,
    "gemma-4-31b-it": 7
   },
@@ -16141,21 +16155,10 @@
   1797750268.5649953,
   1797751973.5190055,
   1797770098.1006718,
-  1797777137.992389
+  1797777137.992389,
+  1797813249.1254587
  ],
  "titles": [
-  [
-   1797640348.6757002,
-   "Global Funds Bet on ‘New India’ in Search of Growth Beyond AI"
-  ],
-  [
-   1797640441.493983,
-   "Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force”"
-  ],
-  [
-   1797640445.347825,
-   "Dean Hall has a new submarine management game out, and a new games platform to launch it on"
-  ],
   [
    1797640924.67286,
    "Ex-MEGADETH Guitarist JEFF YOUNG Says He Would Never Play With The Band Again: 'There's No Benefit In It'"
@@ -16803,21 +16806,21 @@
   [
    1797813026.4267802,
    "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’"
+  ],
+  [
+   1797813249.4357154,
+   "DAVID ELLEFSON On Why It Was Difficult To Collaborate In MEGADETH: DAVE MUSTAINE 'Had This Axe To Grind, This Chip On His Shoulder'"
+  ],
+  [
+   1797813335.36332,
+   "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’"
+  ],
+  [
+   1797813339.2534885,
+   "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”"
   ]
  ],
  "titles_uk": [
-  [
-   1797640348.6757007,
-   "Глобальні інвестори роблять ставку на «нову Індію» в пошуках зростання поза межами ШІ"
-  ],
-  [
-   1797640441.4939837,
-   "Пем Ґрінволт змінить посаду в SAG-AFTRA у 2027 році"
-  ],
-  [
-   1797640445.347826,
-   "Дін Гол випустив симулятор підводного човна Torpedia та нову ігрову платформу Ahwoo"
-  ],
   [
    1797640924.6728604,
    "Джефф Янг ніколи не виступить із Megadeth через «токсичність» Дейва Мастейна"
@@ -17465,6 +17468,18 @@
   [
    1797813026.4267807,
    "Зірка Young Sheldon заявила про зубожіння членів знімальної групи через кризу в Голлівуді"
+  ],
+  [
+   1797813249.4357162,
+   "Девід Еллефсон пояснив, чому в MEGADETH було складно працювати з Дейвом Мастейном"
+  ],
+  [
+   1797813335.3633208,
+   "Брати Руссо давали суперечливі вказівки на зйомках Avengers: Doomsday"
+  ],
+  [
+   1797813339.2534895,
+   "Том Круз підтримав «Dunesday» подвійним кіносеансом"
   ]
  ],
  "ukrainian": {
@@ -20058,7 +20073,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797809761.1681223,
+  "last_check": 1797813348.4791572,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
