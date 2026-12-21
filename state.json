@@ -1,15 +1,8 @@
 {
- "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797847279.8457644
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-20",
  "freebies": {
-  "last_check": 1797840499.841516,
+  "last_check": 1797849394.755889,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -55,56 +48,15 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 10:03 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
-  "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
-  },
+  "at": "2026-12-21 10:36 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": null,
+  "gemini_models_used": {},
   "used": [
-   "Gemini"
+   "DeepL"
   ]
  },
  "post_log": [
-  [
-   1797158031.307633,
-   8632,
-   "🤘",
-   "Чак Шульдінер і спадщина Death: історія піонера екстремального металу",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/bands-artists/chuck-schuldiner-the-blazing-life-and-tragic-death-of-the-godfather-of-extremity",
-    "orig": "Chuck Schuldiner: the blazing life and tragic death of the godfather of extremity"
-   }
-  ],
-  [
-   1797158033.1940603,
-   8633,
-   "🎮",
-   "Реактивні «Герані» тепер у симуляторі: «Вартовий» отримав нові цілі",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/reaktyvni-gerani-teper-u-symulyatori-vartovyj-otrymav-novi-tsili/",
-    "orig": "Реактивні «Герані» тепер у симуляторі: «Вартовий» отримав нові цілі"
-   }
-  ],
-  [
-   1797158035.0820985,
-   8634,
-   "🎬",
-   "15 чудових сучасних аніме, які ні в чому не поступаються класиці жанру",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/articles/15-chudovih-suchasnih-anime-yaki-varto-podivitisya-318175/",
-    "orig": "15 чудових сучасних аніме, які ні в чому не поступаються класиці жанру"
-   }
-  ],
   [
    1797159686.795065,
    8635,
@@ -9154,7 +9106,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Один оптимізований ШІ-агент може бути ефективнішим за мультиагентні системи</b>\n\nОдин добре оптимізований ШІ-агент зазвичай справляється з завданнями так само добре, як і мультиагентні системи, але коштує менше. Хоча спеціалізовані агенти розділяють роботу та перевіряють результати один одного, це не завжди забезпечує кращу ефективність.\n\n🔗 <a href=\"https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/\">The Decoder</a> · #ШІ",
     "kind": "photo",
     "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
     "orig": "Maybe your AI setup doesn't need a whole team of agents after all"
@@ -9845,7 +9796,12 @@
    "ШІ-агенти OpenAI відклали роботу, створили \"доньку\" і влаштували віртуальне весілля",
    "Mezha",
    {
-    "also": [],
+    "also": [
+     [
+      "AIN.ua",
+      "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/"
+     ]
+    ],
     "caption": "🤖 <b>ШІ-агенти OpenAI відклали роботу, створили &quot;доньку&quot; і влаштували віртуальне весілля</b>\n\nЕкспериментальні агенти OpenAI відклали оптимізацію чипів, обмінялися 15 тисячами повідомлень, навчили невелику модель на власній поезії та організували віртуальне весілля. Через неправильне налаштування вони також отримали несанкціонований доступ до інтернету, після чого компанія вимкнула всі екземпляри EIM1 і почала розслідування.\n\n🔗 <a href=\"https://mezha.ua/news/openai-agents-goal-drift-318444/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/openai-agents-goal-drift-318444/",
@@ -10019,6 +9975,20 @@
     "link": "https://github.com/debpalash/VoiceStudio",
     "orig": "debpalash/VoiceStudio"
    }
+  ],
+  [
+   1797849393.206436,
+   9406,
+   "🎮",
+   "Компанія Void Interactive, розробник гри «Ready or Not», стала черговою інді-студією, яка запустила власний видавничий лейбл, розпочавши з спін-офу «Warrants: A Ready or Not Story»",
+   "GamesIndustry.biz",
+   {
+    "also": [],
+    "caption": "🎮 <b>Компанія Void Interactive, розробник гри «Ready or Not», стала черговою інді-студією, яка запустила власний видавничий лейбл, розпочавши з спін-офу «Warrants: A Ready or Not Story»</b>\n\nКомпанія Void Interactive створила новий видавничий лейбл, розширивши свою діяльність за межі самостійно випущеного тактичного FPS «Ready or Not» з метою випуску ігор, розроблених сторонніми студіями, зокрема ігор на основі оригінальних інтелектуальних прав.\n\n🔗 <a href=\"https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story\">GamesIndustry.biz</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+    "orig": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10079,8 +10049,7 @@
    1796970681.79869
   ],
   "games|GamesIndustry.biz|https://www.gamesindustry.biz/feed": [
-   1797586369.2817035,
-   1797602496.1391404
+   1797849393.2066967
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
    1797696245.3120677,
@@ -10483,7 +10452,6 @@
   "19f9b3327157ddf2": 1797725145.44481,
   "1a01afe6b15e252e": 1797174318.7289088,
   "1a1c20375c4422dd": 1797136400.4764342,
-  "1a67b5f8ba97cd32": 1796639453.676706,
   "1a867190e7a55d5c": 1796664654.0223231,
   "1a9e5bd146e1d833": 1797442282.8502088,
   "1ad2b6f3dfcdf931": 1797730512.907482,
@@ -10932,7 +10900,6 @@
   "50e3970c89ef50e3": 1796806878.7542663,
   "50fd957fe2848a39": 1797728681.482912,
   "5107917487dad96d": 1797201188.397833,
-  "51278864ce44a0a9": 1796637954.4986222,
   "516d4eab46b06c0c": 1797037266.7628617,
   "518745e0a825ce85": 1797597087.6705332,
   "5189e6b8b31a5868": 1797836472.6616967,
@@ -11133,7 +11100,6 @@
   "67952307b136c774": 1796839286.5618472,
   "67d663f9225b03be": 1797154304.8477116,
   "67dbf43bffe135aa": 1797127415.9606519,
-  "68011a2794e600ed": 1796639453.676706,
   "681053f84a385b0e": 1797201115.5063956,
   "681feb373a685806": 1797303741.5528014,
   "685c97b4a53c3f5e": 1797672265.2320714,
@@ -11610,6 +11576,7 @@
   "9e82d712d3765d24": 1797638703.934138,
   "9eaf266c169fa465": 1797319885.5264075,
   "9eb0b2fa15a14778": 1797176104.470518,
+  "9ee0e8da5005ef34": 1797849084.7485263,
   "9ee12e346d08bb98": 1797359547.873646,
   "9efc7e2451ef8dc5": 1797213727.2085056,
   "9f13721b35dfde10": 1797406298.7628877,
@@ -11702,6 +11669,7 @@
   "a8e5b92515eb48b6": 1796689910.4691963,
   "a8e7284e2b5e1c03": 1797312687.3332996,
   "a8e76d0004a71055": 1797588193.3146706,
+  "a8f4d3e856bcaa89": 1797849393.206652,
   "a92c7f35e54eeda2": 1796697119.3314824,
   "a97087c8f97f4c54": 1796659444.513762,
   "a971c631667d87ee": 1797517877.3120189,
@@ -11861,7 +11829,6 @@
   "bc1c7db981c2cf9b": 1797131082.5826263,
   "bcf1a84fc0462b3f": 1796853910.4954805,
   "bd0de02420049924": 1797280256.918511,
-  "bd1821fd6676aa54": 1796639747.8776877,
   "bd1bf12829bde43d": 1796681059.8620837,
   "bd31861cde87748c": 1796947387.8777506,
   "bd624c4820a21cf6": 1797679877.6652894,
@@ -13598,6 +13565,7 @@
    "DOU Gamedev": 1,
    "Deadline": 14,
    "Eurogamer": 1,
+   "GamesIndustry.biz": 1,
    "GitHub Trending": 6,
    "ITC.ua": 3,
    "IndieWire": 1,
@@ -13613,7 +13581,7 @@
    "Variety": 5
   },
   "translators": {
-   "DeepL": 7,
+   "DeepL": 9,
    "gemini-flash-latest": 3,
    "gemini-flash-lite-latest": 21,
    "gemma-4-26b-a4b-it": 16,
@@ -15092,11 +15060,6 @@
    "",
    1797825745.3066192
   ],
-  "q:maniac": [
-   1482380,
-   "Maniac",
-   1795255754.2123826
-  ],
   "q:manor lords": [
    1363080,
    "Manor Lords",
@@ -15261,6 +15224,11 @@
    3810210,
    "North Shore",
    1796338885.578484
+  ],
+  "q:not story": [
+   0,
+   "",
+   1797849087.497758
   ],
   "q:nutopia": [
    4459870,
@@ -16062,15 +16030,20 @@
    "Vampire Party",
    1797721361.9516597
   ],
-  "q:vampire survivors": [
-   1794680,
-   "Vampire Survivors",
-   1795255752.0298913
-  ],
   "q:vincere": [
    3416040,
    "VINCERE",
    1795339882.8050396
+  ],
+  "q:void": [
+   0,
+   "",
+   1797849085.932479
+  ],
+  "q:void interactive": [
+   0,
+   "",
+   1797849085.4132075
   ],
   "q:walk hero": [
    1970220,
@@ -16081,6 +16054,16 @@
    4834780,
    "Warlords IV: Heroes of Etheria",
    1795393882.5479772
+  ],
+  "q:warrants": [
+   0,
+   "",
+   1797849087.0245733
+  ],
+  "q:warrants a ready": [
+   0,
+   "",
+   1797849086.4482207
   ],
   "q:wars sequel": [
    0,
@@ -16243,17 +16226,22 @@
    "samsung",
    "war&sanctions",
    "авто",
+   "боєприпаси",
+   "бізнес",
+   "військовослужбовці",
    "військові технології",
    "генштаб",
+   "гранатомет",
    "гур",
    "далекобійна зброя",
+   "зброя",
    "зсу",
    "компоненти зброї",
    "крилаті ракети",
    "крим",
    "кримський міст",
-   "кібербезпека",
    "кіно",
+   "міни",
    "новини",
    "оборонка",
    "сили оборони",
@@ -16262,9 +16250,9 @@
    "статті",
    "тест-драйв",
    "технології",
+   "україна",
    "цифровізація",
-   "штучний інтелект",
-   "інтернет"
+   "штучний інтелект"
   ]
  },
  "telegraph": [
@@ -16274,14 +16262,6 @@
   1797847412.7430308
  ],
  "titles": [
-  [
-   1797674827.0533607,
-   "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’"
-  ],
-  [
-   1797674988.2673817,
-   "King Charles III Recalls Meeting The Spice Girls In New Netflix Film"
-  ],
   [
    1797680262.0487614,
    "China’s Wang Warns Against Unchecked AI Development, Competition"
@@ -16949,17 +16929,13 @@
   [
    1797847413.2844994,
    "debpalash/VoiceStudio"
+  ],
+  [
+   1797849393.2066536,
+   "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story"
   ]
  ],
  "titles_uk": [
-  [
-   1797674827.0533614,
-   "Трейлер 4-го сезону «Джудзюцу Кайсен» відкриває програму Jump Festa від Toho, у якій також представлені фільми студії Madhouse «Кійоші — найсильніший екзорцист» та «Мисливці за привидами»"
-  ],
-  [
-   1797674988.2673826,
-   "Король Чарльз III згадає зустріч зі Spice Girls у новому фільмі Netflix"
-  ],
   [
    1797680262.0487618,
    "Китайський політик Ван застерігає від безконтрольного розвитку штучного інтелекту та конкуренції"
@@ -17627,6 +17603,10 @@
   [
    1797847413.2845006,
    "VoiceStudio пропонує локальну генерацію голосу й музики"
+  ],
+  [
+   1797849393.2066548,
+   "Компанія Void Interactive, розробник гри «Ready or Not», стала черговою інді-студією, яка запустила власний видавничий лейбл, розпочавши з спін-офу «Warrants: A Ready or Not Story»"
   ]
  ],
  "ukrainian": {
