@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797840093.3768656
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797840499.841516,
@@ -55,43 +48,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 09:03 UTC",
-  "gemini_error": "",
+  "at": "2026-12-21 09:44 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797154293.802549,
-   8630,
-   "🤘",
-   "Німецькі металкорники VENUES випустили кліп на новий сингл SHEEN",
-   "Distorted Sound",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://distortedsoundmag.com/venues-release-new-music-video-for-sheen/",
-    "orig": "Venues release new music video for ‘SHEEN’"
-   }
-  ],
-  [
-   1797154304.8475087,
-   8631,
-   "🤘",
-   "Німецький модерн-метал гурт NEOVISE випустив кліп на трек Stay",
-   "Distorted Sound",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://distortedsoundmag.com/neovise-release-new-music-video-for-stay/",
-    "orig": "Neovise release new music video for ‘Stay’"
-   }
-  ],
   [
    1797158031.307633,
    8632,
@@ -9128,7 +9096,6 @@
       "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
      ]
     ],
-    "caption": "🤖 <b>OpenAI заявила про розв’язання ще однієї математичної задачі тисячоліття за допомогою ШІ</b>\n\nOpenAI заявила, що знайшла спосіб розв&#x27;язання однієї з найскладніших невирішених математичних проблем, над якою провідні математики працювали десятиліттями. Якщо результат підтвердиться, це стане ще одним досягненням штучного інтелекту в галузі математики.\n\n🔗 <a href=\"https://mezha.ua/news/shi-openai-rozv-yazav-gipotezu-bercha-i-svinnerton-dayyera-318439/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/shi-openai-rozv-yazav-gipotezu-bercha-i-svinnerton-dayyera-318439/",
     "orig": "OpenAI заявила про розв’язання ще однієї математичної задачі тисячоліття за допомогою ШІ"
@@ -9142,7 +9109,6 @@
    "IndieWire",
    {
     "also": [],
-    "caption": "🎬 <b>Avengers: Doomsday встановив рекорд із $975 мільйонами на світовому старті</b>\n\nФільм Avengers: Doomsday зібрав $365 мільйонів у США та $975 мільйонів глобально за перший вікенд, показавши другий результат в історії. Попри касовий успіх, стрічка отримала найнижчі оцінки в історії MCU та лише 40% на Rotten Tomatoes.\n\n🔗 <a href=\"https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/\">IndieWire</a> · #кіно_і_серіали #Marvel #Avengers",
     "kind": "photo",
     "link": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/",
     "orig": "Box Office: ‘Avengers: Doomsday’ Shattered Records With Massive $975 Million Global Debut. But Did It Solve the MCU’s Problems or Expose Them?"
@@ -9993,6 +9959,34 @@
     "link": "https://github.com/SnailSploit/Claude-Red",
     "orig": "SnailSploit/Claude-Red"
    }
+  ],
+  [
+   1797845803.3507526,
+   9402,
+   "🎮",
+   "Суд відхилив позов проти Sony щодо повернення митних зборів у США",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Суд відхилив позов проти Sony щодо повернення митних зборів у США</b>\n\nКомпанія Sony виграла судовий процес, порушений проти неї споживачами, які вимагали від неї передати їм відшкодування митних зборів, отримане від уряду США.\n\n🔗 <a href=\"https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling\">Eurogamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+    "orig": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour"
+   }
+  ],
+  [
+   1797846284.9506304,
+   9403,
+   "💾",
+   "openhackai/OpenHack",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>openhackai/OpenHack</b>\n\nНайпопулярніший інструмент для пентестування з відкритим кодом https://openhack.com OpenHack — це локальний сканер безпеки на базі штучного інтелекту. Він аналізує вихідний код та проводить пентести запущених веб-додатків, на тестування яких ви маєте дозвіл. Оберіть проєкт або ціль, підключіть свого постачальника послуг ШІ та перегляньте результати на панелі управління в браузері або у терміналі.\n\n🔗 <a href=\"https://github.com/openhackai/OpenHack\">GitHub Trending</a> · #софт",
+    "kind": "photo",
+    "link": "https://github.com/openhackai/OpenHack",
+    "orig": "openhackai/OpenHack"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10043,10 +10037,10 @@
    1797773509.8802288
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1797694446.3263304,
    1797768427.2505357,
    1797770110.8968027,
-   1797775385.9518068
+   1797775385.9518068,
+   1797845803.3510015
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1796959972.5543349,
@@ -10233,13 +10227,12 @@
    1797591830.153952
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797757643.2009542,
-   1797759257.0427468,
    1797761081.74014,
    1797838396.8442678,
    1797840490.6611967,
    1797841904.1638646,
-   1797843823.1205554
+   1797843823.1205554,
+   1797846284.9508839
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797840115.3537102
@@ -10323,7 +10316,6 @@
   "08995a3202ed83a7": 1796940080.2609167,
   "08b5727aeda309dc": 1797037495.4983747,
   "08e0bffa07e2cc06": 1797833191.3682392,
-  "08e27e371a122c9e": 1796635854.3695993,
   "08f0cf2c8b794182": 1796977878.539665,
   "08f81eed8945d5cb": 1796734858.747385,
   "095b68f0ff21227e": 1797440494.9129238,
@@ -10336,6 +10328,7 @@
   "0a13f2359fbbfb83": 1797442259.8693404,
   "0a4aeaf0e84ba73a": 1797255189.687135,
   "0a4bb8ddcff058e3": 1797273056.342754,
+  "0a77f3f82f15c1b4": 1797846284.950844,
   "0a9e1294c94a347e": 1797292886.1045911,
   "0ab74d6dc6776b02": 1797822156.5368521,
   "0ad0dc51302ffa9c": 1797573763.7121205,
@@ -10350,7 +10343,6 @@
   "0c9706da7c948c8e": 1796833883.648966,
   "0c9c960ec335c453": 1797287481.5504677,
   "0cb527cc0d09e56c": 1796893331.8963006,
-  "0cbec05b3dfd74b3": 1796635931.921849,
   "0cc325a18f5eb683": 1797235276.5954947,
   "0cd41fa204c143da": 1796810652.5565717,
   "0ce08155d201b802": 1797336232.6016312,
@@ -10695,6 +10687,7 @@
   "36060f4f77bd7392": 1796844675.4350636,
   "364b2d46a90fe2d6": 1797374053.7588086,
   "366066ed64bb6d23": 1797343581.5643568,
+  "3677b695d56c2477": 1797845459.4726608,
   "3685a2e2dccfcc74": 1797075107.9961777,
   "36963d006f2c0ee9": 1797096757.2109675,
   "369731e9ece2dde6": 1797431555.8073723,
@@ -10832,6 +10825,7 @@
   "478ef434c3878d22": 1797293026.1524913,
   "4794ac2497e33efa": 1797753701.2521675,
   "47a34ec862d5a00c": 1797613595.9722922,
+  "47d8ceb1a33b9b9d": 1797845803.3509643,
   "4826f21b55ba746c": 1797505254.5093272,
   "4841223021465633": 1797062521.8255677,
   "485355ddb545059c": 1797008462.3804414,
@@ -11217,7 +11211,6 @@
   "74ebe31d7a97560a": 1797618659.7832842,
   "752e470f39c7ff03": 1797602457.1212723,
   "7534fea7411433cb": 1797598859.303089,
-  "753904fe2cf94d4e": 1796635854.3695993,
   "7558e731238dec69": 1797586369.281663,
   "756dfeb62e3a6304": 1797132721.1467597,
   "758d27ded187c4c4": 1797208369.1433046,
@@ -11712,7 +11705,6 @@
   "ad4cbdaeaaa763c5": 1797287477.4115458,
   "ad8d357d270131f1": 1796952730.2187498,
   "adb127945a8fbc77": 1797728627.304274,
-  "adcaf524c6fc793f": 1796634495.1755242,
   "add27e4740e6f9d6": 1797094883.6530964,
   "ae2a413defb3b951": 1797589935.8047342,
   "ae5be9ee686f128c": 1796893335.3194249,
@@ -11808,7 +11800,6 @@
   "b8e2d458f11ca8c2": 1797390368.1960495,
   "b8f3f48c13d11a11": 1797474682.0889604,
   "b92317315480b9e9": 1797276699.7669497,
-  "b933737a83f124f0": 1796634636.9425602,
   "b93f3b274ffce0f0": 1797240728.8170424,
   "b947db2b5e8b3e19": 1797654684.7187948,
   "b984b2a0d884f3e1": 1797269457.2394373,
@@ -12237,7 +12228,6 @@
   "ef8ed5f155aabbf4": 1797447765.203887,
   "ef97f6baeee2df02": 1797456671.5596623,
   "efa1eb387bc2c9cc": 1796863071.7560647,
-  "efc341e23c5c74c8": 1796635922.3087726,
   "efca40e30d3bd0ca": 1796693597.6351695,
   "efe0e84c6d1fe5b7": 1796780078.5246205,
   "eff460606acf5db3": 1797521476.3524296,
@@ -13565,6 +13555,7 @@
  },
  "stats": {
   "filtered": {
+   "/Film": 1,
    "Bloomberg": 3,
    "IGN": 1,
    "Polygon": 3
@@ -13574,7 +13565,8 @@
    "Blabbermouth": 2,
    "DOU Gamedev": 1,
    "Deadline": 14,
-   "GitHub Trending": 4,
+   "Eurogamer": 1,
+   "GitHub Trending": 5,
    "ITC.ua": 2,
    "IndieWire": 1,
    "Insider Gaming": 3,
@@ -13589,10 +13581,10 @@
    "Variety": 5
   },
   "translators": {
-   "DeepL": 4,
+   "DeepL": 7,
    "gemini-flash-latest": 3,
    "gemini-flash-lite-latest": 19,
-   "gemma-4-26b-a4b-it": 15,
+   "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 12
   },
   "week": "2026-W52"
@@ -14367,21 +14359,6 @@
    239140,
    "Dying Light",
    1796517286.1463232
-  ],
-  "q:ea it": [
-   0,
-   "",
-   1797672260.0193577
-  ],
-  "q:ea it takes": [
-   0,
-   "",
-   1797672259.5413346
-  ],
-  "q:ea it takes two": [
-   0,
-   "",
-   1797672259.0855277
   ],
   "q:edgefield": [
    3629970,
@@ -16177,29 +16154,29 @@
  "tag_hints": {
   "Mezha": [
    "chatgpt",
+   "fire point",
+   "fp-1",
    "keychron",
    "mazda",
    "mazda cx-90",
+   "monobank",
    "openai",
-   "osint",
    "samsung",
    "war&sanctions",
    "авто",
-   "аналітика",
-   "бпла",
    "гур",
+   "далекобійна зброя",
    "дата-центри",
    "екологія",
    "компоненти зброї",
    "крилаті ракети",
+   "крим",
+   "кримський міст",
    "кібератаки",
    "кібербезпека",
    "кіно",
-   "математика",
-   "наука",
    "новини",
    "оборонка",
-   "росія",
    "смартфони",
    "софт",
    "статті",
@@ -16214,14 +16191,6 @@
   1797813249.1254587
  ],
  "titles": [
-  [
-   1797672262.2971556,
-   "Вперше в історії EA: продовження It Takes Two перекладуть українською"
-  ],
-  [
-   1797672265.2320745,
-   "Warcraft отримає серіал, а за Halo знімуть повнометражний фільм"
-  ],
   [
    1797674827.0533607,
    "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’"
@@ -16881,17 +16850,17 @@
   [
    1797843823.120508,
    "SnailSploit/Claude-Red"
+  ],
+  [
+   1797845803.3509657,
+   "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour"
+  ],
+  [
+   1797846284.950846,
+   "openhackai/OpenHack"
   ]
  ],
  "titles_uk": [
-  [
-   1797672262.2971566,
-   "Вперше в історії EA: продовження It Takes Two перекладуть українською"
-  ],
-  [
-   1797672265.232076,
-   "Warcraft отримає серіал, а за Halo знімуть повнометражний фільм"
-  ],
   [
    1797674827.0533614,
    "Трейлер 4-го сезону «Джудзюцу Кайсен» відкриває програму Jump Festa від Toho, у якій також представлені фільми студії Madhouse «Кійоші — найсильніший екзорцист» та «Мисливці за привидами»"
@@ -17551,6 +17520,14 @@
   [
    1797843823.1205087,
    "Claude-Red перетворює Claude на оператора з кібербезпеки"
+  ],
+  [
+   1797845803.3509667,
+   "Суд відхилив позов проти Sony щодо повернення митних зборів у США"
+  ],
+  [
+   1797846284.9508467,
+   "openhackai/OpenHack"
   ]
  ],
  "ukrainian": {
@@ -20144,7 +20121,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797840499.2130377,
+  "last_check": 1797846293.546775,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
