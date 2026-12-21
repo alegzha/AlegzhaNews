@@ -1,16 +1,10 @@
 {
  "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
+  "src:games|GameSpot|https://www.gamespot.com/feeds/game-news": {
+   "detail": "https://www.gamespot.com/feeds/game-news → HTTPSConnectionPool(host='www.gamespot.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «GameSpot» не працює",
    "sent": 0,
-   "since": 1797876119.902578
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797874300.3297255
+   "since": 1797877879.2726002
   }
  },
  "daily_digest_date": "2026-12-20",
@@ -60,11 +54,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 18:02 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-21 18:35 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
@@ -9195,7 +9189,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Живий альбом UFO Strangers In The Night став переломним моментом для гурту</b>\n\nПодвійний живий альбом Strangers In The Night став першим релізом UFO, що увійшов до топ-10 чартів Великобританії. Запис позначив пік популярності гурту та відхід гітариста Майкла Шенкера. Критики називають цей альбом одним із найкращих живих записів в історії хард-року завдяки потужній енергії та якісному звуку.\n\n🔗 <a href=\"https://www.loudersound.com/music/albums/ufo-strangers-in-the-night\">Metal Hammer (Louder)</a> · #музика #UFO",
     "kind": "photo",
     "link": "https://www.loudersound.com/music/albums/ufo-strangers-in-the-night",
     "orig": "UFO capture hard rock lightning in a bottle on Strangers In The Night"
@@ -9214,7 +9207,6 @@
       "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/"
      ]
     ],
-    "caption": "🎬 <b>Помер актор Ленс Генріксен</b>\n\nУ віці 86 років помер американський актор Ленс Генріксен, відомий за ролями у стрічках Aliens, Millennium та The X-Files. За свою 65-річну кар&#x27;єру він знявся у майже 200 фільмах і серіалах.\n\n🔗 <a href=\"https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/\">Deadline</a> · #кіно_і_серіали #Aliens #Millennium",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
     "orig": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86"
@@ -10055,6 +10047,34 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-hackers-hijacked-intercept-s-tip-line-researchers-say",
     "orig": "Chinese Hackers Hijacked Intercept’s Tip Line, Researchers Say"
    }
+  ],
+  [
+   1797877904.779832,
+   9440,
+   "🤖",
+   "OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей</b>\n\nOpenAI та Anthropic пропонують окремим партнерам платний доступ до передових моделей, які ще не вийшли у відкритий реліз.\n\n🔗 <a href=\"https://highload.tech/uk/openai-voyager-gpt-ada-axios-dostup-do-modelej/#new_tab\">ITC.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://highload.tech/uk/openai-voyager-gpt-ada-axios-dostup-do-modelej/#new_tab",
+    "orig": "OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей"
+   }
+  ],
+  [
+   1797878109.8553386,
+   9441,
+   "🤖",
+   "LFM3 працює до 4,5 раза швидше на ноутбуках і телефонах завдяки драфтерам DFlash2",
+   "Hugging Face",
+   {
+    "also": [],
+    "caption": "🤖 <b>LFM3 працює до 4,5 раза швидше на ноутбуках і телефонах завдяки драфтерам DFlash2</b>\n\n🔗 <a href=\"https://huggingface.co/blog/LiquidAI/lfm3-dflash2\">Hugging Face</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "orig": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10072,10 +10092,12 @@
    1797870686.8013268
   ],
   "ai|Hugging Face|https://huggingface.co/blog/feed.xml": [
-   1797874398.2215753
+   1797874398.2215753,
+   1797878109.8556113
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
-   1797867082.9780939
+   1797867082.9780939,
+   1797877904.780092
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1797838287.2128625,
@@ -10844,7 +10866,6 @@
   "4217fe6055b0ed8c": 1796828458.2609634,
   "42210da033af5d56": 1797860206.2174883,
   "423ff5d9ae847a0b": 1797233483.197741,
-  "42fa750e8a3dfb62": 1796668258.3697958,
   "433775e0dbc79efa": 1797771685.0863826,
   "4341b0b748c48f2f": 1796801476.297607,
   "435640b3a043593a": 1796787554.2664545,
@@ -10908,7 +10929,6 @@
   "4a2c25bad2ba9d2c": 1796835669.3484952,
   "4a2cea0230614c7e": 1796767282.4630742,
   "4a576ac57b3e2b01": 1797487360.4320712,
-  "4a676e8ba7b41135": 1796668258.3697958,
   "4abb1199123254d7": 1797872480.8610828,
   "4acc27c6b8ad79cf": 1797532256.0567648,
   "4ad01de4d11526ff": 1796782021.7929075,
@@ -11132,7 +11152,6 @@
   "6426decba2ef7b96": 1797008640.7846172,
   "64298e987c3d0e69": 1797600824.770098,
   "643c03b32c439b6d": 1797465681.204514,
-  "6462d47b70eff343": 1796668282.027537,
   "64966a5afffbb906": 1797141731.5051224,
   "64aebfb993483588": 1797867061.322365,
   "64b0783f384a7c58": 1797255336.0567935,
@@ -11318,7 +11337,6 @@
   "7a5299830f9502c5": 1797631449.6236074,
   "7a8338f833bf63c0": 1797022857.853912,
   "7aba2ed7583474e1": 1797728455.6577852,
-  "7ac367c03d548172": 1796668281.29063,
   "7ae08e556eb838a1": 1797615059.874876,
   "7af23a4a7268cf9c": 1797577437.2218692,
   "7af82587df1b1015": 1797291207.0928266,
@@ -11628,7 +11646,6 @@
   "9d1af512e0aa93bf": 1797813339.2534866,
   "9d48d8c88e8913c5": 1797733954.95499,
   "9dc4500d40d6fbde": 1797517854.4694626,
-  "9e277ca1015fd1c1": 1796668284.1893322,
   "9e2c64a5ccb7f5bd": 1796740288.513175,
   "9e69f831fd23a869": 1797357655.4411507,
   "9e7b4dbbe9b75058": 1797705054.5224578,
@@ -11660,6 +11677,7 @@
   "a12a71880c4b3ff1": 1796758256.155509,
   "a16249fcac5d25f1": 1797177892.4520738,
   "a187a75027b8695f": 1797120553.655006,
+  "a1a890e0b687450f": 1797878109.855568,
   "a1b4e6d329444d28": 1797813026.4267783,
   "a211aa01d7cc2196": 1797543174.982309,
   "a287eff7d01a4903": 1797066052.962477,
@@ -11703,6 +11721,7 @@
   "a62021f8ac88660e": 1796812462.3689072,
   "a62346497b882a3a": 1796891477.6218467,
   "a64901616efd70bc": 1797132868.567721,
+  "a65990b6889d048a": 1797877904.7800467,
   "a65bda554d9c6e06": 1797177677.1395853,
   "a65f16155027d63e": 1797336094.6332378,
   "a66f31ac98bca7df": 1796691655.72901,
@@ -12212,7 +12231,6 @@
   "e5aa7dc9942e3cfe": 1796754742.5697992,
   "e5d47122a5a6a2a3": 1796799695.653146,
   "e5ef46a8a6985bca": 1797336354.4190807,
-  "e640a8e4e45d53ea": 1796668258.3697958,
   "e6478a202309d125": 1797548706.0727582,
   "e655b0e8fecd9447": 1797787880.1751685,
   "e66587626cb3c791": 1797503455.0278034,
@@ -12869,7 +12887,7 @@
   ],
   "artists_checked": 1797872543.9262493,
   "blocked_until": 1797870753.0877903,
-  "cursor": 96,
+  "cursor": 106,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13644,8 +13662,8 @@
    "GameSpot": 1,
    "GamesIndustry.biz": 3,
    "GitHub Trending": 6,
-   "Hugging Face": 1,
-   "ITC.ua": 9,
+   "Hugging Face": 2,
+   "ITC.ua": 10,
    "IndieWire": 1,
    "Insider Gaming": 3,
    "Kerrang!": 2,
@@ -13664,7 +13682,7 @@
   "translators": {
    "DeepL": 16,
    "gemini-flash-latest": 5,
-   "gemini-flash-lite-latest": 31,
+   "gemini-flash-lite-latest": 32,
    "gemma-4-26b-a4b-it": 21,
    "gemma-4-31b-it": 14
   },
@@ -16150,12 +16168,14 @@
  "tag_hints": {
   "Mezha": [
    "chatgpt",
+   "gsc game world",
    "meta",
    "nothing",
    "openai",
    "osint",
+   "playstation 5",
+   "s.t.a.l.k.e.r. 2",
    "torrent",
-   "uklon",
    "windows",
    "youtube",
    "аеростат",
@@ -16181,7 +16201,8 @@
    "смартфони",
    "софт",
    "україна",
-   "штучний інтелект"
+   "штучний інтелект",
+   "ігри"
   ]
  },
  "telegraph": [
@@ -16189,14 +16210,6 @@
   1797847412.7430308
  ],
  "titles": [
-  [
-   1797703377.7609653,
-   "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows"
-  ],
-  [
-   1797705073.9614246,
-   "AI Investment Cycle Faces New Financing Challenges"
-  ],
   [
    1797706883.2147915,
    "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
@@ -16892,17 +16905,17 @@
   [
    1797876163.9479163,
    "Chinese Hackers Hijacked Intercept’s Tip Line, Researchers Say"
+  ],
+  [
+   1797877904.780048,
+   "OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей"
+  ],
+  [
+   1797878109.8555694,
+   "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
   ]
  ],
  "titles_uk": [
-  [
-   1797703377.760966,
-   "Мультиагентні системи ШІ потерпають від бюрократії та стадної поведінки"
-  ],
-  [
-   1797705073.9614253,
-   "Інвестиційний цикл у сфері ШІ стикається з новими фінансовими викликами"
-  ],
   [
    1797706883.2147923,
    "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
@@ -17598,6 +17611,14 @@
   [
    1797876163.9479167,
    "Китайські хакери зламали лінію анонімних повідомлень Intercept"
+  ],
+  [
+   1797877904.7800488,
+   "OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей"
+  ],
+  [
+   1797878109.8555698,
+   "LFM3 працює до 4,5 раза швидше на ноутбуках і телефонах завдяки драфтерам DFlash2"
   ]
  ],
  "ukrainian": {
@@ -19793,9 +19814,9 @@
    },
    "4139890": {
     "coming_soon": false,
-    "discount": 20,
+    "discount": 0,
     "name": "TROLLHEIM: GNOMES",
-    "price": "439,00₴",
+    "price": "549,00₴",
     "release": 1796652203
    },
    "414700": {
@@ -20191,7 +20212,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797874407.61358,
+  "last_check": 1797878118.7742465,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
