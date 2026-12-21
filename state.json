@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797825709.1436412
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797825687.0531492
+  }
+ },
  "daily_digest_date": "2026-12-20",
  "freebies": {
   "last_check": 1797824050.6481783,
@@ -48,44 +61,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 03:34 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-21 04:03 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797132868.5674906,
-   8612,
-   "🎬",
-   "Творці Yellowjackets використали тему серіалу, щоб показати зв'язок Наталі з її дорослою версією",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/yellowjackets-creators-theme-song-natalie-crash-course-adult-self-1237249013/",
-    "orig": "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self"
-   }
-  ],
-  [
-   1797134543.2161427,
-   8613,
-   "🎮",
-   "6 перспективних ігор у Steam, представлених під час The Game Awards",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/wishlister-dec-12/",
-    "orig": "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals"
-   }
-  ],
   [
    1797134696.6958396,
    8614,
@@ -9061,7 +9047,6 @@
    "PlayUA",
    {
     "also": [],
-    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/22300/\">Fallout 3</a> отримала мод, який перетворює гру на класичну ізометричну RPG</b>\n🕹 <a href=\"https://store.steampowered.com/app/22300/\">Fallout 3</a> — 65,00₴ (−75%)\n\nМоддер Arzachiel випустив Fallout 3 Classic — модифікацію, яка дозволяє пройти Fallout 3 у стилі перших двох частин серії. Вона додає ізометричну камеру, покрокові бої та знайому систему керування персонажем. Мод уже підтримує всю основну кампанію та всі сюжетні доповнення. Перемикатися між видом від першої особи та ізометричною камерою можна натисканням клавіші F.\n\n🔗 <a href=\"https://playua.net/fallout-3-otrymala-mod-yakyj-peretvoryuye-gru-na-klasychnu-izometrychnu-rpg/\">PlayUA</a> · #ігри",
     "kind": "photo",
     "link": "https://playua.net/fallout-3-otrymala-mod-yakyj-peretvoryuye-gru-na-klasychnu-izometrychnu-rpg/",
     "orig": "Fallout 3 отримала мод, який перетворює гру на класичну ізометричну RPG"
@@ -9075,7 +9060,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>seemoo-lab/openhaystack</b>\n\nСтворіть свої власні «AirTags» 🏷 вже сьогодні! Фреймворк для відстеження особистих Bluetooth-пристроїв через масштабну мережу Apple «Find My». https://owlink.org OpenHaystack OpenHaystack — це платформа для відстеження особистих Bluetooth-пристроїв через масштабну мережу Apple «Find My». Використовуйте її для створення власних міток відстеження, які можна прикріплювати до фізичних об’єктів (брелоків, рюкзаків тощо) або інтегрувати в інші пристрої з підтримкою Bluetooth, наприклад ноутбуки.\n\n🔗 <a href=\"https://github.com/seemoo-lab/openhaystack\">GitHub Trending</a> · #софт",
     "kind": "photo",
     "link": "https://github.com/seemoo-lab/openhaystack",
     "orig": "seemoo-lab/openhaystack"
@@ -9924,11 +9908,44 @@
    "Помер актор Ленс Генріксен",
    "Deadline",
    {
-    "also": [],
+    "also": [
+     [
+      "Variety",
+      "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/"
+     ]
+    ],
     "caption": "🎬 <b>Помер актор Ленс Генріксен</b>\n\nУ віці 86 років помер американський актор Ленс Генріксен, відомий за ролями у стрічках Aliens, Millennium та The X-Files. За свою 65-річну кар&#x27;єру він знявся у майже 200 фільмах і серіалах.\n\n🔗 <a href=\"https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/\">Deadline</a> · #кіно_і_серіали #Aliens #Millennium",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
     "orig": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86"
+   }
+  ],
+  [
+   1797825737.5615587,
+   9379,
+   "🎮",
+   "Ubisoft готує масштабні зміни в кіберспорті Rainbow Six на 2027 рік",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Ubisoft готує масштабні зміни в кіберспорті Rainbow Six на 2027 рік</b>\n\nUbisoft анонсувала оновлення кіберспортивної екосистеми Rainbow Six Siege на 2027 рік. Зміни торкнуться формату мейджорів, системи відбору та призових фондів, зокрема призовий фонд Six Invitational 2028 зменшать на $1 мільйон.\n\n🔗 <a href=\"https://insider-gaming.com/rainbow-six-esports-major-changes/\">Insider Gaming</a> · #ігри #RainbowSixSiege #Ubisoft",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/rainbow-six-esports-major-changes/",
+    "orig": "Rainbow Six Esports Receives Major Overhaul for 2027"
+   }
+  ],
+  [
+   1797825811.8581629,
+   9380,
+   "🎮",
+   "Хто виживає у блокбастері Avengers: Doomsday",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 ⚠️ <b>Обережно, спойлери!</b>\n<tg-spoiler><b>Хто виживає у блокбастері Avengers: Doomsday</b></tg-spoiler>\n\n<tg-spoiler>Фільм Avengers: Doomsday приносить масові руйнування мультивсесвіту через підступний план Doctor Doom. У жорстокій боротьбі гинуть багато відомих героїв, зокрема Loki, Beast, Yelena Belova та Gambit, тоді як доля решти залишається під питанням перед Avengers: Secret Wars.</tg-spoiler>\n\n🔗 <a href=\"https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/\">Polygon</a> · #ігри #Marvel #AvengersDoomsday",
+    "kind": "photo",
+    "link": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/",
+    "orig": "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?"
    }
   ]
  ],
@@ -10010,7 +10027,8 @@
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1797780770.9252203,
    1797805970.4844575,
-   1797814927.3032556
+   1797814927.3032556,
+   1797825737.5617728
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1797751892.577342,
@@ -10029,11 +10047,11 @@
    1797780684.9963424
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1797735824.8569553,
    1797771754.0697577,
    1797773552.633841,
    1797804116.974012,
-   1797818694.116982
+   1797818694.116982,
+   1797825811.8583264
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797717954.0710237,
@@ -10605,6 +10623,7 @@
   "315d5749ef0e730e": 1797472320.9282367,
   "3171e715c8ffbdaa": 1796711478.7539184,
   "3195c6ee01451ab3": 1797623395.3618689,
+  "31d38762f38f0ccc": 1797825737.5617268,
   "31fb5024ddce117a": 1797295176.860466,
   "3203b1a7de55e0b4": 1797748614.1283062,
   "325043ce4a6919c2": 1796860940.8960285,
@@ -10663,7 +10682,6 @@
   "390b06ce79839feb": 1797031992.9677246,
   "390d4f78ac2bddd0": 1796644890.6151063,
   "391845a41bc3dba1": 1797597060.2514174,
-  "391a9c7c15383b8e": 1796616113.1890345,
   "39239399c57dfead": 1796835669.3484952,
   "393413d35f2ad2de": 1797352254.3390694,
   "39342bd53ebeec2c": 1797539455.1944077,
@@ -11447,6 +11465,7 @@
   "966807f520cda1b1": 1797121921.9413755,
   "966a22887b092e92": 1797327074.2323723,
   "968cb82c93b8a06e": 1797303749.6228309,
+  "96a0c3425a9a55c0": 1797825811.8582838,
   "96b95fe1f109e2a2": 1797454902.9335492,
   "96df87eff45a1ddd": 1797294661.0944533,
   "96ecbc32a90490dc": 1797611529.018962,
@@ -12117,11 +12136,11 @@
   "e7bfa757a11dfb9c": 1797721490.4417534,
   "e7e05a3902f2b331": 1797606061.8095613,
   "e824939d1ce039e9": 1796755409.5842667,
+  "e83a27f22b3371d9": 1797825709.872749,
   "e89429a8a69ff782": 1797789696.7141755,
   "e8b264e96b65d2be": 1797244278.519875,
   "e8f6ef9307b46c45": 1797213796.3090231,
   "e902ce80b386581d": 1796779856.7417705,
-  "e93afcadf128de72": 1796616180.2880116,
   "e94a06a798aa9aac": 1796742069.4661865,
   "e966a4c29cad318e": 1796808684.4693298,
   "e96e6d8009097f32": 1796900458.5815754,
@@ -13516,17 +13535,17 @@
    "Blabbermouth": 2,
    "Deadline": 10,
    "IndieWire": 1,
-   "Insider Gaming": 2,
+   "Insider Gaming": 3,
    "Kerrang!": 1,
    "Lambgoat": 2,
    "Metal Hammer (Louder)": 3,
    "PC Gamer": 2,
-   "Polygon": 2,
+   "Polygon": 3,
    "Variety": 3
   },
   "translators": {
    "gemini-flash-latest": 3,
-   "gemini-flash-lite-latest": 12,
+   "gemini-flash-lite-latest": 14,
    "gemma-4-26b-a4b-it": 11,
    "gemma-4-31b-it": 9
   },
@@ -13938,6 +13957,16 @@
    "Astario",
    1795561379.4096308
   ],
+  "q:avengers": [
+   0,
+   "",
+   1797825742.7754645
+  ],
+  "q:avengers doomsday": [
+   0,
+   "",
+   1797825739.5494242
+  ],
   "q:avengers doomsday's 3": [
    0,
    "",
@@ -14213,6 +14242,16 @@
    "Diablo® IV",
    1796175118.652542
   ],
+  "q:dies in 'avengers": [
+   0,
+   "",
+   1797825742.1442735
+  ],
+  "q:dies in 'avengers doomsday": [
+   0,
+   "",
+   1797825741.6501224
+  ],
   "q:dishonored": [
    205100,
    "Dishonored",
@@ -14332,6 +14371,16 @@
    0,
    "",
    1797804076.6904333
+  ],
+  "q:esports receives major overhaul": [
+   0,
+   "",
+   1797825716.394363
+  ],
+  "q:esports receives major overhaul for 2027": [
+   0,
+   "",
+   1797825715.9108207
   ],
   "q:eve online": [
    8500,
@@ -14973,6 +15022,11 @@
    "LYNCH",
    1796902277.1317267
   ],
+  "q:makes it out alive": [
+   0,
+   "",
+   1797825745.3066192
+  ],
   "q:maniac": [
    1482380,
    "Maniac",
@@ -15383,6 +15437,36 @@
    "Queen's Domain",
    1797120115.593205
   ],
+  "q:rainbow": [
+   0,
+   "",
+   1797825713.058054
+  ],
+  "q:rainbow six": [
+   0,
+   "",
+   1797825712.4876919
+  ],
+  "q:rainbow six esports": [
+   0,
+   "",
+   1797825711.989614
+  ],
+  "q:rainbow six esports receives": [
+   0,
+   "",
+   1797825711.501713
+  ],
+  "q:rainbow six esports receives major": [
+   0,
+   "",
+   1797825710.983382
+  ],
+  "q:rainbow six esports receives major overhaul": [
+   0,
+   "",
+   1797825710.4723961
+  ],
   "q:rayman legends retold": [
    4084710,
    "Rayman Legends Retold",
@@ -15627,6 +15711,26 @@
    0,
    "",
    1797818618.2510772
+  ],
+  "q:six esports": [
+   0,
+   "",
+   1797825715.3594468
+  ],
+  "q:six esports receives": [
+   0,
+   "",
+   1797825714.5652192
+  ],
+  "q:six esports receives major": [
+   0,
+   "",
+   1797825714.0394614
+  ],
+  "q:six esports receives major overhaul": [
+   0,
+   "",
+   1797825713.5513167
   ],
   "q:skate": [
    3354750,
@@ -16018,6 +16122,41 @@
    "Whiskerwood",
    1796918486.1816494
   ],
+  "q:who dies": [
+   0,
+   "",
+   1797825741.0913224
+  ],
+  "q:who dies in 'avengers": [
+   0,
+   "",
+   1797825740.542878
+  ],
+  "q:who dies in 'avengers doomsday": [
+   0,
+   "",
+   1797825740.053962
+  ],
+  "q:who makes": [
+   0,
+   "",
+   1797825744.7319388
+  ],
+  "q:who makes it": [
+   0,
+   "",
+   1797825744.2473245
+  ],
+  "q:who makes it out": [
+   0,
+   "",
+   1797825743.7405355
+  ],
+  "q:who makes it out alive": [
+   0,
+   "",
+   1797825743.2585316
+  ],
   "q:who's aller": [
    5615070,
    "Who's Aller",
@@ -16149,22 +16288,6 @@
   1797813249.1254587
  ],
  "titles": [
-  [
-   1797651406.679269,
-   "Ozzy Osbourne and Black Sabbath crack UK Top 10 with live album documenting their final show"
-  ],
-  [
-   1797651419.5725057,
-   "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”"
-  ],
-  [
-   1797652883.300081,
-   "Metal Injection's 2026 Holiday Rager Got Wild as Hell (Photos)"
-  ],
-  [
-   1797652893.9193614,
-   "Avengers: Doomsday Owes Dune A Larger Debt Than Anyone Wants To Admit"
-  ],
   [
    1797654684.7187967,
    "Neurosis Are “Itching” To Make More New Music: “We’re Super Inspired”"
@@ -16820,25 +16943,17 @@
   [
    1797824041.1318934,
    "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86"
+  ],
+  [
+   1797825737.5617285,
+   "Rainbow Six Esports Receives Major Overhaul for 2027"
+  ],
+  [
+   1797825811.8582854,
+   "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?"
   ]
  ],
  "titles_uk": [
-  [
-   1797651406.6792698,
-   "Оззі Осборн і Black Sabbath потрапили в топ-10 Британії з лайв-альбомом свого останнього концерту"
-  ],
-  [
-   1797651419.5725062,
-   "Ніккі Глейзер надсилає квіти зіркам, над якими жартує на Golden Globe Awards"
-  ],
-  [
-   1797652883.3000817,
-   "Святкова вечірка Metal Injection 2026 видалася на славу"
-  ],
-  [
-   1797652893.9193618,
-   "Зв'язок між Avengers: Doomsday та Dune"
-  ],
   [
    1797654684.7187977,
    "Гурт Neurosis планує записати нову музику найближчим часом"
@@ -17494,6 +17609,14 @@
   [
    1797824041.1318944,
    "Помер актор Ленс Генріксен"
+  ],
+  [
+   1797825737.561729,
+   "Ubisoft готує масштабні зміни в кіберспорті Rainbow Six на 2027 рік"
+  ],
+  [
+   1797825811.858286,
+   "Хто виживає у блокбастері Avengers: Doomsday"
   ]
  ],
  "ukrainian": {
