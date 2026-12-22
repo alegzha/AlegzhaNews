@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797922881.5126946
+  }
+ },
  "daily_digest_date": "2026-12-21",
  "freebies": {
   "last_check": 1797919496.703582,
@@ -47,62 +54,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 06:33 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-22 07:02 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797231739.0935395,
-   8708,
-   "🎬",
-   "Стрімінговий сервіс Watcha уникнув банкрутства завдяки купівлі платформою Kinolights",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/",
-    "orig": "Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition"
-   }
-  ],
-  [
-   1797231742.8880734,
-   8709,
-   "🎬",
-   "Глобальний збій у роботі Instagram, WhatsApp та інших сервісів Meta",
-   "Deadline",
-   {
-    "also": [
-     [
-      "Mezha",
-      "https://mezha.ua/news/globalniy-zbiy-meta-318214/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/",
-    "orig": "Meta Mess: Outages Hinder Instagram, WhatsApp & Other Zuckerberg Platforms Worldwide"
-   }
-  ],
-  [
-   1797231744.9618204,
-   8710,
-   "🤖",
-   "Вийшов з-під контролю? Claude вперше таємно скасував рішення людини",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/vyjshov-z-pid-kontrolyu-claude-vpershe-tayemno-skasuvav-rishennya-lyudyny/#new_tab",
-    "orig": "Вийшов з-під контролю? Claude вперше таємно скасував рішення людини"
-   }
-  ],
   [
    1797233532.709075,
    8711,
@@ -9335,7 +9297,6 @@
    "DOU",
    {
     "also": [],
-    "caption": "🤖 <b>IT-компанії мрії | Бронювання зросло | Росія вербує через AI — DOU News #281</b>\n\nУ 281-му випуску DOU News розповідаємо про зростання кількості заброньованих в Україні, російську схему вербування іноземців за допомогою ШІ, рейтинг найпривабливіших IT-роботодавців, зміни в оподаткуванні ФОП, скорочення в Nova Digital та головні новини світового AI-ринку. Який би не був ІТ-ринок, долучайтеся до зарплатного опитування. Тут потрібні всі фахівці. Збираємо 14 тисяч анкет.\n\n🔗 <a href=\"https://dou.ua/lenta/articles/dou-news-281/\">DOU</a> · #ШІ",
     "kind": "photo",
     "link": "https://dou.ua/lenta/articles/dou-news-281/",
     "orig": "IT-компанії мрії | Бронювання зросло | Росія вербує через AI — DOU News #281"
@@ -9349,7 +9310,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>Anthropic має знайти спосіб залучити звичайних користувачів</b>\n\nДжей Голдберг із Seaport Securities вважає, що Anthropic має покращити комунікацію зі звичайними людьми. Аналітик надав акціям компанії нейтральний рейтинг без цільового показника.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-21/anthropic-s-communication-issues-video\">Bloomberg</a> · #ШІ #Anthropic",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-s-communication-issues-video",
     "orig": "Anthropic Has to Find a Way to Appeal to Normal People, Goldberg Says"
@@ -10190,6 +10150,34 @@
     "link": "https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181/",
     "orig": "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama ‘Baawri’ (EXCLUSIVE)"
    }
+  ],
+  [
+   1797922962.0273826,
+   9494,
+   "🤘",
+   "LEAVES' EYES представили нову вокалистку Зої Марі Федерофф після відходу Еліни Сіірали",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "🤘 <b>LEAVES&#x27; EYES представили нову вокалистку Зої Марі Федерофф після відходу Еліни Сіірали</b>\n\nВетерани симфонічного металу LEAVES&#x27; EYES офіційно змінили вокалистку: на зміну Еліні Сііралі прийшла Зої Марі Федерофф. Щоб відзначити цей перехід, гурт випустив тизер сингла та кліпу, що вийдуть у 2027 році й стануть спільною роботою обох співачок. Сіірала залишає колектив за взаємною згодою після приблизно 10 років співпраці\n\n🔗 <a href=\"https://blabbermouth.net/news/leaves-eyes-announces-new-lead-singer-zoe-marie-federoff-following-elina-siiralas-departure\">Blabbermouth</a> · #музика",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/leaves-eyes-announces-new-lead-singer-zoe-marie-federoff-following-elina-siiralas-departure",
+    "orig": "LEAVES' EYES Announces New Lead Singer ZOË MARIE FEDEROFF Following ELINA SIIRALA's Departure"
+   }
+  ],
+  [
+   1797922964.5746117,
+   9495,
+   "🤖",
+   "Claude подвоює ліміти на свята: хто отримає бонус і як ним скористатися",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Claude подвоює ліміти на свята: хто отримає бонус і як ним скористатися</b>\n\nAnthropic запустила святкову акцію для користувачів Claude: до початку січня ліміти платних тарифів витрачатимуться вдвічі повільніше. Крім того, частина передплатників отримає одноразове скидання лімітів. Подробиці компанія опублікувала в довідковому центрі.\n\n🔗 <a href=\"https://highload.tech/uk/claude-podvoyuye-limity-na-svyata-hto-otrymaye-bonus-i-yak-nym-skorystatysya/#new_tab\">ITC.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://highload.tech/uk/claude-podvoyuye-limity-na-svyata-hto-otrymaye-bonus-i-yak-nym-skorystatysya/#new_tab",
+    "orig": "Claude подвоює ліміти на свята: хто отримає бонус і як ним скористатися"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10214,7 +10202,8 @@
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
    1797867082.9780939,
    1797877904.780092,
-   1797883305.3585155
+   1797883305.3585155,
+   1797922964.5748785
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1797838287.2128625,
@@ -10352,9 +10341,8 @@
    1797917593.8033364
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
-   1797813249.4357586,
-   1797823970.5142457,
-   1797860201.8077314
+   1797860201.8077314,
+   1797922962.0276663
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797469307.5808055
@@ -10568,6 +10556,7 @@
   "0fe393a051369476": 1797606061.8095613,
   "0fe79abf4b26d1e9": 1796942090.342706,
   "0ff58cb4c8fd1d11": 1796898780.6988456,
+  "10228f2082e21fc5": 1797922962.02762,
   "10391cd274997730": 1797204993.4812407,
   "105985c3d1d40f63": 1797174167.2540026,
   "1079d5a6179d2079": 1796817693.7290244,
@@ -11460,6 +11449,7 @@
   "7d33b24febd08c1a": 1797629459.723783,
   "7d85d3e27467775b": 1797728534.94999,
   "7d8d82cd14743250": 1797332461.744416,
+  "7db70b9b82935263": 1797922886.26254,
   "7de8a533c2bb7c7a": 1797631452.0070171,
   "7e28e504e5b8e4e7": 1796907653.4951205,
   "7e2f49ca31d61522": 1797294720.4237618,
@@ -11866,6 +11856,7 @@
   "aa17d618a128f7e7": 1796889678.521222,
   "aa58e53eca77cb55": 1796779856.7417705,
   "aaae9a633aacd18e": 1796792555.5803566,
+  "aad2a53993357484": 1797922964.574835,
   "aae2e9cb3a6079a5": 1796716916.189568,
   "aaea2a812d6d532f": 1796835849.3056486,
   "aafacd75d776dae2": 1797919405.1498618,
@@ -12256,7 +12247,6 @@
   "dd219ead61639052": 1797424371.3358612,
   "dd3f69a46b57d4ef": 1796942157.2007916,
   "dd69effbc60b9936": 1797345205.917391,
-  "dd93a308573a70e2": 1796713281.0193613,
   "de118b0e0d9ff78d": 1797645661.8131177,
   "de46b27bb979de02": 1797201119.5794506,
   "de59228edccf9bd2": 1796794385.8262308,
@@ -12437,7 +12427,6 @@
   "f277fb65b5f78f58": 1797424305.7682943,
   "f27837c3535e9a21": 1797399092.901374,
   "f2e188c6c7f37e68": 1797456652.8519583,
-  "f2e2612f9f22d94e": 1796713286.5757148,
   "f3053bb5cf6f74d9": 1796895144.2403278,
   "f30d77b82234c577": 1797003211.943735,
   "f3311d0b41fcfc6d": 1797064431.9205067,
@@ -13762,7 +13751,7 @@
   },
   "sources": {
    "/Film": 8,
-   "Blabbermouth": 3,
+   "Blabbermouth": 4,
    "Bloomberg": 9,
    "DOU": 2,
    "DOU Gamedev": 2,
@@ -13775,7 +13764,7 @@
    "GitHub Trending": 6,
    "Hugging Face": 2,
    "IGN": 1,
-   "ITC.ua": 11,
+   "ITC.ua": 12,
    "IndieWire": 2,
    "Insider Gaming": 4,
    "Kerrang!": 2,
@@ -13799,7 +13788,7 @@
    "gemini-flash-latest": 6,
    "gemini-flash-lite-latest": 45,
    "gemma-4-26b-a4b-it": 32,
-   "gemma-4-31b-it": 36
+   "gemma-4-31b-it": 37
   },
   "week": "2026-W52"
  },
@@ -16399,14 +16388,6 @@
  ],
  "titles": [
   [
-   1797748548.8759453,
-   "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”"
-  ],
-  [
-   1797748614.1283073,
-   "google/GNM"
-  ],
-  [
    1797750220.0404236,
    "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example"
   ],
@@ -17129,17 +17110,17 @@
   [
    1797921200.6318169,
    "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama ‘Baawri’ (EXCLUSIVE)"
+  ],
+  [
+   1797922962.0276217,
+   "LEAVES' EYES Announces New Lead Singer ZOË MARIE FEDEROFF Following ELINA SIIRALA's Departure"
+  ],
+  [
+   1797922964.5748365,
+   "Claude подвоює ліміти на свята: хто отримає бонус і як ним скористатися"
   ]
  ],
  "titles_uk": [
-  [
-   1797748548.875946,
-   "Тімоті Шаламе закликав уряд встановити запобіжники для ШІ, щоб «ми всі не померли»"
-  ],
-  [
-   1797748614.1283083,
-   "Google представила GNM — екосистему параметричних 3D-моделей людини"
-  ],
   [
    1797750220.0404243,
    "Команда Riftbound змінить дизайн карт у другому році розробки"
@@ -17863,6 +17844,14 @@
   [
    1797921200.6318178,
    "Тапсі Панну та Сакші Танвар зіграють у новому детективі Baawri"
+  ],
+  [
+   1797922962.0276225,
+   "LEAVES' EYES представили нову вокалистку Зої Марі Федерофф після відходу Еліни Сіірали"
+  ],
+  [
+   1797922964.5748374,
+   "Claude подвоює ліміти на свята: хто отримає бонус і як ним скористатися"
   ]
  ],
  "ukrainian": {
