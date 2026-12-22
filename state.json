@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797908512.489612
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797908489.6199324
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-21",
  "freebies": {
   "last_check": 1797905075.8091471,
@@ -60,56 +47,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 03:03 UTC",
+  "at": "2026-12-22 03:39 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797217429.8903966,
-   8695,
-   "🎮",
-   "Gentle Mates виграли RLCS Club Championship 2027 Kick-Off",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/",
-    "orig": "Gentle Mates Win RLCS Club Championship 2027 Kick-Off"
-   }
-  ],
-  [
-   1797219129.1951966,
-   8696,
-   "💾",
-   "Нова хвиля кібератак в Австралії зачепила Origin Energy та Monash IVF",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers",
-    "orig": "Australia Cyberassault Escalates With Origin Hack, Leaks"
-   }
-  ],
-  [
-   1797219180.2840247,
-   8697,
-   "🎬",
-   "Дені Вільньєв назвав вибір нового Джеймса Бонда своїм найважливішим рішенням",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/",
-    "orig": "Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie"
-   }
-  ],
   [
    1797220938.6277006,
    8698,
@@ -9334,7 +9284,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Хтось віддалено зламав 3D-принтер Creality K2 та друкував новорічний декор</b>\n\nВласник нового 3D-принтера Creality K2 виявив, що пристроєм керує сторонній користувач. Зловмисник скасовував чужі проєкти та ставив у чергу власний різдвяний декор, використовуючи хмарні сервіси Alibaba.\n\n🔗 <a href=\"https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/\">PC Gamer</a> · #ігри #Creality",
     "kind": "photo",
     "link": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
     "orig": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning"
@@ -9348,7 +9297,6 @@
    "Distorted Sound",
    {
     "also": [],
-    "caption": "🤘 <b>Данський рок-гурт EMPATH випустив однойменний дебютний альбом</b>\n\nДанський важкий рок-гурт EMPATH випустив свій дебютний однойменний альбом. Платівка поєднує звучання 70-х і 80-х років із театральністю старих науково-фантастичних саундтреків, досліджуючи теми людської природи, амбіцій та конфліктів.\n\n🔗 <a href=\"https://distortedsoundmag.com/album-review-empath-empath/\">Distorted Sound</a> · #музика #EMPATH",
     "kind": "photo",
     "link": "https://distortedsoundmag.com/album-review-empath-empath/",
     "orig": "ALBUM REVIEW: Empath – Empath"
@@ -10189,6 +10137,34 @@
     "link": "https://www.slashfilm.com/2352368/dune-part-three-chani-book-changed-explained-director-denis-villeneuve/",
     "orig": "Dune: Part Three's Chani Book Changes Explained By Director Denis Villeneuve"
    }
+  ],
+  [
+   1797910489.4102876,
+   9480,
+   "🎮",
+   "«Наступного року розпочнеться шлях до втілення майбутнього Destiny в реальність», — заявляє керівник відділу продуктів компанії Bungie, який також досить оптимістично налаштований щодо Marathon",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>«Наступного року розпочнеться шлях до втілення майбутнього Destiny в реальність», — заявляє керівник відділу продуктів компанії Bungie, який також досить оптимістично налаштований щодо <a href=\"https://store.steampowered.com/app/3065800/\">Marathon</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/3065800/\">Marathon</a> — 574,00₴ (−50%)\n\nДжош Дін визнав розчарування фанатів Destiny виправданим, проте завершує рік на позитиві\n\n🔗 <a href=\"https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/\">PC Gamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+    "orig": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too"
+   }
+  ],
+  [
+   1797910764.9522161,
+   9481,
+   "🎬",
+   "Девід Коренсвет про те, чому, на його думку, сиквел «Супермена» кращий, і як у фільмі «Людина завтрашнього дня» буде «глибше» розкрито стосунки з Лексом Лютором",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Девід Коренсвет про те, чому, на його думку, сиквел «Супермена» кращий, і як у фільмі «Людина завтрашнього дня» буде «глибше» розкрито стосунки з Лексом Лютором</b>\n\nДевід Коренсвет знову зіграє роль Кларка Кента у сиквелі фільму «Супермен», прем’єра якого запланована на 2027 рік. У новому інтерв’ю актор, відомий за роллю у фільмі «Містер Ірелевант», розповів про фільм Джеймса Ганна «Людина завтрашнього дня» та пояснив, чому, на його думку, цей наступний фільм від DC Studios кращий за першу частину.\n\n🔗 <a href=\"https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
+    "orig": "David Corenswet On Why He Thinks ‘Superman’ Sequel Is Better & How ‘Man Of Tomorrow’ Will Explore “Deeper” Relationship With Lex Luthor"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10278,7 +10254,8 @@
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1797858095.2837691,
    1797869086.3969164,
-   1797907526.211873
+   1797907526.211873,
+   1797910489.4105482
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1797694451.0936599,
@@ -10315,8 +10292,6 @@
    1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797822158.546648,
-   1797824041.1319358,
    1797827594.0712333,
    1797831457.419358,
    1797831463.8045852,
@@ -10328,7 +10303,8 @@
    1797901527.0761585,
    1797903134.0454001,
    1797905074.1680903,
-   1797906730.079295
+   1797906730.079295,
+   1797910764.9524844
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797850207.7099385
@@ -10977,6 +10953,7 @@
   "423ff5d9ae847a0b": 1797233483.197741,
   "4282866c54f3b0a2": 1797906658.7995605,
   "43113690218ae79a": 1797890548.9846106,
+  "43239b156ab8362c": 1797910489.410503,
   "433775e0dbc79efa": 1797771685.0863826,
   "4341b0b748c48f2f": 1796801476.297607,
   "43493e0ed676be2d": 1797904862.7537916,
@@ -10989,7 +10966,6 @@
   "4449e2d6b66bc879": 1797773509.8801873,
   "4477b70d0184a682": 1797043104.7972345,
   "4485a8869567d460": 1797525083.0466228,
-  "4487aaec5e0aa484": 1796700680.5839763,
   "44d02457c5056046": 1796933120.6244469,
   "44d77c9f8905a13e": 1796992281.5655813,
   "44f7fd9b118cdcae": 1796830254.2795079,
@@ -11250,7 +11226,6 @@
   "6371d5e684400800": 1796776337.761766,
   "63a039b14ad5465a": 1797080645.8494315,
   "63d1345ea806cbe8": 1797260549.4146783,
-  "63e8b33fb93ea66e": 1796700716.6901307,
   "63ed1dbf5c410a9c": 1797777060.2706265,
   "6403d4b783061dd9": 1797498056.621836,
   "6426decba2ef7b96": 1797008640.7846172,
@@ -11400,7 +11375,6 @@
   "756dfeb62e3a6304": 1797132721.1467597,
   "758d27ded187c4c4": 1797208369.1433046,
   "759810453b4f6a93": 1797496294.1304874,
-  "75ca9b3e489c31cb": 1796699072.7055938,
   "75edce7635cc4052": 1796975049.973661,
   "760842170578a578": 1797093052.010336,
   "760932b1add238fc": 1796981493.6154578,
@@ -12012,6 +11986,7 @@
   "bbf0a33fafeb44d4": 1797610356.819826,
   "bc1145819b312e50": 1797285904.326102,
   "bc1c7db981c2cf9b": 1797131082.5826263,
+  "bc85c7c02d241578": 1797910764.9524388,
   "bcf1a84fc0462b3f": 1796853910.4954805,
   "bd0de02420049924": 1797280256.918511,
   "bd31861cde87748c": 1796947387.8777506,
@@ -12176,7 +12151,6 @@
   "d2ca577e4393d831": 1796819676.7719069,
   "d2f94c5eb36b20cb": 1797123713.191199,
   "d3151bd01279503b": 1796979738.3933399,
-  "d3268ac8f2f6c9d4": 1796699026.7781208,
   "d399cdb32f66161a": 1797559346.5227807,
   "d40994b6d03d5aa5": 1796835669.3484952,
   "d40e3946f5c7aca1": 1797804116.973969,
@@ -12260,7 +12234,6 @@
   "dd3f69a46b57d4ef": 1796942157.2007916,
   "dd69effbc60b9936": 1797345205.917391,
   "dd93a308573a70e2": 1796713281.0193613,
-  "ddf94fa82a45083d": 1796700749.0286076,
   "de118b0e0d9ff78d": 1797645661.8131177,
   "de46b27bb979de02": 1797201119.5794506,
   "de59228edccf9bd2": 1796794385.8262308,
@@ -13770,7 +13743,7 @@
    "Bloomberg": 9,
    "DOU": 2,
    "DOU Gamedev": 2,
-   "Deadline": 22,
+   "Deadline": 23,
    "Distorted Sound": 1,
    "Eurogamer": 2,
    "GameSpot": 1,
@@ -13787,7 +13760,7 @@
    "Metal Injection": 1,
    "Mezha": 8,
    "Neformat": 3,
-   "PC Gamer": 5,
+   "PC Gamer": 6,
    "Pitchfork": 1,
    "Polygon": 6,
    "Rock Paper Shotgun": 1,
@@ -13798,10 +13771,10 @@
    "Variety": 8
   },
   "translators": {
-   "DeepL": 16,
+   "DeepL": 19,
    "gemini-flash-latest": 6,
-   "gemini-flash-lite-latest": 40,
-   "gemma-4-26b-a4b-it": 28,
+   "gemini-flash-lite-latest": 41,
+   "gemma-4-26b-a4b-it": 29,
    "gemma-4-31b-it": 29
   },
   "week": "2026-W52"
@@ -14357,6 +14330,16 @@
    "Bonfire",
    1796722282.4064045
   ],
+  "q:bungie": [
+   0,
+   "",
+   1797910286.09563
+  ],
+  "q:bungie head of product says and he": [
+   0,
+   "",
+   1797910284.9297771
+  ],
   "q:call of duty modern warfare": [
    2000950,
    "Call of Duty®: Modern Warfare®",
@@ -14516,6 +14499,11 @@
    2524850,
    "Denshattack!",
    1797082329.5741525
+  ],
+  "q:destiny": [
+   0,
+   "",
+   1797910285.5717442
   ],
   "q:diablo 4": [
    2344520,
@@ -14772,26 +14760,6 @@
    "Free to Play",
    1797735750.392603
   ],
-  "q:free to play game": [
-   0,
-   "",
-   1797735749.8257816
-  ],
-  "q:free to play game officially": [
-   0,
-   "",
-   1797735749.3348396
-  ],
-  "q:free to play game officially shutting": [
-   0,
-   "",
-   1797735748.818786
-  ],
-  "q:free to play game officially shutting down": [
-   0,
-   "",
-   1797735748.236882
-  ],
   "q:ftc": [
    0,
    "",
@@ -14826,26 +14794,6 @@
    208730,
    "Game of Thrones",
    1796022252.6059515
-  ],
-  "q:game officially": [
-   0,
-   "",
-   1797735752.4748025
-  ],
-  "q:game officially shutting": [
-   0,
-   "",
-   1797735751.9467628
-  ],
-  "q:game officially shutting down": [
-   0,
-   "",
-   1797735751.3869457
-  ],
-  "q:game officially shutting down in 2027": [
-   0,
-   "",
-   1797735750.9095383
   ],
   "q:games set": [
    0,
@@ -15337,6 +15285,11 @@
    "Manor Lords",
    1796133749.9107058
   ],
+  "q:marathon": [
+   3065800,
+   "Marathon",
+   1797910286.6325574
+  ],
   "q:marvel rivals": [
    2767030,
    "Marvel Rivals",
@@ -15447,6 +15400,11 @@
    "",
    1797858088.3931808
   ],
+  "q:next year begins the journey to bring destiny": [
+   0,
+   "",
+   1797910284.4455585
+  ],
   "q:night and day": [
    1292440,
    "Night and Day",
@@ -15486,21 +15444,6 @@
    0,
    "",
    1797773505.9893138
-  ],
-  "q:officially shutting": [
-   0,
-   "",
-   1797735754.03235
-  ],
-  "q:officially shutting down": [
-   0,
-   "",
-   1797735753.506852
-  ],
-  "q:officially shutting down in 2027": [
-   0,
-   "",
-   1797735752.9687476
   ],
   "q:one more": [
    4869190,
@@ -16426,18 +16369,6 @@
  ],
  "titles": [
   [
-   1797735824.8569152,
-   "Pokémon Free-To-Play Game Officially Shutting Down in 2027"
-  ],
-  [
-   1797737650.7840326,
-   "Wisdom In Chains Premiere New Track “Stay Right Here”"
-  ],
-  [
-   1797737726.8795664,
-   "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’"
-  ],
-  [
    1797739423.9001367,
    "Mayor of London urges Wembley to think carefully over Marilyn Manson performance"
   ],
@@ -17156,21 +17087,17 @@
   [
    1797908610.2832832,
    "Dune: Part Three's Chani Book Changes Explained By Director Denis Villeneuve"
+  ],
+  [
+   1797910489.4105043,
+   "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too"
+  ],
+  [
+   1797910764.9524405,
+   "David Corenswet On Why He Thinks ‘Superman’ Sequel Is Better & How ‘Man Of Tomorrow’ Will Explore “Deeper” Relationship With Lex Luthor"
   ]
  ],
  "titles_uk": [
-  [
-   1797735824.8569162,
-   "Pokémon Unite закриється у 2027 році"
-  ],
-  [
-   1797737650.784033,
-   "Wisdom In Chains представили новий трек Stay Right Here"
-  ],
-  [
-   1797737726.8795671,
-   "Джастін Тімберлейк не мав права на фінальний монтаж своєї документальної серії"
-  ],
   [
    1797739423.9001374,
    "Мер Лондона закликав Wembley обдумати доцільність виступу Marilyn Manson"
@@ -17890,6 +17817,14 @@
   [
    1797908610.283284,
    "Дені Вільнев пояснив зміни сюжету та персонажки Chani у Dune: Part Three"
+  ],
+  [
+   1797910489.4105053,
+   "«Наступного року розпочнеться шлях до втілення майбутнього Destiny в реальність», — заявляє керівник відділу продуктів компанії Bungie, який також досить оптимістично налаштований щодо Marathon"
+  ],
+  [
+   1797910764.9524415,
+   "Девід Коренсвет про те, чому, на його думку, сиквел «Супермена» кращий, і як у фільмі «Людина завтрашнього дня» буде «глибше» розкрито стосунки з Лексом Лютором"
   ]
  ],
  "ukrainian": {
@@ -20483,7 +20418,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797906817.9694145,
+  "last_check": 1797910773.288796,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
