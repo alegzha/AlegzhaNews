@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797978692.88479
+  }
+ },
  "daily_digest_date": "2026-12-22",
  "freebies": {
   "last_check": 1797975126.6788697,
@@ -48,69 +55,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 22:04 UTC",
+  "at": "2026-12-22 22:35 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 2
+   "gemini-flash-lite-latest": 2,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797285904.325918,
-   8771,
-   "🎬",
-   "Snoop Dogg та Ленні С. стали виконавчими продюсерами фільму Savage Lands",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/snoop-dogg-lenny-s-savage-lands-executive-producers-1237249690/",
-    "orig": "Snoop Dogg & Roc Nation’s Lenny S. Join South Florida-Set Hip-Hop Feature ‘Savage Lands’ As Executive Producers"
-   }
-  ],
-  [
-   1797287477.4113314,
-   8772,
-   "🎬",
-   "Серіал Crystal Lake отримує другий сезон на Peacock",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/",
-    "orig": "‘Crystal Lake’ Renewed for Season 2 at Peacock"
-   }
-  ],
-  [
-   1797287481.5502572,
-   8773,
-   "🤘",
-   "sportcafé присвятили пісню слухачам",
-   "Neformat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.neformat.com.ua/news/28499-sportcafe-prisvyatili-pisnyu-sluhacham.html",
-    "orig": "sportcafé присвятили пісню слухачам"
-   }
-  ],
-  [
-   1797287484.8611739,
-   8774,
-   "🤘",
-   "Sarnath Eternal випустив новий альбом",
-   "Neformat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.neformat.com.ua/news/28529-sarnath-eternal-vipustiv-noviy-albom.html",
-    "orig": "Sarnath Eternal випустив новий альбом"
-   }
-  ],
   [
    1797289468.119912,
    8775,
@@ -9278,7 +9234,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Morbikon анонсували мінітур по південно-східній частині США разом із Disenthralled</b>\n\nГурт Morbikon анонсував тур по південно-східній частині США, запланований на січень 2027 року. Підтримку на концертах забезпечить Disenthralled. Виступи пройдуть у таких містах, як Тампа, Маямі, Гейнсвілл, Саванна, Ролі, Атланта та Орландо.\n\n🔗 <a href=\"https://lambgoat.com/news/56460/morbikon-announce-southeast-mini-tour-with-disenthralled/\">Lambgoat</a> · #музика #Morbikon #Disenthralled",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56460/morbikon-announce-southeast-mini-tour-with-disenthralled/",
     "orig": "Morbikon announce Southeast mini-tour with Disenthralled"
@@ -9292,7 +9247,6 @@
    "Decibel",
    {
     "also": [],
-    "caption": "🤘 <b>Blood Moon Ritual: у Монреалі пройшов фестиваль антифашистського блек-металу</b>\n\nУ Монреалі відбувся фестиваль Blood Moon Ritual, що об&#x27;єднує прихильників блек-металу, які відкидають ультраправі ідеології. Серед учасників виділилися локальні гурти The Listener та Ressac, які наразі записують новий повноформатний альбом.\n\n🔗 <a href=\"https://www.decibelmagazine.com/2026/12/21/festival-review-blood-moon-ritual-montreal-qc-nov-27-28-2026/\">Decibel</a> · #музика #BloodMoonRitual",
     "kind": "photo",
     "link": "https://www.decibelmagazine.com/2026/12/21/festival-review-blood-moon-ritual-montreal-qc-nov-27-28-2026/",
     "orig": "Festival Review: Blood Moon Ritual, Montreal, QC (Nov 27-28, 2026)"
@@ -9306,7 +9260,6 @@
    "Distorted Sound",
    {
     "also": [],
-    "caption": "🤘 <b>SIAMESE анонсували масштабний тур Великою Британією та Європою</b>\n\nДанський гурт SIAMESE анонсував тур The Dissolution Tour на підтримку свого останнього альбому dissolution. Масштабна гастрольна програма на 24 концерти пройде у вересні та жовтні наступного року.\n\n🔗 <a href=\"https://distortedsoundmag.com/siamese-announce-uk-and-european-tour/\">Distorted Sound</a> · #музика #Siamese",
     "kind": "photo",
     "link": "https://distortedsoundmag.com/siamese-announce-uk-and-european-tour/",
     "orig": "Siamese announce UK and European tour"
@@ -10151,6 +10104,48 @@
     "link": "https://www.slashfilm.com/2352379/avengers-doomsday-doctor-doom-backstory-marvel-kang/",
     "orig": "Avengers: Doomsday Gives Doctor Doom The Backstory Of A Different Marvel Villain"
    }
+  ],
+  [
+   1797978870.2852483,
+   9553,
+   "🎮",
+   "Avengers: Doomsday стане основою для найбільшого ігрового кросоверу в історії MCU",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Avengers: Doomsday стане основою для найбільшого ігрового кросоверу в історії MCU</b>\n\nMarvel готує масштабну ігрову кампанію для Avengers: Doomsday, яка охопить Fortnite, Marvel Rivals та інші проєкти\n\n🔗 <a href=\"https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/\">Polygon</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+    "orig": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever"
+   }
+  ],
+  [
+   1797978941.9595366,
+   9554,
+   "🤘",
+   "Гамбурзький гурт Yacøpsæ випустив альбом Paroxyst",
+   "Decibel",
+   {
+    "also": [],
+    "caption": "🤘 <b>Гамбурзький гурт Yacøpsæ випустив альбом Paroxyst</b>\n\nКолектив Yacøpsæ випустив новий альбом Paroxyst на лейблі RSR Records. Гурт відомий у світі fastcore та grindcore завдяки інтенсивній техніці «stop/start» та різким паузам у композиціях.\n\n🔗 <a href=\"https://www.decibelmagazine.com/2026/12/22/blast-worship-yacopsae/\">Decibel</a> · #музика #Yacopsae",
+    "kind": "photo",
+    "link": "https://www.decibelmagazine.com/2026/12/22/blast-worship-yacopsae/",
+    "orig": "Blast Worship: Yacøpsæ"
+   }
+  ],
+  [
+   1797978946.3775501,
+   9555,
+   "🤘",
+   "Аеропорт Бірмінгема вдруге відмовився перейменовуватися на честь Ozzy Osbourne",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Аеропорт Бірмінгема вдруге відмовився перейменовуватися на честь Ozzy Osbourne</b>\n\nКерівництво аеропорту Бірмінгема вкотре заявило, що не планує перейменовувати об&#x27;єкт на честь покійного фронтмена Black Sabbath Ozzy Osbourne. Петиція зібрала майже 80 000 підписів, але посадовці наголошують, що внесок музиканта вже вшановано на стіні Icons Wall.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/birmingham-airport-not-interested-in-ozzy-name-change\">Metal Hammer (Louder)</a> · #музика #OzzyOsbourne #BlackSabbath",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/birmingham-airport-not-interested-in-ozzy-name-change",
+    "orig": "Just in case it was clear first time around, the folks at Birmingham Airport really aren't interested in a name change to pay tribute to Ozzy Osbourne"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10246,12 +10241,12 @@
    1797955290.649467
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1797890705.1162052,
    1797896030.8133593,
    1797912408.9873724,
    1797930197.0699375,
    1797937459.2828164,
-   1797940895.1284122
+   1797940895.1284122,
+   1797978870.2854793
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797863493.7573767
@@ -10318,7 +10313,8 @@
    1797469307.5808055
   ],
   "music|Decibel|https://www.decibelmagazine.com/feed/": [
-   1797919487.946776
+   1797919487.946776,
+   1797978941.9597466
   ],
   "music|Distorted Sound|https://distortedsoundmag.com/feed/": [
    1797858140.8942766,
@@ -10342,7 +10338,8 @@
    1797905019.9876978,
    1797914231.0481408,
    1797917646.0983143,
-   1797924705.0498803
+   1797924705.0498803,
+   1797978946.3777812
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1797834751.4772234
@@ -10550,7 +10547,6 @@
   "13b0f135ec0111b7": 1797858140.8942323,
   "13ba8543cf2909e2": 1797076872.0060563,
   "13d3470c6f820cef": 1797325303.357952,
-  "13f2dd353f3cbd89": 1796769058.8773482,
   "14151ddb34167613": 1797545095.945875,
   "1490339d742d4083": 1797314756.0491664,
   "14ca1e2c28788e43": 1797174063.1188273,
@@ -10830,6 +10826,7 @@
   "3397a02b1225d493": 1797535860.0579023,
   "33a26992b9d91530": 1797422493.8679144,
   "33bcb7926ca9efe3": 1797003272.2881532,
+  "33f75c0d3a59dc12": 1797978870.2854316,
   "341424ecb127fdec": 1797345092.0873575,
   "3419ec464a7b61b0": 1797647460.8156376,
   "341b0d6fbcc3477d": 1797429824.4800868,
@@ -10889,6 +10886,7 @@
   "3ab3491bf99ffacf": 1797935211.944268,
   "3ac49f4c658fc4cc": 1796907692.5280778,
   "3ad12c811db25fac": 1796880758.3843105,
+  "3af14879fe9c3cb4": 1797978941.9597018,
   "3b4cf0201c7c8d82": 1797640967.0617568,
   "3b7283e9f4182803": 1797572196.9211106,
   "3b92164a3be1447e": 1797393971.6880805,
@@ -11094,7 +11092,6 @@
   "54cd6055a014d696": 1797348518.3730552,
   "554bfb43dbe647a1": 1796868473.6299932,
   "558740c6bbaf5ccd": 1797260457.0922458,
-  "5594d46c127073e9": 1796767490.9305432,
   "55a85a77db6cf272": 1797861657.2993312,
   "55b858e31feec6b8": 1797951665.2692485,
   "55c356246add481e": 1796954532.416966,
@@ -11207,7 +11204,6 @@
   "62505d3e16d8fd7e": 1797778858.7142537,
   "6270d1461ec76e1d": 1797937265.2811768,
   "62ba8032059c488a": 1797591830.1538737,
-  "62bdf959d9530dbc": 1796769140.8791878,
   "6316263afdcb0e05": 1796943656.6172953,
   "63376e688091a5e2": 1797012252.1199553,
   "6338d91aa79a18ac": 1797060735.441956,
@@ -11288,7 +11284,6 @@
   "6c526cc04f313e7e": 1797328939.2227712,
   "6c7df22a4c2a6f3e": 1797723130.8308983,
   "6cae863ccb178659": 1797881471.5514257,
-  "6cba0f1a7e76c90b": 1796769058.8773482,
   "6cd79d6347db79b4": 1796909539.5540178,
   "6d202ab4797fc9f0": 1797850226.3373652,
   "6d6d9612186aa50d": 1796972475.4213314,
@@ -11488,7 +11483,6 @@
   "85cebb5bf6d69b7d": 1797550287.8525007,
   "8627d18ae4dd7a7e": 1797787880.5966325,
   "8652cd6a606a25e5": 1797418861.5854106,
-  "865f23044dc77464": 1796767495.7663875,
   "865f9615eb612a2b": 1796909462.5328798,
   "86c8eb5cecde76ee": 1797940860.0035474,
   "86cbdac3a223a05e": 1797876120.6942742,
@@ -11576,7 +11570,6 @@
   "9090090876c278db": 1796900566.8831627,
   "909786c7698d64c2": 1797750269.1119533,
   "90a59a0afd5193a6": 1797726812.1955674,
-  "90be9be916b8ead9": 1796769215.1524806,
   "90bfd97067fdd492": 1797580921.2397454,
   "90c9bb9633cc0f95": 1797445884.6589668,
   "90d4e8496369e344": 1797224637.261405,
@@ -11936,7 +11929,6 @@
   "b7ddbcb4da107578": 1797080531.4486558,
   "b81a08f69960f1dc": 1797802328.563077,
   "b866bd3a161b6067": 1797697860.4375741,
-  "b86ab784a22abae1": 1796769261.1667283,
   "b8e0b4b26f7b56d3": 1797949914.5961075,
   "b8e2d458f11ca8c2": 1797390368.1960495,
   "b8f3f48c13d11a11": 1797474682.0889604,
@@ -12011,6 +12003,7 @@
   "c33e0081cb0dacd3": 1796839261.3135087,
   "c343a65079411046": 1797035707.0446792,
   "c364f71378972e54": 1797474765.4328265,
+  "c36d1fafa1071fd6": 1797978946.3777363,
   "c36e08d1b74cc122": 1796886283.3035092,
   "c3aaa0d3751d0721": 1797316403.2220519,
   "c3ba8d522384bff8": 1796864905.83265,
@@ -13710,7 +13703,7 @@
    "DOU": 3,
    "DOU Gamedev": 2,
    "Deadline": 27,
-   "Decibel": 1,
+   "Decibel": 2,
    "Digital Foundry": 1,
    "Distorted Sound": 3,
    "Eurogamer": 6,
@@ -13724,14 +13717,14 @@
    "Insider Gaming": 5,
    "Kerrang!": 2,
    "Lambgoat": 4,
-   "Metal Hammer (Louder)": 9,
+   "Metal Hammer (Louder)": 10,
    "Metal Injection": 1,
    "Mezha": 17,
    "Neformat": 3,
    "PC Gamer": 7,
    "Pitchfork": 1,
    "PlayUA": 2,
-   "Polygon": 10,
+   "Polygon": 11,
    "Rock Paper Shotgun": 1,
    "Stereogum": 1,
    "The Decoder": 7,
@@ -13742,9 +13735,9 @@
   "translators": {
    "DeepL": 24,
    "gemini-flash-latest": 11,
-   "gemini-flash-lite-latest": 57,
+   "gemini-flash-lite-latest": 59,
    "gemma-4-26b-a4b-it": 41,
-   "gemma-4-31b-it": 47
+   "gemma-4-31b-it": 48
   },
   "week": "2026-W52"
  },
@@ -14234,6 +14227,16 @@
    "",
    1797895983.8876705
   ],
+  "q:avengers doomsday officially": [
+   0,
+   "",
+   1797978697.446681
+  ],
+  "q:avengers doomsday officially spearheads": [
+   0,
+   "",
+   1797978696.946838
+  ],
   "q:avengers doomsday plot": [
    0,
    "",
@@ -14573,6 +14576,26 @@
    0,
    "",
    1797895985.1472385
+  ],
+  "q:doomsday officially": [
+   0,
+   "",
+   1797978699.4724662
+  ],
+  "q:doomsday officially spearheads": [
+   0,
+   "",
+   1797978698.9885724
+  ],
+  "q:doomsday officially spearheads the mcu": [
+   0,
+   "",
+   1797978698.4788392
+  ],
+  "q:doomsday officially spearheads the mcu's biggest": [
+   0,
+   "",
+   1797978697.9894583
   ],
   "q:doomsday plot": [
    0,
@@ -15389,6 +15412,26 @@
    "Obsidian",
    1796006252.1092122
   ],
+  "q:officially spearheads": [
+   0,
+   "",
+   1797978701.688024
+  ],
+  "q:officially spearheads the mcu": [
+   0,
+   "",
+   1797978701.12372
+  ],
+  "q:officially spearheads the mcu's biggest": [
+   0,
+   "",
+   1797978700.6133487
+  ],
+  "q:officially spearheads the mcu's biggest gaming": [
+   0,
+   "",
+   1797978700.1157763
+  ],
   "q:one more": [
    4869190,
    "One More",
@@ -15798,6 +15841,16 @@
    1934570,
    "South of Midnight",
    1796749288.8168056
+  ],
+  "q:spearheads the mcu's biggest gaming": [
+   0,
+   "",
+   1797978702.6676338
+  ],
+  "q:spearheads the mcu's biggest gaming push": [
+   0,
+   "",
+   1797978702.191896
   ],
   "q:splitgate": [
    677620,
@@ -16331,22 +16384,6 @@
   1797917592.8146324
  ],
  "titles": [
-  [
-   1797804337.3518867,
-   "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones"
-  ],
-  [
-   1797805898.7914882,
-   "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend"
-  ],
-  [
-   1797805970.4844122,
-   "Gentle Mates Win Project Blender 2026 Phase 3"
-  ],
-  [
-   1797806018.938156,
-   "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon"
-  ],
   [
    1797807748.296013,
    "Jennifer Aniston Wraps Olivia Wilde’s ‘Naughty’, Teases “Wild & Wacky Christmas Ride”"
@@ -17118,25 +17155,21 @@
   [
    1797977073.6010876,
    "Avengers: Doomsday Gives Doctor Doom The Backstory Of A Different Marvel Villain"
+  ],
+  [
+   1797978870.2854333,
+   "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever"
+  ],
+  [
+   1797978941.9597032,
+   "Blast Worship: Yacøpsæ"
+  ],
+  [
+   1797978946.3777385,
+   "Just in case it was clear first time around, the folks at Birmingham Airport really aren't interested in a name change to pay tribute to Ozzy Osbourne"
   ]
  ],
  "titles_uk": [
-  [
-   1797804337.3518877,
-   "Avengers: Doomsday б'є касові рекорди та встановлює нові межі"
-  ],
-  [
-   1797805898.7914894,
-   "Касові збори в США та Канаді вперше з 2019 року подолають позначку в $10 мільярдів"
-  ],
-  [
-   1797805970.4844131,
-   "Gentle Mates перемагають на Project Blender 2026 Phase 3"
-  ],
-  [
-   1797806018.9381566,
-   "Бозома Сейнт Джон з Real Housewives of Beverly Hills отримала важкі травми після падіння з 3-го поверху"
-  ],
   [
    1797807748.2960136,
    "Дженніфер Еністон завершила зйомки у фільмі Naughty"
@@ -17908,6 +17941,18 @@
   [
    1797977073.6010885,
    "Doctor Doom у Avengers: Doomsday отримає передісторію іншого лиходія Marvel"
+  ],
+  [
+   1797978870.2854347,
+   "Avengers: Doomsday стане основою для найбільшого ігрового кросоверу в історії MCU"
+  ],
+  [
+   1797978941.9597042,
+   "Гамбурзький гурт Yacøpsæ випустив альбом Paroxyst"
+  ],
+  [
+   1797978946.377739,
+   "Аеропорт Бірмінгема вдруге відмовився перейменовуватися на честь Ozzy Osbourne"
   ]
  ],
  "ukrainian": {
@@ -20501,7 +20546,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797975126.2274816,
+  "last_check": 1797978955.0495574,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
