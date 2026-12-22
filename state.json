@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797897700.6023643
+  }
+ },
  "daily_digest_date": "2026-12-21",
  "freebies": {
   "last_check": 1797896246.956299,
@@ -47,8 +54,8 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-21 23:37 UTC",
-  "gemini_error": "",
+  "at": "2026-12-22 00:09 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
@@ -59,45 +66,6 @@
   ]
  },
  "post_log": [
-  [
-   1797206516.537793,
-   8675,
-   "🎬",
-   "Енні Поттс пояснила свою критику фіналу Young Sheldon",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/annie-potts-criticizes-media-young-sheldon-1236973563/",
-    "orig": "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’"
-   }
-  ],
-  [
-   1797206559.6093645,
-   8676,
-   "🤘",
-   "Ніл Шон і Journey вшанували пам'ять барабанщика Діна Кастроново",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/bands-artists/neal-schon-tribute-deen-castronovo",
-    "orig": "Neal Schon and Journey pay tribute to late drummer Deen Castronovo"
-   }
-  ],
-  [
-   1797206602.112302,
-   8677,
-   "🤘",
-   "Грег Пусіато підтвердив, що у KILLER BE KILLED є майбутнє",
-   "Blabbermouth",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://blabbermouth.net/news/killer-be-killeds-greg-puciato-says-there-is-absolutely-a-future-for-the-band-its-about-finding-a-window-to-get-into-the-studio-again",
-    "orig": "KILLER BE KILLED's GREG PUCIATO Says There Is 'Absolutely' A Future For The Band: 'It's About Finding A Window To Get Into The Studio Again'"
-   }
-  ],
   [
    1797208308.8354652,
    8678,
@@ -9314,7 +9282,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Google випустила фреймворк Harness2 для ШІ-агентів</b>\n\nGoogle Research представила Harness2 — плагін-фреймворк для рекурсивного вдосконалення ШІ-агентів у відкритому світі. Система оптимізує промпти, пам&#x27;ять, інструменти та навички моделей без зміни їхніх ваг, демонструючи приріст продуктивності на бенчмарках.\n\n🔗 <a href=\"https://github.com/google-research/harness2\">GitHub Trending</a> · #софт #Google #AI",
     "kind": "photo",
     "link": "https://github.com/google-research/harness2",
     "orig": "google-research/harness2"
@@ -9328,7 +9295,6 @@
    "DOU Gamedev",
    {
     "also": [],
-    "caption": "🎮 <b>Що спільного у студента й сеньйора, які грають у CS2</b>\n\nЯкщо бізнес ділить аудиторію за віком та рівнем доходу, то 18-річний студент і 40-річний розробник потраплять у різні групи. Але якщо вони разом грають у CS2, купують ігри в Steam і вболівають за NAVI, банк може запропонувати їм дещо спільне. На прикладі спеціальної картки для геймерів «Катка24» розбираємо, які звички гравців урахували ПриватБанк, Visa та NAVI і як команда оцінює важливість її продукту для спільноти. Дисклеймер .\n\n🔗 <a href=\"https://gamedev.dou.ua/articles/how-privatbank-created-katka24/\">DOU Gamedev</a> · #ігри",
     "kind": "photo",
     "link": "https://gamedev.dou.ua/articles/how-privatbank-created-katka24/",
     "orig": "Що спільного у студента й сеньйора, які грають у CS2"
@@ -9342,7 +9308,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Claude-Red перетворює Claude на оператора з кібербезпеки</b>\n\nClaude-Red — це бібліотека навичок для системи Claude Skills, яка перетворює ШІ на спеціаліста з кібербезпеки. За допомогою файлів SKILL.md модель отримує експертні знання щодо SQL-ін&#x27;єкцій, обходу EDR та інших методів атак. Інструмент призначений для легального тестування на проникнення, bug bounty та досліджень безпеки.\n\n🔗 <a href=\"https://github.com/SnailSploit/Claude-Red\">GitHub Trending</a> · #софт #Claude",
     "kind": "photo",
     "link": "https://github.com/SnailSploit/Claude-Red",
     "orig": "SnailSploit/Claude-Red"
@@ -10159,6 +10124,48 @@
     "link": "https://deadline.com/2026/12/david-ellison-profile-takeaways-1237255898/",
     "orig": "NYT’s Sprawling David Ellison Profile: 4 Takeaways + Comcast Getting Screwed Over By The Saudis"
    }
+  ],
+  [
+   1797897872.6623578,
+   9462,
+   "🎬",
+   "Бред Бёрд випускає Ray Gunn після 30 років розробки",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Бред Бёрд випускає Ray Gunn після 30 років розробки</b>\n\nБред Бёрд представив анімаційний детектив Ray Gunn про місто Metropia, де люди та прибульці живуть пліч-о-пліч. Сюжет зосереджений на приватному детективі Ray Gunn та його напарнику Eye-Ra, які мають захистити попзірку Venus Nova. Режисер закликає підтримувати оригінальні історії в епоху домінування блокбастерів.\n\n🔗 <a href=\"https://deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119/\">Deadline</a> · #кіно_і_серіали #RayGunn",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119/",
+    "orig": "‘Ray Gunn’s Brad Bird On Supporting Original Films, The Price Of Fame & Creating Utopia"
+   }
+  ],
+  [
+   1797898014.134824,
+   9463,
+   "🎮",
+   "Сценарій Star Wars: Knights of the Old Republic Remake переписали з нуля",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Сценарій Star Wars: Knights of the Old Republic Remake переписали з нуля</b>\n\nРозробники Star Wars: Knights of the Old Republic Remake зі студії Saber Interactive повністю переписали сценарій гри з нуля. Головною причиною стало додавання повністю озвучених головних персонажів та кінематографічної системи діалогів.\n\n🔗 <a href=\"https://insider-gaming.com/star-wars-kotor-remake-rewritten/\">Insider Gaming</a> · #ігри #StarWars",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
+    "orig": "Star Wars: KOTOR Remake Was “Rewritten From Scratch”"
+   }
+  ],
+  [
+   1797898133.003786,
+   9464,
+   "🎬",
+   "Помер Пітер Сорел — фотограф зі знімальних майданчиків Die Hard, Easy Rider та сотень інших фільмів",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Помер Пітер Сорел — фотограф зі знімальних майданчиків Die Hard, Easy Rider та сотень інших фільмів</b>\n\nПітер Сорел, досвідчений кінофотограф, що працював над One Flew Over the Cuckoo’s Nest, Die Hard, Close Encounters of the Third Kind, The Blues Brothers та багатьма іншими стрічками, пішов із життя 15 грудня в Чикаго у віці 88 років.\n\n🔗 <a href=\"https://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101/",
+    "orig": "Peter Sorel Dies: Set Photographer For ‘Cuckoo’s Next,’ ‘Close Encounters,’ ‘Die Hard,’ ‘Easy Rider’ & 100-Plus Other Pics Was 88"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10240,10 +10247,9 @@
    1797861677.0329907
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
-   1797780770.9252203,
-   1797805970.4844575,
    1797814927.3032556,
-   1797825737.5617728
+   1797825737.5617728,
+   1797898014.1349797
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1797751892.577342,
@@ -10301,7 +10307,9 @@
    1797831463.8045852,
    1797834919.3385983,
    1797894182.8061554,
-   1797896237.445884
+   1797896237.445884,
+   1797897872.66259,
+   1797898133.0040038
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797850207.7099385
@@ -10502,6 +10510,7 @@
   "0ab74d6dc6776b02": 1797822156.5368521,
   "0ad0dc51302ffa9c": 1797573763.7121205,
   "0ad89297d6b2360e": 1796835669.3484952,
+  "0aea909f8d1f3a9d": 1797898014.1349375,
   "0af7c268f0859745": 1796936457.166065,
   "0b45a4444dd51702": 1796770965.369082,
   "0ba3a2db55af180a": 1796798013.0119426,
@@ -10794,7 +10803,6 @@
   "2ec4a68247394282": 1797352254.3390694,
   "2ecb26061cec1417": 1797734034.3244379,
   "2ee0c696ee2a1881": 1797678075.4453015,
-  "2f198dc0298f28fb": 1796688052.766058,
   "2f385c00235473a2": 1796889683.0566256,
   "2f4944f38f562eb2": 1796749330.8262243,
   "2f58b22e6937ec87": 1797033659.8222911,
@@ -11072,7 +11080,6 @@
   "520e7e47fe21210a": 1797229942.056605,
   "520f62f1befa1f4b": 1797743743.7264614,
   "521dc6c4f5d88047": 1796711572.774877,
-  "5233087488f067c5": 1796688107.2016957,
   "5236988df1481576": 1797598948.5241513,
   "52596ef28f461bee": 1797373854.8491201,
   "528990e912bdcf73": 1797078662.2869072,
@@ -11152,7 +11159,6 @@
   "5b08406c14cc538f": 1797834751.47717,
   "5b204e06c4aea062": 1797494659.482969,
   "5b3937b8361e9010": 1797753876.5889952,
-  "5b3d3230d8d1af62": 1796688146.7715275,
   "5b4da393c00d1833": 1796806853.54604,
   "5b56b2cb23925f0d": 1796927455.00093,
   "5b76319f5e9ba2e3": 1796834187.8970299,
@@ -11185,7 +11191,6 @@
   "5ef9dbff067d6ab2": 1797537948.1067548,
   "5f5e6767377f4c49": 1797399316.3922057,
   "5f73f1778af38d80": 1797656646.962396,
-  "5f9ef9f8fb7c411e": 1796688111.6616213,
   "5f9f416fb484324a": 1797816856.280806,
   "5fcdd247aad2488e": 1797300078.5865362,
   "5fd212b8af0ea99d": 1796736668.0865276,
@@ -11873,7 +11878,6 @@
   "ae8f11384d2e63de": 1796808657.0623143,
   "ae97bf6022e77f79": 1797611460.284706,
   "aeb7a3dc673784bb": 1797706883.21479,
-  "aec60262f212478f": 1796688052.766058,
   "aef3a2e56c49496b": 1796907814.812744,
   "aefb1028929ef4b7": 1797276897.5696433,
   "af1905766774bff8": 1796850055.0421255,
@@ -11887,6 +11891,7 @@
   "afed16483b94d3df": 1796832062.3708422,
   "aff462ebaa4af880": 1797274952.452198,
   "aff4df2e13d22dbe": 1797600661.624108,
+  "b00476d0d6e31340": 1797897872.6625197,
   "b01280fdde750709": 1796970715.495956,
   "b013d7fc418b2994": 1797028318.01566,
   "b032d01e8a804430": 1796751057.8681452,
@@ -12022,7 +12027,6 @@
   "c1f5031fe398d76a": 1797215556.24757,
   "c242c844bb43aa9f": 1797609661.038305,
   "c25e33ffbddfeb2b": 1797247901.7932324,
-  "c27bae7c5cc3217e": 1796688052.766058,
   "c289dc3d991e222b": 1796733608.0377784,
   "c2c4f92350b01e4b": 1797694451.0935912,
   "c2f81b669b51b31f": 1797723235.3012407,
@@ -12360,6 +12364,7 @@
   "ec8d4293d53545cf": 1796934681.8095112,
   "ec982e467cfc9a38": 1797071534.3256626,
   "ecb606637a326a8f": 1797404527.7261586,
+  "ecc7c3c2382e9867": 1797898133.0039556,
   "ece16072051783fc": 1797190254.4109895,
   "ecef3403fee3e16a": 1796815969.8244011,
   "ecfcda1139607cd1": 1797433453.0697784,
@@ -13737,7 +13742,7 @@
    "Bloomberg": 7,
    "DOU": 2,
    "DOU Gamedev": 2,
-   "Deadline": 16,
+   "Deadline": 18,
    "Distorted Sound": 1,
    "Eurogamer": 2,
    "GameSpot": 1,
@@ -13746,7 +13751,7 @@
    "Hugging Face": 2,
    "ITC.ua": 11,
    "IndieWire": 2,
-   "Insider Gaming": 3,
+   "Insider Gaming": 4,
    "Kerrang!": 2,
    "Lambgoat": 2,
    "Metal Hammer (Louder)": 5,
@@ -13766,9 +13771,9 @@
   "translators": {
    "DeepL": 16,
    "gemini-flash-latest": 6,
-   "gemini-flash-lite-latest": 35,
+   "gemini-flash-lite-latest": 36,
    "gemma-4-26b-a4b-it": 24,
-   "gemma-4-31b-it": 20
+   "gemma-4-31b-it": 22
   },
   "week": "2026-W52"
  },
@@ -15223,6 +15228,21 @@
    "",
    1797775285.3298435
   ],
+  "q:kotor": [
+   0,
+   "",
+   1797897880.0987947
+  ],
+  "q:kotor remake": [
+   0,
+   "",
+   1797897879.57893
+  ],
+  "q:kotor remake was": [
+   0,
+   "",
+   1797897879.073761
+  ],
   "q:krampus": [
    3670640,
    "Krampus",
@@ -15663,6 +15683,11 @@
    "Red Dead Redemption 2",
    1795968222.8051455
   ],
+  "q:remake was": [
+   0,
+   "",
+   1797897880.6210968
+  ],
   "q:reshine": [
    4253570,
    "Reshine",
@@ -15697,6 +15722,11 @@
    0,
    "",
    1797773500.8594978
+  ],
+  "q:rewritten from scratch": [
+   0,
+   "",
+   1797897874.8819604
   ],
   "q:riftbound": [
    0,
@@ -15902,6 +15932,26 @@
    0,
    "",
    1797850943.9757867
+  ],
+  "q:star wars": [
+   0,
+   "",
+   1797897876.956107
+  ],
+  "q:star wars kotor": [
+   0,
+   "",
+   1797897876.4383552
+  ],
+  "q:star wars kotor remake": [
+   0,
+   "",
+   1797897875.8774848
+  ],
+  "q:star wars kotor remake was": [
+   0,
+   "",
+   1797897875.3718019
   ],
   "q:state of decay 3": [
    1340720,
@@ -16133,6 +16183,21 @@
    "",
    1797849086.4482207
   ],
+  "q:wars kotor": [
+   0,
+   "",
+   1797897878.5770466
+  ],
+  "q:wars kotor remake": [
+   0,
+   "",
+   1797897878.034288
+  ],
+  "q:wars kotor remake was": [
+   0,
+   "",
+   1797897877.542518
+  ],
   "q:way of the sword": [
    0,
    "",
@@ -16332,18 +16397,6 @@
   1797847412.7430308
  ],
  "titles": [
-  [
-   1797725055.073865,
-   "Lou Reed Will Be Inducted Into Songwriters Hall Of Fame"
-  ],
-  [
-   1797725145.4448123,
-   "‘Boston Blue’ Creator Explains Casting Change As Amaury Nolasco Takes Role"
-  ],
-  [
-   1797725148.5912716,
-   "Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”"
-  ],
   [
    1797726812.1955688,
    "Burn Slow (Mouth For War/Distinguisher) deliver music video for \"Cost Of Perfection\" off debut EP"
@@ -17051,21 +17104,21 @@
   [
    1797896237.4458437,
    "NYT’s Sprawling David Ellison Profile: 4 Takeaways + Comcast Getting Screwed Over By The Saudis"
+  ],
+  [
+   1797897872.6625214,
+   "‘Ray Gunn’s Brad Bird On Supporting Original Films, The Price Of Fame & Creating Utopia"
+  ],
+  [
+   1797898014.1349394,
+   "Star Wars: KOTOR Remake Was “Rewritten From Scratch”"
+  ],
+  [
+   1797898133.0039575,
+   "Peter Sorel Dies: Set Photographer For ‘Cuckoo’s Next,’ ‘Close Encounters,’ ‘Die Hard,’ ‘Easy Rider’ & 100-Plus Other Pics Was 88"
   ]
  ],
  "titles_uk": [
-  [
-   1797725055.073866,
-   "Лу Рид потрапить до Songwriters Hall of Fame"
-  ],
-  [
-   1797725145.4448133,
-   "Творець Boston Blue пояснив зміну актора на роль Arturo Muñoz"
-  ],
-  [
-   1797725148.591272,
-   "Зендея розповіла про роль матері підлітків у Dune: Part Three"
-  ],
   [
    1797726812.19557,
    "Burn Slow представили кліп на Cost Of Perfection з дебютного EP"
@@ -17773,6 +17826,18 @@
   [
    1797896237.4458444,
    "New York Times розкрила деталі створення медіаімперії Девіда Еллісона"
+  ],
+  [
+   1797897872.662522,
+   "Бред Бёрд випускає Ray Gunn після 30 років розробки"
+  ],
+  [
+   1797898014.13494,
+   "Сценарій Star Wars: Knights of the Old Republic Remake переписали з нуля"
+  ],
+  [
+   1797898133.0039582,
+   "Помер Пітер Сорел — фотограф зі знімальних майданчиків Die Hard, Easy Rider та сотень інших фільмів"
   ]
  ],
  "ukrainian": {
@@ -18553,7 +18618,7 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1797876174.821601,
+  "last_check": 1797898143.991834,
   "with_uk": 104
  },
  "weekly_releases_week": "2026-W52",
