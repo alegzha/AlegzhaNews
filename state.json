@@ -1,10 +1,16 @@
 {
  "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
    "sent": 0,
-   "since": 1797971480.6545959
+   "since": 1797973316.25459
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797973293.075458
   }
  },
  "daily_digest_date": "2026-12-22",
@@ -9259,7 +9265,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Дебютний альбом Eighteen Visions &#x27;Yesterday Is Time Killed&#x27; вперше з&#x27;явився на стрімінгах</b>\n\nMetalcore-гурт Eighteen Visions вперше випустив свій дебютний альбом &#x27;Yesterday Is Time Killed&#x27; 1999 року на стрімінгових платформах. Раніше гурт також анонсував реліз платівки на вінілі. Оригінальний тираж CD у 1999 році становив лише 1000 копій.\n\n🔗 <a href=\"https://lambgoat.com/news/56461/eighteen-visions-1999-debut-lp-yesterday-is-time-killed-is-now-streaming-online/\">Lambgoat</a> · #музика #EighteenVisions",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56461/eighteen-visions-1999-debut-lp-yesterday-is-time-killed-is-now-streaming-online/",
     "orig": "Eighteen Visions' 1999 debut LP, 'Yesterday Is Time Killed,' is now streaming online"
@@ -10132,6 +10137,20 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
     "orig": "US Spy Agencies Share Intel With Top AI Firms In Race With China"
    }
+  ],
+  [
+   1797973317.1003358,
+   9549,
+   "🤖",
+   "У Німеччині викрили підлітка, який за допомогою ШІ створив даркнет-платформу для продажу наркотиків",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>У Німеччині викрили підлітка, який за допомогою ШІ створив даркнет-платформу для продажу наркотиків</b>\n\nНімецькі правоохоронці встановили особу підлітка, підозрюваного в управлінні даркнет-платформою Prime Market для продажу наркотиків, яка створена за допомогою ШІ-агентів. На незаконному торговельному майданчику було зареєстровано понад 500 продавців та 11 тисяч покупців.\n\n🔗 <a href=\"https://mezha.ua/news/pidlitok-stvoriv-za-dopomogoyu-shi-darknet-platformu-dlya-torgivli-narkotikami-318523/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/pidlitok-stvoriv-za-dopomogoyu-shi-darknet-platformu-dlya-torgivli-narkotikami-318523/",
+    "orig": "У Німеччині викрили підлітка, який за допомогою ШІ створив даркнет-платформу для продажу наркотиків"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10162,7 +10181,8 @@
   "ai|Mezha|https://mezha.ua/feed/": [
    1797892353.7371154,
    1797958891.8640015,
-   1797967628.7004895
+   1797967628.7004895,
+   1797973317.1005933
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797928310.1295877,
@@ -11005,7 +11025,6 @@
   "4d2fcb82766073b5": 1797199491.2753277,
   "4d4a3cc1aa9a054b": 1797460346.9151256,
   "4d6b324ca6bacc99": 1796986862.5294974,
-  "4db7d22444c703cc": 1796763660.1372802,
   "4dc8badf3e92e84c": 1797118399.1977031,
   "4df415026bf1fb1c": 1797966104.2880948,
   "4e05881edf6e6d00": 1796799693.4950795,
@@ -11303,11 +11322,11 @@
   "717941a36b3c03fb": 1796977880.519839,
   "719b10b42a8ad29b": 1797166986.528655,
   "71fe235e0e985f34": 1797606061.8095613,
+  "720835094b3fd6c8": 1797973317.100542,
   "721117265a7280c0": 1797953556.1304977,
   "72119adf5873845e": 1797715736.2376833,
   "721e56f26ba06472": 1797890707.7264895,
   "727e84010313d396": 1796873511.716292,
-  "728711886a8edf4f": 1796763660.1372802,
   "72c5de9fc3469bf9": 1797080456.3669481,
   "72c7913b00e56260": 1796815856.5000846,
   "72cb62dbf198454b": 1797262447.2937286,
@@ -11395,7 +11414,6 @@
   "7c2a524006f5ba7f": 1797062559.086111,
   "7c35dd7ddf45b160": 1797723188.4744713,
   "7c665d8a60b2a565": 1797143517.036492,
-  "7cd48f30b0c6170a": 1796763683.317208,
   "7ce929de10255349": 1796905860.441282,
   "7d1f48988a5ee110": 1797417262.1726058,
   "7d33b24febd08c1a": 1797629459.723783,
@@ -11414,7 +11432,6 @@
   "7f0af403a1e425e3": 1797926483.140568,
   "7f0da2d75d146e67": 1797354055.6847894,
   "7f237c75876365a1": 1797465949.313692,
-  "7f54199f24ceec73": 1796762005.7089338,
   "7f896febc2106c9c": 1797699734.344184,
   "7fb60c4c44d388a3": 1797300269.472613,
   "7fb8a495b5d7dc6e": 1797384677.9824998,
@@ -11934,7 +11951,6 @@
   "ba0ece0bfd1c7689": 1796877441.144635,
   "ba3d1e7da78f669a": 1797894182.8061059,
   "ba4809713c9464bc": 1797764591.7163033,
-  "ba824cedf75ef57d": 1796763660.1372802,
   "baa739099df5a939": 1797168677.8328636,
   "bad364fc33da6070": 1797942683.684441,
   "baee8fa5a3ae42cd": 1797442259.8693404,
@@ -12915,7 +12931,7 @@
   ],
   "artists_checked": 1797960765.7805955,
   "blocked_until": 1797959003.0263374,
-  "cursor": 248,
+  "cursor": 258,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13708,7 +13724,7 @@
    "Lambgoat": 4,
    "Metal Hammer (Louder)": 9,
    "Metal Injection": 1,
-   "Mezha": 16,
+   "Mezha": 17,
    "Neformat": 3,
    "PC Gamer": 7,
    "Pitchfork": 1,
@@ -17160,6 +17176,10 @@
   [
    1797971567.6472394,
    "US Spy Agencies Share Intel With Top AI Firms In Race With China"
+  ],
+  [
+   1797973317.100544,
+   "У Німеччині викрили підлітка, який за допомогою ШІ створив даркнет-платформу для продажу наркотиків"
   ]
  ],
  "titles_uk": [
@@ -17950,6 +17970,10 @@
   [
    1797971567.6472406,
    "Спецслужби США передають розвіддані OpenAI та Anthropic для протистояння Китаю"
+  ],
+  [
+   1797973317.100545,
+   "У Німеччині викрили підлітка, який за допомогою ШІ створив даркнет-платформу для продажу наркотиків"
   ]
  ],
  "ukrainian": {
