@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797928295.5384858
+  }
+ },
  "daily_digest_date": "2026-12-21",
  "freebies": {
-  "last_check": 1797919496.703582,
+  "last_check": 1797928476.650238,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -47,69 +54,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 08:02 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-22 08:34 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797235331.1086428,
-   8714,
-   "🎮",
-   "Спільнота Escape from Tarkov: Arena звернулася з відкритим листом до Battlestate Games",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/",
-    "orig": "Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence"
-   }
-  ],
-  [
-   1797235462.4135327,
-   8715,
-   "🤖",
-   "Південна Корея запустить ШІ-агентів із доступом через дзвінки, SMS та застосунки",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
-    "orig": "South Korea to Offer AI Agent Access via Text, Calls and Apps"
-   }
-  ],
-  [
-   1797237210.3448694,
-   8717,
-   "🎬",
-   "Містичний трилер White Blast обійшов Crayon Shin-chan і вчетверте очолив прокат Південної Кореї",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/box-office/korea-box-office-mystery-thriller-white-blast-crayon-shin-chan-1236973672/",
-    "orig": "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown"
-   }
-  ],
-  [
-   1797237212.4623008,
-   8718,
-   "💾",
-   "Китайський та російський коди знайдено у «довіреному» софті Пентагону",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/kytajskyj-ta-rosijskyj-kody-znajdeno-u-dovirenomu-softi-pentagonu/",
-    "orig": "Китайський та російський коди знайдено у «довіреному» софті Пентагону"
-   }
-  ],
   [
    1797238876.5646727,
    8719,
@@ -9329,7 +9285,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили</b>\n\nНезалежний розробник ігор Pavel запустив нейронний рендеринг NVIDIA DLSS 5 у власноруч створеному браузері MegaBrowser.\n\n🔗 <a href=\"https://itc.ua/ua/novini/rozrobnyk-zapustyv-dlss-5-u-vlasnomu-brauzeri-u-nvidia-pohvalyly/\">ITC.ua</a> · #софт",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/rozrobnyk-zapustyv-dlss-5-u-vlasnomu-brauzeri-u-nvidia-pohvalyly/",
     "orig": "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили"
@@ -9343,7 +9298,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "💾 <b>Китайські хакери зламали лінію анонімних повідомлень Intercept</b>\n\nКитайські хакери таємно отримали контроль над конфіденційною лінією повідомлень американського медіа Intercept і видавали себе за журналістів, щоб отримати доступ до секретних урядових документів. Про це у понеділок повідомило розслідувальне видання Hewa Network.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-21/chinese-hackers-hijacked-intercept-s-tip-line-researchers-say\">Bloomberg</a> · #софт",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-hackers-hijacked-intercept-s-tip-line-researchers-say",
     "orig": "Chinese Hackers Hijacked Intercept’s Tip Line, Researchers Say"
@@ -10189,6 +10143,34 @@
     "link": "https://github.com/NVIDIA/garak",
     "orig": "NVIDIA/garak"
    }
+  ],
+  [
+   1797928310.1293473,
+   9500,
+   "🤖",
+   "Meta запускає Muse Network для спілкування штучних інтелектів між собою",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Meta запускає Muse Network для спілкування штучних інтелектів між собою</b>\n\nMeta представляє Muse Network, що дозволяє ШІ-агентам користувачів спілкуватися між собою для планування подій і звірки календарів. Функція з&#x27;явиться у застосунку Muse та WhatsApp із налаштуваннями приватності й подвійною перевіркою повідомлень для безпеки.\n\n🔗 <a href=\"https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/\">The Decoder</a> · #ШІ #Meta",
+    "kind": "photo",
+    "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+    "orig": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans"
+   }
+  ],
+  [
+   1797928468.3859131,
+   9501,
+   "💾",
+   "Scenario Labs представили skills",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Scenario Labs представили skills</b>\n\nТепер будь-який ШІ-агент може створювати готові до продакшну зображення, відео, аудіо та 3D. Skills автоматично підбирають потрібну модель, розраховують вартість перед запуском і зберігають цілісність персонажів та брендів через Scenario MCP. Додатково доступні експертні команди для роботи в Blender, Maya, ZBrush, Unreal та Unity.\n\n🔗 <a href=\"https://github.com/scenario-labs/skills\">GitHub Trending</a> · #софт",
+    "kind": "photo",
+    "link": "https://github.com/scenario-labs/skills",
+    "orig": "scenario-labs/skills"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10223,10 +10205,10 @@
    1797892353.7371154
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1797802326.6403093,
    1797879801.1458576,
    1797879971.9818928,
-   1797881497.3250906
+   1797881497.3250906,
+   1797928310.1295877
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10418,12 +10400,11 @@
    1797881493.21423
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797840490.6611967,
-   1797841904.1638646,
    1797843823.1205554,
    1797846284.9508839,
    1797847413.2845445,
-   1797926530.171308
+   1797926530.171308,
+   1797928468.3861794
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797840115.3537102,
@@ -10681,6 +10662,7 @@
   "1e7fb100a6b4ec02": 1796861085.0020618,
   "1e8c833eec8c9750": 1797883262.9654121,
   "1e9af3c6ce64139d": 1797435055.15881,
+  "1f03c87007f1d3e2": 1797928468.386132,
   "1f0415e9591f2ff4": 1797348518.3730552,
   "1f4951b2b3938316": 1797462210.4044557,
   "1f4c089640cf6618": 1797276672.7672284,
@@ -11371,6 +11353,7 @@
   "72c7913b00e56260": 1796815856.5000846,
   "72cb62dbf198454b": 1797262447.2937286,
   "72cdf4138d53fbe4": 1797843698.9176898,
+  "73253de0c182ed18": 1797928310.1295378,
   "73284e569ad00af3": 1797751892.5772974,
   "734c17ea0124fd51": 1797339667.2690547,
   "734cc6f42474081a": 1797438657.576743,
@@ -13774,7 +13757,7 @@
    "Eurogamer": 2,
    "GameSpot": 1,
    "GamesIndustry.biz": 3,
-   "GitHub Trending": 7,
+   "GitHub Trending": 8,
    "Hugging Face": 2,
    "IGN": 1,
    "ITC.ua": 12,
@@ -13792,7 +13775,7 @@
    "Polygon": 7,
    "Rock Paper Shotgun": 1,
    "Stereogum": 1,
-   "The Decoder": 3,
+   "The Decoder": 4,
    "ThePRP": 1,
    "VGC": 2,
    "Variety": 10
@@ -13800,9 +13783,9 @@
   "translators": {
    "DeepL": 20,
    "gemini-flash-latest": 6,
-   "gemini-flash-lite-latest": 47,
+   "gemini-flash-lite-latest": 48,
    "gemma-4-26b-a4b-it": 32,
-   "gemma-4-31b-it": 37
+   "gemma-4-31b-it": 38
   },
   "week": "2026-W52"
  },
@@ -16320,9 +16303,9 @@
  },
  "tag_hints": {
   "Mezha": [
+   "ahs krab",
    "anthropic",
    "apple",
-   "chatgpt",
    "claude",
    "deepmind",
    "google",
@@ -16331,23 +16314,28 @@
    "ipad",
    "iphone",
    "meta",
-   "nothing",
    "openai",
    "playstation 5",
    "s.t.a.l.k.e.r. 2",
+   "spacex",
    "torrent",
-   "windows",
    "аеростат",
+   "артилерія",
+   "бізнес",
    "звʼязок",
    "новини",
    "оборонка",
+   "польща",
    "піратство",
    "реб",
    "росія",
-   "смартфони",
+   "сау",
    "софт",
+   "сша",
    "штучний інтелект",
-   "ігри"
+   "ігри",
+   "ілон маск",
+   "інвестиції"
   ]
  },
  "telegraph": [
@@ -16355,18 +16343,6 @@
   1797917592.8146324
  ],
  "titles": [
-  [
-   1797753857.1339533,
-   "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’"
-  ],
-  [
-   1797753876.5889971,
-   "antirez/ds4"
-  ],
-  [
-   1797755635.5994713,
-   "Tarry"
-  ],
   [
    1797755762.657703,
    "0x4m4/hexstrike-ai"
@@ -17086,21 +17062,17 @@
   [
    1797926530.1712692,
    "NVIDIA/garak"
+  ],
+  [
+   1797928310.1295402,
+   "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans"
+  ],
+  [
+   1797928468.3861337,
+   "scenario-labs/skills"
   ]
  ],
  "titles_uk": [
-  [
-   1797753857.133954,
-   "Тімоті Шаламе закликав обмежити ШІ під час емоційної промови на SNL"
-  ],
-  [
-   1797753876.588998,
-   "antirez представив DwarfStar для запуску великих ШІ-моделей на споживчому залізі"
-  ],
-  [
-   1797755635.5994725,
-   "Tarry"
-  ],
   [
    1797755762.6577036,
    "HexStrike AI: новий MCP-сервер відкриває ШІ понад 150 інструментів для пентесту"
@@ -17820,6 +17792,14 @@
   [
    1797926530.17127,
    "NVIDIA випустила інструмент garak для перевірки безпеки LLM"
+  ],
+  [
+   1797928310.129541,
+   "Meta запускає Muse Network для спілкування штучних інтелектів між собою"
+  ],
+  [
+   1797928468.3861346,
+   "Scenario Labs представили skills"
   ]
  ],
  "ukrainian": {
@@ -20413,7 +20393,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797924716.3612864,
+  "last_check": 1797928476.5755157,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
