@@ -1,21 +1,8 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1797967600.0182335
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797966098.9802754
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-22",
  "freebies": {
-  "last_check": 1797960760.78835,
+  "last_check": 1797967966.1889453,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -61,56 +48,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 19:27 UTC",
+  "at": "2026-12-22 19:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-latest",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797276673.1558073,
-   8762,
-   "🤖",
-   "ШІ-редактор Google «вбиває» SSD: 20% ресурсу за кілька місяців",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/shi-redaktor-google-vbyvaye-ssd-20-resursu/",
-    "orig": "ШІ-редактор Google «вбиває» SSD: 20% ресурсу за кілька місяців"
-   }
-  ],
-  [
-   1797276675.6890724,
-   8763,
-   "💾",
-   "Android 18 дозволить блокувати групи номерів за початковими цифрами",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/android-18-block-number-prefixes-318243/",
-    "orig": "Android 18 дозволить блокувати групи номерів за початковими цифрами"
-   }
-  ],
-  [
-   1797276699.7667384,
-   8764,
-   "🤖",
-   "Google запускає автономного ШІ-агента Gemini та режим Gemini 4 Live",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-    "orig": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant"
-   }
-  ],
   [
    1797276897.5694175,
    8765,
@@ -9317,7 +9266,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/4732690/\">Arknights: Endfield</a> отримала масштабне оновлення 2.0</b>\n🕹 <a href=\"https://store.steampowered.com/app/4732690/\">Arknights: Endfield</a> — безкоштовно\n\nОновлення додає новий регіон Gypsosia та сюжетну лінію з персонажем Namtch. У новому контенті гравці зіткнуться з нападом високотехнологічної армії на плем&#x27;я Golden Branch Tribe. Проєкт поєднує елементи екшн-стратегії та будівництва бази.\n\n🔗 <a href=\"https://www.polygon.com/arknights-endfields-major-new-update-bonkers/\">Polygon</a> · #ігри #ArknightsEndfield",
     "kind": "photo",
     "link": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
     "orig": "Arknights: Endfield’s major new update is the right amount of bonkers"
@@ -9331,7 +9279,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Apple Music опублікувала тизер майбутнього шоу Jay-Z на Super Bowl LXI</b>\n\nApple Music опублікувала тизер шоу Джей-Зі під час перерви Суперкубка LXI, яке відбудеться у неділю, 14 лютого. ESPN та ABC транслюватимуть цей великий матч, і під час ефіру програми «Monday Night Football» на цих каналах показали прев’ю, яке закінчилося кадром багажника автомобіля, заповненого компакт-дисками з піснею Джей-Зі «Can’t Knock the Hustle». Перегляньте тизер у відео вище.\n\n🔗 <a href=\"https://deadline.com/2026/12/apple-music-jay-z-super-bowl-lxi-halftime-show-teaser-1237256322/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/apple-music-jay-z-super-bowl-lxi-halftime-show-teaser-1237256322/",
     "orig": "Apple Music Teases Jay-Z’s Super Bowl LXI Halftime Show"
@@ -10186,6 +10133,34 @@
     "link": "https://mezha.ua/news/ai-dubbing-changed-michael-s-dialogue-318522/",
     "orig": "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок"
    }
+  ],
+  [
+   1797967953.421224,
+   9546,
+   "🤖",
+   "GPT-6.2 Cyber від OpenAI самостійно зламує прошивки та виправляє вразливості",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>GPT-6.2 Cyber від OpenAI самостійно зламує прошивки та виправляє вразливості</b>\n\nOpenAI представила GPT-6.2 Cyber — спеціалізовану модель для пошуку та виправлення вразливостей у скомпільованому програмному забезпеченні та прошивках. Вона потребує мінімум людської допомоги та здатна працювати навіть без вихідного коду, аналізуючи бінарні файли. Модель може самостійно створювати емулятори для перевірки виправлень.\n\n🔗 <a href=\"https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/\">The Decoder</a> · #ШІ #OpenAI",
+    "kind": "photo",
+    "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+    "orig": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
+   }
+  ],
+  [
+   1797967957.748853,
+   9547,
+   "🤖",
+   "ШІ-агенти Anthropic виконуюကြt приблизно половину дослідницької роботи",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>ШІ-агенти Anthropic виконуюကြt приблизно половину дослідницької роботи</b>\n\nВнутрішні дані Anthropic свідчать, що ШІ-агенти вже виконують приблизно половину практичної роботи з розробки ШІ, включаючи програмування та аналіз. Через це компанія відкладає наступний великий етап тренування та очікує, що ШІ почне вдосконалювати себе вже наступного літа.\n\n🔗 <a href=\"https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/\">The Decoder</a> · #ШІ #Anthropic",
+    "kind": "photo",
+    "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "orig": "Anthropic says AI agents now handle roughly half of its AI research work"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10219,10 +10194,9 @@
    1797967628.7004895
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1797879801.1458576,
-   1797879971.9818928,
-   1797881497.3250906,
-   1797928310.1295877
+   1797928310.1295877,
+   1797967953.421488,
+   1797967957.7491076
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10751,6 +10725,7 @@
   "26124ff4aaacb65a": 1796823343.1551573,
   "261ee2957be1b785": 1796776277.9766858,
   "262db149ef819a7b": 1796931066.3634858,
+  "2631be462742f65d": 1797967957.749064,
   "264b0430e935c486": 1797949907.669934,
   "2657c2478248fb01": 1797568276.049911,
   "26707dd91ffc394a": 1797872459.4328098,
@@ -11587,7 +11562,6 @@
   "8e09a265176d5933": 1797948087.371758,
   "8e290cb313e91c86": 1797528682.914223,
   "8e397953e3b4a22b": 1797535860.0579023,
-  "8e5f91549d5030ab": 1796758280.6150174,
   "8e64409f361732f4": 1797934095.4498205,
   "8e70117325859fed": 1797660076.9445097,
   "8e7a28491d0dc90e": 1797352381.2106512,
@@ -11767,7 +11741,6 @@
   "a0823daec41938ec": 1796896856.6894224,
   "a0e7731a08c4ef9d": 1797899553.3358805,
   "a0ebefd1d558e7ef": 1797050016.2494686,
-  "a12a71880c4b3ff1": 1796758256.155509,
   "a15b67ebd7b58cd6": 1797944780.1969366,
   "a16249fcac5d25f1": 1797177892.4520738,
   "a187a75027b8695f": 1797120553.655006,
@@ -12103,7 +12076,6 @@
   "ca996d1a29b57b7c": 1797725055.0738635,
   "cac196592bdc9687": 1797411657.2956285,
   "cb3b370cd607c2ff": 1797890705.116161,
-  "cb9e12a6aa3edd75": 1796758281.161226,
   "cb9e612d95b9782c": 1797883406.694252,
   "cba5f1c6e07c2c75": 1797480184.3244252,
   "cbcf87a3171fc4fc": 1797951695.918114,
@@ -12369,6 +12341,7 @@
   "ece16072051783fc": 1797190254.4109895,
   "ecef3403fee3e16a": 1796815969.8244011,
   "ecfcda1139607cd1": 1797433453.0697784,
+  "ed0f87b31fc3e716": 1797967953.4214444,
   "ed34abd309d50de4": 1797202924.5186152,
   "ed3effdb6d3b001c": 1797544855.0185785,
   "ed55b4e193ab97aa": 1796792623.624676,
@@ -12974,7 +12947,7 @@
   ],
   "artists_checked": 1797960765.7805955,
   "blocked_until": 1797959003.0263374,
-  "cursor": 218,
+  "cursor": 228,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13775,7 +13748,7 @@
    "Polygon": 10,
    "Rock Paper Shotgun": 1,
    "Stereogum": 1,
-   "The Decoder": 4,
+   "The Decoder": 6,
    "ThePRP": 1,
    "VGC": 4,
    "Variety": 11
@@ -13783,8 +13756,8 @@
   "translators": {
    "DeepL": 24,
    "gemini-flash-latest": 9,
-   "gemini-flash-lite-latest": 56,
-   "gemma-4-26b-a4b-it": 38,
+   "gemini-flash-lite-latest": 57,
+   "gemma-4-26b-a4b-it": 39,
    "gemma-4-31b-it": 47
   },
   "week": "2026-W52"
@@ -17207,6 +17180,14 @@
   [
    1797967628.7004442,
    "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок"
+  ],
+  [
+   1797967953.4214463,
+   "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
+  ],
+  [
+   1797967957.7490656,
+   "Anthropic says AI agents now handle roughly half of its AI research work"
   ]
  ],
  "titles_uk": [
@@ -17985,6 +17966,14 @@
   [
    1797967628.700445,
    "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок"
+  ],
+  [
+   1797967953.4214475,
+   "GPT-6.2 Cyber від OpenAI самостійно зламує прошивки та виправляє вразливості"
+  ],
+  [
+   1797967957.7490668,
+   "ШІ-агенти Anthropic виконуюကြt приблизно половину дослідницької роботи"
   ]
  ],
  "ukrainian": {
@@ -20578,7 +20567,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797964292.073123,
+  "last_check": 1797967966.0955267,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
