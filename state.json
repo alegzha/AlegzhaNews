@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797908512.489612
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797908489.6199324
+  }
+ },
  "daily_digest_date": "2026-12-21",
  "freebies": {
   "last_check": 1797905075.8091471,
@@ -47,30 +60,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 02:45 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-22 03:03 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 2
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797217330.0081892,
-   8694,
-   "🎮",
-   "Epic Games назвала відео Ali-A про Infinite Token «оманливим» і підтвердила його видалення",
-   "IGN",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
-    "orig": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down"
-   }
-  ],
   [
    1797217429.8903966,
    8695,
@@ -9308,7 +9308,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🎮 <b>«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника</b>\n\nРозробник Rozz Games, який понад п’ять років робив ретро-гонки SPGP Super Polygon Grand Prix, оголосив, що піде з ігрової індустрії. Причина в безкоштовному клоні гри, який хтось зробив за допомогою ChatGPT і виклав на GitHub.\n\n🔗 <a href=\"https://itc.ua/ua/novini/indie-dev-quits-chatgpt-clone-spgp/\">ITC.ua</a> · #ігри",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/indie-dev-quits-chatgpt-clone-spgp/",
     "orig": "«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника"
@@ -9322,7 +9321,6 @@
    "GamesIndustry.biz",
    {
     "also": [],
-    "caption": "🎮 <b>Головні юридичні тренди геймдеву на 2027 рік: від піратських ШІ-портів до тиску на віртуальні валюти</b>\n\nНа початку 2026 року ми зробили кілька прогнозів щодо правових тенденцій, які, на нашу думку, спостерігатимуться в ігровій індустрії протягом наступного року. Тепер, через 12 місяців, настав час підбити підсумки щодо точності цих прогнозів, щоб з’ясувати, у чому ми мали рацію (+), а в чому помилилися (-).\n\n🔗 <a href=\"https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review\">GamesIndustry.biz</a> · #ігри",
     "kind": "photo",
     "link": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
     "orig": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review"
@@ -10163,6 +10161,34 @@
     "link": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
     "orig": "The Half-Life 3 subreddit has gone feral"
    }
+  ],
+  [
+   1797908604.8168504,
+   9478,
+   "🎬",
+   "Флопнув у кіно, але злітає на HBO Max: науково-фантастичний фільм зіркою Heated Rivalry",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Флопнув у кіно, але злітає на HBO Max: науково-фантастичний фільм зіркою Heated Rivalry</b>\n\nConnor Storrie, який нещодавно вистрілив у Heated Rivalry, зіграв головну роль у науково-фантастичній стрічці. У кінопрокаті фільм провалився, проте зараз демонструє чималі перегляди на стримінгу HBO Max.\n\n🔗 <a href=\"https://www.slashfilm.com/2353474/heated-rivalry-star-connor-storrie-sci-fi-flop-april-x-streaming-hbo-max/\">/Film</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2353474/heated-rivalry-star-connor-storrie-sci-fi-flop-april-x-streaming-hbo-max/",
+    "orig": "Heated Rivalry Star Connor Storrie's Sci-Fi Flop Is One Of HBO Max's Biggest Streaming Hits"
+   }
+  ],
+  [
+   1797908610.2831156,
+   9479,
+   "🎬",
+   "Дені Вільнев пояснив зміни сюжету та персонажки Chani у Dune: Part Three",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Дені Вільнев пояснив зміни сюжету та персонажки Chani у Dune: Part Three</b>\n\nРежисер Дені Вільнев розповів про творчі зміни у фільмі Dune: Part Three порівняно з книгою Dune Messiah Френка Герберта. У кіноверсії Chani очолює партизанську кампанію проти режиму Paul Atreides разом з їхніми дітьми, тоді як у книзі її роль була значно менш активною.\n\n🔗 <a href=\"https://www.slashfilm.com/2352368/dune-part-three-chani-book-changed-explained-director-denis-villeneuve/\">/Film</a> · #кіно_і_серіали #Dune",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2352368/dune-part-three-chani-book-changed-explained-director-denis-villeneuve/",
+    "orig": "Dune: Part Three's Chani Book Changes Explained By Director Denis Villeneuve"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10280,7 +10306,9 @@
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1797829449.0008447,
    1797899759.8922374,
-   1797903292.0623925
+   1797903292.0623925,
+   1797908604.81709,
+   1797908610.283337
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797458579.392129,
@@ -11407,6 +11435,7 @@
   "791a8a5c314d6851": 1797503484.5138052,
   "796d1dae9ff50261": 1796839286.0266752,
   "797eca55e85d25f8": 1797107472.6207683,
+  "79a09d6ca6e8a443": 1797908610.2832816,
   "7a160c0c69dde9df": 1796945454.2045233,
   "7a451d2864395f21": 1797175855.981526,
   "7a499e4826ac784f": 1797170538.288889,
@@ -11732,6 +11761,7 @@
   "9ee0e8da5005ef34": 1797849084.7485263,
   "9ee12e346d08bb98": 1797359547.873646,
   "9efc7e2451ef8dc5": 1797213727.2085056,
+  "9f097799e2579de3": 1797908604.8170426,
   "9f13721b35dfde10": 1797406298.7628877,
   "9f3770653d109866": 1797487289.1348987,
   "9f3dcad964d22986": 1797031855.0509648,
@@ -13735,7 +13765,7 @@
    "VGC": 1
   },
   "sources": {
-   "/Film": 5,
+   "/Film": 7,
    "Blabbermouth": 3,
    "Bloomberg": 9,
    "DOU": 2,
@@ -13770,7 +13800,7 @@
   "translators": {
    "DeepL": 16,
    "gemini-flash-latest": 6,
-   "gemini-flash-lite-latest": 38,
+   "gemini-flash-lite-latest": 40,
    "gemma-4-26b-a4b-it": 28,
    "gemma-4-31b-it": 29
   },
@@ -16396,10 +16426,6 @@
  ],
  "titles": [
   [
-   1797735745.9411116,
-   "Kendrick Lamar & Dave Free Exit Long-Delayed Film From South Park Creators"
-  ],
-  [
    1797735824.8569152,
    "Pokémon Free-To-Play Game Officially Shutting Down in 2027"
   ],
@@ -17122,13 +17148,17 @@
   [
    1797907526.2118435,
    "The Half-Life 3 subreddit has gone feral"
+  ],
+  [
+   1797908604.8170443,
+   "Heated Rivalry Star Connor Storrie's Sci-Fi Flop Is One Of HBO Max's Biggest Streaming Hits"
+  ],
+  [
+   1797908610.2832832,
+   "Dune: Part Three's Chani Book Changes Explained By Director Denis Villeneuve"
   ]
  ],
  "titles_uk": [
-  [
-   1797735745.9411123,
-   "Кендрік Ламар та Дейв Фрі залишили проєкт фільму Whitney Springs від творців South Park"
-  ],
   [
    1797735824.8569162,
    "Pokémon Unite закриється у 2027 році"
@@ -17852,6 +17882,14 @@
   [
    1797907526.2118442,
    "Сабреддіт Half-Life 3 перетворився на оселю для мемів та теорій"
+  ],
+  [
+   1797908604.8170452,
+   "Флопнув у кіно, але злітає на HBO Max: науково-фантастичний фільм зіркою Heated Rivalry"
+  ],
+  [
+   1797908610.283284,
+   "Дені Вільнев пояснив зміни сюжету та персонажки Chani у Dune: Part Three"
   ]
  ],
  "ukrainian": {
