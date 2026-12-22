@@ -1,21 +1,15 @@
 {
  "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
    "sent": 0,
-   "since": 1797973316.25459
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1797973293.075458
+   "since": 1797975082.2432575
   }
  },
  "daily_digest_date": "2026-12-22",
  "freebies": {
-  "last_check": 1797967966.1889453,
+  "last_check": 1797975126.6788697,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -61,7 +55,7 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 20:32 UTC",
+  "at": "2026-12-22 21:32 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
@@ -9278,7 +9272,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Флоренс П&#x27;ю встановила рекорд касових зборів завдяки Avengers та Dune</b>\n\nЗавдяки ролям у Avengers: Doomsday та Dune: Part Three, Флоренс П&#x27;ю встановила рекорд касових зборів, який буде дуже важко побити\n\n🔗 <a href=\"https://www.slashfilm.com/2353400/florence-pugh-box-office-record-avengers-dune/\">/Film</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2353400/florence-pugh-box-office-record-avengers-dune/",
     "orig": "Florence Pugh Owns An Incredible Box Office Record Thanks To Avengers And Dune"
@@ -10151,6 +10144,20 @@
     "link": "https://mezha.ua/news/pidlitok-stvoriv-za-dopomogoyu-shi-darknet-platformu-dlya-torgivli-narkotikami-318523/",
     "orig": "У Німеччині викрили підлітка, який за допомогою ШІ створив даркнет-платформу для продажу наркотиків"
    }
+  ],
+  [
+   1797975116.8121443,
+   9550,
+   "🤖",
+   "Amazon відкрила свій каталог товарів для ШІ-асистента Instinct",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Amazon відкрила свій каталог товарів для ШІ-асистента Instinct</b>\n\nШІ-асистент Instinct інтегрував сервіс Alexa for Shopping від Amazon для рекомендацій товарів у iMessage та RCS. Бот враховує бюджет і попередні діалоги, проте додає і платну рекламу. Купити товар безпосередньо в чаті не можна: для оформлення замовлення користувача перенаправляють на сайт або в застосунок Amazon.\n\n🔗 <a href=\"https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/\">The Decoder</a> · #ШІ #Amazon",
+    "kind": "photo",
+    "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+    "orig": "Amazon opens its product catalog to AI assistant Instinct"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10187,7 +10194,8 @@
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797928310.1295877,
    1797967953.421488,
-   1797967957.7491076
+   1797967957.7491076,
+   1797975116.8123696
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10779,7 +10787,6 @@
   "2e0158f9858cb00f": 1797678090.3140757,
   "2e2518f42c467b62": 1797078685.4070423,
   "2e430fa87e8f6601": 1797742973.4406166,
-  "2e530bfc6283f2b2": 1796765455.1464887,
   "2e5ebf33d4291bac": 1797231744.9620526,
   "2e648df20b4ffa34": 1796835696.1958175,
   "2e785fd10fb07289": 1797669154.3762064,
@@ -11548,6 +11555,7 @@
   "8da071f66be4e62a": 1797780657.637367,
   "8daaaf030bac1098": 1797379759.3570542,
   "8e09a265176d5933": 1797948087.371758,
+  "8e0ef746a2c0834d": 1797975060.95448,
   "8e290cb313e91c86": 1797528682.914223,
   "8e397953e3b4a22b": 1797535860.0579023,
   "8e64409f361732f4": 1797934095.4498205,
@@ -12335,6 +12343,7 @@
   "edf57f1b6fa40250": 1797876163.9479141,
   "edfd5c7ddd2958ef": 1797696245.3120103,
   "ee00a44b2f63e25b": 1796965253.911149,
+  "ee0747f1bf46c3ce": 1797975116.8123212,
   "ee34fdd178f4a319": 1797219059.1907911,
   "ee77207b77d28b93": 1797292883.7850354,
   "ee9515056c542c77": 1797680262.0487595,
@@ -12410,7 +12419,6 @@
   "f64190dec4d253ab": 1797907472.0422986,
   "f64338f3162e9b68": 1797382931.5135744,
   "f64e4888740408cd": 1797365083.698323,
-  "f6537be6e0b0dbd6": 1796763735.0205705,
   "f654ed5728d1778c": 1797381318.8016768,
   "f661906c7a21c224": 1797534139.2102127,
   "f668f4e3fc1323e6": 1796817693.1165204,
@@ -12455,7 +12463,6 @@
   "fbbe5e09eeca117a": 1797631259.211904,
   "fbc8afe49510906b": 1797867082.4836504,
   "fbed2b0dd7c01140": 1797770110.8967576,
-  "fbf5f595872085c1": 1796765455.1464887,
   "fbfa2643991f6d16": 1797912408.9873228,
   "fc0616a0b989fe11": 1797255066.3152332,
   "fc105bbed308ce37": 1797661983.2400618,
@@ -12931,7 +12938,7 @@
   ],
   "artists_checked": 1797960765.7805955,
   "blocked_until": 1797959003.0263374,
-  "cursor": 258,
+  "cursor": 268,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13695,7 +13702,7 @@
    "Insider Gaming": 5,
    "Loudwire": 2,
    "Metal Hammer (Louder)": 2,
-   "Polygon": 15,
+   "Polygon": 16,
    "The Decoder": 3,
    "VGC": 1,
    "Variety": 3
@@ -13732,14 +13739,14 @@
    "Polygon": 10,
    "Rock Paper Shotgun": 1,
    "Stereogum": 1,
-   "The Decoder": 6,
+   "The Decoder": 7,
    "ThePRP": 1,
    "VGC": 4,
    "Variety": 11
   },
   "translators": {
    "DeepL": 24,
-   "gemini-flash-latest": 10,
+   "gemini-flash-latest": 11,
    "gemini-flash-lite-latest": 57,
    "gemma-4-26b-a4b-it": 39,
    "gemma-4-31b-it": 47
@@ -16390,10 +16397,6 @@
  ],
  "titles": [
   [
-   1797802326.6402621,
-   "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done"
-  ],
-  [
    1797802328.5630782,
    "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження"
   ],
@@ -17180,13 +17183,13 @@
   [
    1797973317.100544,
    "У Німеччині викрили підлітка, який за допомогою ШІ створив даркнет-платформу для продажу наркотиків"
+  ],
+  [
+   1797975116.812323,
+   "Amazon opens its product catalog to AI assistant Instinct"
   ]
  ],
  "titles_uk": [
-  [
-   1797802326.6402628,
-   "Професор Ніл Лоуренс: ШІ вже перевершує людей в абстрактному мисленні"
-  ],
   [
    1797802328.5630789,
    "42% перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie – дослідження"
@@ -17974,6 +17977,10 @@
   [
    1797973317.100545,
    "У Німеччині викрили підлітка, який за допомогою ШІ створив даркнет-платформу для продажу наркотиків"
+  ],
+  [
+   1797975116.812324,
+   "Amazon відкрила свій каталог товарів для ШІ-асистента Instinct"
   ]
  ],
  "ukrainian": {
@@ -20567,7 +20574,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797971576.9503214,
+  "last_check": 1797975126.2274816,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
