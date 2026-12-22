@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797953510.5975227
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797953488.94365
+  }
+ },
  "daily_digest_date": "2026-12-21",
  "freebies": {
-  "last_check": 1797944789.4145427,
+  "last_check": 1797953565.3783414,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -47,11 +60,10 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 14:31 UTC",
+  "at": "2026-12-22 15:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
@@ -59,32 +71,6 @@
   ]
  },
  "post_log": [
-  [
-   1797260545.4921935,
-   8741,
-   "🎮",
-   "Ігровий рушій на базі ШІ Immens отримав інвестиції та показав перший трейлер",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
-    "orig": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer"
-   }
-  ],
-  [
-   1797260549.4145036,
-   8742,
-   "🎬",
-   "Агентство CAA підписало контракт із авторами подкасту Pour Minds",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/caa-signs-drea-nicole-lex-p-pour-minds-podcast-1237249370/",
-    "orig": "CAA Signs ‘Pour Minds’ Podcasters Drea Nicole & Lex P"
-   }
-  ],
   [
    1797262388.261492,
    8743,
@@ -9320,7 +9306,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Брітні Спірс заступилася за Джастіна Тімберлейка та назвала свої мемуари бізнес-рішенням</b>\n\nБрітні Спірс закликала припинити хейтити Джастіна Тімберлейка після виходу документального серіалу Timberlake на Apple TV. Спірс заявила, що написала мемуари The Woman in Me з бізнес-цілей і не хотіла принизити колишнього партнера, зокрема в темі їхнього спільного переривання вагітності.\n\n🔗 <a href=\"https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/\">Variety</a> · #кіно_і_серіали #BritneySpears #JustinTimberlake",
     "kind": "photo",
     "link": "https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/",
     "orig": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’"
@@ -9334,7 +9319,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Проблеми з виробництвом зіпсували Avengers: Doomsday</b>\n\nЗа даними Vulture, Avengers: Doomsday знімали без готового сценарію, покладаючись на грубі начерки та окремі сцени. Актори часто працювали на зеленому фоні, не знаючи, з ким взаємодіють у кадрі. Це призвело до хаотичного сюжету та невдоволення частини акторського складу.\n\n🔗 <a href=\"https://www.slashfilm.com/2353554/avengers-doomsday-troubled-production-explained/\">/Film</a> · #кіно_і_серіали #AvengersDoomsday #Marvel",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2353554/avengers-doomsday-troubled-production-explained/",
     "orig": "Avengers: Doomsday's Troubled Production Is To Blame For The Movie's Problems, Report Claims"
@@ -10195,6 +10179,34 @@
     "link": "https://mezha.ua/news/first-official-trailer-of-the-legend-of-zelda-movie-318513/",
     "orig": "\"Велике зло піднімається з глибини\": вийшов трейлер \"Легенда про Зельду\" / The Legend of Zelda"
    }
+  ],
+  [
+   1797953552.616477,
+   9528,
+   "🤖",
+   "Wedbush бачить потенціал для зростання акцій Anthropic",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Wedbush бачить потенціал для зростання акцій Anthropic</b>\n\nAnthropic випустила дві нові моделі ШІ для вирішення складних бізнес-завдань за ціною попередніх версій. Аналітик Wedbush Ігал Аруніан вважає, що ці моделі здатні стимулювати зростання доходів компанії.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video\">Bloomberg</a> · #ШІ #Anthropic",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
+    "orig": "Wedbush Sees Long-Term Opportunity for Anthropic Shares"
+   }
+  ],
+  [
+   1797953556.1303194,
+   9529,
+   "🎮",
+   "Якою могла бути нова Mass Effect: з'явилися кадри ігроладу скасованої гри",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎮 <b>Якою могла бути нова <a href=\"https://store.steampowered.com/app/1328670/\">Mass Effect</a>: з&#x27;явилися кадри ігроладу скасованої гри</b>\n🕹 <a href=\"https://store.steampowered.com/app/1328670/\">Mass Effect™ Legendary Edition</a> — 149,00₴ (−90%)\n\nУ мережі з’явилися перші ігрові кадри Mass Effect: Universe — наступної частини серії, яку скасували разом із закриттям BioWare. Їх опублікував колишній старший аніматор студії Чарльз Айкей.\n\n🔗 <a href=\"https://itc.ua/ua/novini/mass-effect-universe-vytik-heympleyu/\">ITC.ua</a> · #ігри",
+    "kind": "photo",
+    "link": "https://itc.ua/ua/novini/mass-effect-universe-vytik-heympleyu/",
+    "orig": "Якою могла бути нова Mass Effect: з'явилися кадри ігроладу скасованої гри"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10202,12 +10214,11 @@
    1797580923.768537
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797854504.0904865,
-   1797865313.1175919,
    1797869026.994989,
    1797870735.4753823,
    1797872537.350441,
-   1797883406.6942954
+   1797883406.6942954,
+   1797953552.616705
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797870686.8013268
@@ -10269,10 +10280,7 @@
    1796618000.575837
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
-   1797836474.6391046,
-   1797847289.859242,
-   1797856311.7565534,
-   1797861677.0329907
+   1797953556.130546
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1797898014.1349797,
@@ -10625,6 +10633,7 @@
   "1722d168d0df73ee": 1797809537.6649451,
   "1725795071cb7966": 1797006678.2466784,
   "1729444f7fc1bcf4": 1796866344.1715214,
+  "173caa84916ba1bb": 1797953552.616655,
   "174956e87be22175": 1797096706.7174797,
   "17946cbb92da873d": 1797863495.815652,
   "17a9e462a02de435": 1797793278.5145724,
@@ -10828,7 +10837,6 @@
   "2e648df20b4ffa34": 1796835696.1958175,
   "2e785fd10fb07289": 1797669154.3762064,
   "2e9740433e142636": 1797872480.3588767,
-  "2eaf74921069f006": 1796743879.6356559,
   "2ec3adc7607cf929": 1797400857.2542374,
   "2ec4a68247394282": 1797352254.3390694,
   "2ecb26061cec1417": 1797734034.3244379,
@@ -10878,7 +10886,6 @@
   "3429c7218e4f7d01": 1797930351.9923856,
   "3437be1081262c18": 1796959972.5542958,
   "343cdee777b48844": 1796871657.748161,
-  "345be81931129508": 1796743867.5506344,
   "3471c403b3123dd4": 1797010263.7766643,
   "34c4465bc20aa1a3": 1797255066.3152332,
   "34df04f4eaad904a": 1796833858.5035892,
@@ -11284,7 +11291,6 @@
   "65ef5b3bc59e0b17": 1797048260.928931,
   "65f0fa004b80bfb8": 1796925722.6654506,
   "660d1bc95831a64d": 1796812383.5452957,
-  "666779e4f744bdb5": 1796742291.642426,
   "6689246954e1c71f": 1797870685.9409544,
   "66b46d3b2b6c41c2": 1796859139.1198902,
   "66ef82ed526f8cef": 1797931980.8285465,
@@ -11369,6 +11375,7 @@
   "717941a36b3c03fb": 1796977880.519839,
   "719b10b42a8ad29b": 1797166986.528655,
   "71fe235e0e985f34": 1797606061.8095613,
+  "721117265a7280c0": 1797953556.1304977,
   "72119adf5873845e": 1797715736.2376833,
   "721e56f26ba06472": 1797890707.7264895,
   "727e84010313d396": 1796873511.716292,
@@ -12224,7 +12231,6 @@
   "d8f64fc5f4582e1c": 1796805384.296118,
   "d91ddc857471390a": 1797251525.9185941,
   "d927c41de7dd7e02": 1797019256.6029534,
-  "d942c420ebfdb4a4": 1796743879.6363156,
   "d95810ec9a62a13e": 1796754674.4385083,
   "d98d2f1bd613eeb5": 1797530288.3620083,
   "d9a650738e32ea43": 1797838396.8441794,
@@ -12396,7 +12402,6 @@
   "ed3effdb6d3b001c": 1797544855.0185785,
   "ed55b4e193ab97aa": 1796792623.624676,
   "ed5c5108c2871255": 1796956372.1364179,
-  "ed96181f836aacff": 1796742165.909067,
   "edacf34cb7c08d1f": 1796823187.6515238,
   "edca8340f067f785": 1797170532.1638722,
   "edf57f1b6fa40250": 1797876163.9479141,
@@ -13766,7 +13771,7 @@
   "sources": {
    "/Film": 8,
    "Blabbermouth": 4,
-   "Bloomberg": 9,
+   "Bloomberg": 10,
    "DOU": 2,
    "DOU Gamedev": 2,
    "Deadline": 26,
@@ -13779,7 +13784,7 @@
    "GitHub Trending": 14,
    "Hugging Face": 2,
    "IGN": 1,
-   "ITC.ua": 12,
+   "ITC.ua": 13,
    "IndieWire": 2,
    "Insider Gaming": 5,
    "Kerrang!": 2,
@@ -13803,7 +13808,7 @@
    "DeepL": 24,
    "gemini-flash-latest": 8,
    "gemini-flash-lite-latest": 53,
-   "gemma-4-26b-a4b-it": 37,
+   "gemma-4-26b-a4b-it": 38,
    "gemma-4-31b-it": 46
   },
   "week": "2026-W52"
@@ -14318,26 +14323,6 @@
    1339790,
    "Battleground",
    1795690883.7033238
-  ],
-  "q:bc game": [
-   0,
-   "",
-   1797780688.7700124
-  ],
-  "q:bc game score": [
-   0,
-   "",
-   1797780688.2760293
-  ],
-  "q:bc game score lan": [
-   0,
-   "",
-   1797780687.6591396
-  ],
-  "q:bc game score lan win": [
-   0,
-   "",
-   1797780687.1572
   ],
   "q:besiege together": [
    3352490,
@@ -14959,16 +14944,6 @@
    "God of War",
    1795505490.4884477
   ],
-  "q:godhunt dota": [
-   0,
-   "",
-   1797780681.575502
-  ],
-  "q:godhunt dota 2": [
-   0,
-   "",
-   1797780680.8541727
-  ],
   "q:godot engine": [
    404790,
    "Godot Engine",
@@ -15253,16 +15228,6 @@
    1604180,
    "Laika",
    1796734883.030866
-  ],
-  "q:lan": [
-   0,
-   "",
-   1797780690.8652217
-  ],
-  "q:lan win": [
-   0,
-   "",
-   1797780690.3317187
   ],
   "q:lance": [
    0,
@@ -15823,16 +15788,6 @@
    0,
    "",
    1797818621.3118618
-  ],
-  "q:score lan": [
-   0,
-   "",
-   1797780689.7633486
-  ],
-  "q:score lan win": [
-   0,
-   "",
-   1797780689.277242
   ],
   "q:senua": [
    3676410,
@@ -16412,7 +16367,6 @@
  },
  "tag_hints": {
   "Mezha": [
-   "arc",
    "fire point",
    "gripen",
    "nasa",
@@ -16420,21 +16374,20 @@
    "playstation 5",
    "saab",
    "saab jas 39 gripen",
+   "skyranger",
+   "spotify",
    "telegram",
-   "the browser company",
    "the legend of zelda",
    "windows 11",
    "xbox",
    "авіація",
    "балістика",
-   "бпла",
-   "браузери",
    "винищувачі",
    "військова техніка",
-   "генштаб",
-   "дронопорт",
+   "дрони",
    "залужний",
    "космос",
+   "крилаті ракети",
    "кіно",
    "легенда про зельду",
    "літаки",
@@ -16444,15 +16397,17 @@
    "оборонка",
    "озброєння",
    "павєл дуров",
+   "ппо",
    "ракетні удари",
    "рсзв",
    "сили оборони",
    "софт",
+   "стримінгові сервіси",
    "технології",
-   "ударні безпілотники",
    "україна",
    "українська зброя",
    "харків",
+   "швейцарія",
    "ігри"
   ]
  },
@@ -16460,10 +16415,6 @@
   1797917592.8146324
  ],
  "titles": [
-  [
-   1797780684.9962964,
-   "GodHunt: У Dota 2 більше не платитимуть великі зарплати просто за перебування в команді"
-  ],
   [
    1797780770.9251795,
    "s1mple’s BC.Game Score LAN Win at eXTREMESLAND"
@@ -17203,13 +17154,17 @@
   [
    1797951692.473714,
    "\"Велике зло піднімається з глибини\": вийшов трейлер \"Легенда про Зельду\" / The Legend of Zelda"
+  ],
+  [
+   1797953552.6166575,
+   "Wedbush Sees Long-Term Opportunity for Anthropic Shares"
+  ],
+  [
+   1797953556.1304998,
+   "Якою могла бути нова Mass Effect: з'явилися кадри ігроладу скасованої гри"
   ]
  ],
  "titles_uk": [
-  [
-   1797780684.9962971,
-   "GodHunt: У Dota 2 більше не платитимуть великі зарплати просто за перебування в команді"
-  ],
   [
    1797780770.9251804,
    "BC.Game із s1mple перемогла на LAN-турнірі ZOWIE eXTREMESLAND"
@@ -17949,6 +17904,14 @@
   [
    1797951692.4737153,
    "\"Велике зло піднімається з глибини\": вийшов трейлер \"Легенда про Зельду\" / The Legend of Zelda"
+  ],
+  [
+   1797953552.6166582,
+   "Wedbush бачить потенціал для зростання акцій Anthropic"
+  ],
+  [
+   1797953556.1305006,
+   "Якою могла бути нова Mass Effect: з'явилися кадри ігроладу скасованої гри"
   ]
  ],
  "ukrainian": {
@@ -20542,7 +20505,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797948411.3117986,
+  "last_check": 1797953564.9736605,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
