@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1797971480.6545959
+  }
+ },
  "daily_digest_date": "2026-12-22",
  "freebies": {
   "last_check": 1797967966.1889453,
@@ -48,70 +55,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 19:32 UTC",
+  "at": "2026-12-22 20:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797276897.5694175,
-   8765,
-   "🤖",
-   "Дослідник обійшов захист HDMI без зламу та продемонстрував захоплення відео з Netflix у 4K",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/doslidniy-obiyshov-zahist-hdmi-hdcp-318245/",
-    "orig": "Дослідник обійшов захист HDMI без зламу та продемонстрував захоплення відео з Netflix у 4K"
-   }
-  ],
-  [
-   1797276936.362632,
-   8766,
-   "🤖",
-   "Apple відклала на невизначений термін суперечливі ШІ-функції для Apple Watch",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
-    "orig": "Apple Delays Controversial Watch AI Listening Features Indefinitely"
-   }
-  ],
-  [
-   1797278495.1570232,
-   8767,
-   "🤖",
-   "Вчені розробляють ШІ-чип, який дозволить дронам думати самостійно",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/vcheni-rozroblyayut-shi-chyp-yakyj-dozvolyt-dronam-dumaty-samostijno/",
-    "orig": "Вчені розробляють ШІ-чип, який дозволить дронам думати самостійно"
-   }
-  ],
-  [
-   1797278497.242339,
-   8768,
-   "🤖",
-   "Через бум ШІ утримувати Wikipedia стало втричі дорожче",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/wikimedia-foundation-spendings-tripled-in-the-last-year-318227/",
-    "orig": "Через бум ШІ утримувати Wikipedia стало втричі дорожче"
-   }
-  ],
   [
    1797285733.4324331,
    8769,
@@ -9292,7 +9246,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Майк Крогер з Nickelback розповів про свої музичні смаки</b>\n\nБасист Nickelback Майк Крогер поділився списком улюблених виконавців, серед яких Slayer, Deftones, Pink Floyd та The Beatles. Музикант також зазначив, що найбільше пишається альбомом Nickelback The State через високий рівень співпраці в гурті під час його створення.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/surprising-musical-taste-nickelback-mike-kroeger\">Metal Hammer (Louder)</a> · #музика #Nickelback",
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/surprising-musical-taste-nickelback-mike-kroeger",
     "orig": "The surprising musical taste of Nickelback's Mike Kroeger"
@@ -10165,6 +10118,20 @@
     "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
     "orig": "Anthropic says AI agents now handle roughly half of its AI research work"
    }
+  ],
+  [
+   1797971567.6470525,
+   9548,
+   "🤖",
+   "Спецслужби США передають розвіддані OpenAI та Anthropic для протистояння Китаю",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Спецслужби США передають розвіддані OpenAI та Anthropic для протистояння Китаю</b>\n\nАмериканські спецслужби почали ділитися розвідувальними даними з OpenAI, Anthropic PBC та іншими провідними розробниками ШІ. Це має надати їм перевагу над конкурентами з Китаю. Така співпраця випробовує на міцність давні урядові обмеження щодо передачі секретної інформації приватному сектору.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china\">Bloomberg</a> · #ШІ #OpenAI #Anthropic",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+    "orig": "US Spy Agencies Share Intel With Top AI Firms In Race With China"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10172,12 +10139,12 @@
    1797960751.2181106
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797883406.6942954,
    1797953552.616705,
    1797958889.7995772,
    1797960748.6770775,
    1797966295.324798,
-   1797967626.7972975
+   1797967626.7972975,
+   1797971567.6473122
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797964282.8229628
@@ -10608,6 +10575,7 @@
   "192c035c02c9a833": 1797915915.235981,
   "1936484a24f4250d": 1797372197.8911483,
   "194ec7c18d00bee5": 1796770874.2768822,
+  "19603a7944779ef8": 1797971485.095386,
   "198868e385b54c84": 1796950928.9154732,
   "19a9acc75e16c422": 1797420910.6078596,
   "19adc12aa3ba9af9": 1796947254.791791,
@@ -11710,6 +11678,7 @@
   "9cb1df0c7421d94f": 1797127557.1736753,
   "9cc9a4bad4736277": 1797685563.2672255,
   "9ccceed5e16e7ccb": 1796970681.7986414,
+  "9ce91c9b245a393d": 1797971567.6472373,
   "9d110a9f87ec3ca0": 1796922234.1627283,
   "9d1a8cb783300f84": 1796895090.7679994,
   "9d1af512e0aa93bf": 1797813339.2534866,
@@ -11757,7 +11726,6 @@
   "a30b1332a63b6f50": 1797073257.7935073,
   "a32acab29ef1e5a7": 1797616860.3689327,
   "a351e3cc58175dbc": 1797318230.815631,
-  "a35b0153c9de0ba3": 1796761853.6855972,
   "a37a49873ad82db3": 1797570140.6601038,
   "a3976d0bf313c4c0": 1796913212.5038702,
   "a39c4ce0af8a7a28": 1797554048.283375,
@@ -11928,7 +11896,6 @@
   "b5be8c8d1b786c08": 1796828458.2609634,
   "b5d7f0fc7972f962": 1797204927.5352552,
   "b5eded7e43135439": 1797589887.3657193,
-  "b615716f3bb2674f": 1796760148.9126072,
   "b6168172645df27b": 1797861657.2993312,
   "b61eb6ae6b990970": 1797307276.03006,
   "b6363a0391ad767b": 1797273180.4644456,
@@ -12002,7 +11969,6 @@
   "bf197119616b9aeb": 1797651406.6792672,
   "bf26d317935ee3c1": 1797481950.021408,
   "bf2971c94afe5dfc": 1797091256.4124258,
-  "bf33acc97bbea1d6": 1796760151.3356295,
   "bf594cf602378a80": 1797384959.0705404,
   "bf6d7345d29d3c49": 1797500175.9537835,
   "bf86ea87325ca3c5": 1797402654.5405173,
@@ -12214,7 +12180,6 @@
   "dcbbe7aa4a994ba0": 1797338202.2878618,
   "dcbd000d9e2d1861": 1797660167.6117098,
   "dcdef2f6d0ff4d84": 1797240654.0736055,
-  "dcebaa73e10eebc1": 1796761853.6855972,
   "dd219ead61639052": 1797424371.3358612,
   "dd3f69a46b57d4ef": 1796942157.2007916,
   "dd69effbc60b9936": 1797345205.917391,
@@ -12950,7 +12915,7 @@
   ],
   "artists_checked": 1797960765.7805955,
   "blocked_until": 1797959003.0263374,
-  "cursor": 238,
+  "cursor": 248,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13723,7 +13688,7 @@
    "/Film": 8,
    "AIN.ua": 1,
    "Blabbermouth": 4,
-   "Bloomberg": 14,
+   "Bloomberg": 15,
    "DOU": 3,
    "DOU Gamedev": 2,
    "Deadline": 26,
@@ -13758,7 +13723,7 @@
   },
   "translators": {
    "DeepL": 24,
-   "gemini-flash-latest": 9,
+   "gemini-flash-latest": 10,
    "gemini-flash-lite-latest": 57,
    "gemma-4-26b-a4b-it": 39,
    "gemma-4-31b-it": 47
@@ -17191,6 +17156,10 @@
   [
    1797967957.7490656,
    "Anthropic says AI agents now handle roughly half of its AI research work"
+  ],
+  [
+   1797971567.6472394,
+   "US Spy Agencies Share Intel With Top AI Firms In Race With China"
   ]
  ],
  "titles_uk": [
@@ -17977,6 +17946,10 @@
   [
    1797967957.7490668,
    "ШІ-агенти Anthropic виконуюကြt приблизно половину дослідницької роботи"
+  ],
+  [
+   1797971567.6472406,
+   "Спецслужби США передають розвіддані OpenAI та Anthropic для протистояння Китаю"
   ]
  ],
  "ukrainian": {
@@ -20570,7 +20543,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797967966.0955267,
+  "last_check": 1797971576.9503214,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
