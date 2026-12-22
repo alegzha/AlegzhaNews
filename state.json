@@ -1,6 +1,13 @@
 {
- "alerts": {},
- "daily_digest_date": "2026-12-21",
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797966098.9802754
+  }
+ },
+ "daily_digest_date": "2026-12-22",
  "freebies": {
   "last_check": 1797960760.78835,
   "seen": {
@@ -48,69 +55,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 17:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-22 19:07 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797273114.8093333,
-   8758,
-   "💾",
-   "Oracle готується до фінансового звіту з фокусом на проєктах дата-центрів",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-to-report-with-focus-on-data-center-delivery-video",
-    "orig": "Oracle to Report With Focus on Data Center Delivery"
-   }
-  ],
-  [
-   1797273180.4642062,
-   8759,
-   "🤖",
-   "ByteDance представила Seed3D 3.0 для генерації 3D-об'єктів із 8K-текстурами",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-    "orig": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures"
-   }
-  ],
-  [
-   1797273214.1953363,
-   8760,
-   "💾",
-   "OpenAI Cookbook містить приклади коду та посібники для роботи з API",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/openai/openai-cookbook",
-    "orig": "openai/openai-cookbook"
-   }
-  ],
-  [
-   1797274952.4520807,
-   8761,
-   "💾",
-   "Утиліта scrcpy для керування Android з комп'ютера",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/Genymobile/scrcpy",
-    "orig": "Genymobile/scrcpy"
-   }
-  ],
   [
    1797276673.1558073,
    8762,
@@ -9304,7 +9259,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Дені Вільнев пояснив зміни сюжету та персонажки Chani у Dune: Part Three</b>\n\nРежисер Дені Вільнев розповів про творчі зміни у фільмі Dune: Part Three порівняно з книгою Dune Messiah Френка Герберта. У кіноверсії Chani очолює партизанську кампанію проти режиму Paul Atreides разом з їхніми дітьми, тоді як у книзі її роль була значно менш активною.\n\n🔗 <a href=\"https://www.slashfilm.com/2352368/dune-part-three-chani-book-changed-explained-director-denis-villeneuve/\">/Film</a> · #кіно_і_серіали #Dune",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2352368/dune-part-three-chani-book-changed-explained-director-denis-villeneuve/",
     "orig": "Dune: Part Three's Chani Book Changes Explained By Director Denis Villeneuve"
@@ -9318,7 +9272,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>«Наступного року розпочнеться шлях до втілення майбутнього Destiny в реальність», — заявляє керівник відділу продуктів компанії Bungie, який також досить оптимістично налаштований щодо <a href=\"https://store.steampowered.com/app/3065800/\">Marathon</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/3065800/\">Marathon</a> — 574,00₴ (−50%)\n\nДжош Дін визнав розчарування фанатів Destiny виправданим, проте завершує рік на позитиві\n\n🔗 <a href=\"https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/\">PC Gamer</a> · #ігри",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
     "orig": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too"
@@ -10173,6 +10126,34 @@
     "link": "https://dou.ua/lenta/interviews/dmytro-voloshyn-preply-interview/",
     "orig": "«У нас інженери дійсно перестали писати код»: CTO Preply Дмитро Волошин про найм, вплив ШІ на розробку та плани компанії на 2027 рік"
    }
+  ],
+  [
+   1797966104.2879457,
+   9542,
+   "🤖",
+   "«Я вас підвів»: Дженсен Хуанг звернувся до співробітників NVIDIA",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>«Я вас підвів»: Дженсен Хуанг звернувся до співробітників NVIDIA</b>\n\nГендиректор NVIDIA Дженсен Хуанг перепросив у співробітників компанії й пообіцяв заново заслужити їхню довіру. Відповідний лист під назвою I’m all in («Я повністю з вами») він розіслав команді 21 грудня 2026 року.\n\n🔗 <a href=\"https://itc.ua/ua/novini/ya-vas-pidviv-dzhensen-huang-zvernuvsya-do-spivrobitnykiv-nvidia/\">ITC.ua</a> · #ШІ",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/ya-vas-pidviv-dzhensen-huang-zvernuvsya-do-spivrobitnykiv-nvidia/",
+    "orig": "«Я вас підвів»: Дженсен Хуанг звернувся до співробітників NVIDIA"
+   }
+  ],
+  [
+   1797966295.3246014,
+   9543,
+   "🤖",
+   "Акції Anthropic падають на тлі загального охолодження інтересу до ШІ",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Акції Anthropic падають на тлі загального охолодження інтересу до ШІ</b>\n\nАкції Anthropic PBC різко впали у вівторок на тлі триваючого розпродажу після нещодавнього стрибка перед входженням до індексу Nasdaq 100\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit\">Bloomberg</a> · #ШІ",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
+    "orig": "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10183,7 +10164,8 @@
    1797883406.6942954,
    1797953552.616705,
    1797958889.7995772,
-   1797960748.6770775
+   1797960748.6770775,
+   1797966295.324798
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797964282.8229628
@@ -10193,10 +10175,10 @@
    1797878109.8556113
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
-   1797877904.780092,
    1797883305.3585155,
    1797922964.5748785,
-   1797957095.1238484
+   1797957095.1238484,
+   1797966104.288127
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1797874304.3953943,
@@ -10648,7 +10630,6 @@
   "1ce278a636bd0eda": 1797737726.8795636,
   "1cec9543ffb095bb": 1797440492.8385189,
   "1d1784aa48da61b9": 1797118271.3474016,
-  "1d56639393fecd64": 1796756457.833668,
   "1d749a998587fef0": 1797345259.2930884,
   "1d805a3188b8bd5a": 1797237064.9469528,
   "1d9e5cd5ec243214": 1797564739.7091873,
@@ -11045,6 +11026,7 @@
   "4d6b324ca6bacc99": 1796986862.5294974,
   "4db7d22444c703cc": 1796763660.1372802,
   "4dc8badf3e92e84c": 1797118399.1977031,
+  "4df415026bf1fb1c": 1797966104.2880948,
   "4e05881edf6e6d00": 1796799693.4950795,
   "4e10472473be9c4c": 1797870661.2096553,
   "4e4f0367dfa9b740": 1796940165.5303483,
@@ -11525,7 +11507,6 @@
   "88d35503096682a8": 1797107473.0057914,
   "89094a760f1e52c2": 1797724917.7576733,
   "891283d8a015e64b": 1796842857.8773348,
-  "8941b522a81537dc": 1796755409.1569686,
   "894ac3a12cd1ee39": 1797390085.397797,
   "8956a761f60813cf": 1797219180.2841964,
   "89606e00bf447be6": 1797289468.120148,
@@ -11614,7 +11595,6 @@
   "91f7abfb661c9d90": 1797220942.8133967,
   "922e94c19f6b94ce": 1797962461.5424569,
   "923540056507afc4": 1797291055.4126487,
-  "924adea8e22919ca": 1796756479.648114,
   "924f3e3dfd1c271a": 1797964281.921067,
   "926b9c02b60f6fbe": 1797730262.8274977,
   "927e56d5fda84f35": 1796985078.0894763,
@@ -11818,6 +11798,7 @@
   "a76a81a22324a7ff": 1797861677.0329452,
   "a797a71cd4a7d30c": 1797525100.819505,
   "a7be7d75f4f1b27b": 1797346919.963065,
+  "a7d3cee473692758": 1797966087.3558602,
   "a7e93e3842061bd9": 1797125800.3779793,
   "a81a8c730b39f485": 1797571927.7043889,
   "a853d42df38c6cff": 1797233621.6902082,
@@ -11849,6 +11830,7 @@
   "aad2a53993357484": 1797922964.574835,
   "aaea2a812d6d532f": 1796835849.3056486,
   "aafacd75d776dae2": 1797919405.1498618,
+  "ab2f8d46febe2404": 1797966295.324762,
   "ab4ad00285b4d8b3": 1797280256.918511,
   "ab52ef58976be065": 1796945673.2480135,
   "ab6bb7592aa7a978": 1797319948.5819874,
@@ -11923,7 +11905,6 @@
   "b4321d43b01d347b": 1797046398.8049529,
   "b4762a068e719704": 1796962075.7811294,
   "b49b15c09854b375": 1797931860.3506804,
-  "b4c185c26e45910e": 1796755388.4621072,
   "b4c4d88536834518": 1797418988.6605325,
   "b50c78923bee9b96": 1797040912.1663997,
   "b50d54ed754953d7": 1797564734.874555,
@@ -12091,9 +12072,7 @@
   "cb9e12a6aa3edd75": 1796758281.161226,
   "cb9e612d95b9782c": 1797883406.694252,
   "cba5f1c6e07c2c75": 1797480184.3244252,
-  "cbca74359ce40854": 1796756561.7738955,
   "cbcf87a3171fc4fc": 1797951695.918114,
-  "cbd1a88d1a9844c4": 1796755411.4760664,
   "cbd743cc939c5c5c": 1797334402.6167998,
   "cbdf08d0db56b52d": 1797451255.6620145,
   "cbe7848f7868c95a": 1797141783.1213336,
@@ -12300,7 +12279,6 @@
   "e5693805f207d28a": 1796945475.2318985,
   "e56ef79afe216956": 1796835669.3484952,
   "e59e83cbbb0ae019": 1797689172.7772174,
-  "e5aa7dc9942e3cfe": 1796754742.5697992,
   "e5d47122a5a6a2a3": 1796799695.653146,
   "e5ef46a8a6985bca": 1797336354.4190807,
   "e616f2264d352e1a": 1797960751.2180703,
@@ -12321,7 +12299,6 @@
   "e77a3ed1323fb389": 1797203039.9184299,
   "e7bfa757a11dfb9c": 1797721490.4417534,
   "e7e05a3902f2b331": 1797606061.8095613,
-  "e824939d1ce039e9": 1796755409.5842667,
   "e83a27f22b3371d9": 1797825709.872749,
   "e89429a8a69ff782": 1797789696.7141755,
   "e8b264e96b65d2be": 1797244278.519875,
@@ -12962,7 +12939,7 @@
   ],
   "artists_checked": 1797960765.7805955,
   "blocked_until": 1797959003.0263374,
-  "cursor": 198,
+  "cursor": 208,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13719,6 +13696,7 @@
   "filtered": {
    "/Film": 8,
    "AIN.ua": 1,
+   "Blabbermouth": 1,
    "Bloomberg": 10,
    "Deadline": 2,
    "IGN": 5,
@@ -13734,7 +13712,7 @@
    "/Film": 8,
    "AIN.ua": 1,
    "Blabbermouth": 4,
-   "Bloomberg": 12,
+   "Bloomberg": 13,
    "DOU": 3,
    "DOU Gamedev": 2,
    "Deadline": 26,
@@ -13747,7 +13725,7 @@
    "GitHub Trending": 14,
    "Hugging Face": 2,
    "IGN": 1,
-   "ITC.ua": 17,
+   "ITC.ua": 18,
    "IndieWire": 2,
    "Insider Gaming": 5,
    "Kerrang!": 2,
@@ -13770,7 +13748,7 @@
   "translators": {
    "DeepL": 24,
    "gemini-flash-latest": 8,
-   "gemini-flash-lite-latest": 54,
+   "gemini-flash-lite-latest": 56,
    "gemma-4-26b-a4b-it": 38,
    "gemma-4-31b-it": 47
   },
@@ -16420,18 +16398,6 @@
  ],
  "titles": [
   [
-   1797791540.7512903,
-   "Maybe your AI setup doesn't need a whole team of agents after all"
-  ],
-  [
-   1797791588.3759565,
-   "Meta turns your Muse AI chats into personalized Instagram and Facebook ads"
-  ],
-  [
-   1797793278.5145743,
-   "Keychron попередила про шкідливе ПЗ у файлах, завантажених за офіційними посиланнями компанії"
-  ],
-  [
    1797802326.6402621,
    "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done"
   ],
@@ -17190,21 +17156,17 @@
   [
    1797964282.8229191,
    "«У нас інженери дійсно перестали писати код»: CTO Preply Дмитро Волошин про найм, вплив ШІ на розробку та плани компанії на 2027 рік"
+  ],
+  [
+   1797966104.2880957,
+   "«Я вас підвів»: Дженсен Хуанг звернувся до співробітників NVIDIA"
+  ],
+  [
+   1797966295.324764,
+   "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit"
   ]
  ],
  "titles_uk": [
-  [
-   1797791540.7512932,
-   "Один оптимізований ШІ-агент може бути ефективнішим за мультиагентні системи"
-  ],
-  [
-   1797791588.375958,
-   "Meta перетворює чати з Muse AI на персоналізовану рекламу"
-  ],
-  [
-   1797793278.5145748,
-   "Keychron попередила про шкідливе ПЗ у файлах, завантажених за офіційними посиланнями компанії"
-  ],
   [
    1797802326.6402628,
    "Професор Ніл Лоуренс: ШІ вже перевершує людей в абстрактному мисленні"
@@ -17964,6 +17926,14 @@
   [
    1797964282.8229198,
    "«У нас інженери дійсно перестали писати код»: CTO Preply Дмитро Волошин про найм, вплив ШІ на розробку та плани компанії на 2027 рік"
+  ],
+  [
+   1797966104.2880964,
+   "«Я вас підвів»: Дженсен Хуанг звернувся до співробітників NVIDIA"
+  ],
+  [
+   1797966295.3247645,
+   "Акції Anthropic падають на тлі загального охолодження інтересу до ШІ"
   ]
  ],
  "ukrainian": {
