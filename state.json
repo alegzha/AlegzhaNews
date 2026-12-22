@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797919320.8048983
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1797919298.6249604
+  }
+ },
  "daily_digest_date": "2026-12-21",
  "freebies": {
-  "last_check": 1797912410.6113825,
+  "last_check": 1797919496.703582,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -47,44 +60,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 05:34 UTC",
+  "at": "2026-12-22 06:04 UTC",
   "gemini_error": "",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 2
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797226612.9861782,
-   8705,
-   "🤖",
-   "Чи переживає ШІ повторення епохи доткомів?",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/is-ai-having-its-dot-com-moment-mxmt13xx",
-    "orig": "Is AI Having Its Dot-Com Moment?"
-   }
-  ],
-  [
-   1797228212.9976058,
-   8706,
-   "🎬",
-   "Зйомки сиквела The Family Stone завершилися",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
-    "orig": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”"
-   }
-  ],
   [
    1797228306.9224656,
    8707,
@@ -9322,7 +9309,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>ШІ виграв матч у League of Legends, а бан отримав гравець</b>\n\nГравець League of Legends довірив функції Skydive від OpenAI цілий матч у матчмейкінгу й виграв його, але невдовзі отримав бан. Акаунт Hunter Carver заблокувала Riot Games за ботинг.\n\n🔗 <a href=\"https://itc.ua/ua/novini/league-of-legends-skydive-ban/\">ITC.ua</a> · #ШІ",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/league-of-legends-skydive-ban/",
     "orig": "ШІ виграв матч у League of Legends, а бан отримав гравець"
@@ -9336,7 +9322,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>Штучний інтелект допомагатиме Україні адаптувати законодавство до норм ЄС</b>\n\nМінцифри запускає в &quot;Дія.Офіс&quot; перший ШІ-сервіс для державних службовців – EU AI Tool. Він допоможе швидше знаходити відповідники в українському законодавстві, порівнювати їх із нормами ЄС та формувати таблиці відповідності для євроінтеграції України.\n\n🔗 <a href=\"https://mezha.ua/news/eu-ai-tool-in-dia-office-318475/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/eu-ai-tool-in-dia-office-318475/",
     "orig": "Штучний інтелект допомагатиме Україні адаптувати законодавство до норм ЄС"
@@ -10177,6 +10162,34 @@
     "link": "https://www.loudersound.com/music/albums/dream-theater-plan-to-release-new-album-in-september-were-thrilled-with-where-its-going",
     "orig": "Dream Theater plan to release new album in September"
    }
+  ],
+  [
+   1797919405.1497443,
+   9490,
+   "🤘",
+   "Morbikon анонсували мінітур по південно-східній частині США разом із Disenthralled",
+   "Lambgoat",
+   {
+    "also": [],
+    "caption": "🤘 <b>Morbikon анонсували мінітур по південно-східній частині США разом із Disenthralled</b>\n\nГурт Morbikon анонсував тур по південно-східній частині США, запланований на січень 2027 року. Підтримку на концертах забезпечить Disenthralled. Виступи пройдуть у таких містах, як Тампа, Маямі, Гейнсвілл, Саванна, Ролі, Атланта та Орландо.\n\n🔗 <a href=\"https://lambgoat.com/news/56460/morbikon-announce-southeast-mini-tour-with-disenthralled/\">Lambgoat</a> · #музика #Morbikon #Disenthralled",
+    "kind": "photo",
+    "link": "https://lambgoat.com/news/56460/morbikon-announce-southeast-mini-tour-with-disenthralled/",
+    "orig": "Morbikon announce Southeast mini-tour with Disenthralled"
+   }
+  ],
+  [
+   1797919487.9465108,
+   9491,
+   "🤘",
+   "Blood Moon Ritual: у Монреалі пройшов фестиваль антифашистського блек-металу",
+   "Decibel",
+   {
+    "also": [],
+    "caption": "🤘 <b>Blood Moon Ritual: у Монреалі пройшов фестиваль антифашистського блек-металу</b>\n\nУ Монреалі відбувся фестиваль Blood Moon Ritual, що об&#x27;єднує прихильників блек-металу, які відкидають ультраправі ідеології. Серед учасників виділилися локальні гурти The Listener та Ressac, які наразі записують новий повноформатний альбом.\n\n🔗 <a href=\"https://www.decibelmagazine.com/2026/12/21/festival-review-blood-moon-ritual-montreal-qc-nov-27-28-2026/\">Decibel</a> · #музика #BloodMoonRitual",
+    "kind": "photo",
+    "link": "https://www.decibelmagazine.com/2026/12/21/festival-review-blood-moon-ritual-montreal-qc-nov-27-28-2026/",
+    "orig": "Festival Review: Blood Moon Ritual, Montreal, QC (Nov 27-28, 2026)"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10347,7 +10360,7 @@
    1797469307.5808055
   ],
   "music|Decibel|https://www.decibelmagazine.com/feed/": [
-   1796263310.3303874
+   1797919487.946776
   ],
   "music|Distorted Sound|https://distortedsoundmag.com/feed/": [
    1797858140.8942766
@@ -10357,7 +10370,8 @@
    1797860206.2175367
   ],
   "music|Lambgoat|https://feeds.feedburner.com/LambgoatcomNewsHeadlines": [
-   1797915736.6870968
+   1797915736.6870968,
+   1797919405.149906
   ],
   "music|Loudwire|https://loudwire.com/feed/": [
    1797546786.1481607,
@@ -10795,7 +10809,6 @@
   "2cca6725d8d88ace": 1797406253.9025729,
   "2d09b223ae4834c1": 1797442259.8693404,
   "2d317116a3bcdb29": 1796981452.9916527,
-  "2d603abf02193bef": 1796709839.069732,
   "2d6f6e9a8d7ba3f2": 1796974783.0135605,
   "2df8df67d9e5642c": 1797427900.9340515,
   "2e0158f9858cb00f": 1797678090.3140757,
@@ -11495,7 +11508,6 @@
   "83871ede4b352935": 1797215480.690034,
   "83b1e2f199ebbbbd": 1797870735.4753325,
   "83e9eb2b493e5850": 1797595584.4487095,
-  "83f0cabda33f9746": 1796709770.4561632,
   "83f4f925c142ca59": 1797687183.6830163,
   "83ff910b02222b29": 1797903082.705269,
   "84134a858d8ab853": 1797546742.06767,
@@ -11554,7 +11566,6 @@
   "8b36fe89cbfa7669": 1796722255.952341,
   "8b41d2981bf628ec": 1797233466.0655565,
   "8b4fe0544a48463d": 1797278495.157238,
-  "8b9f647a5b767e94": 1796709708.3295145,
   "8ba1310f323bf230": 1797552054.4036844,
   "8ba86cc5f2268c89": 1796738453.929568,
   "8bec34ada2f68812": 1797089802.0750954,
@@ -11857,6 +11868,7 @@
   "aaae9a633aacd18e": 1796792555.5803566,
   "aae2e9cb3a6079a5": 1796716916.189568,
   "aaea2a812d6d532f": 1796835849.3056486,
+  "aafacd75d776dae2": 1797919405.1498618,
   "aafe96da93afb818": 1796736988.4753187,
   "ab4ad00285b4d8b3": 1797280256.918511,
   "ab52ef58976be065": 1796945673.2480135,
@@ -12181,6 +12193,7 @@
   "d69a91dcaecf3340": 1796758404.5561814,
   "d6a9e92d1c1aa474": 1796864455.938559,
   "d6aaa2ff1f4db8f2": 1796733096.8313317,
+  "d6daa9f4eec334c0": 1797919487.9467278,
   "d6eca0fa50046592": 1797069673.087889,
   "d6ece7994dac9d64": 1796913497.3465154,
   "d7185ea5b9e127b4": 1797874398.2215302,
@@ -13753,6 +13766,7 @@
    "DOU": 2,
    "DOU Gamedev": 2,
    "Deadline": 25,
+   "Decibel": 1,
    "Distorted Sound": 1,
    "Eurogamer": 2,
    "GameSpot": 1,
@@ -13764,7 +13778,7 @@
    "IndieWire": 2,
    "Insider Gaming": 4,
    "Kerrang!": 2,
-   "Lambgoat": 3,
+   "Lambgoat": 4,
    "Metal Hammer (Louder)": 8,
    "Metal Injection": 1,
    "Mezha": 8,
@@ -13783,8 +13797,8 @@
    "DeepL": 20,
    "gemini-flash-latest": 6,
    "gemini-flash-lite-latest": 44,
-   "gemma-4-26b-a4b-it": 30,
-   "gemma-4-31b-it": 35
+   "gemma-4-26b-a4b-it": 31,
+   "gemma-4-31b-it": 36
   },
   "week": "2026-W52"
  },
@@ -16384,10 +16398,6 @@
  ],
  "titles": [
   [
-   1797746481.2710695,
-   "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”"
-  ],
-  [
    1797748548.8759453,
    "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”"
   ],
@@ -17102,13 +17112,17 @@
   [
    1797917646.0982642,
    "Dream Theater plan to release new album in September"
+  ],
+  [
+   1797919405.1498642,
+   "Morbikon announce Southeast mini-tour with Disenthralled"
+  ],
+  [
+   1797919487.9467297,
+   "Festival Review: Blood Moon Ritual, Montreal, QC (Nov 27-28, 2026)"
   ]
  ],
  "titles_uk": [
-  [
-   1797746481.27107,
-   "Майкл Че розіграв Коліна Джоста під час фінального Weekend Update у SNL"
-  ],
   [
    1797748548.875946,
    "Тімоті Шаламе закликав уряд встановити запобіжники для ШІ, щоб «ми всі не померли»"
@@ -17824,6 +17838,14 @@
   [
    1797917646.0982654,
    "Dream Theater випустять новий альбом у вересні"
+  ],
+  [
+   1797919405.149865,
+   "Morbikon анонсували мінітур по південно-східній частині США разом із Disenthralled"
+  ],
+  [
+   1797919487.9467309,
+   "Blood Moon Ritual: у Монреалі пройшов фестиваль антифашистського блек-металу"
   ]
  ],
  "ukrainian": {
@@ -20417,7 +20439,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797915924.0822186,
+  "last_check": 1797919496.3017857,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
