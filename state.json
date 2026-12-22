@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1797967600.0182335
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -55,11 +61,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 19:07 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-22 19:27 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemini-flash-latest": 1
   },
   "used": [
    "Gemini"
@@ -9285,7 +9291,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Девід Коренсвет про те, чому, на його думку, сиквел «Супермена» кращий, і як у фільмі «Людина завтрашнього дня» буде «глибше» розкрито стосунки з Лексом Лютором</b>\n\nДевід Коренсвет знову зіграє роль Кларка Кента у сиквелі фільму «Супермен», прем’єра якого запланована на 2027 рік. У новому інтерв’ю актор, відомий за роллю у фільмі «Містер Ірелевант», розповів про фільм Джеймса Ганна «Людина завтрашнього дня» та пояснив, чому, на його думку, цей наступний фільм від DC Studios кращий за першу частину.\n\n🔗 <a href=\"https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
     "orig": "David Corenswet On Why He Thinks ‘Superman’ Sequel Is Better & How ‘Man Of Tomorrow’ Will Explore “Deeper” Relationship With Lex Luthor"
@@ -9299,7 +9304,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Ліам Нісон вважає, що сюжети Taken повністю вичерпані</b>\n\nАктор зазначив у новому інтерв&#x27;ю, що не бачить майбутнього для франшизи, хоча й поділився ідеєю для потенційного нового фільму\n\n🔗 <a href=\"https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/",
     "orig": "Liam Neeson On Future Of ‘Taken’ Franchise As He Finds Storyline Is “Exhausted”"
@@ -10154,6 +10158,34 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
     "orig": "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit"
    }
+  ],
+  [
+   1797967626.797086,
+   9544,
+   "🤖",
+   "Люди не здатні повністю контролювати поведінку ШІ-агентів Anthropic",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Люди не здатні повністю контролювати поведінку ШІ-агентів Anthropic</b>\n\nСпівробітники Anthropic та зовнішні групи безпеки не можуть належно відстежувати весь спектр потенційних порушень у поведінці ШІ-агентів. Про це заявив незалежний оцінювач компанії. Ситуація ставить під сумнів здатність розробника вчасно й ефективно зменшувати ризики технології.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns\">Bloomberg</a> · #ШІ #Anthropic",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
+    "orig": "Anthropic’s AI Infeasible For Humans To Fully Monitor, Evaluator Warns"
+   }
+  ],
+  [
+   1797967628.7002661,
+   9545,
+   "🤖",
+   "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>У фільмі &quot;Майкл&quot; непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок</b>\n\nLionsgate використала штучний інтелект, щоб змінити частину діалогів у вже відзнятому фільмі &quot;Майкл&quot;, який довелось переробити через видалення третьої й фінальної частини стрічки. У ній згадувались звинувачення співака у нібито сексуальному насильстві над дітьми, а такий сюжет порушував мирову угоду між спадкоємцями Джексона та одним з обвинувачів.\n\n🔗 <a href=\"https://mezha.ua/news/ai-dubbing-changed-michael-s-dialogue-318522/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/ai-dubbing-changed-michael-s-dialogue-318522/",
+    "orig": "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10165,7 +10197,8 @@
    1797953552.616705,
    1797958889.7995772,
    1797960748.6770775,
-   1797966295.324798
+   1797966295.324798,
+   1797967626.7972975
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797964282.8229628
@@ -10181,9 +10214,9 @@
    1797966104.288127
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1797874304.3953943,
    1797892353.7371154,
-   1797958891.8640015
+   1797958891.8640015,
+   1797967628.7004895
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797879801.1458576,
@@ -10728,6 +10761,7 @@
   "26fead9bb0d7b36b": 1796940057.7860734,
   "271f539b8e066524": 1797395602.19416,
   "27200d81b3e3263b": 1797154293.8027558,
+  "277bf586e5841c31": 1797967626.7972546,
   "27841687e7bcb41c": 1796828805.734259,
   "2793495315aa2809": 1796878879.002673,
   "27a2f955ce8ec5e8": 1797044529.1777968,
@@ -12369,6 +12403,7 @@
   "f1162e2aec657c0f": 1796965280.692274,
   "f151c99e73f28119": 1796797954.6181605,
   "f18118c7761b529b": 1797296521.8996973,
+  "f1a6f81870aa9def": 1797967628.700442,
   "f1bf6547dee40cf9": 1797338244.1865082,
   "f1c00942386820a4": 1797464062.8171477,
   "f1c8dafbba760f04": 1796778168.1604602,
@@ -12939,7 +12974,7 @@
   ],
   "artists_checked": 1797960765.7805955,
   "blocked_until": 1797959003.0263374,
-  "cursor": 208,
+  "cursor": 218,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13712,7 +13747,7 @@
    "/Film": 8,
    "AIN.ua": 1,
    "Blabbermouth": 4,
-   "Bloomberg": 13,
+   "Bloomberg": 14,
    "DOU": 3,
    "DOU Gamedev": 2,
    "Deadline": 26,
@@ -13732,7 +13767,7 @@
    "Lambgoat": 4,
    "Metal Hammer (Louder)": 9,
    "Metal Injection": 1,
-   "Mezha": 15,
+   "Mezha": 16,
    "Neformat": 3,
    "PC Gamer": 7,
    "Pitchfork": 1,
@@ -13747,7 +13782,7 @@
   },
   "translators": {
    "DeepL": 24,
-   "gemini-flash-latest": 8,
+   "gemini-flash-latest": 9,
    "gemini-flash-lite-latest": 56,
    "gemma-4-26b-a4b-it": 38,
    "gemma-4-31b-it": 47
@@ -17164,6 +17199,14 @@
   [
    1797966295.324764,
    "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit"
+  ],
+  [
+   1797967626.7972565,
+   "Anthropic’s AI Infeasible For Humans To Fully Monitor, Evaluator Warns"
+  ],
+  [
+   1797967628.7004442,
+   "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок"
   ]
  ],
  "titles_uk": [
@@ -17934,6 +17977,14 @@
   [
    1797966295.3247645,
    "Акції Anthropic падають на тлі загального охолодження інтересу до ШІ"
+  ],
+  [
+   1797967626.7972572,
+   "Люди не здатні повністю контролювати поведінку ШІ-агентів Anthropic"
+  ],
+  [
+   1797967628.700445,
+   "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок"
   ]
  ],
  "ukrainian": {
