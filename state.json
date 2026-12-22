@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|Polygon|https://www.polygon.com/feed/": {
+   "detail": "https://www.polygon.com/feed/ → ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\nhttps://www.polygon.com/rss/index.xml → ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "label": "Джерело «Polygon» не працює",
+   "sent": 0,
+   "since": 1797948069.19664
+  }
+ },
  "daily_digest_date": "2026-12-21",
  "freebies": {
   "last_check": 1797944789.4145427,
@@ -47,56 +54,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-22 13:35 UTC",
-  "gemini_error": "",
+  "at": "2026-12-22 14:06 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797255336.0565188,
-   8738,
-   "🎬",
-   "Продюсер Slow Horses, голова BBC Film та топменеджер Neon стануть спікерами European Film Market",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/global/european-film-market-book-market-doc-series-pitch-1236973748/",
-    "orig": "‘Slow Horses’ Producer, BBC Film Chief and Neon Executive Among Speakers at European Film Market Conference"
-   }
-  ],
-  [
-   1797256987.57441,
-   8739,
-   "🎮",
-   "Saber Interactive додасть у ремейк Star Wars: KOTOR деталі, про які фанати мріяли роками",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/star-wars-kotor-remake-interview/",
-    "orig": "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years"
-   }
-  ],
-  [
-   1797256992.0291042,
-   8740,
-   "🎬",
-   "Канадські спортсмени знімуться в шоу Kid Meets Pro від CBC",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/blue-jays-canadiens-raptors-stars-cbc-kid-meets-pro-series-1237249445/",
-    "orig": "Canadian Sports Stars Assemble For CBC Series ‘Kid Meets Pro’"
-   }
-  ],
   [
    1797260545.4921935,
    8741,
@@ -9293,7 +9262,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>New York Times розкрила деталі створення медіаімперії Девіда Еллісона</b>\n\nNew York Times опублікувала розлогий профіль Девіда Еллісона, очільника Skydance. Матеріал описує його спроби створити медіаімперію та політичні зв&#x27;язки з Дональдом Трампом задля отримання регуляторних дозволів на злиття. Також у статті згадується вплив його батька, Ларрі Еллісона.\n\n🔗 <a href=\"https://deadline.com/2026/12/david-ellison-profile-takeaways-1237255898/\">Deadline</a> · #кіно_і_серіали #Skydance",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/david-ellison-profile-takeaways-1237255898/",
     "orig": "NYT’s Sprawling David Ellison Profile: 4 Takeaways + Comcast Getting Screwed Over By The Saudis"
@@ -9307,7 +9275,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Бред Бёрд випускає Ray Gunn після 30 років розробки</b>\n\nБред Бёрд представив анімаційний детектив Ray Gunn про місто Metropia, де люди та прибульці живуть пліч-о-пліч. Сюжет зосереджений на приватному детективі Ray Gunn та його напарнику Eye-Ra, які мають захистити попзірку Venus Nova. Режисер закликає підтримувати оригінальні історії в епоху домінування блокбастерів.\n\n🔗 <a href=\"https://deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119/\">Deadline</a> · #кіно_і_серіали #RayGunn",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119/",
     "orig": "‘Ray Gunn’s Brad Bird On Supporting Original Films, The Price Of Fame & Creating Utopia"
@@ -10153,6 +10120,34 @@
     "link": "https://mezha.ua/news/arc-browser-is-officially-dead-318497/",
     "orig": "The Browser Company закрила Arc – на macOS та Windows браузер більше не працює"
    }
+  ],
+  [
+   1797948131.5448005,
+   9523,
+   "🎮",
+   "Користувач Reddit створив за $5 пристрій для ввімкнення ПК та телевізора через Steam Controller",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Користувач Reddit створив за $5 пристрій для ввімкнення ПК та телевізора через <a href=\"https://store.steampowered.com/app/4165870/\">Steam Controller</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/4165870/\">Steam Controller</a>\n\nКористувач Reddit lxk98 створив за $5 пристрій на базі плати nRF52840, що дозволяє вмикати ПК та телевізор за допомогою Steam Controller. Система працює через Home Assistant, імітуючи сигнал Bluetooth-пака. Для реалізації проєкту необхідно налаштувати Wake-on-LAN у BIOS та вимкнути Fast Startup у Windows.\n\n🔗 <a href=\"https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/\">PC Gamer</a> · #ігри #SteamController",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
+    "orig": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too"
+   }
+  ],
+  [
+   1797948401.5071197,
+   9524,
+   "🎬",
+   "Популярний бразильський серіал Netflix «Grifters» продовжено на 2-й сезон, а генеральний директор стрімінгової платформи Тед Сарандос «потрапив у пастку» акторів у рекламному відео (ЕКСКЛЮЗИВ)",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Популярний бразильський серіал Netflix «Grifters» продовжено на 2-й сезон, а генеральний директор стрімінгової платформи Тед Сарандос «потрапив у пастку» акторів у рекламному відео (ЕКСКЛЮЗИВ)</b>\n▶️ <a href=\"https://youtu.be/NLml_nQHlnQ\">Дивитися відео</a>\n\nПісля того як серіал «Grifters» набрав аж шість мільйонів переглядів за перший тиждень на Netflix — що є абсолютним рекордом для бразильського серіалу на цій платформі — великий американський стрімінговий сервіс продовжив його на другий сезон. Незабаром після світової прем’єри 9 грудня серіал стрімко піднявся на №\n\n🔗 <a href=\"https://variety.com/2026/tv/global/netflix-brazilan-hit-grifters-renewed-ted-sarandos-scammed-1236982334/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/global/netflix-brazilan-hit-grifters-renewed-ted-sarandos-scammed-1236982334/",
+    "orig": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10240,10 +10235,10 @@
    1797935239.0125782
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1797858095.2837691,
    1797869086.3969164,
    1797907526.211873,
-   1797910489.4105482
+   1797910489.4105482,
+   1797948131.545037
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1797926483.1406105
@@ -10308,7 +10303,8 @@
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1797892351.7513855,
-   1797917593.8033364
+   1797917593.8033364,
+   1797948401.5074284
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
    1797860201.8077314,
@@ -10542,7 +10538,6 @@
   "1200026809085b91": 1796772654.1680071,
   "121ddf5b02da1d3f": 1796905860.441282,
   "122614e0f9d9daac": 1797409858.9703145,
-  "1261f03c93da61bd": 1796738540.589562,
   "1281d9c28e773287": 1797021168.8267374,
   "1285d85317831abb": 1797582659.0924113,
   "1287e7b3a13d3d20": 1797523425.6143303,
@@ -10961,6 +10956,7 @@
   "44d02457c5056046": 1796933120.6244469,
   "44d77c9f8905a13e": 1796992281.5655813,
   "44f7fd9b118cdcae": 1796830254.2795079,
+  "453cf472597cf1ec": 1797948401.507309,
   "4541bab6d9308e74": 1797761081.7400923,
   "45682759e0de2a64": 1797265858.4090319,
   "45a23eb9e09084c7": 1797424284.1944067,
@@ -11529,7 +11525,6 @@
   "8b41d2981bf628ec": 1797233466.0655565,
   "8b4fe0544a48463d": 1797278495.157238,
   "8ba1310f323bf230": 1797552054.4036844,
-  "8ba86cc5f2268c89": 1796738453.929568,
   "8bec34ada2f68812": 1797089802.0750954,
   "8bfd9f2c58b444aa": 1797051689.3415964,
   "8c0d12cd650dfd50": 1796801478.234182,
@@ -11554,6 +11549,7 @@
   "8d8534e8d1f8194d": 1797028381.356972,
   "8da071f66be4e62a": 1797780657.637367,
   "8daaaf030bac1098": 1797379759.3570542,
+  "8e09a265176d5933": 1797948087.371758,
   "8e290cb313e91c86": 1797528682.914223,
   "8e397953e3b4a22b": 1797535860.0579023,
   "8e5f91549d5030ab": 1796758280.6150174,
@@ -11834,12 +11830,10 @@
   "aad2a53993357484": 1797922964.574835,
   "aaea2a812d6d532f": 1796835849.3056486,
   "aafacd75d776dae2": 1797919405.1498618,
-  "aafe96da93afb818": 1796736988.4753187,
   "ab4ad00285b4d8b3": 1797280256.918511,
   "ab52ef58976be065": 1796945673.2480135,
   "ab6bb7592aa7a978": 1797319948.5819874,
   "ab786d71b22ed5d2": 1797555847.9005628,
-  "ab95e4095edc9193": 1796738453.929568,
   "ab9bb55e037d9456": 1797262388.2617018,
   "abe806f4f08cd577": 1796745658.3245456,
   "ad0ed38a22b7ddf6": 1797944619.2560265,
@@ -11983,6 +11977,7 @@
   "bd561f8eb7ac69c7": 1797854504.090441,
   "bd624c4820a21cf6": 1797679877.6652894,
   "bd96c40d7cab5a6c": 1797921128.808462,
+  "bd9fa20317017611": 1797948131.544987,
   "bdcf02279419ac06": 1796889679.3274183,
   "be23179984c787ed": 1797579179.6921628,
   "be2cfb9f81af45e7": 1797915736.6870515,
@@ -12045,7 +12040,6 @@
   "c638c2ef38ffb257": 1797276652.4849148,
   "c6509ad8b75a4b73": 1797338197.3001204,
   "c676ff1aa93d238f": 1797946512.496188,
-  "c6b4a4dd271167c1": 1796738499.4799554,
   "c6b95fc145df589a": 1797442280.9686542,
   "c6e69fca27523566": 1797265858.4090319,
   "c6eb6d1e758b214b": 1796949228.5033529,
@@ -12073,7 +12067,6 @@
   "ca84e65d9878973f": 1796857278.4545016,
   "ca996d1a29b57b7c": 1797725055.0738635,
   "cac196592bdc9687": 1797411657.2956285,
-  "cb18b708f03f9f5a": 1796738453.929568,
   "cb3b370cd607c2ff": 1797890705.116161,
   "cb9e12a6aa3edd75": 1796758281.161226,
   "cb9e612d95b9782c": 1797883406.694252,
@@ -13746,7 +13739,7 @@
    "Metal Injection": 1,
    "Mezha": 12,
    "Neformat": 3,
-   "PC Gamer": 6,
+   "PC Gamer": 7,
    "Pitchfork": 1,
    "PlayUA": 1,
    "Polygon": 10,
@@ -13755,13 +13748,13 @@
    "The Decoder": 4,
    "ThePRP": 1,
    "VGC": 3,
-   "Variety": 10
+   "Variety": 11
   },
   "translators": {
-   "DeepL": 22,
+   "DeepL": 24,
    "gemini-flash-latest": 8,
    "gemini-flash-lite-latest": 52,
-   "gemma-4-26b-a4b-it": 35,
+   "gemma-4-26b-a4b-it": 36,
    "gemma-4-31b-it": 46
   },
   "week": "2026-W52"
@@ -14066,36 +14059,6 @@
    0,
    "",
    1797836473.7904482
-  ],
-  "q:8bitdo": [
-   0,
-   "",
-   1797773505.4879754
-  ],
-  "q:8bitdo's official": [
-   0,
-   "",
-   1797773504.9845657
-  ],
-  "q:8bitdo's official xbox": [
-   0,
-   "",
-   1797773504.4663157
-  ],
-  "q:8bitdo's official xbox edition": [
-   0,
-   "",
-   1797773503.9590116
-  ],
-  "q:8bitdo's official xbox edition halo": [
-   0,
-   "",
-   1797773503.4289474
-  ],
-  "q:8bitdo's official xbox edition halo peripherals": [
-   0,
-   "",
-   1797773502.9103236
   ],
   "q:90": [
    3070650,
@@ -14897,26 +14860,6 @@
    "Garry's Mod",
    1797249952.4241729
   ],
-  "q:gave us": [
-   0,
-   "",
-   1797773517.681416
-  ],
-  "q:gave us the best": [
-   0,
-   "",
-   1797773517.1766095
-  ],
-  "q:gave us the best christmas": [
-   0,
-   "",
-   1797773516.6617012
-  ],
-  "q:gave us the best christmas present": [
-   0,
-   "",
-   1797773516.1577322
-  ],
   "q:gentle": [
    0,
    "",
@@ -15227,40 +15170,10 @@
    "",
    1797937288.321053
   ],
-  "q:just gave": [
-   0,
-   "",
-   1797773515.458213
-  ],
-  "q:just gave us": [
-   0,
-   "",
-   1797773514.9519882
-  ],
-  "q:just gave us the best": [
-   0,
-   "",
-   1797773514.4469333
-  ],
-  "q:just gave us the best christmas": [
-   0,
-   "",
-   1797773513.9371345
-  ],
   "q:ken levine": [
    0,
    "",
    1797942686.8129537
-  ],
-  "q:kotaku": [
-   0,
-   "",
-   1797775285.7982476
-  ],
-  "q:kotaku's ai": [
-   0,
-   "",
-   1797775285.3298435
   ],
   "q:kotor": [
    0,
@@ -15527,16 +15440,6 @@
    "Obsidian",
    1796006252.1092122
   ],
-  "q:official xbox edition halo peripherals": [
-   0,
-   "",
-   1797773506.4981499
-  ],
-  "q:official xbox edition halo peripherals are": [
-   0,
-   "",
-   1797773505.9893138
-  ],
   "q:one more": [
    4869190,
    "One More",
@@ -15596,6 +15499,11 @@
    2694490,
    "Path of Exile 2",
    1797048071.1868172
+  ],
+  "q:pc and tv": [
+   0,
+   "",
+   1797948087.9884088
   ],
   "q:penguin colony": [
    3695930,
@@ -15782,26 +15690,6 @@
    "Resident Evil Veronica",
    1796963502.4264681
   ],
-  "q:review 8bitdo": [
-   0,
-   "",
-   1797773502.4058518
-  ],
-  "q:review 8bitdo's official": [
-   0,
-   "",
-   1797773501.8971255
-  ],
-  "q:review 8bitdo's official xbox": [
-   0,
-   "",
-   1797773501.3696218
-  ],
-  "q:review 8bitdo's official xbox edition": [
-   0,
-   "",
-   1797773500.8594978
-  ],
   "q:review arzopa": [
    0,
    "",
@@ -15962,26 +15850,6 @@
    "SKINFACE",
    1797391882.1907835
   ],
-  "q:sony just": [
-   0,
-   "",
-   1797773513.4308941
-  ],
-  "q:sony just gave": [
-   0,
-   "",
-   1797773512.9156027
-  ],
-  "q:sony just gave us": [
-   0,
-   "",
-   1797773512.4075437
-  ],
-  "q:sony just gave us the best": [
-   0,
-   "",
-   1797773511.9067662
-  ],
   "q:south of midnight": [
    1934570,
    "South of Midnight",
@@ -16057,6 +15925,11 @@
    "",
    1797935236.421894
   ],
+  "q:steam controller": [
+   4165870,
+   "Steam Controller",
+   1797948088.6096666
+  ],
   "q:steam deck": [
    1675200,
    "Steam Deck",
@@ -16117,11 +15990,6 @@
    "SuperHero",
    1797420686.3157058
   ],
-  "q:sweeney": [
-   0,
-   "",
-   1797775284.817267
-  ],
   "q:symbiosis": [
    2874540,
    "Symbiosis",
@@ -16156,11 +16024,6 @@
    0,
    "",
    1797777271.1806467
-  ],
-  "q:tim sweeney": [
-   0,
-   "",
-   1797775284.3021896
   ],
   "q:timberborn": [
    1062090,
@@ -16480,54 +16343,55 @@
  },
  "tag_hints": {
   "Mezha": [
-   "apple",
-   "apple watch ultra 4",
-   "exynos",
-   "fire point",
-   "linux",
-   "meta",
-   "navi",
-   "quantum systems",
-   "samsung",
-   "spacex",
-   "steam",
-   "vector",
-   "аоз",
-   "балістика",
+   "arc",
+   "google translate",
+   "mezha.ua",
+   "nasa",
+   "protector",
+   "proton",
+   "telegram",
+   "the browser company",
+   "uklon",
+   "xbox",
+   "блоги",
+   "бойовий модуль",
    "бпла",
-   "бізнес",
-   "дрони",
-   "залізо",
-   "кіберспорт",
-   "міноборони",
+   "браузери",
+   "військова техніка",
+   "генштаб",
+   "дронопорт",
+   "залужний",
+   "космос",
+   "кіно",
+   "марс",
+   "межа",
+   "месенджери",
+   "навігація",
+   "наземні дрони",
    "новини",
    "нрк",
    "оборонка",
-   "оборонні закупівлі",
-   "огляди",
-   "опк",
-   "перехоплювачі",
-   "розумні годинники",
+   "озброєння",
+   "павєл дуров",
+   "перекладач",
+   "підсумки 2026",
+   "рсзв",
+   "серіали",
+   "сили оборони",
    "софт",
-   "спортивні годинники",
-   "сша",
+   "технології",
+   "ударні безпілотники",
    "україна",
-   "українська зброя",
-   "штучний інтелект",
-   "ші-агенти",
-   "ігри",
-   "ілон маск",
-   "інвестиції"
+   "українська бронетехніка",
+   "фільми",
+   "харків",
+   "ігри"
   ]
  },
  "telegraph": [
   1797917592.8146324
  ],
  "titles": [
-  [
-   1797775385.9517627,
-   "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\""
-  ],
   [
    1797777138.4408934,
    "Second Contact: Star Trek's California Class Starships Explained"
@@ -17263,13 +17127,17 @@
   [
    1797946512.49619,
    "The Browser Company закрила Arc – на macOS та Windows браузер більше не працює"
+  ],
+  [
+   1797948131.5449884,
+   "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too"
+  ],
+  [
+   1797948401.5073109,
+   "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)"
   ]
  ],
  "titles_uk": [
-  [
-   1797775385.9517634,
-   "Тім Свіні вважає поради Kotaku щодо ШІ шляхетними до руїни для розробників"
-  ],
   [
    1797777138.4408944,
    "Навіщо у всесвіті Star Trek потрібні кораблі класу California"
@@ -18005,6 +17873,14 @@
   [
    1797946512.4961908,
    "The Browser Company закрила Arc – на macOS та Windows браузер більше не працює"
+  ],
+  [
+   1797948131.544989,
+   "Користувач Reddit створив за $5 пристрій для ввімкнення ПК та телевізора через Steam Controller"
+  ],
+  [
+   1797948401.5073113,
+   "Популярний бразильський серіал Netflix «Grifters» продовжено на 2-й сезон, а генеральний директор стрімінгової платформи Тед Сарандос «потрапив у пастку» акторів у рекламному відео (ЕКСКЛЮЗИВ)"
   ]
  ],
  "ukrainian": {
@@ -20598,7 +20474,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1797944789.325014,
+  "last_check": 1797948411.3117986,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
