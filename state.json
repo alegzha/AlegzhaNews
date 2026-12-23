@@ -1,8 +1,27 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798005718.2424946
+  },
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1798005693.5937083
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798005694.6524913
+  }
+ },
  "daily_digest_date": "2026-12-22",
  "freebies": {
-  "last_check": 1797998829.2359948,
+  "last_check": 1798006016.4786904,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -48,43 +67,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 05:36 UTC",
-  "gemini_error": "",
+  "at": "2026-12-23 06:06 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 3
+   "gemini-flash-lite-latest": 2
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797314740.724436,
-   8809,
-   "🎮",
-   "Рахул Колі зізнався, що розгнівані фанати Saros відбили йому бажання працювати у відеоіграх",
-   "IGN",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
-    "orig": "'I Don't Like the Community' — Rahul Kohli Says Angry Saros Fans Put Him Off of Acting in Video Games"
-   }
-  ],
-  [
-   1797314756.0489974,
-   8810,
-   "🤖",
-   "Акції падають на тлі занепокоєнь щодо ШІ та підвищення ставок ФРС",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video",
-    "orig": "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets"
-   }
-  ],
   [
    1797316403.2218654,
    8811,
@@ -9283,7 +9277,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🎮 <b>&quot;Велике зло піднімається з глибини&quot;: вийшов трейлер &quot;Легенда про Зельду&quot; / The Legend of Zelda</b>\n\nNintendo представила перший трейлер фільму &quot;Легенда про Зельду&quot; / The Legend of Zelda, знятого за мотивами культової серії ігор. Стрічка розповість оригінальну історію Лінка та Зельди й вийде у кінотеатрах 30 квітня 2027 року.\n\n🔗 <a href=\"https://mezha.ua/news/first-official-trailer-of-the-legend-of-zelda-movie-318513/\">Mezha</a> · #ігри",
     "kind": "photo",
     "link": "https://mezha.ua/news/first-official-trailer-of-the-legend-of-zelda-movie-318513/",
     "orig": "\"Велике зло піднімається з глибини\": вийшов трейлер \"Легенда про Зельду\" / The Legend of Zelda"
@@ -9921,7 +9914,12 @@
    "Помер Клінт Іствуд — ікона Голлівуду, зірка Dirty Harry та Unforgiven",
    "Deadline",
    {
-    "also": [],
+    "also": [
+     [
+      "/Film",
+      "https://www.slashfilm.com/2354938/clint-eastwood-actor-director-dead-obituary/"
+     ]
+    ],
     "caption": "🎬 <b>Помер Клінт Іствуд — ікона Голлівуду, зірка Dirty Harry та Unforgiven</b>\n\nПомер легендарний актор і режисер Клінт Іствуд у віці 96 років. Він став іконою кіно завдяки ролям у спагеті-вестернах Серджо Леоне, франшизі Dirty Harry та фільмі Unforgiven. Свою кар&#x27;єру він розпочав із низькобюджетної фантастики 1950-х та серіалу Rawhide.\n\n🔗 <a href=\"https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/\">Deadline</a> · #кіно_і_серіали #ClintEastwood",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
@@ -10137,6 +10135,20 @@
     "link": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
     "orig": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best"
    }
+  ],
+  [
+   1798006014.5736282,
+   9589,
+   "🎬",
+   "Як Fisher Stevens умовив Justin Timberlake відверто розповісти про Britney Spears і Janet Jackson",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Як Fisher Stevens умовив Justin Timberlake відверто розповісти про Britney Spears і Janet Jackson</b>\n\nФішер Стівенс зізнався, що до того, як вперше почав з ним працювати, Джастін Тімберлейк йому не подобався. Він бачив його у фільмах «Соціальна мережа» та «Всередині Льюїна Девіса» і був вражений його акторською майстерністю, але на цьому все й закінчилося.\n\n🔗 <a href=\"https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
+    "orig": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10290,9 +10302,9 @@
    1797991619.8848262
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
-   1797917593.8033364,
    1797948401.5074284,
-   1797984385.4907665
+   1797984385.4907665,
+   1798006014.573873
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
    1797922962.0276663,
@@ -10420,6 +10432,7 @@
   "027f4d015c4714df": 1796923854.1375887,
   "02ffdfe6ae67b703": 1797098456.3927362,
   "031ce2762c7b9293": 1797977073.6010854,
+  "031e33107ee0d035": 1798005676.8627317,
   "032464a75cbae7a3": 1797392110.2653644,
   "0336ecebb4bb8f85": 1797445860.3541474,
   "035d3b53d8f043ee": 1796806853.54604,
@@ -10434,7 +10447,6 @@
   "04cbf0f571ebf4c2": 1797694446.3262863,
   "04d6c8094aaf4539": 1797345073.882455,
   "05396c019b191d08": 1797354055.6847894,
-  "054d6da69a937445": 1796796301.77007,
   "05530ccf4dae1b6a": 1797545605.3934832,
   "05825de8855b1c1b": 1797415337.0710397,
   "05c3823fc3a75c96": 1797112898.5612686,
@@ -10553,7 +10565,6 @@
   "1652af4fb125e208": 1796835669.3484952,
   "167ec1eb35a6ad1b": 1797368634.9328904,
   "16a1b22576b49698": 1797355867.7189624,
-  "16c96739909fb2f5": 1796796081.9037147,
   "16d99ca209b59f3c": 1797528658.3613665,
   "16df9c23e54f2852": 1796877124.6765387,
   "16e4b3caf132e04b": 1797067925.1250865,
@@ -10691,7 +10702,6 @@
   "2595c86262305356": 1797298306.0289874,
   "259ad5f2ee271b7b": 1797091256.4124258,
   "259afa669a688e69": 1796947357.9785776,
-  "25bbbf9dd4df008b": 1796795763.718822,
   "25d90bc63848cdaa": 1797780772.9109564,
   "25db9e2dd134af62": 1797574042.0845196,
   "25e90772032811c2": 1797274879.9949474,
@@ -10806,6 +10816,7 @@
   "32a1d8c5de00442d": 1797219070.8686395,
   "333653ce1df1ec31": 1797158033.194282,
   "33665656f8f373e5": 1797804057.37727,
+  "336a3a127c6f8fc0": 1798005775.5670931,
   "3397a02b1225d493": 1797535860.0579023,
   "33a26992b9d91530": 1797422493.8679144,
   "33bcb7926ca9efe3": 1797003272.2881532,
@@ -11204,7 +11215,6 @@
   "64d6e1e72459d6f9": 1797444085.823393,
   "6505bcb40f630319": 1797665758.4891434,
   "6523fae5c1a9a17f": 1797580923.7684927,
-  "6558c26c3be04356": 1796795712.8636906,
   "655c1eb7a563515b": 1797062489.1404145,
   "6565b3e3bb258bec": 1797350545.8667839,
   "657ff1c2da4ebefa": 1797006984.3602247,
@@ -11889,7 +11899,6 @@
   "b57176fbb00a8b83": 1797408227.3667707,
   "b5a8ede0676ef635": 1797289567.7132084,
   "b5b4c1cc8389cc1a": 1797557613.4167824,
-  "b5b617d839538bb4": 1796796402.1911793,
   "b5be8c8d1b786c08": 1796828458.2609634,
   "b5d7f0fc7972f962": 1797204927.5352552,
   "b5eded7e43135439": 1797589887.3657193,
@@ -12335,6 +12344,7 @@
   "efa1eb387bc2c9cc": 1796863071.7560647,
   "eff460606acf5db3": 1797521476.3524296,
   "f0224b55aa05ad14": 1797957063.7549183,
+  "f02a34403d2a0150": 1798006014.5738254,
   "f04830f8e09fc8c5": 1796817660.758108,
   "f06e5997cc06c5a4": 1797991619.8847835,
   "f0714a8b6109b6f4": 1797116456.7436688,
@@ -13678,7 +13688,7 @@
    "IGN": 5,
    "Insider Gaming": 7,
    "Loudwire": 2,
-   "Metal Hammer (Louder)": 2,
+   "Metal Hammer (Louder)": 3,
    "Polygon": 19,
    "The Decoder": 3,
    "VGC": 1,
@@ -13719,12 +13729,12 @@
    "The Decoder": 7,
    "ThePRP": 1,
    "VGC": 4,
-   "Variety": 14
+   "Variety": 15
   },
   "translators": {
-   "DeepL": 24,
+   "DeepL": 25,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 72,
+   "gemini-flash-lite-latest": 74,
    "gemma-4-26b-a4b-it": 42,
    "gemma-4-31b-it": 67
   },
@@ -16350,28 +16360,11 @@
   ]
  },
  "telegraph": [
-  1797917592.8146324,
   1797980701.0929692,
   1797998640.9163697,
   1798004161.6660285
  ],
  "titles": [
-  [
-   1797831457.419313,
-   "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexuality"
-  ],
-  [
-   1797831463.8045416,
-   "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline"
-  ],
-  [
-   1797833110.5071957,
-   "How a Comedian Scammed the Monarchy and Became Prince of Cambodia"
-  ],
-  [
-   1797833191.368241,
-   "Gallows Officially Reunite With Frank Carter, Debut Two New Tracks Alongside Comeback Show Announcement"
-  ],
   [
    1797834751.4771714,
    "Igorrr, Alcest, Agriculture and More Set for France's Headbang Festival 2027"
@@ -17151,25 +17144,13 @@
   [
    1798004162.288081,
    "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best"
+  ],
+  [
+   1798006014.5738275,
+   "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences"
   ]
  ],
  "titles_uk": [
-  [
-   1797831457.4193134,
-   "Блейк Рітсон розповідає про несподіваний фінал 4-го сезону серіалу «Позолочена епоха» для Оскара, про пошук кохання в «Лавандовому шлюбі» та про можливу бісексуальність свого персонажа"
-  ],
-  [
-   1797831463.8045423,
-   "Зірка The Gilded Age Синтія Ніксон про заборонене кохання Ади у четвертому сезоні"
-  ],
-  [
-   1797833110.5071967,
-   "Комік Уба Батлер став принцом Камбоджі, щоб висміяти аристократію"
-  ],
-  [
-   1797833191.368242,
-   "Gallows возз'єдналися з Френком Картером і випустили два нові сингли"
-  ],
   [
    1797834751.4771733,
    "Igorrr, Alcest та Agriculture and More виступлять на Headbang Festival 2027 у Франції"
@@ -17949,6 +17930,10 @@
   [
    1798004162.288082,
    "Стрічка Juror #2 стала фінальною режисерською роботою для Клінта Іствуда"
+  ],
+  [
+   1798006014.5738287,
+   "Як Fisher Stevens умовив Justin Timberlake відверто розповісти про Britney Spears і Janet Jackson"
   ]
  ],
  "ukrainian": {
