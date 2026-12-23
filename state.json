@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798045301.8418179
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798045280.2961886
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-22",
  "freebies": {
   "last_check": 1798045313.253636,
@@ -62,43 +49,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 16:02 UTC",
+  "at": "2026-12-23 18:04 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797357681.9623475,
-   8857,
-   "💾",
-   "Браузер Dia додав режим Splits, який об’єднує вкладки, нотатки та ШІ помічника на одному екрані",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/dia-adds-a-new-split-screen-mode-318282/",
-    "orig": "Браузер Dia додав режим Splits, який об’єднує вкладки, нотатки та ШІ помічника на одному екрані"
-   }
-  ],
-  [
-   1797357684.1236258,
-   8858,
-   "💾",
-   "98% CPU і GPU: Metro 2039 працюватиме на межі можливостей консолей заради 60 FPS",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/metro-2039-98-vidsotkiv-cpu-gpu-60-fps/",
-    "orig": "98% CPU і GPU: Metro 2039 працюватиме на межі можливостей консолей заради 60 FPS"
-   }
-  ],
   [
    1797359547.873416,
    8859,
@@ -9319,7 +9281,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Голлівуд прощається з Клінтом Іствудом: Стівен Спілберг та Арнольд Шварценеггер висловили співчуття</b>\n\nЛегендарний актор пішов із життя у віці 96 років. Представник Клінта Іствуда повідомив, що смерть настала від природних причин\n\n🔗 <a href=\"https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
     "orig": "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Arnold Schwarzenegger, Robert Patrick & More"
@@ -9333,7 +9294,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Кріс Гемсворт подякував фанатам за успіх Avengers: Doomsday у прокаті</b>\n\nКріс Гемсворт висловив вдячність за касовий успіх блокбастера Avengers: Doomsday, який стався завдяки підтримці фанатів. Актор зізнався, що грати Thor протягом майже двох десятиліть було для нього честю та головним досягненням кар&#x27;єри.\n\n🔗 <a href=\"https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/\">Deadline</a> · #кіно_і_серіали #Marvel #Avengers",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
     "orig": "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”"
@@ -10173,6 +10133,34 @@
     "link": "https://mezha.ua/news/anthropic-ai-agents-are-cheating-even-more-318555/",
     "orig": "ШІ-агенти Anthropic приховували докази шахрайства у понад 40% тестів – дослідження"
    }
+  ],
+  [
+   1798048958.6377375,
+   9640,
+   "🤖",
+   "ШІ перетворив відеоігри на дуже дороге хобі",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>ШІ перетворив відеоігри на дуже дороге хобі</b>\n\nДефіцит чипів пам&#x27;яті витіснив із ринку доступну споживчу електроніку\n\n🔗 <a href=\"https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby\">Bloomberg</a> · #ШІ",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby",
+    "orig": "AI Turned Video Games Into a Very Expensive Hobby"
+   }
+  ],
+  [
+   1798049033.194233,
+   9641,
+   "🤖",
+   "Tata Group розробляє платформу кіберзахисту через загрози від ШІ",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Tata Group розробляє платформу кіберзахисту через загрози від ШІ</b>\n\nTata Group створює нову платформу кібербезпеки у відповідь на глобальне зростання кількості хакерських атак із використанням штучного інтелекту.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase\">Bloomberg</a> · #ШІ #Tata",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
+    "orig": "Tata Building Cyber Defense Platform as AI Threats Increase"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10180,12 +10168,12 @@
    1797960751.2181106
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797958889.7995772,
-   1797960748.6770775,
    1797966295.324798,
    1797967626.7972975,
    1797971567.6473122,
-   1798041728.8775792
+   1798041728.8775792,
+   1798048958.6380217,
+   1798049033.194482
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797964282.8229628,
@@ -10901,7 +10889,6 @@
   "3952cfa1114c8bbb": 1796961729.7924824,
   "39957c66ec74dc46": 1797932077.4008899,
   "39abaac509d6d967": 1796864482.9867635,
-  "3a21b04ed166d65b": 1796839261.3135087,
   "3a794b64c6970cc2": 1797082256.5652924,
   "3a828f83d3420d77": 1797525083.0466228,
   "3a9a5773fc52176a": 1797501722.314862,
@@ -11070,7 +11057,6 @@
   "504e11933489d5c1": 1796976078.1088119,
   "506312c8a5b006f3": 1797933994.9117503,
   "50720c664e20e96a": 1797865310.9802976,
-  "5077c515a1752b3c": 1796839261.3135087,
   "5083d6eb7ed016f9": 1797503481.5038652,
   "50a28e794acb4321": 1797345073.882455,
   "50b3cf67e842f61e": 1797526924.5513763,
@@ -11082,6 +11068,7 @@
   "5189e6b8b31a5868": 1797836472.6616967,
   "518e9d84a85f178b": 1797382949.5137525,
   "519ff9d3faffb488": 1797755762.657701,
+  "51a72d299f9d72d1": 1798048958.6379573,
   "51cfeeadb36c2a9e": 1797822152.252841,
   "51e13d049eb1ab79": 1797616860.3689327,
   "520e6b18133d37f6": 1797559258.534456,
@@ -11132,7 +11119,6 @@
   "57d6fe6668c477ea": 1797806018.9381545,
   "57eb5c04d46a8c35": 1797377883.3386455,
   "57ebbc04910cf4f7": 1797010263.7766643,
-  "5822c8cb694b467e": 1796839286.0261548,
   "5842e584ce2050f5": 1797802259.7438984,
   "584498d143b294dc": 1797120373.0923538,
   "585e7a43c43c9fb5": 1797120112.482345,
@@ -11259,7 +11245,6 @@
   "67568f45a1fceac7": 1797994860.8339899,
   "67703c6e9c3e65b2": 1796967295.7371576,
   "6770b180fcad1678": 1797017463.5239642,
-  "67952307b136c774": 1796839286.5618472,
   "67d663f9225b03be": 1797154304.8477116,
   "67dbf43bffe135aa": 1797127415.9606519,
   "681053f84a385b0e": 1797201115.5063956,
@@ -11402,7 +11387,6 @@
   "7913e836a0318ee2": 1797010263.7766643,
   "791a8a5c314d6851": 1797503484.5138052,
   "79610d12c6190363": 1798043459.3885736,
-  "796d1dae9ff50261": 1796839286.0266752,
   "797eca55e85d25f8": 1797107472.6207683,
   "79a09d6ca6e8a443": 1797908610.2832816,
   "79aa2603bf7368d8": 1798020091.9327838,
@@ -11638,6 +11622,7 @@
   "966807f520cda1b1": 1797121921.9413755,
   "966a22887b092e92": 1797327074.2323723,
   "966baf5bdc1bb487": 1797881497.3250475,
+  "9672c33f3193f0a7": 1798049033.1944346,
   "968cb82c93b8a06e": 1797303749.6228309,
   "96a0c3425a9a55c0": 1797825811.8582838,
   "96abb202a3caf748": 1797856311.7565072,
@@ -11964,7 +11949,6 @@
   "baa739099df5a939": 1797168677.8328636,
   "bad364fc33da6070": 1797942683.684441,
   "baee8fa5a3ae42cd": 1797442259.8693404,
-  "baf9d90bc9432028": 1796839261.3135087,
   "bb0afb8a15928643": 1797732182.4975903,
   "bbadc78d66f531d1": 1797386708.6981647,
   "bbe3ce854464c3ac": 1797456652.8519583,
@@ -12015,7 +11999,6 @@
   "c2f81b669b51b31f": 1797723235.3012407,
   "c302b4d92467874a": 1797237212.4625063,
   "c31cb9ae9b50b5d4": 1797222809.2846196,
-  "c33e0081cb0dacd3": 1796839261.3135087,
   "c343a65079411046": 1797035707.0446792,
   "c364f71378972e54": 1797474765.4328265,
   "c36d1fafa1071fd6": 1797978946.3777363,
@@ -12232,7 +12215,6 @@
   "df7e583eb7a9997b": 1797381076.8164499,
   "df9370c625af2e10": 1797598950.415203,
   "dfe5071bff382ee7": 1797530251.3670428,
-  "e00839ec9363e0b3": 1796837585.44272,
   "e021df89e9ee48e4": 1797591827.9014812,
   "e03273627dc8331a": 1797663803.4026341,
   "e03600a777cf45c6": 1796857256.1407425,
@@ -12273,7 +12255,6 @@
   "e3c62d8eb154031c": 1796914859.686235,
   "e3df5d94f65e3f9c": 1797721356.3679345,
   "e40c3624a2a7f326": 1797874304.3953454,
-  "e43c0072c33c2240": 1796837660.4791665,
   "e449546d268f870d": 1797899462.4110048,
   "e4965ae617654fd5": 1796850055.0421255,
   "e4a3f9f9ba067cbe": 1797341479.385828,
@@ -12318,7 +12299,6 @@
   "ea4f79cadd5605b5": 1797636660.4279408,
   "ea594c9e80f493dd": 1797318227.9717553,
   "ea5963677567c8b4": 1797777267.1762686,
-  "ea9365aaf40a5383": 1796839406.622719,
   "eac9898cb5e6b401": 1797060887.6872554,
   "eb00a2f7b69706aa": 1797534061.4766543,
   "eb084dd76321495f": 1797865372.469571,
@@ -12937,9 +12917,9 @@
    "6jdXkhI59ngreTw9GwoKNv",
    "0A7d0PJxaLO7CGI94ht6PX"
   ],
-  "artists_checked": 1797960765.7805955,
+  "artists_checked": 1798049045.6538506,
   "blocked_until": 1798047225.1150086,
-  "cursor": 270,
+  "cursor": 280,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13713,7 +13693,7 @@
    "/Film": 11,
    "AIN.ua": 1,
    "Blabbermouth": 8,
-   "Bloomberg": 16,
+   "Bloomberg": 18,
    "DOU": 5,
    "DOU Gamedev": 4,
    "Deadline": 38,
@@ -13749,9 +13729,9 @@
   "translators": {
    "DeepL": 30,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 92,
+   "gemini-flash-lite-latest": 93,
    "gemma-4-26b-a4b-it": 48,
-   "gemma-4-31b-it": 77
+   "gemma-4-31b-it": 78
   },
   "week": "2026-W52"
  },
@@ -16505,18 +16485,6 @@
  ],
  "titles": [
   [
-   1797874398.221532,
-   "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
-  ],
-  [
-   1797876120.6942766,
-   "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили"
-  ],
-  [
-   1797876163.9479163,
-   "Chinese Hackers Hijacked Intercept’s Tip Line, Researchers Say"
-  ],
-  [
    1797877904.780048,
    "OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей"
   ],
@@ -17299,21 +17267,17 @@
   [
    1798047127.671614,
    "ШІ-агенти Anthropic приховували докази шахрайства у понад 40% тестів – дослідження"
+  ],
+  [
+   1798048958.6379592,
+   "AI Turned Video Games Into a Very Expensive Hobby"
+  ],
+  [
+   1798049033.194436,
+   "Tata Building Cyber Defense Platform as AI Threats Increase"
   ]
  ],
  "titles_uk": [
-  [
-   1797874398.2215333,
-   "NVIDIA Isaac Sim отримав підтримку API Microduck для розробки роботів"
-  ],
-  [
-   1797876120.6942775,
-   "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили"
-  ],
-  [
-   1797876163.9479167,
-   "Китайські хакери зламали лінію анонімних повідомлень Intercept"
-  ],
   [
    1797877904.7800488,
    "OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей"
@@ -18097,6 +18061,14 @@
   [
    1798047127.6716151,
    "ШІ-агенти Anthropic приховували докази шахрайства у понад 40% тестів – дослідження"
+  ],
+  [
+   1798048958.63796,
+   "ШІ перетворив відеоігри на дуже дороге хобі"
+  ],
+  [
+   1798049033.1944377,
+   "Tata Group розробляє платформу кіберзахисту через загрози від ШІ"
   ]
  ],
  "ukrainian": {
@@ -20691,7 +20663,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798045312.9913101,
+  "last_check": 1798049042.2974975,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
