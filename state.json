@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798027319.6901352
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798027296.9236906
+  }
+ },
  "daily_digest_date": "2026-12-22",
  "freebies": {
   "last_check": 1798021604.7599647,
@@ -48,11 +61,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 11:39 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
+  "at": "2026-12-23 12:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "DeepL",
@@ -60,32 +73,6 @@
   ]
  },
  "post_log": [
-  [
-   1797336094.633052,
-   8831,
-   "🎮",
-   "Lenovo готує нову версію портативної консолі Legion Go 2 на базі Intel Arc G3",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/legion-go-gen-2-with-intel-arc-g3-is-coming-318262/",
-    "orig": "Lenovo готує нову версію портативної консолі Legion Go 2 на базі Intel Arc G3"
-   }
-  ],
-  [
-   1797336232.60146,
-   8832,
-   "🤖",
-   "ШІ замінює застарілі заводські інструкції, спостерігаючи за працівниками через наголовні камери",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
-    "orig": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras"
-   }
-  ],
   [
    1797336354.4188845,
    8833,
@@ -9318,7 +9305,6 @@
    "Decibel",
    {
     "also": [],
-    "caption": "🤘 <b>Гамбурзький гурт Yacøpsæ випустив альбом Paroxyst</b>\n\nКолектив Yacøpsæ випустив новий альбом Paroxyst на лейблі RSR Records. Гурт відомий у світі fastcore та grindcore завдяки інтенсивній техніці «stop/start» та різким паузам у композиціях.\n\n🔗 <a href=\"https://www.decibelmagazine.com/2026/12/22/blast-worship-yacopsae/\">Decibel</a> · #музика #Yacopsae",
     "kind": "photo",
     "link": "https://www.decibelmagazine.com/2026/12/22/blast-worship-yacopsae/",
     "orig": "Blast Worship: Yacøpsæ"
@@ -9332,7 +9318,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Аеропорт Бірмінгема вдруге відмовився перейменовуватися на честь Ozzy Osbourne</b>\n\nКерівництво аеропорту Бірмінгема вкотре заявило, що не планує перейменовувати об&#x27;єкт на честь покійного фронтмена Black Sabbath Ozzy Osbourne. Петиція зібрала майже 80 000 підписів, але посадовці наголошують, що внесок музиканта вже вшановано на стіні Icons Wall.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/birmingham-airport-not-interested-in-ozzy-name-change\">Metal Hammer (Louder)</a> · #музика #OzzyOsbourne #BlackSabbath",
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/birmingham-airport-not-interested-in-ozzy-name-change",
     "orig": "Just in case it was clear first time around, the folks at Birmingham Airport really aren't interested in a name change to pay tribute to Ozzy Osbourne"
@@ -10182,6 +10167,34 @@
     "link": "https://github.com/hacksider/Deep-Live-Cam",
     "orig": "hacksider/Deep-Live-Cam"
    }
+  ],
+  [
+   1798027527.3580399,
+   9615,
+   "🎬",
+   "Шведський режисер Алекс Шульман готує нову сімейну драму після успіху стрічки Adult Supervision",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Шведський режисер Алекс Шульман готує нову сімейну драму після успіху стрічки Adult Supervision</b>\n\nЕКСКЛЮЗИВ: Дебютний повнометражний фільм шведського письменника Алекса Шульмана «Adult Supervision» нещодавно увійшов до довгого списку номінантів на «Оскар» у категорії «Найкращий міжнародний фільм». Ця драматично-сатирична стрічка, відома в Швеції під назвою «Archipelago», стала справжнім хітом у Швеції, зібравши 200 000 глядачів та отримавши вісім номінацій на премію «Гулдбаггер» (шведський «Оскар»).\n\n🔗 <a href=\"https://deadline.com/2026/12/alex-schulman-adult-supervision-director-writes-family-drama-1237257248/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/alex-schulman-adult-supervision-director-writes-family-drama-1237257248/",
+    "orig": "Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next"
+   }
+  ],
+  [
+   1798027549.219294,
+   9616,
+   "🎮",
+   "Зірка Marvel’s Wolverine розповів про труднощі зйомки романтичних сцен у грі",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Зірка Marvel’s Wolverine розповів про труднощі зйомки романтичних сцен у грі</b>\n\nАктор Ліам Макінтайр розповів про створення романтичних сцен для Marvel’s Wolverine за допомогою технології захоплення руху. Через особливості обладнання акторам доводилося знімати епізоди двічі, щоб аніматори змогли передати природність поцілунків. Також він поділився баченням внутрішнього конфлікту Логана та його прагнення бути чимось більшим, ніж просто зброєю.\n\n🔗 <a href=\"https://www.polygon.com/wolverine-kiss/\">Polygon</a> · #ігри #MarvelsWolverine",
+    "kind": "photo",
+    "link": "https://www.polygon.com/wolverine-kiss/",
+    "orig": "Marvel’s Wolverine Star Reveals How Ending Sets the Stage for Insomniac’s Rumored X-Men Game"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10281,12 +10294,11 @@
    1798011088.3957167
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1797937459.2828164,
-   1797940895.1284122,
    1797978870.2854793,
    1798000290.2939415,
    1798007829.0174968,
-   1798023806.3521383
+   1798023806.3521383,
+   1798027549.219518
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797982380.1820652,
@@ -10321,7 +10333,8 @@
    1797995007.6594138,
    1797996750.3257837,
    1798004036.3491051,
-   1798004162.2881243
+   1798004162.2881243,
+   1798027527.358278
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797850207.7099385
@@ -10544,7 +10557,6 @@
   "0e3b97165d488f5e": 1797242518.585761,
   "0e8763ba78a4e8db": 1797309258.1057634,
   "0eb3d7f464170062": 1797253288.333506,
-  "0eb42b11f32f1936": 1796817660.758108,
   "0ec7e6f4437899fb": 1797420897.72185,
   "0ee3e636633e2e13": 1796902337.0506206,
   "0f5281e8833651a9": 1797129134.0632875,
@@ -10564,7 +10576,6 @@
   "10228f2082e21fc5": 1797922962.02762,
   "10391cd274997730": 1797204993.4812407,
   "105985c3d1d40f63": 1797174167.2540026,
-  "1079d5a6179d2079": 1796817693.7290244,
   "107d33d4809a50e8": 1797363159.7434242,
   "10a8811904c8d9ed": 1797642098.0033238,
   "1132de1158927f8e": 1797651419.5725033,
@@ -10988,6 +10999,7 @@
   "44262563d85952cf": 1797307409.5522366,
   "442ebab93ffffce9": 1797941184.0834496,
   "4449e2d6b66bc879": 1797773509.8801873,
+  "447039d4f8e29f62": 1798027283.026609,
   "4477b70d0184a682": 1797043104.7972345,
   "4485a8869567d460": 1797525083.0466228,
   "44d02457c5056046": 1796933120.6244469,
@@ -11333,7 +11345,6 @@
   "6f0b5de07bd97b2b": 1796936488.5497913,
   "6f17b1a257901056": 1797649287.0506127,
   "6f21febb4ba8a945": 1796895064.2806206,
-  "6f3e9843a6237998": 1796817660.758108,
   "6f99efab0fc05328": 1797940860.0035474,
   "6f9c12dba672a300": 1796832086.9996886,
   "6f9e36e8387bcaf0": 1797179480.2196152,
@@ -11409,7 +11420,6 @@
   "7722f97eeff64803": 1797995007.6593454,
   "7732bbd9d21c5144": 1797438657.576743,
   "773747e12a6c248f": 1797168788.7391202,
-  "7760945d9f99fb6f": 1796817693.1172085,
   "776a5fe9e841b5e6": 1797339667.2690547,
   "777175c85eaa0a0f": 1797228306.9227178,
   "7783d76536e2b5aa": 1797590002.9813077,
@@ -11546,7 +11556,6 @@
   "89c7f279d4ab6511": 1797491143.2820456,
   "89ee87dc1b306c39": 1797636660.4279408,
   "89fa2a5e32fbd711": 1797273056.342754,
-  "8a1a61dba7b1ceec": 1796817696.352788,
   "8a7b8e753e94c23e": 1796931134.8930848,
   "8a7f7066954fc29a": 1797813116.5224147,
   "8aa81367e9199ba0": 1796976097.5398846,
@@ -12067,6 +12076,7 @@
   "c611935f28e09841": 1797296762.271706,
   "c61912f1a2daf516": 1797980659.7324097,
   "c623e87b0e7e6264": 1797103855.4505193,
+  "c62fcbe32ddc65ed": 1798027549.2194695,
   "c638c2ef38ffb257": 1797276652.4849148,
   "c6509ad8b75a4b73": 1797338197.3001204,
   "c676ff1aa93d238f": 1797946512.496188,
@@ -12100,6 +12110,7 @@
   "ca84e65d9878973f": 1796857278.4545016,
   "ca996d1a29b57b7c": 1797725055.0738635,
   "cac196592bdc9687": 1797411657.2956285,
+  "cac6b71d3cf48a90": 1798027527.3582153,
   "cb3b370cd607c2ff": 1797890705.116161,
   "cb9e612d95b9782c": 1797883406.694252,
   "cba5f1c6e07c2c75": 1797480184.3244252,
@@ -12391,7 +12402,6 @@
   "eff460606acf5db3": 1797521476.3524296,
   "f0224b55aa05ad14": 1797957063.7549183,
   "f02a34403d2a0150": 1798006014.5738254,
-  "f04830f8e09fc8c5": 1796817660.758108,
   "f06e5997cc06c5a4": 1797991619.8847835,
   "f0714a8b6109b6f4": 1797116456.7436688,
   "f0be95e5b76ad1f3": 1796963500.2924638,
@@ -12453,7 +12463,6 @@
   "f64e4888740408cd": 1797365083.698323,
   "f654ed5728d1778c": 1797381318.8016768,
   "f661906c7a21c224": 1797534139.2102127,
-  "f668f4e3fc1323e6": 1796817693.1165204,
   "f6828bc8ef36afe6": 1796911256.4548666,
   "f6832f2a2417653d": 1797809712.997875,
   "f69c3d1ffb723867": 1797791460.4913723,
@@ -13733,7 +13742,7 @@
    "Loudwire": 2,
    "Metal Hammer (Louder)": 4,
    "PC Gamer": 4,
-   "Polygon": 20,
+   "Polygon": 21,
    "The Decoder": 3,
    "VGC": 1,
    "Variety": 4
@@ -13745,7 +13754,7 @@
    "Bloomberg": 15,
    "DOU": 4,
    "DOU Gamedev": 4,
-   "Deadline": 36,
+   "Deadline": 37,
    "Decibel": 2,
    "Digital Foundry": 1,
    "Distorted Sound": 4,
@@ -13767,7 +13776,7 @@
    "PC Gamer": 9,
    "Pitchfork": 1,
    "PlayUA": 3,
-   "Polygon": 14,
+   "Polygon": 15,
    "Rock Paper Shotgun": 4,
    "Stereogum": 2,
    "The Decoder": 7,
@@ -13776,9 +13785,9 @@
    "Variety": 16
   },
   "translators": {
-   "DeepL": 27,
+   "DeepL": 28,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 81,
+   "gemini-flash-lite-latest": 83,
    "gemma-4-26b-a4b-it": 46,
    "gemma-4-31b-it": 75
   },
@@ -13990,16 +13999,6 @@
    "007 First Light",
    1797847288.005351
   ],
-  "q:1047": [
-   0,
-   "",
-   1797852696.7199228
-  ],
-  "q:1047 games": [
-   0,
-   "",
-   1797852696.2201815
-  ],
   "q:16": [
    4655470,
    "16叠谋杀之谜",
@@ -14139,11 +14138,6 @@
    0,
    "",
    1797951695.582763
-  ],
-  "q:a scarlet letter": [
-   0,
-   "",
-   1797852782.333803
   ],
   "q:alien isolation 2": [
    4665290,
@@ -14380,11 +14374,6 @@
    "Blade Runner: Enhanced Edition",
    1795597292.9836895
   ],
-  "q:bleszinski": [
-   0,
-   "",
-   1797852783.2851512
-  ],
   "q:blight survival": [
    1774880,
    "Blight: Survival",
@@ -14449,11 +14438,6 @@
    1578650,
    "Citizen Sleeper",
    1795703476.533429
-  ],
-  "q:cliff bleszinski": [
-   0,
-   "",
-   1797852782.8079956
   ],
   "q:coinflict": [
    4938940,
@@ -15095,11 +15079,6 @@
    "It Takes Another Two",
    1796959975.4504237
   ],
-  "q:it takes another two ea": [
-   0,
-   "",
-   1797854506.1214702
-  ],
   "q:it takes two": [
    1426210,
    "It Takes Two",
@@ -15235,6 +15214,11 @@
    "",
    1797949910.0596976
   ],
+  "q:marvel": [
+   0,
+   "",
+   1798027531.7740235
+  ],
   "q:marvel rivals": [
    2767030,
    "Marvel Rivals",
@@ -15244,6 +15228,31 @@
    2494670,
    "Marvel's Iron Man",
    1796729896.732174
+  ],
+  "q:marvel's wolverine": [
+   0,
+   "",
+   1798027531.2260556
+  ],
+  "q:marvel's wolverine star": [
+   0,
+   "",
+   1798027530.754198
+  ],
+  "q:marvel's wolverine star reveals": [
+   0,
+   "",
+   1798027530.305331
+  ],
+  "q:marvel's wolverine star reveals how": [
+   0,
+   "",
+   1798027529.8539045
+  ],
+  "q:marvel's wolverine star reveals how ending": [
+   0,
+   "",
+   1798027529.4012933
   ],
   "q:mass effect": [
    1328670,
@@ -16295,6 +16304,36 @@
    "",
    1797982386.9262612
   ],
+  "q:wolverine": [
+   0,
+   "",
+   1798027534.664418
+  ],
+  "q:wolverine star": [
+   0,
+   "",
+   1798027534.160632
+  ],
+  "q:wolverine star reveals": [
+   0,
+   "",
+   1798027533.6823432
+  ],
+  "q:wolverine star reveals how": [
+   0,
+   "",
+   1798027533.2234602
+  ],
+  "q:wolverine star reveals how ending": [
+   0,
+   "",
+   1798027532.7239294
+  ],
+  "q:wolverine star reveals how ending sets": [
+   0,
+   "",
+   1798027532.2444448
+  ],
   "q:world of warcraft": [
    0,
    "",
@@ -16398,6 +16437,7 @@
    "epic games",
    "grammarly",
    "motorola",
+   "nasa",
    "openai",
    "skyfall",
    "авто",
@@ -16406,12 +16446,10 @@
    "бойовий модуль",
    "бпла",
    "бізнес",
-   "військова техніка",
    "гібридні авто",
    "дрони",
    "електромобілі",
    "космос",
-   "логістика",
    "наземні дрони",
    "новини",
    "носимі гаджети",
@@ -16420,7 +16458,6 @@
    "озброєння",
    "підсумки 2026",
    "розвіддрон",
-   "росія",
    "саудівська аравія",
    "супутники",
    "сша",
@@ -16437,14 +16474,6 @@
   1798004161.6660285
  ],
  "titles": [
-  [
-   1797854504.0904434,
-   "AI’s Power Shortage Is Driving Big Tech Toward Fossil Fuels"
-  ],
-  [
-   1797854507.8618617,
-   "It Takes Another Two стане першою грою від EA, яка отримає офіційну українську локалізацію."
-  ],
   [
    1797856311.7565088,
    "«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника"
@@ -17228,17 +17257,17 @@
   [
    1798025962.4266508,
    "hacksider/Deep-Live-Cam"
+  ],
+  [
+   1798027527.358217,
+   "Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next"
+  ],
+  [
+   1798027549.2194715,
+   "Marvel’s Wolverine Star Reveals How Ending Sets the Stage for Insomniac’s Rumored X-Men Game"
   ]
  ],
  "titles_uk": [
-  [
-   1797854504.0904443,
-   "Дефіцит електроенергії для ШІ змушує Big Tech повертатися до викопного палива"
-  ],
-  [
-   1797854507.8618624,
-   "It Takes Another Two стане першою грою від EA, яка отримає офіційну українську локалізацію."
-  ],
   [
    1797856311.7565098,
    "«Навіщо ти змарнував 5 років?»: клон з ChatGPT вигнав інді-розробника"
@@ -18022,6 +18051,14 @@
   [
    1798025962.4266524,
    "Deep-Live-Cam дозволяє робити заміну облич у реальному часі"
+  ],
+  [
+   1798027527.3582182,
+   "Шведський режисер Алекс Шульман готує нову сімейну драму після успіху стрічки Adult Supervision"
+  ],
+  [
+   1798027549.2194722,
+   "Зірка Marvel’s Wolverine розповів про труднощі зйомки романтичних сцен у грі"
   ]
  ],
  "ukrainian": {
@@ -20615,7 +20652,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798023815.2337143,
+  "last_check": 1798027557.5920854,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
