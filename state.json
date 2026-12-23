@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:games|Digital Foundry|https://www.digitalfoundry.net/feed": {
-   "detail": "https://www.digitalfoundry.net/feed → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/feed.xml → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.eurogamer.net/feed/digitalfoundry → 404 Client Error: Not Found for url: https://www.eurogamer.net/feed/digitalfoundry",
-   "label": "Джерело «Digital Foundry» не працює",
+  "src:movies|/Film|https://www.slashfilm.com/feed/": {
+   "detail": "https://www.slashfilm.com/feed/\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
+   "label": "Джерело «/Film» не працює",
    "sent": 0,
-   "since": 1798032678.896703
+   "since": 1798034485.701856
   }
  },
  "daily_digest_date": "2026-12-22",
@@ -55,75 +55,20 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 13:33 UTC",
-  "gemini_error": "",
+  "at": "2026-12-23 14:07 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797341692.6564023,
-   8839,
-   "🎬",
-   "Трейлер Narnia: The Magician’s Nephew — панк-рок адаптація класики К. С. Льюїса від Грети Гервіг",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/narnia-magicians-nephew-trailer-aslan-jadis-greta-gerwig-1237155940/",
-    "orig": "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic"
-   }
-  ],
-  [
-   1797341695.523394,
-   8840,
-   "🤖",
-   "OpenAI запустила Skydive, який керує компʼютером у реальному часі: як він працює",
-   "AIN.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://ain.ua/2026/12/15/openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi/",
-    "orig": "OpenAI запустила Skydive, який керує компʼютером у реальному часі: як він працює"
-   }
-  ],
-  [
-   1797343571.3981764,
-   8841,
-   "🎬",
-   "Ерік Робертс приєднався до зірок соцмереж у новому мікродрама-проєкті The Enchanted Estate",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/eric-roberts-microdrama-enchanted-estate-with-nina-nelson-1237250489/",
-    "orig": "Eric Roberts Joins Social Media Stars Nina And Randa Nelson, Jeff Seid & Ana Saia For Latest Microdrama Project ‘The Enchanted Estate’"
-   }
-  ],
-  [
-   1797343581.5640972,
-   8842,
-   "🎮",
-   "4A Games та Saint Javelin представили лімітовану колекцію мерчу Metro 2039",
-   "DOU Gamedev",
-   {
-    "also": [
-     [
-      "ITC.ua",
-      "https://itc.ua/ua/novini/metro-2039-saint-javelin-kolektsiya-ryukzak/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://gamedev.dou.ua/news/metro-2039-saint-javelin/",
-    "orig": "4A Games та Saint Javelin представили лімітовану колекцію мерчу Metro 2039"
-   }
-  ],
   [
    1797345205.917225,
    8843,
@@ -9325,7 +9270,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>Серія Galaxy S27 може отримати можливість запису підводного відео у форматі 4K</b>\n\nSamsung працює над розширенням можливостей режиму Ocean Mode у застосунку Expert RAW, який може отримати підтримку запису відео під водою. Нова функція, ймовірно, дебютує у смартфонах серії Galaxy S27 та дозволить знімати відео з роздільною здатністю 4K і частотою 60 к/с.\n\n🔗 <a href=\"https://mezha.ua/news/seriya-galaxy-s27-mozhe-otrimati-pidtrimku-pidvodnoji-videozyomki-u-4k-318524/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/seriya-galaxy-s27-mozhe-otrimati-pidtrimku-pidvodnoji-videozyomki-u-4k-318524/",
     "orig": "Серія Galaxy S27 може отримати можливість запису підводного відео у форматі 4K"
@@ -9339,7 +9283,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Гітарист Forbidden Крейг Лочічеро назвав обмеження «Великої четвірки» треш-металу нудним</b>\n\nКрейг Лочічеро підтримав статус Metallica, Slayer, Megadeth та Anthrax, але зауважив, що обмежувати список найвпливовіших гуртів лише чотирма є неправильним. Музикан також розкритикував жорстку ієрархію сцени Bay Area та зазначив, що успіх гуртів частіше залежить від вчасного моменту, ніж від таланту.\n\n🔗 <a href=\"https://blabbermouth.net/news/forbiddens-craig-locicero-says-to-end-thrash-metals-big-four-label-at-four-bands-is-lame-calls-bay-area-hierarchy-impenetrable\">Blabbermouth</a> · #музика #Forbidden",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/forbiddens-craig-locicero-says-to-end-thrash-metals-big-four-label-at-four-bands-is-lame-calls-bay-area-hierarchy-impenetrable",
     "orig": "FORBIDDEN's CRAIG LOCICERO Says To End Thrash Metal's 'Big Four' Label At Four Bands Is 'Lame', Calls Bay Area Hierarchy 'Impenetrable'"
@@ -10029,7 +9972,12 @@
    "Тім Свіні: студії без ШІ зіткнуться з масовими звільненнями у 2027 році",
    "Mezha",
    {
-    "also": [],
+    "also": [
+     [
+      "Insider Gaming",
+      "https://insider-gaming.com/year-in-review-where-does-bungie-go-in-2027-after-destiny-marathon/"
+     ]
+    ],
     "caption": "🎮 <b>Тім Свіні: студії без ШІ зіткнуться з масовими звільненнями у 2027 році</b>\n\nГендиректор Epic Games Тім Свіні прогнозує значні звільнення в ігровій індустрії у 2027 році. На його думку, найбільше постраждають студії, які не впровадять ШІ, хоча сама Epic нещодавно скоротила понад 1000 працівників і перебудовує розробку за принципом &quot;ШІ передусім&quot;.\n\n🔗 <a href=\"https://mezha.ua/news/tim-sweeney-ai-lay-offs-318536/\">Mezha</a> · #ігри",
     "kind": "photo",
     "link": "https://mezha.ua/news/tim-sweeney-ai-lay-offs-318536/",
@@ -10189,6 +10137,34 @@
     "link": "https://www.slashfilm.com/2355082/marvel-multiverse-variants-fate-avengers-secret-wars/",
     "orig": "Marvel Officially Confirms The Fate Of The Multiverse And Variants In Avengers: Secret Wars"
    }
+  ],
+  [
+   1798034724.375409,
+   9623,
+   "🎮",
+   "xQc розкритикував соло-розробника через скарги на ШІ-клон гри",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>xQc розкритикував соло-розробника через скарги на ШІ-клон гри</b>\n\nВчора IGN поспілкувалося з 25-річним соло-розробником, чию гру Фелікс «xQc» Ленгєл клонував під час стріму. Тепер стрімер відповів на скарги розробника, різко його критикуючи.\n\n🔗 <a href=\"https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai\">IGN</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai",
+    "orig": "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone"
+   }
+  ],
+  [
+   1798034867.8555536,
+   9624,
+   "🤘",
+   "Барабанщик Clutch Жан-Поль Гастер: «ШІ-Джимі Хендрікса не існуватиме»",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "🤘 <b>Барабанщик Clutch Жан-Поль Гастер: «ШІ-Джимі Хендрікса не існуватиме»</b>\n\nБарабанщик гурту CLUTCH Жан-Поль Гастер приєднався до дедалі більшого кола рок- та метал-музикантів, які виступають проти поширення штучного інтелекту в музичній індустрії, заявивши, що сумнівається в тому, що алгоритми коли-небудь зможуть відтворити справжню людську творчість. У новому інтерв’ю австралійському виданню Riff Crew він...\n\n🔗 <a href=\"https://blabbermouth.net/news/clutch-drummer-jean-paul-gaster-on-a-i-in-music-theres-not-going-to-be-an-a-i-jimi-hendrix\">Blabbermouth</a> · #музика",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/clutch-drummer-jean-paul-gaster-on-a-i-in-music-theres-not-going-to-be-an-a-i-jimi-hendrix",
+    "orig": "CLUTCH Drummer JEAN-PAUL GASTER On A.I. In Music: 'There's Not Going To Be An A.I. JIMI HENDRIX'"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10257,7 +10233,8 @@
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
    1797982327.0990486,
    1797989512.6597538,
-   1797994917.2556088
+   1797994917.2556088,
+   1798034724.3756433
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796543409.2516217,
@@ -10356,7 +10333,8 @@
   "music|Blabbermouth|https://blabbermouth.net/feed": [
    1797984248.5152898,
    1797998641.4476705,
-   1798009462.5125487
+   1798009462.5125487,
+   1798034867.8557932
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797469307.5808055
@@ -10717,6 +10695,7 @@
   "21930c23907f61e7": 1796936457.166065,
   "2193bb609ac08cc0": 1797210361.5842962,
   "21978fe15eec52a0": 1797604619.6158714,
+  "21bc39982e199308": 1798034490.9174592,
   "21d40a919de1512c": 1797355887.115676,
   "223338e1dddb66cb": 1797449674.1955183,
   "223b8470a0b05087": 1797093186.53543,
@@ -10752,7 +10731,6 @@
   "25e90772032811c2": 1797274879.9949474,
   "25ee50a12eb8e06a": 1797361305.55531,
   "25ff96433d4c57d4": 1797377681.3923995,
-  "26124ff4aaacb65a": 1796823343.1551573,
   "262db149ef819a7b": 1796931066.3634858,
   "263143ee6e5aee9b": 1798032657.5349474,
   "2631be462742f65d": 1797967957.749064,
@@ -10906,6 +10884,7 @@
   "384b315ce57b0153": 1797433426.9248405,
   "3856ab66ea085f2c": 1797204768.6867971,
   "386a78ddca55e79d": 1797226612.986398,
+  "387a199db3651293": 1798034490.9172714,
   "38a6783f8228926c": 1797935239.012535,
   "38b74e22607019a6": 1797321830.339262,
   "38c7a25486e3636b": 1797850940.3130312,
@@ -10960,6 +10939,7 @@
   "3fcf8f4726f6497a": 1796826747.7654128,
   "4031a9daa95b9e3a": 1797804076.0858648,
   "4031b758c5289baf": 1796891634.8988104,
+  "403b6bf40d88d609": 1798034724.37559,
   "405801d3c1fa8d39": 1797498099.755789,
   "4098de5f961160ac": 1796900489.0126758,
   "40a59d1b3126125b": 1797883305.3584735,
@@ -11116,7 +11096,6 @@
   "52596ef28f461bee": 1797373854.8491201,
   "528990e912bdcf73": 1797078662.2869072,
   "52af458d32cb77fc": 1797429738.4441934,
-  "52f5762544bb3dd0": 1796824877.7624407,
   "52f8723cc2a19280": 1797757282.5432901,
   "53163d771414b235": 1797652893.9193597,
   "538aa06a8e85ed14": 1798018360.6754615,
@@ -11299,7 +11278,6 @@
   "68edba25c630dc6b": 1797345090.9589436,
   "693eb7b3ade1a94d": 1797397347.0955753,
   "695c27d999874758": 1797075111.5197265,
-  "6963cc0cf6cc0d8b": 1796824854.225804,
   "6975908ce681c0e2": 1797057270.283989,
   "69793e6c5b980747": 1796987044.6206603,
   "6997d2bc6abec72e": 1797652883.3000789,
@@ -11327,6 +11305,7 @@
   "6c2d893f77142bb4": 1797597060.2514174,
   "6c4a11453e5eb483": 1797804194.2206113,
   "6c526cc04f313e7e": 1797328939.2227712,
+  "6c6bc1b23d629120": 1798034466.3177722,
   "6c7df22a4c2a6f3e": 1797723130.8308983,
   "6cae863ccb178659": 1797881471.5514257,
   "6cd79d6347db79b4": 1796909539.5540178,
@@ -11530,6 +11509,7 @@
   "86c8eb5cecde76ee": 1797940860.0035474,
   "86cbdac3a223a05e": 1797876120.6942742,
   "873da43a636e5bd0": 1797472898.1826944,
+  "87502ac04d9ac6e5": 1798034867.855742,
   "875e5b4b2b92e1dd": 1797233483.7430716,
   "876f4401e17e3a11": 1798013098.7988946,
   "87a205fc4d503228": 1796884370.6299136,
@@ -12055,7 +12035,6 @@
   "c3ba8d522384bff8": 1796864905.83265,
   "c42a4528736dbc49": 1796958224.8058016,
   "c4623073ea6b2db4": 1797015663.5904236,
-  "c4764ac37ccdddc8": 1796825015.2250621,
   "c47cf9d291156bde": 1797904862.7537916,
   "c49fb6ef92e76070": 1797332461.744416,
   "c4c61aa5c95ee8f3": 1797454902.9348235,
@@ -13736,7 +13715,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 4,
    "PC Gamer": 4,
-   "Polygon": 21,
+   "Polygon": 22,
    "The Decoder": 3,
    "VGC": 1,
    "Variety": 4
@@ -13744,7 +13723,7 @@
   "sources": {
    "/Film": 11,
    "AIN.ua": 1,
-   "Blabbermouth": 7,
+   "Blabbermouth": 8,
    "Bloomberg": 15,
    "DOU": 4,
    "DOU Gamedev": 4,
@@ -13757,7 +13736,7 @@
    "GamesIndustry.biz": 4,
    "GitHub Trending": 23,
    "Hugging Face": 2,
-   "IGN": 4,
+   "IGN": 5,
    "ITC.ua": 18,
    "IndieWire": 7,
    "Insider Gaming": 7,
@@ -13779,11 +13758,11 @@
    "Variety": 16
   },
   "translators": {
-   "DeepL": 28,
+   "DeepL": 29,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 87,
-   "gemma-4-26b-a4b-it": 47,
-   "gemma-4-31b-it": 76
+   "gemini-flash-lite-latest": 88,
+   "gemma-4-26b-a4b-it": 48,
+   "gemma-4-31b-it": 77
   },
   "week": "2026-W52"
  },
@@ -14948,6 +14927,26 @@
    "HITMAN World of Assassination",
    1796997677.3721254
   ],
+  "q:hits out": [
+   0,
+   "",
+   1798034494.2695765
+  ],
+  "q:hits out at solo": [
+   0,
+   "",
+   1798034493.5952332
+  ],
+  "q:hits out at solo dev": [
+   0,
+   "",
+   1798034492.9269867
+  ],
+  "q:hits out at solo dev who": [
+   0,
+   "",
+   1798034492.389687
+  ],
   "q:hollow knight silksong": [
    1030300,
    "Hollow Knight: Silksong",
@@ -15453,11 +15452,6 @@
    "One More",
    1796835700.1364703
   ],
-  "q:onimusha": [
-   0,
-   "",
-   1797861679.214993
-  ],
   "q:onimusha way of the sword": [
    2638890,
    "Onimusha: Way of the Sword",
@@ -15467,6 +15461,26 @@
    0,
    "",
    1798000281.6924183
+  ],
+  "q:out at solo": [
+   0,
+   "",
+   1798034496.698873
+  ],
+  "q:out at solo dev": [
+   0,
+   "",
+   1798034496.146897
+  ],
+  "q:out at solo dev who": [
+   0,
+   "",
+   1798034495.5683606
+  ],
+  "q:out at solo dev who complained": [
+   0,
+   "",
+   1798034494.8869243
   ],
   "q:outage": [
    4093950,
@@ -15678,11 +15692,6 @@
    "Reshine",
    1797147080.6193264
   ],
-  "q:resident evil": [
-   304240,
-   "Resident Evil",
-   1795442484.9149237
-  ],
   "q:resident evil veronica": [
    4824610,
    "Resident Evil Veronica",
@@ -15863,6 +15872,21 @@
    "SKINFACE",
    1797391882.1907835
   ],
+  "q:solo dev who complained": [
+   0,
+   "",
+   1798034498.3196158
+  ],
+  "q:solo dev who complained about": [
+   0,
+   "",
+   1798034497.7625868
+  ],
+  "q:solo dev who complained about ai": [
+   0,
+   "",
+   1798034497.197459
+  ],
   "q:south of midnight": [
    1934570,
    "South of Midnight",
@@ -16013,6 +16037,11 @@
    "STRANGER THAN HEAVEN",
    1795822342.216258
   ],
+  "q:streamer": [
+   0,
+   "",
+   1798034491.786019
+  ],
   "q:studio embraces": [
    0,
    "",
@@ -16112,11 +16141,6 @@
    0,
    "",
    1798023690.6826198
-  ],
-  "q:thief": [
-   239160,
-   "Thief",
-   1795440738.230893
   ],
   "q:thief the dark project remastered": [
    4200960,
@@ -16262,11 +16286,6 @@
    0,
    "",
    1797897877.542518
-  ],
-  "q:way of the sword": [
-   0,
-   "",
-   1797861679.7213821
   ],
   "q:we broke some bones to reset them": [
    0,
@@ -16459,22 +16478,18 @@
    "devdroid",
    "digital foundry",
    "epic games",
+   "gta 6",
    "linux",
    "mac",
    "macbook neo",
    "meta",
    "nasa",
-   "skyfall",
+   "steam deck",
    "whatsapp",
-   "авто",
-   "безпілотники",
    "бойовий модуль",
-   "бпла",
    "бронеавтомобілі",
    "бронетехніка",
-   "гібридні авто",
-   "дрони",
-   "електромобілі",
+   "евакуація",
    "зброя",
    "космос",
    "литва",
@@ -16485,13 +16500,11 @@
    "оборонка",
    "операційні системи",
    "підсумки 2026",
-   "розвіддрон",
    "софт",
    "технології",
+   "український опк",
    "фінляндія",
    "штучний інтелект",
-   "європа",
-   "єс",
    "ігри"
   ]
  },
@@ -16502,22 +16515,6 @@
   1798031087.4332316
  ],
  "titles": [
-  [
-   1797860201.8076873,
-   "FIVE FINGER DEATH PUNCH's ZOLTAN BATHORY Appointed First American Ambassador For International Judo Federation"
-  ],
-  [
-   1797860206.2174904,
-   "“Brilliant, knackering, rewarding!” Inside the mayhem at The Molotovs X Kerrang! Xmas knees-up!"
-  ],
-  [
-   1797861677.0329483,
-   "Карта GTA 6 може стати більшою: фанати знайшли натяки на нові регіони"
-  ],
-  [
-   1797861919.5060716,
-   "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make"
-  ],
   [
    1797863493.7573297,
    "Christmas is days away, but it's time to play Skeal right now"
@@ -17301,25 +17298,17 @@
   [
    1798032829.1942525,
    "Marvel Officially Confirms The Fate Of The Multiverse And Variants In Avengers: Secret Wars"
+  ],
+  [
+   1798034724.3755915,
+   "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone"
+  ],
+  [
+   1798034867.8557436,
+   "CLUTCH Drummer JEAN-PAUL GASTER On A.I. In Music: 'There's Not Going To Be An A.I. JIMI HENDRIX'"
   ]
  ],
  "titles_uk": [
-  [
-   1797860201.807688,
-   "Золтан Баторі з гурту FIVE FINGER DEATH PUNCH призначений першим американським послом Міжнародної федерації дзюдо"
-  ],
-  [
-   1797860206.2174911,
-   "За лаштунками різдвяного хаосу з The Molotovs та Kerrang!"
-  ],
-  [
-   1797861677.032949,
-   "Карта GTA 6 може стати більшою: фанати знайшли натяки на нові регіони"
-  ],
-  [
-   1797861919.5060725,
-   "Capcom хоче випустити ще більше ігор серії «Онімуша», і якщо компанія все-таки зніме продовження «Way of the Sword», то сподівається, що на його розробку не знадобиться ще шість років"
-  ],
   [
    1797863493.7573304,
    "Браузерна гра Skeal повертається в межах різдвяної традиції"
@@ -18103,6 +18092,14 @@
   [
    1798032829.1942532,
    "Кевін Файгі назвав Avengers: Secret Wars фіналом саги мультивсесвіту"
+  ],
+  [
+   1798034724.3755934,
+   "xQc розкритикував соло-розробника через скарги на ШІ-клон гри"
+  ],
+  [
+   1798034867.8557446,
+   "Барабанщик Clutch Жан-Поль Гастер: «ШІ-Джимі Хендрікса не існуватиме»"
   ]
  ],
  "ukrainian": {
@@ -20697,7 +20694,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798031096.403853,
+  "last_check": 1798034876.5629728,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
