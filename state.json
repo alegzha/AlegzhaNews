@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1798030892.6638906
+  }
+ },
  "daily_digest_date": "2026-12-22",
  "freebies": {
   "last_check": 1798029281.3706055,
@@ -48,82 +55,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 12:34 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-23 13:05 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 2,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797338197.2999012,
-   8834,
-   "🎮",
-   "Режисер Star Wars: Starfighter задає тон новій ері без опори на ностальгію",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/star-wars-starfighter-director-slams-nostalgia/",
-    "orig": "‘Not Revisiting Nostalgia’: Star Wars: Starfighter Director Officially Sets the Tone for a New Era"
-   }
-  ],
-  [
-   1797338202.28759,
-   8835,
-   "🎮",
-   "Sentinel не схожа на гру Bethesda? Що розповів тестувальник The Elder Scrolls VI",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/the-elder-scrolls-vi-sentinel-vytik-testuvalnyk/",
-    "orig": "Sentinel не схожа на гру Bethesda? Що розповів тестувальник The Elder Scrolls VI"
-   }
-  ],
-  [
-   1797338244.1862993,
-   8836,
-   "🎮",
-   "Xbox додав ігри Bandai Namco та FromSoftware до сервісу disc-to-digital",
-   "VGC",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
-    "orig": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service"
-   }
-  ],
-  [
-   1797339685.288103,
-   8837,
-   "🎬",
-   "9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/9-miljoniv-godyn-pereglyadiv-novyj-voyennyj-hit-netflix-pidkoryuye-svit/",
-    "orig": "9 мільйонів годин переглядів: новий воєнний хіт Netflix підкорює світ"
-   }
-  ],
-  [
-   1797339742.6968274,
-   8838,
-   "🎬",
-   "Skydance випередила YouTube у жовтневому звіті Nielsen",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/skydance-beats-youtube-nielsen-report-nfl-october-1237250093/",
-    "orig": "Skydance Beats YouTube In October Nielsen Report Thanks To NFL And A Methodology Shift"
-   }
-  ],
   [
    1797341692.6564023,
    8839,
@@ -9330,7 +9273,6 @@
    "Neformat",
    {
     "also": [],
-    "caption": "🤘 <b>ГИДЬ випускає сингл</b>\n\nПершого грудня метал-проєкт Дениса Жуковського, учасника гуртів Guerilla Noir і O&#x27;Hamsters, випустив композицію &quot;Від Могил Предків до Своєї&quot; на лейблі Venona Records. У ній артист міркує щодо природи\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28519-gid-vipuskaie-singl.html\">Neformat</a> · #музика",
     "kind": "photo",
     "link": "https://www.neformat.com.ua/news/28519-gid-vipuskaie-singl.html",
     "orig": "ГИДЬ випускає сингл"
@@ -9344,7 +9286,6 @@
    "IGN",
    {
     "also": [],
-    "caption": "🎮 <b>Microsoft та Skydance анонсували серіал за Warcraft</b>\n\nMicrosoft та Skydance розпочали розробку серіалу за Warcraft. Проєкт створюватимуть ті самі розробники, що працювали над серіалом Fallout.\n\n🔗 <a href=\"https://www.ign.com/articles/this-is-how-the-warcraft-tv-show-can-succeed-where-the-movie-failed\">IGN</a> · #ігри #Warcraft #Microsoft",
     "kind": "photo",
     "link": "https://www.ign.com/articles/this-is-how-the-warcraft-tv-show-can-succeed-where-the-movie-failed",
     "orig": "This Is How the Warcraft TV Show Can Succeed Where the Movie Failed"
@@ -10194,6 +10135,34 @@
     "link": "https://www.neformat.com.ua/news/28537-step-down-vipustili-pershiy-albom.html",
     "orig": "Step Down випустили перший альбом"
    }
+  ],
+  [
+   1798030960.492925,
+   9619,
+   "🎬",
+   "BBC подала апеляцію до ООН через загрози з боку Ірану",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>BBC подала апеляцію до ООН через загрози з боку Ірану</b>\n\nBBC звернулася до ООН після того, як іранський режим назвав телеканал «військовою ціллю». Журналістам BBC News Persian загрожують фізичною розправою, погрозами в інтернеті та переслідуванням родин в Ірані. Також іранська влада наказала конфіскувати активи журналістів, які живуть у вигнанні.\n\n🔗 <a href=\"https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/\">Deadline</a> · #кіно_і_серіали #BBC",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/bbc-appeals-un-iran-military-target-label-harassment-1237257256/",
+    "orig": "BBC Appeals To UN Over “Military Target” Label From Iran"
+   }
+  ],
+  [
+   1798031088.1170044,
+   9620,
+   "🎮",
+   "Еротичний трилер Стенлі Кубрика Eyes Wide Shut тепер доступний для безплатного перегляду",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Еротичний трилер Стенлі Кубрика Eyes Wide Shut тепер доступний для безплатного перегляду</b>\n📖 <a href=\"https://telegra.ph/Erotichnij-triler-Stenlі-Kubrika-Eyes-Wide-Shut-teper-dostupnij-dlya-bezplatnogo-pereglyadu-12-23\">Читати повністю українською</a>\n\nОстанній фільм Стенлі Кубрика Eyes Wide Shut 1999 року випуску став доступним для безплатного стрімінгу. Стрічка з Томом Крузом і Ніколь Кідман у головних ролях розповідає про подружню кризу та сексульні спокуси на тлі різдвяних свят.\n\n🔗 <a href=\"https://www.polygon.com/stanley-kubrick-eyes-wide-shut-christmas-movie/\">Polygon</a> · #ігри #EyesWideShut",
+    "kind": "photo",
+    "link": "https://www.polygon.com/stanley-kubrick-eyes-wide-shut-christmas-movie/",
+    "orig": "Stanley Kubrick’s 159-Minute Erotic Christmas Thriller Is Officially Free to Stream"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10297,7 +10266,8 @@
    1798000290.2939415,
    1798007829.0174968,
    1798023806.3521383,
-   1798027549.219518
+   1798027549.219518,
+   1798031088.1172862
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797982380.1820652,
@@ -10333,7 +10303,8 @@
    1797996750.3257837,
    1798004036.3491051,
    1798004162.2881243,
-   1798027527.358278
+   1798027527.358278,
+   1798030960.493225
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797850207.7099385
@@ -10693,6 +10664,7 @@
   "1f962243f9942c13": 1797019327.535913,
   "1f964df4ebf7c30d": 1797188507.4858716,
   "1fa91208ceb5e431": 1797683685.0295153,
+  "1fa98ad535453a9a": 1798030960.4931743,
   "1fc3de495b7556d9": 1797467533.832161,
   "1fc79a8e8da0e9f8": 1796873556.0391755,
   "1fc7c6d516e28b56": 1796879080.8421335,
@@ -11488,7 +11460,6 @@
   "81005e22e286df68": 1797377738.5269337,
   "815624e12b456405": 1797400880.402476,
   "81581c9656c9802d": 1796848331.1719246,
-  "817a11c3933ae3cf": 1796821355.9514065,
   "819f30a45fa8645f": 1797386533.7447772,
   "81b6e95d01a55246": 1797683477.8047905,
   "81d972ce0d8bd080": 1796913142.487456,
@@ -11985,6 +11956,7 @@
   "b93f3b274ffce0f0": 1797240728.8170424,
   "b947db2b5e8b3e19": 1797654684.7187948,
   "b984b2a0d884f3e1": 1797269457.2394373,
+  "b993acf845ebbb0e": 1798031088.1172388,
   "b9a6aba44f1d9ebb": 1797233532.7091992,
   "b9df29821742422b": 1797471448.558351,
   "b9e1f0bf3f8f424d": 1797444085.8225923,
@@ -12022,7 +11994,6 @@
   "bead9eed8559dd34": 1797735824.856913,
   "bebafbeee1ae1e07": 1796834190.6103604,
   "bec117fc577bf734": 1797001277.4566255,
-  "becc788a515e563e": 1796821304.9250507,
   "becd8b6ff282c7fe": 1797435452.4857864,
   "bed9378895f8e168": 1796875546.5280855,
   "bf165b7b8899515d": 1798016569.4783006,
@@ -13754,7 +13725,7 @@
    "Bloomberg": 15,
    "DOU": 4,
    "DOU Gamedev": 4,
-   "Deadline": 37,
+   "Deadline": 38,
    "Decibel": 2,
    "Digital Foundry": 1,
    "Distorted Sound": 4,
@@ -13776,7 +13747,7 @@
    "PC Gamer": 9,
    "Pitchfork": 1,
    "PlayUA": 3,
-   "Polygon": 15,
+   "Polygon": 16,
    "Rock Paper Shotgun": 4,
    "Stereogum": 2,
    "The Decoder": 7,
@@ -13787,8 +13758,8 @@
   "translators": {
    "DeepL": 28,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 84,
-   "gemma-4-26b-a4b-it": 46,
+   "gemini-flash-lite-latest": 86,
+   "gemma-4-26b-a4b-it": 47,
    "gemma-4-31b-it": 75
   },
   "week": "2026-W52"
@@ -14049,11 +14020,6 @@
    "",
    1797951694.5051548
   ],
-  "q:2027": [
-   0,
-   "",
-   1797856313.7840366
-  ],
   "q:2029": [
    0,
    "",
@@ -14079,11 +14045,6 @@
    "",
    1797937293.642794
   ],
-  "q:3d": [
-   0,
-   "",
-   1797858088.874069
-  ],
   "q:4 marvel": [
    0,
    "",
@@ -14108,11 +14069,6 @@
    0,
    "",
    1798023693.2946362
-  ],
-  "q:5": [
-   0,
-   "",
-   1797856310.8116617
   ],
   "q:6 2029": [
    0,
@@ -14428,11 +14384,6 @@
    0,
    "",
    1798007516.8926446
-  ],
-  "q:chatgpt": [
-   0,
-   "",
-   1797856311.3778353
   ],
   "q:citizen sleeper": [
    1578650,
@@ -15154,6 +15105,36 @@
    "Krampus",
    1797163274.9990706
   ],
+  "q:kubrick": [
+   0,
+   "",
+   1798030967.7387414
+  ],
+  "q:kubrick's 159 minute": [
+   0,
+   "",
+   1798030967.2943685
+  ],
+  "q:kubrick's 159 minute erotic": [
+   0,
+   "",
+   1798030966.8283703
+  ],
+  "q:kubrick's 159 minute erotic christmas": [
+   0,
+   "",
+   1798030966.3721051
+  ],
+  "q:kubrick's 159 minute erotic christmas thriller": [
+   0,
+   "",
+   1798030965.878498
+  ],
+  "q:kubrick's 159 minute erotic christmas thriller is": [
+   0,
+   "",
+   1798030965.4088683
+  ],
   "q:laika": [
    1604180,
    "Laika",
@@ -15333,11 +15314,6 @@
    1262540,
    "Need for Speed™",
    1796139088.0380082
-  ],
-  "q:new 3d": [
-   0,
-   "",
-   1797858088.3931808
   ],
   "q:next year begins the journey to bring destiny": [
    0,
@@ -15904,6 +15880,36 @@
    "Standard Procedures",
    1797505308.7422743
   ],
+  "q:stanley": [
+   0,
+   "",
+   1798030964.9460359
+  ],
+  "q:stanley kubrick": [
+   0,
+   "",
+   1798030964.4047866
+  ],
+  "q:stanley kubrick's 159 minute": [
+   0,
+   "",
+   1798030963.902901
+  ],
+  "q:stanley kubrick's 159 minute erotic": [
+   0,
+   "",
+   1798030963.4481292
+  ],
+  "q:stanley kubrick's 159 minute erotic christmas": [
+   0,
+   "",
+   1798030962.9864917
+  ],
+  "q:stanley kubrick's 159 minute erotic christmas thriller": [
+   0,
+   "",
+   1798030962.5317376
+  ],
   "q:star inde": [
    0,
    "",
@@ -16379,11 +16385,6 @@
    "Y2K",
    1796592677.8911834
   ],
-  "q:year in review": [
-   0,
-   "",
-   1797856314.2821739
-  ],
   "q:yooka laylee": [
    360830,
    "Yooka-Laylee",
@@ -16438,9 +16439,10 @@
    "linux",
    "mac",
    "macbook neo",
-   "motorola",
+   "meta",
    "nasa",
    "skyfall",
+   "whatsapp",
    "авто",
    "безпілотники",
    "бойовий модуль",
@@ -16453,9 +16455,9 @@
    "зброя",
    "космос",
    "литва",
+   "месенджери",
    "наземні дрони",
    "новини",
-   "носимі гаджети",
    "нрк",
    "оборонка",
    "операційні системи",
@@ -16473,21 +16475,10 @@
  "telegraph": [
   1797980701.0929692,
   1797998640.9163697,
-  1798004161.6660285
+  1798004161.6660285,
+  1798031087.4332316
  ],
  "titles": [
-  [
-   1797856587.9586794,
-   "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review"
-  ],
-  [
-   1797858095.283723,
-   "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning"
-  ],
-  [
-   1797858140.8942344,
-   "ALBUM REVIEW: Empath – Empath"
-  ],
   [
    1797860201.8076873,
    "FIVE FINGER DEATH PUNCH's ZOLTAN BATHORY Appointed First American Ambassador For International Judo Federation"
@@ -17271,21 +17262,17 @@
   [
    1798029279.4967487,
    "Step Down випустили перший альбом"
+  ],
+  [
+   1798030960.4931762,
+   "BBC Appeals To UN Over “Military Target” Label From Iran"
+  ],
+  [
+   1798031088.1172404,
+   "Stanley Kubrick’s 159-Minute Erotic Christmas Thriller Is Officially Free to Stream"
   ]
  ],
  "titles_uk": [
-  [
-   1797856587.9586804,
-   "Головні юридичні тренди геймдеву на 2027 рік: від піратських ШІ-портів до тиску на віртуальні валюти"
-  ],
-  [
-   1797858095.2837245,
-   "Хтось віддалено зламав 3D-принтер Creality K2 та друкував новорічний декор"
-  ],
-  [
-   1797858140.8942354,
-   "Данський рок-гурт EMPATH випустив однойменний дебютний альбом"
-  ],
   [
    1797860201.807688,
    "Золтан Баторі з гурту FIVE FINGER DEATH PUNCH призначений першим американським послом Міжнародної федерації дзюдо"
@@ -18069,6 +18056,14 @@
   [
    1798029279.4967496,
    "Step Down випустили перший альбом"
+  ],
+  [
+   1798030960.4931772,
+   "BBC подала апеляцію до ООН через загрози з боку Ірану"
+  ],
+  [
+   1798031088.117242,
+   "Еротичний трилер Стенлі Кубрика Eyes Wide Shut тепер доступний для безплатного перегляду"
   ]
  ],
  "ukrainian": {
@@ -18806,6 +18801,7 @@
    "750920": "",
    "753640": "",
    "763890": "",
+   "766570": "",
    "7670": "",
    "773790": "i",
    "779290": "",
@@ -18849,8 +18845,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1798007848.3962293,
-  "with_uk": 103
+  "last_check": 1798031107.2199075,
+  "with_uk": 102
  },
  "weekly_releases_week": "2026-W52",
  "wishlist": {
@@ -20662,7 +20658,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798027557.5920854,
+  "last_check": 1798031096.403853,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
