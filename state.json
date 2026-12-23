@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798066882.6686845
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798067109.6651926,
@@ -56,11 +49,12 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 23:05 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-23 23:34 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -68,45 +62,6 @@
   ]
  },
  "post_log": [
-  [
-   1797375967.4345043,
-   8877,
-   "🎬",
-   "[Ексклюзив] Intelligent Animation працює над Expeditionary Force: The Animated Series",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/expeditionary-force-the-animated-series-1236975936/",
-    "orig": "‘Expeditionary Force: The Animated Series’ in Production From Intelligent Animation (EXCLUSIVE)"
-   }
-  ],
-  [
-   1797376138.5692465,
-   8878,
-   "🎬",
-   "Роберт Дауні-мл. краде шоу як новий лиходій у Avengers: Doomsday",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
-    "orig": "‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Comic Book Epic"
-   }
-  ],
-  [
-   1797376142.832045,
-   8879,
-   "🤘",
-   "Grave Wizzard випустили перший альбом",
-   "Neformat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.neformat.com.ua/news/28501-grave-wizzard-vipustili-pershiy-albom.html",
-    "orig": "Grave Wizzard випустили перший альбом"
-   }
-  ],
   [
    1797377681.3921952,
    8880,
@@ -9296,7 +9251,6 @@
    "IndieWire",
    {
     "also": [],
-    "caption": "🎬 <b>Apple TV продовжив серіал Nocturne на другий сезон</b>\n\nApple TV офіційно продовжив серіал Nocturne. Творці та актор Стівен Грем обговорили фінал першого сезону, зокрема неоднозначну долю Jurek Walter та возз&#x27;єднання Jonah Lynn з родиною. Проєкт адаптовано за книжковою серією Ларса Кеплера.\n\n🔗 <a href=\"https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/\">IndieWire</a> · #кіно_і_серіали #Nocturne #AppleTV",
     "kind": "photo",
     "link": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
     "orig": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion"
@@ -9315,7 +9269,6 @@
       "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
      ]
     ],
-    "caption": "💾 <b>Google випустила репозиторій з Agent Skills</b>\n\nGoogle випустила репозиторій зі спеціальними Agent Skills для своїх продуктів та технологій, включно з Google Cloud. Користувачі можуть налаштовувати цільові агенти, оновлювати або видаляти застарілі навички, а також встановлювати супутні плагіни для MCP серверів.\n\n🔗 <a href=\"https://github.com/google/skills\">GitHub Trending</a> · #софт #Google #GoogleCloud",
     "kind": "photo",
     "link": "https://github.com/google/skills",
     "orig": "google/skills"
@@ -9329,7 +9282,6 @@
    "DOU",
    {
     "also": [],
-    "caption": "🤖 <b>«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри</b>\n\nЯк державі розвивати ШІ без бюджету та в межах закону? Чому до України вже звертався OpenAI, але гіперскейлери поки не поспішають будувати тут дата-центри? Як влаштована безпека в Дія AI та навіщо нам національні LLM? А ще — у якому стані українські ШІ-стартапи, як вдається хантити інженерів із приватного сектору та що сьогодні робити джунам.\n\n🔗 <a href=\"https://dou.ua/lenta/interviews/chief-ai-officer-mintsyfry/\">DOU</a> · #ШІ",
     "kind": "photo",
     "link": "https://dou.ua/lenta/interviews/chief-ai-officer-mintsyfry/",
     "orig": "«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри"
@@ -10159,6 +10111,48 @@
     "link": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
     "orig": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)"
    }
+  ],
+  [
+   1798068825.7189622,
+   9660,
+   "🎬",
+   "Percy Jackson and the Olympians як альтернатива перезапуску Harry Potter від HBO",
+   "IndieWire",
+   {
+    "also": [],
+    "caption": "🎬 <b>Percy Jackson and the Olympians як альтернатива перезапуску Harry Potter від HBO</b>\n\nАвтор критикує майбутній серіал Harry Potter від HBO через політичні погляди Джоан Роулінг та візуальне виконання, яке називає «корпоративним копіпастом». Замість цього він радить звернути увагу на Percy Jackson and the Olympians як на кращу альтернативу.\n\n🔗 <a href=\"https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/\">IndieWire</a> · #кіно_і_серіали #HarryPotter #HBO",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/",
+    "orig": "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for"
+   }
+  ],
+  [
+   1798068829.4657457,
+   9661,
+   "🎬",
+   "Серіал Cupertino за участю Майкла Колтера став гітом на HBO Max",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Серіал Cupertino за участю Майкла Колтера став гітом на HBO Max</b>\n\nЮридична драма Cupertino з Майклом Колтером у головній ролі увійшла до топ-10 найпопулярніших серіалів на HBO Max. Шоу створене Робертом та Мішель Кінг і розповідає про колишніх працівників техностартапу, які відкривають власну юридичну фірму проти Кремнієвої долини.\n\n🔗 <a href=\"https://www.slashfilm.com/2356006/mike-colter-legal-drama-series-cupertino-streaming-hbo-max/\">/Film</a> · #кіно_і_серіали #Cupertino",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2356006/mike-colter-legal-drama-series-cupertino-streaming-hbo-max/",
+    "orig": "Mike Colter's Legal Drama Series Is One Of HBO Max's Biggest Streaming Hits"
+   }
+  ],
+  [
+   1798068855.9967647,
+   9662,
+   "🤖",
+   "SK Hynix інвестує $10 мільярдів у фонд ШІ та напівпровідників",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>SK Hynix інвестує $10 мільярдів у фонд ШІ та напівпровідників</b>\n\nSK Hynix Inc. планує інвестувати 13,4 трильйона вон ($10 мільярдів) у новий інвестиційний фонд. Проєкт зосередиться на розвитку ШІ та напівпровідників, щоб скористатися довгостроковим зростанням галузі.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund\">Bloomberg</a> · #ШІ #SKHynix",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+    "orig": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10166,12 +10160,12 @@
    1797960751.2181106
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797971567.6473122,
    1798041728.8775792,
    1798048958.6380217,
    1798049033.194482,
    1798052809.3490973,
-   1798054333.4048007
+   1798054333.4048007,
+   1798068855.9970424
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797964282.8229628,
@@ -10279,7 +10273,8 @@
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1798002258.798117,
    1798032829.194282,
-   1798066916.1933582
+   1798066916.1933582,
+   1798068829.4660306
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1798063511.0729077
@@ -10303,11 +10298,11 @@
    1797850207.7099385
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
-   1797980659.7324445,
    1797986047.6975102,
    1797993373.3420718,
    1798013063.9789479,
-   1798029275.915422
+   1798029275.915422,
+   1798068825.7192044
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1797942683.6844819
@@ -11159,7 +11154,6 @@
   "5c42eb739d1451a9": 1797717667.6360195,
   "5ccc9ad2cdd592a3": 1797046329.7208862,
   "5ced31f23bb5ec78": 1797472245.4094021,
-  "5cf037560bbf1b8c": 1796859056.4266522,
   "5cf25aac0ace943e": 1797986092.367484,
   "5cfc61b640c510bc": 1797447767.2583094,
   "5d95b1f7afbb8b04": 1797618681.6782708,
@@ -11238,7 +11232,6 @@
   "65f0fa004b80bfb8": 1796925722.6654506,
   "6651ca367e59e3d4": 1797998488.9859235,
   "6689246954e1c71f": 1797870685.9409544,
-  "66b46d3b2b6c41c2": 1796859139.1198902,
   "66ef82ed526f8cef": 1797931980.8285465,
   "67568f45a1fceac7": 1797994860.8339899,
   "67703c6e9c3e65b2": 1796967295.7371576,
@@ -11383,6 +11376,7 @@
   "77e96b4f72927ef6": 1797681677.378575,
   "77f45b7a2e7ff424": 1797345091.5203233,
   "787b0a683d6bf780": 1796875599.6535795,
+  "788d608cd89adf9a": 1798068855.997,
   "78c0793d9f275f75": 1797685609.9961827,
   "7913e836a0318ee2": 1797010263.7766643,
   "791a8a5c314d6851": 1797503484.5138052,
@@ -11496,7 +11490,6 @@
   "8850703f867b7c3d": 1797305591.6821039,
   "88580479620a2989": 1797528683.798783,
   "8898dc1fb352feb7": 1797262588.8344204,
-  "88c2cbe30e2d88df": 1796859080.150028,
   "88d35503096682a8": 1797107473.0057914,
   "89094a760f1e52c2": 1797724917.7576733,
   "894ac3a12cd1ee39": 1797390085.397797,
@@ -11985,6 +11978,7 @@
   "c15bd51764adc3e6": 1797028278.9109914,
   "c1609649a98cd562": 1797982437.8809814,
   "c1b65eeb63ec9954": 1797508854.39722,
+  "c1e00258721efe2e": 1798068829.4659796,
   "c1f5031fe398d76a": 1797215556.24757,
   "c1f987f16e26f1b7": 1797980454.992557,
   "c23c047133d652c6": 1797955290.649422,
@@ -12357,6 +12351,7 @@
   "f2222f81445dde91": 1796999457.8167262,
   "f23d7cf308877101": 1797989458.4168146,
   "f2589c2687e039c8": 1797859884.3736665,
+  "f265d4697a432ebf": 1798068825.7191632,
   "f277fb65b5f78f58": 1797424305.7682943,
   "f27837c3535e9a21": 1797399092.901374,
   "f2e188c6c7f37e68": 1797456652.8519583,
@@ -12458,7 +12453,6 @@
   "fe517e5430fda057": 1797528658.3613665,
   "fe69f91bbd8d9c02": 1797883262.9654121,
   "fe7b6a9292719fc8": 1797031881.753613,
-  "fef351dbbd381cda": 1796857560.334365,
   "ff0778a30586a19a": 1797741218.6479967,
   "ff6255440399efa7": 1797226443.0179548,
   "ff63c7d37f72bdf2": 1797323482.508524,
@@ -13683,10 +13677,10 @@
    "Variety": 7
   },
   "sources": {
-   "/Film": 12,
+   "/Film": 13,
    "AIN.ua": 1,
    "Blabbermouth": 8,
-   "Bloomberg": 21,
+   "Bloomberg": 22,
    "DOU": 5,
    "DOU Gamedev": 4,
    "Deadline": 40,
@@ -13700,7 +13694,7 @@
    "Hugging Face": 2,
    "IGN": 5,
    "ITC.ua": 24,
-   "IndieWire": 7,
+   "IndieWire": 8,
    "Insider Gaming": 7,
    "Kerrang!": 2,
    "Lambgoat": 5,
@@ -13722,9 +13716,9 @@
   "translators": {
    "DeepL": 30,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 98,
-   "gemma-4-26b-a4b-it": 50,
-   "gemma-4-31b-it": 84
+   "gemini-flash-lite-latest": 99,
+   "gemma-4-26b-a4b-it": 51,
+   "gemma-4-31b-it": 85
   },
   "week": "2026-W52"
  },
@@ -16469,20 +16463,11 @@
   ]
  },
  "telegraph": [
-  1797980701.0929692,
   1797998640.9163697,
   1798004161.6660285,
   1798031087.4332316
  ],
  "titles": [
-  [
-   1797895981.7692194,
-   "The ‘Dune: Part Three’ Opening Battle Required the Largest LED Wall Ever Built to Bring Icelandic Beaches to a Budapest Backlot"
-  ],
-  [
-   1797896030.8133001,
-   "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll"
-  ],
   [
    1797896237.4458437,
    "NYT’s Sprawling David Ellison Profile: 4 Takeaways + Comcast Getting Screwed Over By The Saudis"
@@ -17262,17 +17247,21 @@
   [
    1798067100.2546523,
    "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)"
+  ],
+  [
+   1798068825.7191648,
+   "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for"
+  ],
+  [
+   1798068829.4659812,
+   "Mike Colter's Legal Drama Series Is One Of HBO Max's Biggest Streaming Hits"
+  ],
+  [
+   1798068855.9970012,
+   "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund"
   ]
  ],
  "titles_uk": [
-  [
-   1797895981.76922,
-   "Для Dune: Part Three побудували найбільший у світі LED-екран"
-  ],
-  [
-   1797896030.813301,
-   "Avengers: Doomsday та Dune 3 встановили рекорд за кількістю смертей"
-  ],
   [
    1797896237.4458444,
    "New York Times розкрила деталі створення медіаімперії Девіда Еллісона"
@@ -18052,6 +18041,18 @@
   [
    1798067100.254653,
    "Діжон випустив нову компіляцію Unfinished Bizness (2023ish-2025)"
+  ],
+  [
+   1798068825.7191658,
+   "Percy Jackson and the Olympians як альтернатива перезапуску Harry Potter від HBO"
+  ],
+  [
+   1798068829.465982,
+   "Серіал Cupertino за участю Майкла Колтера став гітом на HBO Max"
+  ],
+  [
+   1798068855.997002,
+   "SK Hynix інвестує $10 мільярдів у фонд ШІ та напівпровідників"
   ]
  ],
  "ukrainian": {
