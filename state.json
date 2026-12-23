@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798002112.615587
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798002090.2281833
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-22",
  "freebies": {
   "last_check": 1797998829.2359948,
@@ -61,44 +48,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 05:06 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "at": "2026-12-23 05:36 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 3
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797312687.3331237,
-   8806,
-   "🤘",
-   "Live Nation збудує арену на 20 000 місць біля Сеула до 2032 року",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/live-nation-plans-open-20-000-seat-arena-near-seoul-2032-concerts-events-music-events",
-    "orig": "Live Nation Plans to Open 20,000-Seat Arena Near Seoul by 2032"
-   }
-  ],
-  [
-   1797312742.8091168,
-   8807,
-   "🎬",
-   "Marvel вшанувала пам'ять Патріка Стюарта перед виходом Avengers: Doomsday",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/",
-    "orig": "Marvel Pays Tribute To Patrick Stewart Ahead Of ‘Avengers: Doomsday’ Movie Release"
-   }
-  ],
   [
    1797314740.724436,
    8809,
@@ -9297,7 +9257,6 @@
       "https://insider-gaming.com/watch-first-legend-of-zelda-live-action-movie-trailer/"
      ]
     ],
-    "caption": "🎮 <b>Nintendo показала перший трейлер фільму The Legend of Zelda</b>\n\nРеліз стрічки заплановано на квітень\n\n🔗 <a href=\"https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/\">VGC</a> · #ігри",
     "kind": "photo",
     "link": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
     "orig": "Nintendo reveals the first trailer from The Legend of Zelda movie"
@@ -9311,7 +9270,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Оновлення <a href=\"https://store.steampowered.com/app/2874540/\">Symbiosis</a> принесло <a href=\"https://store.steampowered.com/app/3065800/\">Marathon</a> рекордну задоволеність гравців</b>\n🕹 <a href=\"https://store.steampowered.com/app/3065800/\">Marathon</a> — 574,00₴ (−50%)\n🕹 <a href=\"https://store.steampowered.com/app/2874540/\">Symbiosis</a> — ще не вийшла\n\nМасштабне оновлення Symbiosis перетворило екстракшн-шутер Marathon на гру для PvE та PvP фанатів, що забезпечило рекордний рівень задоволеності в історії проєкту. За словами розробників, показники залученості перевищили очікування, а наступний великий апдейт Evolved вийде у березні.\n\n🔗 <a href=\"https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update\">Eurogamer</a> · #ігри #Marathon #Bungie",
     "kind": "photo",
     "link": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
     "orig": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says"
@@ -10151,6 +10109,34 @@
     "link": "https://www.loudersound.com/bands-artists/when-judas-priest-and-bon-jovi-targeted-the-dance-market",
     "orig": "What happened when Judas Priest and Bon Jovi targeted the dance market"
    }
+  ],
+  [
+   1798004036.3488412,
+   9587,
+   "🎬",
+   "Промокампанія фільму Avengers: Doomsday встановила рекорд у $355 млн+",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Промокампанія фільму Avengers: Doomsday встановила рекорд у $355 млн+</b>\n\nРекламна кампанія блокбастера Avengers: Doomsday досягла медіацінності у понад $355 млн, що на 15% перевищує попередній рекорд фільму Spider-Man: Brand New Day від Sony. Масштабне просування охопило всі демографічні групи за допомогою різноманітних партнерств.\n\n🔗 <a href=\"https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/\">Deadline</a> · #кіно_і_серіали #Marvel #Disney",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+    "orig": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’"
+   }
+  ],
+  [
+   1798004162.2878616,
+   9588,
+   "🎬",
+   "Стрічка Juror #2 стала фінальною режисерською роботою для Клінта Іствуда",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Стрічка Juror #2 стала фінальною режисерською роботою для Клінта Іствуда</b>\n📖 <a href=\"https://telegra.ph/Strіchka-Juror-2-stala-fіnalnoyu-rezhiserskoyu-robotoyu-dlya-Klіnta-Іstvuda-12-23\">Читати повністю українською</a>\n\nСудова драма Juror #2 виявилася останньою режисерською роботою Клінта Іствуда у віці 94 років. Фільм отримав визнання критики за класичний стиль, проте студія Warner Bros. обмежила його прокат та мінімізувала маркетинг.\n\n🔗 <a href=\"https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/\">Deadline</a> · #кіно_і_серіали #ClintEastwood",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
+    "orig": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10275,9 +10261,6 @@
    1797498175.5730217
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1797910764.9524844,
-   1797912237.674416,
-   1797914070.9672697,
    1797944780.196986,
    1797976930.6502163,
    1797980701.4237986,
@@ -10286,7 +10269,9 @@
    1797991450.469934,
    1797993440.6360729,
    1797995007.6594138,
-   1797996750.3257837
+   1797996750.3257837,
+   1798004036.3491051,
+   1798004162.2881243
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1797850207.7099385
@@ -12045,6 +12030,7 @@
   "c8b0385bc49101c9": 1796925675.6732938,
   "c903d3c8adde710e": 1796866431.249584,
   "c90e9290a02ab1eb": 1797469307.5807607,
+  "c942def3b7b0122a": 1798004036.3490598,
   "c96e6d1f060feb57": 1796996028.2955801,
   "c977dc4d0737f0a8": 1797804076.0868666,
   "c9cd6b6f5590f4a2": 1797242520.5390737,
@@ -12113,6 +12099,7 @@
   "d1c53ba9b87496ad": 1797577391.8143964,
   "d1e119e6fb508f8a": 1797341457.0535436,
   "d1eae8dec517d06f": 1797537854.4569693,
+  "d20987fff054af3d": 1798004162.2880793,
   "d209b45e06411b8a": 1796843043.8283699,
   "d214c7a2d6f1334f": 1797215456.7133067,
   "d238471aa5ca3b52": 1797091283.628042,
@@ -12198,7 +12185,6 @@
   "dd69effbc60b9936": 1797345205.917391,
   "de118b0e0d9ff78d": 1797645661.8131177,
   "de46b27bb979de02": 1797201119.5794506,
-  "de59228edccf9bd2": 1796794385.8262308,
   "de592cec7aeebc1a": 1797517854.4694626,
   "de6b19b9d7813990": 1797604260.0237458,
   "de80e35aba942247": 1797348677.3246043,
@@ -12436,7 +12422,6 @@
   "f88ffeae4a57aac0": 1797611460.284706,
   "f8ec102b072334af": 1797498175.5729744,
   "f929266af2851f87": 1797282054.3892636,
-  "f933c448b110b9d7": 1796794313.047247,
   "f94777da9ad4cfb7": 1797807658.307776,
   "f95acbeb99ec3197": 1797982380.1820211,
   "f99d328e14adc2b8": 1797851233.9341204,
@@ -13706,7 +13691,7 @@
    "Bloomberg": 15,
    "DOU": 3,
    "DOU Gamedev": 2,
-   "Deadline": 34,
+   "Deadline": 36,
    "Decibel": 2,
    "Digital Foundry": 1,
    "Distorted Sound": 3,
@@ -13739,7 +13724,7 @@
   "translators": {
    "DeepL": 24,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 69,
+   "gemini-flash-lite-latest": 72,
    "gemma-4-26b-a4b-it": 42,
    "gemma-4-31b-it": 67
   },
@@ -16367,7 +16352,8 @@
  "telegraph": [
   1797917592.8146324,
   1797980701.0929692,
-  1797998640.9163697
+  1797998640.9163697,
+  1798004161.6660285
  ],
  "titles": [
   [
@@ -17157,6 +17143,14 @@
   [
    1798002375.0445678,
    "What happened when Judas Priest and Bon Jovi targeted the dance market"
+  ],
+  [
+   1798004036.3490615,
+   "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’"
+  ],
+  [
+   1798004162.288081,
+   "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best"
   ]
  ],
  "titles_uk": [
@@ -17947,6 +17941,14 @@
   [
    1798002375.044569,
    "Коли Judas Priest та Bon Jovi намагалися підкорити танцювальну музику"
+  ],
+  [
+   1798004036.3490624,
+   "Промокампанія фільму Avengers: Doomsday встановила рекорд у $355 млн+"
+  ],
+  [
+   1798004162.288082,
+   "Стрічка Juror #2 стала фінальною режисерською роботою для Клінта Іствуда"
   ]
  ],
  "ukrainian": {
@@ -20540,7 +20542,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798000374.9471023,
+  "last_check": 1798004170.8637881,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
