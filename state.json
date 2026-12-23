@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:movies|/Film|https://www.slashfilm.com/feed/": {
-   "detail": "https://www.slashfilm.com/feed/\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
-   "label": "Джерело «/Film» не працює",
-   "sent": 0,
-   "since": 1798034485.701856
-  },
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1798038080.3666444
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-22",
  "freebies": {
   "last_check": 1798036416.2153132,
@@ -61,69 +48,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 15:01 UTC",
-  "gemini_error": "",
+  "at": "2026-12-23 15:35 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797346919.9628217,
-   8845,
-   "🎮",
-   "007 First Light стала доступна безплатно для передплатників Amazon Prime на Luna",
-   "VGC",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/",
-    "orig": "007 First Light is ‘free’ to stream on Amazon Luna for all Prime subscribers"
-   }
-  ],
-  [
-   1797346973.1691406,
-   8846,
-   "🤖",
-   "Слабкі гравці ринку ШІ можуть зіткнутися з ризиком дефолту",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/ai-s-weaker-players-face-default-risk-pgim-s-peters-video",
-    "orig": "AI’s ‘Weaker Players’ Face Default Risk, PGIM’s Peters Says"
-   }
-  ],
-  [
-   1797348675.296508,
-   8847,
-   "🤖",
-   "Представлено фреймворк RAD-TFM для покращення табличних ШІ-моделей",
-   "Hugging Face",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "orig": "Building Robust and Domain-Adapted Tabular Foundation Models"
-   }
-  ],
-  [
-   1797348677.324405,
-   8848,
-   "🎮",
-   "Кінець «ШІ-шлаку»? Nintendo посилює правила eShop для Switch 2",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/nintendo-eshop-novi-pravyla-2027-bany/",
-    "orig": "Кінець «ШІ-шлаку»? Nintendo посилює правила eShop для Switch 2"
-   }
-  ],
   [
    1797350476.7048526,
    8849,
@@ -9339,7 +9275,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Аніка Ніллес розповіла про свої виступи з гуртом Rush</b>\n\nБарабанниця Аніка Ніллес зізналася, що їй знадобилося близько тридцяти концерти турне з Rush, аби адаптуватися до фізичних і ментальних навантажень. Музиканти також поділилися, що на сцені вони часто жартують і намагаються змусити одне одного помилитися.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/anika-nilles-took-30-shows-to-get-where-she-wanted-rush\">Metal Hammer (Louder)</a> · #музика #Rush",
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/anika-nilles-took-30-shows-to-get-where-she-wanted-rush",
     "orig": "Anika Nilles says it took her 30 shows to get where she wanted with Rush"
@@ -9353,7 +9288,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Джон Гемн переніс операцію на голосових зв&#x27;язках через куріння бутафорських сигарет на зйомках Mad Men</b>\n\nЗірка серіалу Mad Men Джон Гемн розповів, що через куріння трав&#x27;яних бутафорських сигарет на зйомках серйозно пошкодив голос і у 2013 році був змушений зробити операцію на голосових зв&#x27;язках. Акктор зізнався, що ці підробки жахливо подразнювали легенди, хоча й не містили нікотину.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/\">Variety</a> · #кіно_і_серіали #MadMen",
     "kind": "photo",
     "link": "https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/",
     "orig": "Jon Hamm Smoked So Many Fake Cigarettes on ‘Mad Men’ He ‘Shredded’ His Voice and Needed Vocal Cord Surgery"
@@ -10194,6 +10128,34 @@
     "link": "https://stereogum.com/2639768/the-blue-nile-co-founder-robert-bell-dead-at-74/news/",
     "orig": "The Blue Nile Co-Founder Robert Bell Dead At 74"
    }
+  ],
+  [
+   1798040118.9455137,
+   9629,
+   "🤖",
+   "ШІ-агенти тепер можуть самі зупиняти роботу заради переписування власного коду",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>ШІ-агенти тепер можуть самі зупиняти роботу заради переписування власного коду</b>\n\nЗа допомогою Boxbox дослідники Microsoft надали агенту штучного інтелекту, що займається програмуванням, можливість на ходу переробляти власний код. Під час тестування на реальних програмних проєктах агент генерував код швидше та з меншими витратами, ніж більшість альтернативних рішень. Однак йому все ще бракує заходів безпеки, необхідних для роботи в виробничому середовищі. Стаття «Агенти з програмування можуть призупиняти власну роботу, щоб переписати програмне забезпечення, яке їх запускає» вперше з’явилася на сайті The Decoder.\n\n🔗 <a href=\"https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+    "orig": "Coding agents can pause their own work to rewrite the software that runs them"
+   }
+  ],
+  [
+   1798040121.034436,
+   9630,
+   "🤖",
+   "Представлено Violet Phone: смартфон за $99, який пропонує навайбкодити власну ОС та застосунки",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>Представлено Violet Phone: смартфон за $99, який пропонує навайбкодити власну ОС та застосунки</b>\n\nImmortal Protocols представила новий смартфон вартістю $99 – Violet Phone. Він працює на базі VioletOS, яка дозволяє користувачам налаштувати всю ОС та створити власне ПЗ за допомогою штучного інтелекту.\n\n🔗 <a href=\"https://mezha.ua/news/violet-phone-318549/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/violet-phone-318549/",
+    "orig": "Представлено Violet Phone: смартфон за $99, який пропонує навайбкодити власну ОС та застосунки"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10223,16 +10185,16 @@
    1797966104.288127
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1797892353.7371154,
    1797958891.8640015,
    1797967628.7004895,
-   1797973317.1005933
+   1797973317.1005933,
+   1798040121.0346868
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1797928310.1295877,
    1797967953.421488,
    1797967957.7491076,
-   1797975116.8123696
+   1797975116.8123696,
+   1798040118.9457707
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10584,6 +10546,7 @@
   "11afcf329eb085b7": 1797926477.0902975,
   "121ddf5b02da1d3f": 1796905860.441282,
   "122614e0f9d9daac": 1797409858.9703145,
+  "127fa16dd123c0ff": 1798040121.034643,
   "1281d9c28e773287": 1797021168.8267374,
   "1285d85317831abb": 1797582659.0924113,
   "1287e7b3a13d3d20": 1797523425.6143303,
@@ -10771,7 +10734,6 @@
   "271f539b8e066524": 1797395602.19416,
   "27200d81b3e3263b": 1797154293.8027558,
   "277bf586e5841c31": 1797967626.7972546,
-  "27841687e7bcb41c": 1796828805.734259,
   "2793495315aa2809": 1796878879.002673,
   "27a2f955ce8ec5e8": 1797044529.1777968,
   "27bdbf076dc7c455": 1797930197.0698655,
@@ -11005,7 +10967,6 @@
   "4485a8869567d460": 1797525083.0466228,
   "44d02457c5056046": 1796933120.6244469,
   "44d77c9f8905a13e": 1796992281.5655813,
-  "44f7fd9b118cdcae": 1796830254.2795079,
   "453cf472597cf1ec": 1797948401.507309,
   "4541bab6d9308e74": 1797761081.7400923,
   "455773e6bdf14e0a": 1798032829.194251,
@@ -11431,7 +11392,6 @@
   "77f45b7a2e7ff424": 1797345091.5203233,
   "787b0a683d6bf780": 1796875599.6535795,
   "78c0793d9f275f75": 1797685609.9961827,
-  "78deac6d16e15d71": 1796828760.630516,
   "7913e836a0318ee2": 1797010263.7766643,
   "791a8a5c314d6851": 1797503484.5138052,
   "796d1dae9ff50261": 1796839286.0266752,
@@ -11915,7 +11875,6 @@
   "b0a6b5808b9b2964": 1796835669.3484952,
   "b0bc5e5e48bc472d": 1797235462.4137292,
   "b0cda72bcd90f0f7": 1797001254.2583535,
-  "b0d4df870c131ee3": 1796830278.313633,
   "b0ec6de67a493ddf": 1797465738.294548,
   "b138a4640b0ed78f": 1797400944.7590547,
   "b1451488c5257d00": 1797896030.8132987,
@@ -12121,6 +12080,7 @@
   "cc1dc7456fa8317f": 1798007829.0174558,
   "cc1fb3f0f996ed7e": 1797687073.7051427,
   "cc265d0b2b3d7d83": 1797674827.053359,
+  "ccad9e89743e45ca": 1798040118.9457254,
   "ccb8e2ae148d382d": 1797420658.8619552,
   "ccbd23f7e358a10c": 1797206602.1125922,
   "ccc70e3d466c7038": 1798038061.577871,
@@ -13770,7 +13730,7 @@
    "Lambgoat": 5,
    "Metal Hammer (Louder)": 13,
    "Metal Injection": 1,
-   "Mezha": 20,
+   "Mezha": 21,
    "Neformat": 5,
    "PC Gamer": 9,
    "Pitchfork": 1,
@@ -13778,15 +13738,15 @@
    "Polygon": 16,
    "Rock Paper Shotgun": 4,
    "Stereogum": 3,
-   "The Decoder": 7,
+   "The Decoder": 8,
    "ThePRP": 1,
    "VGC": 5,
    "Variety": 16
   },
   "translators": {
-   "DeepL": 29,
+   "DeepL": 30,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 90,
+   "gemini-flash-lite-latest": 91,
    "gemma-4-26b-a4b-it": 48,
    "gemma-4-31b-it": 77
   },
@@ -16509,29 +16469,29 @@
    "google",
    "gta 6",
    "linux",
+   "lpddr5x",
    "mac",
    "macbook neo",
    "meta",
    "steam deck",
+   "violet phone",
    "whatsapp",
    "безпілотники",
    "бпла",
-   "бронеавтомобілі",
-   "бронетехніка",
    "виробництво",
    "дрони",
    "евакуація",
-   "зброя",
-   "литва",
+   "залізо",
    "месенджери",
    "наземні дрони",
    "новини",
    "нрк",
    "оборонка",
+   "оперативна пам'ять",
    "операційні системи",
+   "смартфони",
    "софт",
    "український опк",
-   "фінляндія",
    "штучний інтелект",
    "ігри",
    "інтернет"
@@ -16544,22 +16504,6 @@
   1798031087.4332316
  ],
  "titles": [
-  [
-   1797865313.1175458,
-   "Amazon Teams Up With AI Personal Assistant Startup Instinct"
-  ],
-  [
-   1797865372.4695725,
-   "Fievel Is Glauque Break Up"
-  ],
-  [
-   1797867082.978049,
-   "ШІ виграв матч у League of Legends, а бан отримав гравець"
-  ],
-  [
-   1797867085.015924,
-   "Штучний інтелект допомагатиме Україні адаптувати законодавство до норм ЄС"
-  ],
   [
    1797869026.9949486,
    "Anthropic Shares Fall Sharply After Nasdaq 100 Debut"
@@ -17343,25 +17287,17 @@
   [
    1798038094.5533116,
    "The Blue Nile Co-Founder Robert Bell Dead At 74"
+  ],
+  [
+   1798040118.9457264,
+   "Coding agents can pause their own work to rewrite the software that runs them"
+  ],
+  [
+   1798040121.0346444,
+   "Представлено Violet Phone: смартфон за $99, який пропонує навайбкодити власну ОС та застосунки"
   ]
  ],
  "titles_uk": [
-  [
-   1797865313.1175468,
-   "Amazon інтегрує ШІ-асистента від стартапу Instinct для покупок у своєму магазині"
-  ],
-  [
-   1797865372.4695733,
-   "Jazz-pop дует Fievel Is Glauque оголосив про розпад"
-  ],
-  [
-   1797867082.9780502,
-   "ШІ виграв матч у League of Legends, а бан отримав гравець"
-  ],
-  [
-   1797867085.0159254,
-   "Штучний інтелект допомагатиме Україні адаптувати законодавство до норм ЄС"
-  ],
   [
    1797869026.9949493,
    "Акції Anthropic різко впали після дебюту в Nasdaq 100"
@@ -18145,6 +18081,14 @@
   [
    1798038094.5533123,
    "Помер співзасновник The Blue Nile Роберт Белл"
+  ],
+  [
+   1798040118.9457283,
+   "ШІ-агенти тепер можуть самі зупиняти роботу заради переписування власного коду"
+  ],
+  [
+   1798040121.0346453,
+   "Представлено Violet Phone: смартфон за $99, який пропонує навайбкодити власну ОС та застосунки"
   ]
  ],
  "ukrainian": {
@@ -20739,7 +20683,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798034876.5629728,
+  "last_check": 1798040129.5678976,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
