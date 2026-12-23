@@ -1,11 +1,5 @@
 {
  "alerts": {
-  "src:movies|/Film|https://www.slashfilm.com/feed/": {
-   "detail": "https://www.slashfilm.com/feed/\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
-   "label": "Джерело «/Film» не працює",
-   "sent": 0,
-   "since": 1798007508.374294
-  },
   "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
    "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
    "label": "Джерело «Decibel» не працює",
@@ -61,11 +55,10 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 08:05 UTC",
+  "at": "2026-12-23 08:35 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -73,32 +66,6 @@
   ]
  },
  "post_log": [
-  [
-   1797323482.5083086,
-   8819,
-   "🤖",
-   "ШІ забрав роботу вже в Україні: геймстудія відмовилася від програмістів",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/shi-zabrav-robotu-programistiv-vzhe-v-ukrayini/",
-    "orig": "ШІ забрав роботу вже в Україні: геймстудія відмовилася від програмістів"
-   }
-  ],
-  [
-   1797323484.611942,
-   8820,
-   "💾",
-   "Вийшла iOS 27.3: Apple покращила Siri, переробила застосунок \"Здоров’я\" та виправила понад 130 вразливостей",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/apple-vipustila-stabilnu-versiyu-ios-27-3-318253/",
-    "orig": "Вийшла iOS 27.3: Apple покращила Siri, переробила застосунок \"Здоров’я\" та виправила понад 130 вразливостей"
-   }
-  ],
   [
    1797325303.3577874,
    8821,
@@ -9292,7 +9259,6 @@
    "AIN.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Disney робить ставку на ШІ та перебудовує Disney+ для конкуренції з YouTube: як компанія планує це робити</b>\n\nDisney наймає колишніх керівників YouTube, залучає команду ШІ-стартапу Character.AI і додає нові функції до Disney+.\n\n🔗 <a href=\"https://ain.ua/2026/12/22/disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti/\">AIN.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://ain.ua/2026/12/22/disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti/",
     "orig": "Disney робить ставку на ШІ та перебудовує Disney+ для конкуренції з YouTube: як компанія планує це робити"
@@ -9306,7 +9272,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>Програмісти розкритикували Rattle — нову мову від Anthropic</b>\n\nRattle — нова Rust-подібна мова програмування від Anthropic із вбудованою формальною верифікацією, викликала серед розробників хвилю критики.\n\n🔗 <a href=\"https://highload.tech/uk/rattle-anthropic-krytyka-rozrobnykiv/#new_tab\">ITC.ua</a> · #софт",
     "kind": "photo",
     "link": "https://highload.tech/uk/rattle-anthropic-krytyka-rozrobnykiv/#new_tab",
     "orig": "Програмісти розкритикували Rattle — нову мову від Anthropic"
@@ -10151,6 +10116,34 @@
     "link": "https://github.com/google/skills",
     "orig": "google/skills"
    }
+  ],
+  [
+   1798014700.7601302,
+   9599,
+   "🤖",
+   "«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри",
+   "DOU",
+   {
+    "also": [],
+    "caption": "🤖 <b>«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри</b>\n\nЯк державі розвивати ШІ без бюджету та в межах закону? Чому до України вже звертався OpenAI, але гіперскейлери поки не поспішають будувати тут дата-центри? Як влаштована безпека в Дія AI та навіщо нам національні LLM? А ще — у якому стані українські ШІ-стартапи, як вдається хантити інженерів із приватного сектору та що сьогодні робити джунам.\n\n🔗 <a href=\"https://dou.ua/lenta/interviews/chief-ai-officer-mintsyfry/\">DOU</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://dou.ua/lenta/interviews/chief-ai-officer-mintsyfry/",
+    "orig": "«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри"
+   }
+  ],
+  [
+   1798014914.9294965,
+   9600,
+   "💾",
+   "Alibaba випустила Open Code Review — ШІ-інструмент для рев'ю коду",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Alibaba випустила Open Code Review — ШІ-інструмент для рев&#x27;ю коду</b>\n\nAlibaba Group відкрила доступ до CLI-інструмента Open Code Review на базі ШІ. Він аналізує Git diffs та цілі файли за допомогою LLM, щоб знаходити дефекти з точністю до рядка. Інструмент поєднує інженерну логіку з можливостями агентів і підтримує інтеграцію з Cursor та Claude Code.\n\n🔗 <a href=\"https://github.com/alibaba/open-code-review\">GitHub Trending</a> · #софт #Alibaba",
+    "kind": "photo",
+    "link": "https://github.com/alibaba/open-code-review",
+    "orig": "alibaba/open-code-review"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10166,7 +10159,8 @@
    1797971567.6473122
   ],
   "ai|DOU|https://dou.ua/feed/": [
-   1797964282.8229628
+   1797964282.8229628,
+   1798014700.7604198
   ],
   "ai|Hugging Face|https://huggingface.co/blog/feed.xml": [
    1797874398.2215753,
@@ -10384,7 +10378,6 @@
    1797881493.21423
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1797928468.3861794,
    1797930351.992442,
    1797932077.4009323,
    1797934095.4498649,
@@ -10392,7 +10385,8 @@
    1797937611.2395067,
    1797939151.0079393,
    1798011183.6813664,
-   1798013098.798945
+   1798013098.798945,
+   1798014914.9298062
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1797876120.6943214,
@@ -10941,6 +10935,7 @@
   "4217fe6055b0ed8c": 1796828458.2609634,
   "42210da033af5d56": 1797860206.2174883,
   "423ff5d9ae847a0b": 1797233483.197741,
+  "4246b855491871ec": 1798014700.7603693,
   "4282866c54f3b0a2": 1797906658.7995605,
   "43113690218ae79a": 1797890548.9846106,
   "43239b156ab8362c": 1797910489.410503,
@@ -12432,6 +12427,7 @@
   "f79f7dede7147f5d": 1797901527.0761156,
   "f7b111cbe41c3337": 1797188509.3560967,
   "f7c23a7673884543": 1796864908.2597635,
+  "f7cfdfd7bcc39abd": 1798014914.929756,
   "f7d3e78802fce533": 1797460344.8371208,
   "f817c4cde6cc01ec": 1797096655.223323,
   "f825624592feb37f": 1797584482.8202858,
@@ -13706,7 +13702,7 @@
    "AIN.ua": 1,
    "Blabbermouth": 7,
    "Bloomberg": 15,
-   "DOU": 3,
+   "DOU": 4,
    "DOU Gamedev": 2,
    "Deadline": 36,
    "Decibel": 2,
@@ -13715,7 +13711,7 @@
    "Eurogamer": 6,
    "GameSpot": 1,
    "GamesIndustry.biz": 3,
-   "GitHub Trending": 16,
+   "GitHub Trending": 17,
    "Hugging Face": 2,
    "IGN": 4,
    "ITC.ua": 18,
@@ -13743,7 +13739,7 @@
    "gemini-flash-latest": 14,
    "gemini-flash-lite-latest": 78,
    "gemma-4-26b-a4b-it": 43,
-   "gemma-4-31b-it": 70
+   "gemma-4-31b-it": 71
   },
   "week": "2026-W52"
  },
@@ -16446,44 +16442,36 @@
  },
  "tag_hints": {
   "Mezha": [
-   "fire point",
-   "gripen",
-   "gta 6",
-   "msi",
-   "nintendo",
-   "playstation 5",
-   "prison break",
-   "saab",
-   "saab jas 39 gripen",
-   "skyranger",
-   "spotify",
-   "the legend of zelda",
-   "windows 11",
+   "anthropic",
+   "eurofighter typhoon",
+   "galaxy s27",
+   "grammarly",
+   "lionsgate",
+   "openai",
+   "redmi",
+   "samsung",
+   "spacexsi",
+   "starship",
+   "super heavy",
+   "xiaomi",
    "авіація",
-   "балістика",
+   "бізнес",
    "винищувачі",
-   "втеча з в'язниці",
-   "гур",
-   "дрони",
-   "крилаті ракети",
+   "військова допомога",
+   "військова техніка",
+   "космос",
    "кіно",
-   "легенда про зельду",
-   "літаки",
-   "монітори",
+   "логістика",
+   "майкл",
+   "математика",
+   "наука",
    "новини",
    "оборонка",
-   "озброєння",
-   "ппо",
-   "ракетні удари",
-   "серіали",
+   "росія",
+   "смартфони",
    "софт",
-   "статті",
-   "стримінгові сервіси",
-   "ударні безпілотники",
-   "українська зброя",
-   "швейцарія",
-   "ігри",
-   "інфраструктура"
+   "штучний інтелект",
+   "італія"
   ]
  },
  "telegraph": [
@@ -16492,18 +16480,6 @@
   1798004161.6660285
  ],
  "titles": [
-  [
-   1797840490.6611528,
-   "1jehuang/jcode"
-  ],
-  [
-   1797841893.8175068,
-   "ChatGPT навчиться керувати застосунками Samsung – асистента можна буде викликати голосом"
-  ],
-  [
-   1797841904.1638284,
-   "google-research/harness2"
-  ],
   [
    1797843698.9176917,
    "Що спільного у студента й сеньйора, які грають у CS2"
@@ -17283,21 +17259,17 @@
   [
    1798013098.798896,
    "google/skills"
+  ],
+  [
+   1798014700.7603717,
+   "«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри"
+  ],
+  [
+   1798014914.9297578,
+   "alibaba/open-code-review"
   ]
  ],
  "titles_uk": [
-  [
-   1797840490.6611536,
-   "1jehuang/jcode"
-  ],
-  [
-   1797841893.8175075,
-   "ChatGPT навчиться керувати застосунками Samsung – асистента можна буде викликати голосом"
-  ],
-  [
-   1797841904.1638293,
-   "Google випустила фреймворк Harness2 для ШІ-агентів"
-  ],
   [
    1797843698.9176922,
    "Що спільного у студента й сеньйора, які грають у CS2"
@@ -18077,6 +18049,14 @@
   [
    1798013098.7988977,
    "Google випустила репозиторій з Agent Skills"
+  ],
+  [
+   1798014700.7603726,
+   "«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри"
+  ],
+  [
+   1798014914.929759,
+   "Alibaba випустила Open Code Review — ШІ-інструмент для рев'ю коду"
   ]
  ],
  "ukrainian": {
