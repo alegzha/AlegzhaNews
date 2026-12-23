@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1798052799.4452827
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798052484.0468497,
@@ -56,11 +49,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 19:07 UTC",
+  "at": "2026-12-23 19:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
@@ -9300,7 +9293,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Фанати <a href=\"https://store.steampowered.com/app/1158310/\">Crusader Kings 3</a> влаштували бунт через використання ШІ в доповненні</b>\n🕹 <a href=\"https://store.steampowered.com/app/1158310/\">Crusader Kings III</a> — 404,00₴ (−70%)\n\nГравці Crusader Kings 3 обурені використанням генеративного ШІ для створення діалогів у новому доповненні Silk and Silver. Через це рейтинг гри та DLC у Steam різко впали, а розробники популярних модів оголосили протест і відмовляються від підтримки майбутніх оновлень.\n\n🔗 <a href=\"https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/\">Polygon</a> · #ігри #CrusaderKings3 #Paradox",
     "kind": "photo",
     "link": "https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/",
     "orig": "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI"
@@ -10154,6 +10146,20 @@
     "link": "https://highload.tech/uk/claude-opus-5-6-blokuye-matematyku/#new_tab",
     "orig": "Тепер Claude відмовляється займатись математикою: дослідники обурені"
    }
+  ],
+  [
+   1798054333.4045465,
+   9646,
+   "🤖",
+   "JPMorgan бачить довгострокові перспективи інвестицій у ШІ",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>JPMorgan бачить довгострокові перспективи інвестицій у ШІ</b>\n\nДжемма Клі з JPMorgan Asset Management розповіла про можливості на ринках облігацій. Компанія шукає інвестиції в інфраструктуру для розвитку ШІ, зокрема в дата-центри та структури фінансування GPU, виходячи за межі лише найбільших гіперскейлерів.\n\n🔗 <a href=\"https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video\">Bloomberg</a> · #ШІ #JPMorgan",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
+    "orig": "AI Investment Cycle Has Longevity says JPMorgan's Clee"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10161,12 +10167,12 @@
    1797960751.2181106
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797967626.7972975,
    1797971567.6473122,
    1798041728.8775792,
    1798048958.6380217,
    1798049033.194482,
-   1798052809.3490973
+   1798052809.3490973,
+   1798054333.4048007
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797964282.8229628,
@@ -10844,7 +10850,6 @@
   "3525398752d94088": 1797598859.303089,
   "352f76ea40c12e73": 1797665622.7534237,
   "359749e702a8251c": 1797334274.7671423,
-  "36060f4f77bd7392": 1796844675.4350636,
   "364b2d46a90fe2d6": 1797374053.7588086,
   "366066ed64bb6d23": 1797343581.5643568,
   "3677b695d56c2477": 1797845459.4726608,
@@ -10856,6 +10861,7 @@
   "36fecc70659719c6": 1796846478.0731125,
   "370cd344ce3e1546": 1797892357.6657097,
   "370e7b107288bd0c": 1798021410.8717947,
+  "371548c4842edaca": 1798054333.404755,
   "37170a13aaab26ab": 1797454860.5623274,
   "371e43d2ee407719": 1797507387.474481,
   "372c5c648bb83ddb": 1797634884.2890134,
@@ -11296,6 +11302,7 @@
   "6f0b5de07bd97b2b": 1796936488.5497913,
   "6f17b1a257901056": 1797649287.0506127,
   "6f21febb4ba8a945": 1796895064.2806206,
+  "6f299b1d48a226ea": 1798054258.3032687,
   "6f99efab0fc05328": 1797940860.0035474,
   "6f9e36e8387bcaf0": 1797179480.2196152,
   "6fb7d4ea15df823f": 1797526855.79868,
@@ -11363,7 +11370,6 @@
   "76a68ecebb59a175": 1796866255.8289676,
   "76d23ae5ea7608bc": 1797847289.8591945,
   "76d7306d7339a0f9": 1797793256.1710143,
-  "76dc72eb832fdf1f": 1796844654.0804853,
   "76eec5604ac73c4d": 1797957095.1237822,
   "76fdc510528240b3": 1797525083.0466228,
   "77083b63a8237183": 1796976097.0978522,
@@ -11743,7 +11749,6 @@
   "a3f4c19d175f3821": 1797535860.0579023,
   "a3fc43cc5904388c": 1797375967.4347064,
   "a3fda2a984dbc023": 1797388428.991696,
-  "a3fda445c4432c9e": 1796844677.5697746,
   "a42db824780fffa3": 1797091288.4772644,
   "a4323d3989672ec3": 1797118271.7182653,
   "a45c7257f4e60357": 1797939162.3062828,
@@ -12424,7 +12429,6 @@
   "f94777da9ad4cfb7": 1797807658.307776,
   "f95acbeb99ec3197": 1797982380.1820211,
   "f99d328e14adc2b8": 1797851233.9341204,
-  "f9c4d2abd8c24824": 1796844654.0804853,
   "fa1adb0858d08b85": 1797253374.037106,
   "fa1cc33b4c8a34a0": 1796898781.1211371,
   "fa46d84b08b2dda3": 1797354055.6847894,
@@ -12911,7 +12915,7 @@
   ],
   "artists_checked": 1798049045.6538506,
   "blocked_until": 1798047225.1150086,
-  "cursor": 310,
+  "cursor": 320,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13676,7 +13680,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 4,
    "PC Gamer": 4,
-   "Polygon": 24,
+   "Polygon": 25,
    "The Decoder": 3,
    "VGC": 1,
    "Variety": 7
@@ -13685,7 +13689,7 @@
    "/Film": 11,
    "AIN.ua": 1,
    "Blabbermouth": 8,
-   "Bloomberg": 19,
+   "Bloomberg": 20,
    "DOU": 5,
    "DOU Gamedev": 4,
    "Deadline": 38,
@@ -13723,7 +13727,7 @@
    "gemini-flash-latest": 14,
    "gemini-flash-lite-latest": 95,
    "gemma-4-26b-a4b-it": 48,
-   "gemma-4-31b-it": 78
+   "gemma-4-31b-it": 79
   },
   "week": "2026-W52"
  },
@@ -16473,14 +16477,6 @@
  ],
  "titles": [
   [
-   1797881493.214187,
-   "«Податок на Google» приніс до держбюджету понад 18,1 млрд грн за 11 місяців 2026 року"
-  ],
-  [
-   1797881497.3250496,
-   "New York requires AI developers to disclose what data they train their models on"
-  ],
-  [
    1797883305.358475,
    "Астрологічні застосунки обігнали сервіси знайомств за завантаженнями — як на це впливає ШІ"
   ],
@@ -17259,17 +17255,13 @@
   [
    1798052811.505438,
    "Тепер Claude відмовляється займатись математикою: дослідники обурені"
+  ],
+  [
+   1798054333.4047577,
+   "AI Investment Cycle Has Longevity says JPMorgan's Clee"
   ]
  ],
  "titles_uk": [
-  [
-   1797881493.2141879,
-   "«Податок на Google» приніс до держбюджету понад 18,1 млрд грн за 11 місяців 2026 року"
-  ],
-  [
-   1797881497.3250506,
-   "У Нью-Йорку зобов'язали розробників ШІ розкривати дані для тренування моделей"
-  ],
   [
    1797883305.3584757,
    "Астрологічні застосунки обігнали сервіси знайомств за завантаженнями — як на це впливає ШІ"
@@ -18049,6 +18041,10 @@
   [
    1798052811.5054388,
    "Тепер Claude відмовляється займатись математикою: дослідники обурені"
+  ],
+  [
+   1798054333.4047587,
+   "JPMorgan бачить довгострокові перспективи інвестицій у ШІ"
   ]
  ],
  "ukrainian": {
