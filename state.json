@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1798056082.263457
+  }
+ },
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798052484.0468497,
@@ -49,7 +56,7 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 19:32 UTC",
+  "at": "2026-12-23 20:02 UTC",
   "gemini_error": "",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
@@ -60,32 +67,6 @@
   ]
  },
  "post_log": [
-  [
-   1797363159.7431707,
-   8863,
-   "💾",
-   "Nuv1",
-   "Product Hunt",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.producthunt.com/products/nuv1",
-    "orig": "Nuv1"
-   }
-  ],
-  [
-   1797364881.4513383,
-   8864,
-   "💾",
-   "macOS 27 запустили на ноутбуці Lenovo із чипом Snapdragon X Elite",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/macos-27-runs-on-lenovo-yoga-slim-7x-318276/",
-    "orig": "macOS 27 запустили на ноутбуці Lenovo із чипом Snapdragon X Elite"
-   }
-  ],
   [
    1797365044.183449,
    8865,
@@ -9306,7 +9287,6 @@
    "Rock Paper Shotgun",
    {
     "also": [],
-    "caption": "🎮 <b>Schnudergoof: колаж малюнків <a href=\"https://store.steampowered.com/app/5166490/\">Y2K</a> та раннього інтернету з демонічними секретами</b>\n🕹 <a href=\"https://store.steampowered.com/app/5166490/\">Y2K</a> — ще не вийшла\n\nSchnudergoof — це колаж малюнків з блокнотів Y2K та раннього інтернету, представлений через телефон із демонічними секретами. Проєкт відсилає до епохи 2000-х та культури фанатських форумів, зокрема Sonic the Hedgehog.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets\">Rock Paper Shotgun</a> · #ігри #Schnudergoof",
     "kind": "photo",
     "link": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
     "orig": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets"
@@ -9501,7 +9481,12 @@
    "Google випустила репозиторій з Agent Skills",
    "GitHub Trending",
    {
-    "also": [],
+    "also": [
+     [
+      "The Decoder",
+      "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
+     ]
+    ],
     "caption": "💾 <b>Google випустила репозиторій з Agent Skills</b>\n\nGoogle випустила репозиторій зі спеціальними Agent Skills для своїх продуктів та технологій, включно з Google Cloud. Користувачі можуть налаштовувати цільові агенти, оновлювати або видаляти застарілі навички, а також встановлювати супутні плагіни для MCP серверів.\n\n🔗 <a href=\"https://github.com/google/skills\">GitHub Trending</a> · #софт #Google #GoogleCloud",
     "kind": "photo",
     "link": "https://github.com/google/skills",
@@ -10160,6 +10145,20 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
     "orig": "AI Investment Cycle Has Longevity says JPMorgan's Clee"
    }
+  ],
+  [
+   1798056173.998868,
+   9647,
+   "🤖",
+   "Шанхай виділяє до 5000 юанів на місяць на ШІ-токени для мікробізнесу",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Шанхай виділяє до 5000 юанів на місяць на ШІ-токени для мікробізнесу</b>\n\nМісто запровадило автоматичні субсидії для мікробізнесів, що використовують ШІ, у розмірі до 5000 юанів на місяць із загальним лімітом 50 000 юанів на компанію. Кредити нараховуються через хмарну платформу, де також створюється бібліотека ШІ-агентів. Мета ініціативи — перетворити Шанхай на глобальний хаб для стартапів.\n\n🔗 <a href=\"https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+    "orig": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10196,10 +10195,9 @@
    1798047127.6716619
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1797967953.421488,
-   1797967957.7491076,
    1797975116.8123696,
-   1798040118.9457707
+   1798040118.9457707,
+   1798056173.9991364
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10858,7 +10856,6 @@
   "369731e9ece2dde6": 1797431555.8073723,
   "36bbb3531ec0b4ec": 1797410028.777943,
   "36df934ccda7cde9": 1797238878.5982163,
-  "36fecc70659719c6": 1796846478.0731125,
   "370cd344ce3e1546": 1797892357.6657097,
   "370e7b107288bd0c": 1798021410.8717947,
   "371548c4842edaca": 1798054333.404755,
@@ -11028,7 +11025,6 @@
   "4c9c0155cf5c8b35": 1797589875.446188,
   "4cb5a9b6db33fe4e": 1796911256.4548666,
   "4cbb76cff9d6097d": 1797984085.6427374,
-  "4d0136a1c89505a6": 1796846543.3417795,
   "4d2fcb82766073b5": 1797199491.2753277,
   "4d4a3cc1aa9a054b": 1797460346.9151256,
   "4d6b324ca6bacc99": 1796986862.5294974,
@@ -11983,7 +11979,6 @@
   "c030a1d96f7a4333": 1797359614.8275898,
   "c06510ca97f4ed87": 1797598701.5241518,
   "c0b49c8204ae02f4": 1797545022.9077282,
-  "c0e1dfd395f0168f": 1796846454.394005,
   "c113320623643a54": 1797352379.0770683,
   "c140b0eb369c2187": 1797078662.2869072,
   "c15bd51764adc3e6": 1797028278.9109914,
@@ -12212,6 +12207,7 @@
   "df4e8bfab0f29678": 1796992254.5619826,
   "df7e583eb7a9997b": 1797381076.8164499,
   "df9370c625af2e10": 1797598950.415203,
+  "dfc2194ef15db20e": 1798056173.999093,
   "dfe5071bff382ee7": 1797530251.3670428,
   "e021df89e9ee48e4": 1797591827.9014812,
   "e03273627dc8331a": 1797663803.4026341,
@@ -12242,6 +12238,7 @@
   "e2b93e57b7fd406d": 1796968885.9523823,
   "e2bdc880fce7ab7f": 1797244256.507245,
   "e2ca75c15f89c92b": 1797262253.6297226,
+  "e2d71af19bcb9d16": 1798056089.0962431,
   "e2d7da28cd254c63": 1797717954.07099,
   "e2e203fbbb2d2e3a": 1797481992.9572585,
   "e30c53a47c71795d": 1796931083.2806928,
@@ -12915,7 +12912,7 @@
   ],
   "artists_checked": 1798049045.6538506,
   "blocked_until": 1798047225.1150086,
-  "cursor": 320,
+  "cursor": 330,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13717,7 +13714,7 @@
    "Polygon": 16,
    "Rock Paper Shotgun": 4,
    "Stereogum": 3,
-   "The Decoder": 8,
+   "The Decoder": 9,
    "ThePRP": 1,
    "VGC": 5,
    "Variety": 16
@@ -13727,7 +13724,7 @@
    "gemini-flash-latest": 14,
    "gemini-flash-lite-latest": 95,
    "gemma-4-26b-a4b-it": 48,
-   "gemma-4-31b-it": 79
+   "gemma-4-31b-it": 80
   },
   "week": "2026-W52"
  },
@@ -16477,10 +16474,6 @@
  ],
  "titles": [
   [
-   1797883305.358475,
-   "Астрологічні застосунки обігнали сервіси знайомств за завантаженнями — як на це впливає ШІ"
-  ],
-  [
    1797883406.6942544,
    "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism"
   ],
@@ -17259,13 +17252,13 @@
   [
    1798054333.4047577,
    "AI Investment Cycle Has Longevity says JPMorgan's Clee"
+  ],
+  [
+   1798056173.9990942,
+   "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
   ]
  ],
  "titles_uk": [
-  [
-   1797883305.3584757,
-   "Астрологічні застосунки обігнали сервіси знайомств за завантаженнями — як на це впливає ШІ"
-  ],
   [
    1797883406.694255,
    "Anthropic представила нові ШІ-моделі на тлі критики щодо обмежень Claude"
@@ -18045,6 +18038,10 @@
   [
    1798054333.4047587,
    "JPMorgan бачить довгострокові перспективи інвестицій у ШІ"
+  ],
+  [
+   1798056173.999095,
+   "Шанхай виділяє до 5000 юанів на місяць на ШІ-токени для мікробізнесу"
   ]
  ],
  "ukrainian": {
