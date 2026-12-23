@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
-   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Decibel» не працює",
-   "sent": 0,
-   "since": 1798056082.263457
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798052484.0468497,
@@ -56,8 +49,8 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 20:02 UTC",
-  "gemini_error": "",
+  "at": "2026-12-23 20:33 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemma-4-31b-it": 1
@@ -67,63 +60,6 @@
   ]
  },
  "post_log": [
-  [
-   1797365044.183449,
-   8865,
-   "🤖",
-   "G20 попереджає про ризики ШІ на тлі падіння акцій Nvidia",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-tech-12-15-2026-video",
-    "orig": "G20 Sounds Alarm on AI as Nvidia Shares Slide"
-   }
-  ],
-  [
-   1797365083.6982028,
-   8866,
-   "🤖",
-   "Google зробила функцію Computer Use безплатною для користувачів Gemini на Mac",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-    "orig": "Google opens background Computer Use to free Gemini Mac users"
-   }
-  ],
-  [
-   1797366696.0393426,
-   8867,
-   "🤖",
-   "Кількість внутрішніх ШІ-агентів Anthropic вже перевищила число працівників у 8 разів",
-   "Mezha",
-   {
-    "also": [
-     [
-      "Bloomberg",
-      "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/shi-agenti-v-anthropic-perevishchuyut-kilkist-pracivnikiv-u-8-raziv-318284/",
-    "orig": "Кількість внутрішніх ШІ-агентів Anthropic вже перевищила число працівників у 8 разів"
-   }
-  ],
-  [
-   1797366800.518152,
-   8868,
-   "💾",
-   "Метт Покок випустив власний набір навичок для ШІ-агентів розробки",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/mattpocock/skills",
-    "orig": "mattpocock/skills"
-   }
-  ],
   [
    1797368622.3962119,
    8869,
@@ -9300,7 +9236,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Помер актор Ленс Хенріксен, відомий за ролями в Aliens та Transformers Animated</b>\n\nПомер актор Ленс Хенріксен у віці 86 років. Він відомий ролями у фільмах Aliens та The Terminator, а також озвучуванням General Shepherd у Call of Duty: Modern Warfare 2 та Lockdown у серіалі Transformers Animated.\n\n🔗 <a href=\"https://www.slashfilm.com/2353800/lance-henriksen-transformers-villain-lockdown-voice-underrated-cartoon/\">/Film</a> · #кіно_і_серіали #Transformers #Aliens",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2353800/lance-henriksen-transformers-villain-lockdown-voice-underrated-cartoon/",
     "orig": "Lance Henriksen Voiced One Of The Best Transformers Villains Ever In This Underrated Cartoon"
@@ -9314,7 +9249,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Коли Judas Priest та Bon Jovi намагалися підкорити танцювальну музику</b>\n\nОбидва гурти зробили невдалі експерименти з танцювальними ритмами, але швидко відмовилися від цієї ідеї, почувши фінальний результат\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/when-judas-priest-and-bon-jovi-targeted-the-dance-market\">Metal Hammer (Louder)</a> · #музика",
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/when-judas-priest-and-bon-jovi-targeted-the-dance-market",
     "orig": "What happened when Judas Priest and Bon Jovi targeted the dance market"
@@ -10159,6 +10093,34 @@
     "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
     "orig": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
    }
+  ],
+  [
+   1798057889.3230755,
+   9648,
+   "🤖",
+   "Cloudflare зафіксувала у грудні 30-кратне зростання звернень щодо кібератак на тлі використання хакерами ШІ",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>Cloudflare зафіксувала у грудні 30-кратне зростання звернень щодо кібератак на тлі використання хакерами ШІ</b>\n\nCloudflare повідомила, що з 1 грудня 2026 року кількість звернень до її команди реагування на кіберінциденти зросла на 3000%. За даними компанії, це відбувається на тлі активнішого використання хакерами автономних ШІ-інструментів для проведення атак.\n\n🔗 <a href=\"https://mezha.ua/news/kilkist-zvernen-u-cloudflare-shchodo-shi-kiberatak-zrosli-na-3000-318561/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/kilkist-zvernen-u-cloudflare-shchodo-shi-kiberatak-zrosli-na-3000-318561/",
+    "orig": "Cloudflare зафіксувала у грудні 30-кратне зростання звернень щодо кібератак на тлі використання хакерами ШІ"
+   }
+  ],
+  [
+   1798058018.257058,
+   9649,
+   "🤖",
+   "«Тіньова компанія» з ШІ-агентів Anthropic показує, яким дивним може стати майбутнє роботи",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>«Тіньова компанія» з ШІ-агентів Anthropic показує, яким дивним може стати майбутнє роботи</b>\n\nСпівробітники Anthropic уже кілька місяців не пишуть код самостійно, розповідає Семюель Маркс, керівник відділу масштабованого нагляду компанії. Більшість роботи виконує ціла армія агентів, які щодня обмінюються більшою кількістю повідомлень, ніж Reddit отримує коментарів, вигадують власний жаргон і нав&#x27;язують людям свої правила\n\n🔗 <a href=\"https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "orig": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10189,15 +10151,16 @@
    1798052811.5054803
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1797967628.7004895,
    1797973317.1005933,
    1798040121.0346868,
-   1798047127.6716619
+   1798047127.6716619,
+   1798057889.3233979
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1797975116.8123696,
    1798040118.9457707,
-   1798056173.9991364
+   1798056173.9991364,
+   1798058018.257354
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10471,6 +10434,7 @@
   "06a85df138b6f6c5": 1797643886.95766,
   "06d042d027ed2699": 1797546793.4294798,
   "06dfdfb84166d1bb": 1797231742.8883064,
+  "06efd48dbe0e4596": 1798057889.3233323,
   "06fd697645868e5f": 1797924677.3095732,
   "07068cb21d915070": 1797721359.8519626,
   "07136d813673264b": 1797869086.3968742,
@@ -10563,7 +10527,6 @@
   "14eab8914e3a3d0a": 1797424306.8679464,
   "14f1a2d5ed739462": 1797296455.001405,
   "152ce217046270ab": 1796920255.1204505,
-  "152d92f6d4eb3617": 1796848275.752937,
   "1542ab9988995efe": 1797276673.1560414,
   "15524b7968fc3990": 1797681676.3300357,
   "155b616f2be881cd": 1797458481.9112427,
@@ -11248,6 +11211,7 @@
   "685c97b4a53c3f5e": 1797672265.2320714,
   "687ba7dfe762ee45": 1797246076.4468598,
   "687ffd09c55d0068": 1797300333.2658503,
+  "68810fe08ac53493": 1798057865.2909105,
   "68c794b94fc77cf3": 1797105653.5192263,
   "68caa26a8d729704": 1798009462.5125022,
   "68cfe627e838ece6": 1797638797.8534238,
@@ -11436,7 +11400,6 @@
   "80f52843de2c954e": 1797519836.3061993,
   "81005e22e286df68": 1797377738.5269337,
   "815624e12b456405": 1797400880.402476,
-  "81581c9656c9802d": 1796848331.1719246,
   "819f30a45fa8645f": 1797386533.7447772,
   "81b6e95d01a55246": 1797683477.8047905,
   "81d972ce0d8bd080": 1796913142.487456,
@@ -12001,6 +11964,7 @@
   "c3ba8d522384bff8": 1796864905.83265,
   "c42a4528736dbc49": 1796958224.8058016,
   "c4623073ea6b2db4": 1797015663.5904236,
+  "c46826c71d29b3ef": 1798058018.2573023,
   "c47cf9d291156bde": 1797904862.7537916,
   "c49fb6ef92e76070": 1797332461.744416,
   "c4c61aa5c95ee8f3": 1797454902.9348235,
@@ -12912,7 +12876,7 @@
   ],
   "artists_checked": 1798049045.6538506,
   "blocked_until": 1798047225.1150086,
-  "cursor": 330,
+  "cursor": 340,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13673,7 +13637,7 @@
    "Bloomberg": 10,
    "Deadline": 2,
    "IGN": 5,
-   "Insider Gaming": 11,
+   "Insider Gaming": 12,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 4,
    "PC Gamer": 4,
@@ -13706,7 +13670,7 @@
    "Lambgoat": 5,
    "Metal Hammer (Louder)": 13,
    "Metal Injection": 1,
-   "Mezha": 24,
+   "Mezha": 25,
    "Neformat": 5,
    "PC Gamer": 9,
    "Pitchfork": 1,
@@ -13714,7 +13678,7 @@
    "Polygon": 16,
    "Rock Paper Shotgun": 4,
    "Stereogum": 3,
-   "The Decoder": 9,
+   "The Decoder": 10,
    "ThePRP": 1,
    "VGC": 5,
    "Variety": 16
@@ -13724,7 +13688,7 @@
    "gemini-flash-latest": 14,
    "gemini-flash-lite-latest": 95,
    "gemma-4-26b-a4b-it": 48,
-   "gemma-4-31b-it": 80
+   "gemma-4-31b-it": 81
   },
   "week": "2026-W52"
  },
@@ -16474,14 +16438,6 @@
  ],
  "titles": [
   [
-   1797883406.6942544,
-   "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism"
-  ],
-  [
-   1797885101.9845529,
-   "Google випустила застосунок Antigravity для Android та iOS"
-  ],
-  [
    1797890548.984612,
    "Chairlift’s Patrick Wimberly Announces New Digital Album Format ALBM"
   ],
@@ -17256,17 +17212,17 @@
   [
    1798056173.9990942,
    "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
+  ],
+  [
+   1798057889.323335,
+   "Cloudflare зафіксувала у грудні 30-кратне зростання звернень щодо кібератак на тлі використання хакерами ШІ"
+  ],
+  [
+   1798058018.2573047,
+   "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
   ]
  ],
  "titles_uk": [
-  [
-   1797883406.694255,
-   "Anthropic представила нові ШІ-моделі на тлі критики щодо обмежень Claude"
-  ],
-  [
-   1797885101.9845543,
-   "Google випустила застосунок Antigravity для Android та iOS"
-  ],
   [
    1797890548.984613,
    "Патрік Вімберлі з Chairlift представив новий формат цифрових альбомів ALBM"
@@ -18042,6 +17998,14 @@
   [
    1798056173.999095,
    "Шанхай виділяє до 5000 юанів на місяць на ШІ-токени для мікробізнесу"
+  ],
+  [
+   1798057889.3233361,
+   "Cloudflare зафіксувала у грудні 30-кратне зростання звернень щодо кібератак на тлі використання хакерами ШІ"
+  ],
+  [
+   1798058018.2573056,
+   "«Тіньова компанія» з ШІ-агентів Anthropic показує, яким дивним може стати майбутнє роботи"
   ]
  ],
  "ukrainian": {
@@ -20636,7 +20600,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798052820.6108048,
+  "last_check": 1798058027.0905538,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
