@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1798052799.4452827
+  }
+ },
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798052484.0468497,
@@ -49,70 +56,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 18:04 UTC",
+  "at": "2026-12-23 19:07 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797359547.873416,
-   8859,
-   "🤖",
-   "Компанії мають перетворити використання ШІ на реальну цінність",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/ai-usage-to-value-in-phase-3-of-buildout-says-aguirre-video",
-    "orig": "Companies to Translate AI Usage into Value in Phase 3 of Buildout, Says Rachel Aguirre"
-   }
-  ],
-  [
-   1797359614.8273656,
-   8860,
-   "🤖",
-   "Kling AI випустила Kling 4.5 Preview для створення 45-секундних відео",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-    "orig": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass"
-   }
-  ],
-  [
-   1797361305.555108,
-   8861,
-   "💾",
-   "Meta готує застосунок, який допоможе нарешті відірватися від смартфона",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/meta-gotuye-zastosunok-yakyj-dopomozhe-nareshti-vidirvatysya-vid-smartfona/",
-    "orig": "Meta готує застосунок, який допоможе нарешті відірватися від смартфона"
-   }
-  ],
-  [
-   1797361308.2107255,
-   8862,
-   "💾",
-   "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/apple-vidklala-siri-recap-live-rewind-apple-watch/#new_tab",
-    "orig": "Apple відклала функції прослуховування та транскрипції для Apple Watch після критики приватності"
-   }
-  ],
   [
    1797363159.7431707,
    8863,
@@ -9320,7 +9274,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Фронтмен Deafheaven назвав альбом, який змінив його життя</b>\n\nВокаліст Deafheaven Джордж Кларк розповів про дез-метал-альбом Gateways to Annihilation гурту Morbid Angel, який перевернув його музичні вподобання у підлітковому віці. Особливо музикант виділив композицію Secured Limitations за унікальний вокал та авангардне гітарне соло.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/deafheaven-george-clarke-on-the-death-metal-album-that-changed-his-life\">Metal Hammer (Louder)</a> · #музика #Deafheaven #MorbidAngel",
     "kind": "photo",
     "link": "https://www.loudersound.com/bands-artists/deafheaven-george-clarke-on-the-death-metal-album-that-changed-his-life",
     "orig": "Deafheaven frontman George Clarke on his favourite song on the death metal album that changed his life. \"I’d heard weird and metal, but this was on another level\""
@@ -9334,7 +9287,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Улюблена гра року нагадує про важливість людських зв&#x27;язків</b>\n\nМистецтво — це спроба налагодити зв&#x27;язок, і я вдячний, що відповів на Schrödinger&#x27;s Call\n\n🔗 <a href=\"https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/\">PC Gamer</a> · #ігри",
     "kind": "photo",
     "link": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
     "orig": "My favorite game this year is a timely reminder about the importance of human connection"
@@ -10174,6 +10126,34 @@
     "link": "https://mezha.ua/news/instagram-explains-false-ai-labels-318550/",
     "orig": "Instagram пояснив, чому позначає звичайні фотографії як створені ШІ"
    }
+  ],
+  [
+   1798052809.3488116,
+   9644,
+   "🤖",
+   "Покупці влаштували бойкот через ШІ-суррогат на різдвяних ярмарках",
+   "Bloomberg",
+   {
+    "also": [],
+    "caption": "🤖 <b>Покупці влаштували бойкот через ШІ-суррогат на різдвяних ярмарках</b>\n\nЗгенеровані ШІ реклама, музика та товари призвели до скасування бронювань і хвилі критики на адресу ярмарків.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-23/holiday-shoppers-revolt-over-ai-slop-infiltrating-christmas-markets\">Bloomberg</a> · #ШІ",
+    "kind": "text",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/holiday-shoppers-revolt-over-ai-slop-infiltrating-christmas-markets",
+    "orig": "Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets"
+   }
+  ],
+  [
+   1798052811.5052166,
+   9645,
+   "🤖",
+   "Тепер Claude відмовляється займатись математикою: дослідники обурені",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Тепер Claude відмовляється займатись математикою: дослідники обурені</b>\n\nНові моделі Anthropic — Claude Opus 5.6 та Sonnet 5.6 — відмовляються допомагати з великою частиною математичних досліджень.\n\n🔗 <a href=\"https://highload.tech/uk/claude-opus-5-6-blokuye-matematyku/#new_tab\">ITC.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://highload.tech/uk/claude-opus-5-6-blokuye-matematyku/#new_tab",
+    "orig": "Тепер Claude відмовляється займатись математикою: дослідники обурені"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10181,12 +10161,12 @@
    1797960751.2181106
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
-   1797966295.324798,
    1797967626.7972975,
    1797971567.6473122,
    1798041728.8775792,
    1798048958.6380217,
-   1798049033.194482
+   1798049033.194482,
+   1798052809.3490973
   ],
   "ai|DOU|https://dou.ua/feed/": [
    1797964282.8229628,
@@ -10198,10 +10178,10 @@
    1797878109.8556113
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
-   1797966104.288127,
    1798043484.5065281,
    1798045302.3591158,
-   1798045304.2621698
+   1798045304.2621698,
+   1798052811.5054803
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1797967628.7004895,
@@ -11143,6 +11123,7 @@
   "598c355f2853b038": 1797010263.7766643,
   "59b2be226552b000": 1798038089.4092193,
   "59b849ba8f293129": 1797737650.7840304,
+  "59cccb8cb91e53a4": 1798052811.5054364,
   "59e64096821433c7": 1797548606.7963145,
   "59eaf5243851b0d3": 1797309080.5735624,
   "5a00ce2dd5f047da": 1797458590.2194734,
@@ -11297,6 +11278,7 @@
   "6c0f58b0c58573d4": 1797039156.970004,
   "6c1480285361e22c": 1797741124.4176002,
   "6c2d893f77142bb4": 1797597060.2514174,
+  "6c406ce0a4ba41e0": 1798052809.3490505,
   "6c4a11453e5eb483": 1797804194.2206113,
   "6c526cc04f313e7e": 1797328939.2227712,
   "6c6bc1b23d629120": 1798034466.3177722,
@@ -11796,7 +11778,6 @@
   "a6edff64324d2a35": 1797444085.8229382,
   "a6eeebc717f1bc6a": 1797053539.7718916,
   "a6f637d138a71bfd": 1797841904.1638265,
-  "a6f91bf7475b932c": 1796842945.5052814,
   "a6f9e4f9d0970401": 1797256858.6507392,
   "a760bdf224d238bc": 1797426371.598725,
   "a76a81a22324a7ff": 1797861677.0329452,
@@ -12128,7 +12109,6 @@
   "d1e119e6fb508f8a": 1797341457.0535436,
   "d1eae8dec517d06f": 1797537854.4569693,
   "d20987fff054af3d": 1798004162.2880793,
-  "d209b45e06411b8a": 1796843043.8283699,
   "d214c7a2d6f1334f": 1797215456.7133067,
   "d238471aa5ca3b52": 1797091283.628042,
   "d24b4762c3c3510d": 1797357681.962643,
@@ -12931,7 +12911,7 @@
   ],
   "artists_checked": 1798049045.6538506,
   "blocked_until": 1798047225.1150086,
-  "cursor": 300,
+  "cursor": 310,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13705,7 +13685,7 @@
    "/Film": 11,
    "AIN.ua": 1,
    "Blabbermouth": 8,
-   "Bloomberg": 18,
+   "Bloomberg": 19,
    "DOU": 5,
    "DOU Gamedev": 4,
    "Deadline": 38,
@@ -13718,7 +13698,7 @@
    "GitHub Trending": 23,
    "Hugging Face": 2,
    "IGN": 5,
-   "ITC.ua": 23,
+   "ITC.ua": 24,
    "IndieWire": 7,
    "Insider Gaming": 7,
    "Kerrang!": 2,
@@ -13741,7 +13721,7 @@
   "translators": {
    "DeepL": 30,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 94,
+   "gemini-flash-lite-latest": 95,
    "gemma-4-26b-a4b-it": 48,
    "gemma-4-31b-it": 78
   },
@@ -16493,14 +16473,6 @@
  ],
  "titles": [
   [
-   1797879801.1458135,
-   "AI chatbot companies are blocking independent tests for mental health risks, study finds"
-  ],
-  [
-   1797879971.9818504,
-   "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
-  ],
-  [
    1797881493.214187,
    "«Податок на Google» приніс до держбюджету понад 18,1 млрд грн за 11 місяців 2026 року"
   ],
@@ -17279,17 +17251,17 @@
   [
    1798050694.6430347,
    "Instagram пояснив, чому позначає звичайні фотографії як створені ШІ"
+  ],
+  [
+   1798052809.3490527,
+   "Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets"
+  ],
+  [
+   1798052811.505438,
+   "Тепер Claude відмовляється займатись математикою: дослідники обурені"
   ]
  ],
  "titles_uk": [
-  [
-   1797879801.1458144,
-   "Компанії ШІ-чатботів блокують незалежні перевірки ризиків для ментального здоров'я"
-  ],
-  [
-   1797879971.9818513,
-   "GPT-Ada від OpenAI розв'язала наукову задачу, яку експерт не міг вирішити роками"
-  ],
   [
    1797881493.2141879,
    "«Податок на Google» приніс до держбюджету понад 18,1 млрд грн за 11 місяців 2026 року"
@@ -18069,6 +18041,14 @@
   [
    1798050694.643036,
    "Instagram пояснив, чому позначає звичайні фотографії як створені ШІ"
+  ],
+  [
+   1798052809.3490534,
+   "Покупці влаштували бойкот через ШІ-суррогат на різдвяних ярмарках"
+  ],
+  [
+   1798052811.5054388,
+   "Тепер Claude відмовляється займатись математикою: дослідники обурені"
   ]
  ],
  "ukrainian": {
@@ -18850,8 +18830,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1798031107.2199075,
-  "with_uk": 102
+  "last_check": 1798052830.8943744,
+  "with_uk": 104
  },
  "weekly_releases_week": "2026-W52",
  "wishlist": {
@@ -20663,7 +20643,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798049042.2974975,
+  "last_check": 1798052820.6108048,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
