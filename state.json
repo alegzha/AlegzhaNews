@@ -1,10 +1,16 @@
 {
  "alerts": {
-  "src:movies|/Film|https://www.slashfilm.com/feed/": {
-   "detail": "https://www.slashfilm.com/feed/\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
-   "label": "Джерело «/Film» не працює",
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
    "sent": 0,
-   "since": 1797991276.4133449
+   "since": 1798002112.615587
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798002090.2281833
   }
  },
  "daily_digest_date": "2026-12-22",
@@ -55,9 +61,9 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-23 04:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-23 05:06 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
@@ -67,45 +73,6 @@
   ]
  },
  "post_log": [
-  [
-   1797309258.1055543,
-   8803,
-   "🎮",
-   "Кінець епохи для сучасного Star Trek",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/star-trek-alex-kurtzman-leaving-cbs-2027/",
-    "orig": "It’s Officially the End of an Era for Modern Star Trek"
-   }
-  ],
-  [
-   1797310887.9033315,
-   8804,
-   "🤖",
-   "ШІ-бум перетворює американську валюту на «технодолар»",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
-    "orig": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks"
-   }
-  ],
-  [
-   1797310965.6306148,
-   8805,
-   "🤘",
-   "Стів Хогарт зіткнувся з духовним виснаженням",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/bands-artists/steve-hogarth-marillion-album-2027",
-    "orig": "Steve Hogarth faces spiritual exhaustion on new Marillion album"
-   }
-  ],
   [
    1797312687.3331237,
    8806,
@@ -9299,7 +9266,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Користувач Reddit створив за $5 пристрій для ввімкнення ПК та телевізора через <a href=\"https://store.steampowered.com/app/4165870/\">Steam Controller</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/4165870/\">Steam Controller</a>\n\nКористувач Reddit lxk98 створив за $5 пристрій на базі плати nRF52840, що дозволяє вмикати ПК та телевізор за допомогою Steam Controller. Система працює через Home Assistant, імітуючи сигнал Bluetooth-пака. Для реалізації проєкту необхідно налаштувати Wake-on-LAN у BIOS та вимкнути Fast Startup у Windows.\n\n🔗 <a href=\"https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/\">PC Gamer</a> · #ігри #SteamController",
     "kind": "photo",
     "link": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
     "orig": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too"
@@ -9313,7 +9279,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Популярний бразильський серіал Netflix «Grifters» продовжено на 2-й сезон, а генеральний директор стрімінгової платформи Тед Сарандос «потрапив у пастку» акторів у рекламному відео (ЕКСКЛЮЗИВ)</b>\n▶️ <a href=\"https://youtu.be/NLml_nQHlnQ\">Дивитися відео</a>\n\nПісля того як серіал «Grifters» набрав аж шість мільйонів переглядів за перший тиждень на Netflix — що є абсолютним рекордом для бразильського серіалу на цій платформі — великий американський стрімінговий сервіс продовжив його на другий сезон. Незабаром після світової прем’єри 9 грудня серіал стрімко піднявся на №\n\n🔗 <a href=\"https://variety.com/2026/tv/global/netflix-brazilan-hit-grifters-renewed-ted-sarandos-scammed-1236982334/\">Variety</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://variety.com/2026/tv/global/netflix-brazilan-hit-grifters-renewed-ted-sarandos-scammed-1236982334/",
     "orig": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)"
@@ -10158,6 +10123,34 @@
     "link": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
     "orig": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets"
    }
+  ],
+  [
+   1798002258.7978954,
+   9585,
+   "🎬",
+   "Помер актор Ленс Хенріксен, відомий за ролями в Aliens та Transformers Animated",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Помер актор Ленс Хенріксен, відомий за ролями в Aliens та Transformers Animated</b>\n\nПомер актор Ленс Хенріксен у віці 86 років. Він відомий ролями у фільмах Aliens та The Terminator, а також озвучуванням General Shepherd у Call of Duty: Modern Warfare 2 та Lockdown у серіалі Transformers Animated.\n\n🔗 <a href=\"https://www.slashfilm.com/2353800/lance-henriksen-transformers-villain-lockdown-voice-underrated-cartoon/\">/Film</a> · #кіно_і_серіали #Transformers #Aliens",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2353800/lance-henriksen-transformers-villain-lockdown-voice-underrated-cartoon/",
+    "orig": "Lance Henriksen Voiced One Of The Best Transformers Villains Ever In This Underrated Cartoon"
+   }
+  ],
+  [
+   1798002375.0443895,
+   9586,
+   "🤘",
+   "Коли Judas Priest та Bon Jovi намагалися підкорити танцювальну музику",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Коли Judas Priest та Bon Jovi намагалися підкорити танцювальну музику</b>\n\nОбидва гурти зробили невдалі експерименти з танцювальними ритмами, але швидко відмовилися від цієї ідеї, почувши фінальний результат\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/when-judas-priest-and-bon-jovi-targeted-the-dance-market\">Metal Hammer (Louder)</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/when-judas-priest-and-bon-jovi-targeted-the-dance-market",
+    "orig": "What happened when Judas Priest and Bon Jovi targeted the dance market"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10273,12 +10266,9 @@
    1797949907.6699843
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1797899759.8922374,
-   1797903292.0623925,
-   1797908604.81709,
-   1797908610.283337,
    1797915915.2360358,
-   1797977073.6011305
+   1797977073.6011305,
+   1798002258.798117
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797458579.392129,
@@ -10350,12 +10340,12 @@
    1797577437.221913
   ],
   "music|Metal Hammer (Louder)|https://www.loudersound.com/feeds/all": [
-   1797914231.0481408,
    1797917646.0983143,
    1797924705.0498803,
    1797978946.3777812,
    1797987689.5460646,
-   1797998646.2447815
+   1797998646.2447815,
+   1798002375.0446086
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1797834751.4772234
@@ -11352,6 +11342,7 @@
   "73d028122eb7b1f3": 1797535883.078351,
   "73ebbc6eb1384797": 1797364880.887989,
   "7424fc4882602566": 1797843681.1710296,
+  "7430bcf64eb54ed0": 1798002375.0445662,
   "74314655bf0804fb": 1797400996.9865048,
   "744cff953a01e2ab": 1797388430.9718177,
   "74af63d2a65d1ff2": 1797822158.5465996,
@@ -11495,7 +11486,6 @@
   "865f9615eb612a2b": 1796909462.5328798,
   "86c8eb5cecde76ee": 1797940860.0035474,
   "86cbdac3a223a05e": 1797876120.6942742,
-  "871cdb4d47786fc6": 1796792553.51268,
   "873da43a636e5bd0": 1797472898.1826944,
   "875e5b4b2b92e1dd": 1797233483.7430716,
   "87a205fc4d503228": 1796884370.6299136,
@@ -11558,6 +11548,7 @@
   "8e70117325859fed": 1797660076.9445097,
   "8e7a28491d0dc90e": 1797352381.2106512,
   "8e87dc9f8d9df717": 1796868514.5033116,
+  "8ea8fb627614ec85": 1798002258.7980688,
   "8eff8c583430316d": 1796970672.2194076,
   "8f067cac4f187ceb": 1797854507.8618598,
   "8f14896dd84a1124": 1797885101.9845507,
@@ -11727,7 +11718,6 @@
   "9fbec47492580c80": 1797413486.46135,
   "a005a433a1e642ce": 1797814927.3032076,
   "a00b3ee1b5901404": 1796995875.5794804,
-  "a00ca6c193a67828": 1796792484.9020817,
   "a02a5d5cdffaa9bf": 1797451255.6620145,
   "a04709ae5563b539": 1797744837.7455235,
   "a05a78202ba0b323": 1797321828.2811499,
@@ -11827,7 +11817,6 @@
   "aa0b5b717d10279e": 1796823066.6209416,
   "aa176b48b386c8b6": 1797260457.0922458,
   "aa17d618a128f7e7": 1796889678.521222,
-  "aaae9a633aacd18e": 1796792555.5803566,
   "aad2a53993357484": 1797922964.574835,
   "aaea2a812d6d532f": 1796835849.3056486,
   "aafacd75d776dae2": 1797919405.1498618,
@@ -12256,7 +12245,6 @@
   "e2e203fbbb2d2e3a": 1797481992.9572585,
   "e30c53a47c71795d": 1796931083.2806928,
   "e32dbc603665e049": 1797926530.1712673,
-  "e3418d334ccf44b8": 1796790817.9588528,
   "e34ed57c91790561": 1796956502.965223,
   "e351fc27a32c0e63": 1797044728.4112444,
   "e37aad414e5ea2aa": 1797563129.220616,
@@ -12337,7 +12325,6 @@
   "ed0f87b31fc3e716": 1797967953.4214444,
   "ed34abd309d50de4": 1797202924.5186152,
   "ed3effdb6d3b001c": 1797544855.0185785,
-  "ed55b4e193ab97aa": 1796792623.624676,
   "ed5c5108c2871255": 1796956372.1364179,
   "ed9c2e0ae130f6d5": 1797998646.244726,
   "edacf34cb7c08d1f": 1796823187.6515238,
@@ -13713,7 +13700,7 @@
    "Variety": 4
   },
   "sources": {
-   "/Film": 9,
+   "/Film": 10,
    "AIN.ua": 1,
    "Blabbermouth": 6,
    "Bloomberg": 15,
@@ -13734,7 +13721,7 @@
    "Insider Gaming": 6,
    "Kerrang!": 2,
    "Lambgoat": 5,
-   "Metal Hammer (Louder)": 12,
+   "Metal Hammer (Louder)": 13,
    "Metal Injection": 1,
    "Mezha": 18,
    "Neformat": 4,
@@ -13752,9 +13739,9 @@
   "translators": {
    "DeepL": 24,
    "gemini-flash-latest": 14,
-   "gemini-flash-lite-latest": 68,
+   "gemini-flash-lite-latest": 69,
    "gemma-4-26b-a4b-it": 42,
-   "gemma-4-31b-it": 66
+   "gemma-4-31b-it": 67
   },
   "week": "2026-W52"
  },
@@ -16384,22 +16371,6 @@
  ],
  "titles": [
   [
-   1797827590.3586206,
-   "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’"
-  ],
-  [
-   1797827594.07119,
-   "Frankie Valli Dies: The Four Seasons Lead Singer, Solo Star & ‘Jersey Boys’ Subject Was 92"
-  ],
-  [
-   1797829449.0008054,
-   "The Boys Star Jack Quaid's 2019 Rom-Com Is A Hidden Gem And Is Streaming For Free"
-  ],
-  [
-   1797829563.462566,
-   "Classic Rock Tracks Of The Week: December 21, 2026"
-  ],
-  [
    1797831457.419313,
    "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexuality"
   ],
@@ -17178,25 +17149,17 @@
   [
    1798000366.1142528,
    "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets"
+  ],
+  [
+   1798002258.7980704,
+   "Lance Henriksen Voiced One Of The Best Transformers Villains Ever In This Underrated Cartoon"
+  ],
+  [
+   1798002375.0445678,
+   "What happened when Judas Priest and Bon Jovi targeted the dance market"
   ]
  ],
  "titles_uk": [
-  [
-   1797827590.3586214,
-   "Автори The Gilded Age пояснили фінал четвертого сезону"
-  ],
-  [
-   1797827594.0711906,
-   "Помер фронтмен The Four Seasons Френкі Валлі"
-  ],
-  [
-   1797829449.000806,
-   "Ромком Plus One 2019 року із зіркою The Boys Джеком Квейдом доступний для безплатного перегляду"
-  ],
-  [
-   1797829563.4625666,
-   "Класичний рок тижня: добірка на 21 грудня 2026"
-  ],
   [
    1797831457.4193134,
    "Блейк Рітсон розповідає про несподіваний фінал 4-го сезону серіалу «Позолочена епоха» для Оскара, про пошук кохання в «Лавандовому шлюбі» та про можливу бісексуальність свого персонажа"
@@ -17976,6 +17939,14 @@
   [
    1798000366.1142538,
    "Schnudergoof: колаж малюнків Y2K та раннього інтернету з демонічними секретами"
+  ],
+  [
+   1798002258.7980711,
+   "Помер актор Ленс Хенріксен, відомий за ролями в Aliens та Transformers Animated"
+  ],
+  [
+   1798002375.044569,
+   "Коли Judas Priest та Bon Jovi намагалися підкорити танцювальну музику"
   ]
  ],
  "ukrainian": {
