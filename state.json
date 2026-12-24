@@ -1,24 +1,5 @@
 {
- "alerts": {
-  "src:games|Digital Foundry|https://www.digitalfoundry.net/feed": {
-   "detail": "https://www.digitalfoundry.net/feed → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/feed.xml → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.eurogamer.net/feed/digitalfoundry → 404 Client Error: Not Found for url: https://www.eurogamer.net/feed/digitalfoundry",
-   "label": "Джерело «Digital Foundry» не працює",
-   "sent": 0,
-   "since": 1798140688.7936797
-  },
-  "src:games|VGC|https://www.videogameschronicle.com/feed/": {
-   "detail": "https://www.videogameschronicle.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «VGC» не працює",
-   "sent": 0,
-   "since": 1798140675.469582
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798140695.0330195
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-24",
  "freebies": {
   "last_check": 1798138889.7079048,
@@ -81,63 +62,6 @@
   ]
  },
  "post_log": [
-  [
-   1797447765.2036746,
-   8963,
-   "🤖",
-   "Гонка за контроль над ШІ триватиме менше року, за словами колишнього директора з кібербезпеки",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says",
-    "orig": "The Race to Control AI Has Less Than A Year Left, Ex-Cyber Director Says"
-   }
-  ],
-  [
-   1797447767.2580862,
-   8964,
-   "🤖",
-   "Adobe дозволить вимкнути генеративні функції ШІ у Photoshop та Lightroom",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/adobe-dozvolit-vimknuti-shi-u-photoshop-ta-lightroom-318326/",
-    "orig": "Adobe дозволить вимкнути генеративні функції ШІ у Photoshop та Lightroom"
-   }
-  ],
-  [
-   1797449467.2908504,
-   8965,
-   "🤖",
-   "Google DeepMind представила Gemini Titanium: модель знайшла понад 100 zero-day за 48 годин",
-   "The Decoder",
-   {
-    "also": [
-     [
-      "Mezha",
-      "https://mezha.ua/news/google-predstavila-specializovanu-model-shi-gemini-titanium-318324/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-    "orig": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden"
-   }
-  ],
-  [
-   1797449674.1953397,
-   8966,
-   "🤖",
-   "Колишня партнерка Lux Deena Shakir запускає ШІ-фонд на $100 мільйонів",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video",
-    "orig": "Ex-Lux Partner Deena Shakir Launches $100M AI Fund"
-   }
-  ],
   [
    1797454954.9247944,
    8967,
@@ -9202,7 +9126,6 @@
    "IGN",
    {
     "also": [],
-    "caption": "🎮 <b>Activision заявляє про зростання Call of Duty завдяки Modern Warfare 4, але чи не занепадає серія</b>\n\nПродажі Call of Duty падають, а фанати втрачають інтерес. Чи спостерігаємо ми за занепадом ігрової імперії?\n\n🔗 <a href=\"https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing\">IGN</a> · #ігри",
     "kind": "photo",
     "link": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
     "orig": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?"
@@ -10047,6 +9970,20 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-24/fears-have-eased-expectations-on-ai-trade-jeanne-sun-video",
     "orig": "Fears Have Eased Expectations on AI Trade, Says Jeanne Sun"
    }
+  ],
+  [
+   1798142478.6913645,
+   9739,
+   "💾",
+   "Windows 11 отримає технологію Native NVMe для підвищення продуктивності SSD",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "💾 <b>Windows 11 отримає технологію Native NVMe для підвищення продуктивності SSD</b>\n\nMicrosoft готує оновлення Windows 11, яке дозволить підвищити швидкодію NVMe-накопичувачів без заміни комплектуючих. Як повідомляє Windows Latest, компанія планує впровадити технологію Native NVMe, яка вже використовується у Windows Server 2025. Інформацію про підготовку відповідного оновлення ще в серпні розкрив інженер Microsoft із систем зберігання даних Грег Гарберн.\n\n🔗 <a href=\"https://playua.net/windows-11-otrymaye-tehnologiyu-native-nvme-dlya-pidvyshhennya-produktyvnosti-ssd/\">PlayUA</a> · #софт",
+    "kind": "photo",
+    "link": "https://playua.net/windows-11-otrymaye-tehnologiyu-native-nvme-dlya-pidvyshhennya-produktyvnosti-ssd/",
+    "orig": "Windows 11 отримає технологію Native NVMe для підвищення продуктивності SSD"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10143,8 +10080,8 @@
    1798110171.776696
   ],
   "games|PlayUA|https://playua.net/feed/": [
-   1798011088.3957167,
-   1798095738.154946
+   1798095738.154946,
+   1798142478.6916528
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
    1798031088.1172862,
@@ -10401,6 +10338,7 @@
   "0d18d2f1de56382d": 1797228113.8801246,
   "0d63ea76fba21e73": 1797323484.6121626,
   "0e0e549cce5e6da6": 1798011088.3956606,
+  "0e3090fc9737db59": 1798142478.691591,
   "0e3b97165d488f5e": 1797242518.585761,
   "0e8763ba78a4e8db": 1797309258.1057634,
   "0ea776b216d59a5f": 1798041728.8775349,
@@ -10637,7 +10575,6 @@
   "290bb436ee9aedb9": 1797689103.6057951,
   "292da58229131800": 1797458579.39208,
   "29dec18e9215b879": 1798021962.6051154,
-  "29dff5be29915f2c": 1796931186.5607283,
   "2a34e58a55b37fec": 1797027034.5204377,
   "2aa9f9d57efcb515": 1797773498.811576,
   "2aafe92a1d9a615e": 1797274851.9695857,
@@ -11372,7 +11309,6 @@
   "89ee87dc1b306c39": 1797636660.4279408,
   "89fa2a5e32fbd711": 1797273056.342754,
   "8a03558e2fd0f373": 1798128098.1546645,
-  "8a7b8e753e94c23e": 1796931134.8930848,
   "8a7f7066954fc29a": 1797813116.5224147,
   "8aa1e3f34a5829ab": 1798036414.6021051,
   "8aa81367e9199ba0": 1796976097.5398846,
@@ -12773,7 +12709,7 @@
   ],
   "artists_checked": 1798137245.994143,
   "blocked_until": 1798135504.891364,
-  "cursor": 35,
+  "cursor": 45,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13572,7 +13508,7 @@
    "Neformat": 6,
    "PC Gamer": 12,
    "Pitchfork": 2,
-   "PlayUA": 4,
+   "PlayUA": 5,
    "Polygon": 20,
    "Product Hunt": 2,
    "Rock Paper Shotgun": 4,
@@ -16293,14 +16229,6 @@
  ],
  "titles": [
   [
-   1797967953.4214463,
-   "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
-  ],
-  [
-   1797967957.7490656,
-   "Anthropic says AI agents now handle roughly half of its AI research work"
-  ],
-  [
    1797971567.6472394,
    "US Spy Agencies Share Intel With Top AI Firms In Race With China"
   ],
@@ -17039,17 +16967,13 @@
   [
    1798137241.1148276,
    "Fears Have Eased Expectations on AI Trade, Says Jeanne Sun"
+  ],
+  [
+   1798142478.6915922,
+   "Windows 11 отримає технологію Native NVMe для підвищення продуктивності SSD"
   ]
  ],
  "titles_uk": [
-  [
-   1797967953.4214475,
-   "GPT-6.2 Cyber від OpenAI самостійно зламує прошивки та виправляє вразливості"
-  ],
-  [
-   1797967957.7490668,
-   "ШІ-агенти Anthropic виконуюကြt приблизно половину дослідницької роботи"
-  ],
   [
    1797971567.6472406,
    "Спецслужби США передають розвіддані OpenAI та Anthropic для протистояння Китаю"
@@ -17789,6 +17713,10 @@
   [
    1798137241.1148286,
    "Побоювання щодо ШІ перебільшені та охолодили завищені очікування ринку, вважає Джин Сан"
+  ],
+  [
+   1798142478.6915927,
+   "Windows 11 отримає технологію Native NVMe для підвищення продуктивності SSD"
   ]
  ],
  "ukrainian": {
@@ -20390,7 +20318,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798138889.5770516,
+  "last_check": 1798142487.5481853,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
