@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798155083.6332555
+  }
+ },
  "daily_digest_date": "2026-12-24",
  "freebies": {
   "last_check": 1798153633.8878608,
@@ -50,12 +57,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-24 23:07 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-24 23:32 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-26b-a4b-it": 1,
+   "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -63,32 +69,6 @@
   ]
  },
  "post_log": [
-  [
-   1797463872.1526268,
-   8980,
-   "💾",
-   "Google дозволить Пошук без ШІ у школах США після угоди з FTC та сплати $1 млрд державі",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/google-dozvolit-poshuk-bez-shi-u-shkolah-ssha-318333/",
-    "orig": "Google дозволить Пошук без ШІ у школах США після угоди з FTC та сплати $1 млрд державі"
-   }
-  ],
-  [
-   1797463925.404216,
-   8981,
-   "🤘",
-   "Tons Of Rock оголосили шість нових гуртів для фестивалю 2027",
-   "Distorted Sound",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://distortedsoundmag.com/tons-of-rock-festival-announce-six-new-bands-for-2027/",
-    "orig": "Tons Of Rock Festival announce six new bands for 2027"
-   }
-  ],
   [
    1797464062.8169057,
    8982,
@@ -9091,7 +9071,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>HBO показала Джонні Флінна в ролі Люціуса Мелфоя у серіалі Harry Potter</b>\n\nУ мережі з&#x27;явилося перше фото Джонні Флінна в образі Люціуса Мелфоя з майбутнього серіалу Harry Potter від HBO. У першому сезоні, заснованому на книзі Harry Potter and the Philosopher&#x27;s Stone, батько Драко з&#x27;явиться раніше, ніж у книгах чи фільмах.\n\n🔗 <a href=\"https://www.slashfilm.com/2355788/johnny-flynn-lucius-malfoy-harry-potter-hbo-tv-series-first-look/\">/Film</a> · #кіно_і_серіали #HarryPotter",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2355788/johnny-flynn-lucius-malfoy-harry-potter-hbo-tv-series-first-look/",
     "orig": "Harry Potter HBO TV Series: First Look At Johnny Flynn As Lucius Malfoy"
@@ -9105,7 +9084,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Чому нові фільми Jumanji кращі за оригінал з Робіном Вільямсом</b>\n📖 <a href=\"https://telegra.ph/CHomu-novі-fіlmi-Jumanji-krashchі-za-origіnal-z-Robіnom-Vіlyamsom-12-24\">Читати повністю українською</a>\n\nАвтор статті порівнює оригінальний фільм Jumanji 1995 року та сучасний перезапуск із Двейном Джонсоном. Попри атмосферніший першоджерельний сюжет із настільною грою, ребут перевершує оригінал завдяки кращій реалізації та гумору.\n\n🔗 <a href=\"https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams/\">Polygon</a> · #ігри #Jumanji",
     "kind": "photo",
     "link": "https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams/",
     "orig": "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close"
@@ -9119,7 +9097,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Режисери пояснили появу Тоні Старка у фіналі Avengers: Doomsday</b>\n\nФінал Avengers: Doomsday готує ґрунт для Avengers: Secret Wars, де зійдуться дві версії персонажів у виконанні Роберта Дауні-молодшого — Tony Stark та Doctor Doom. Режисери Джо та Ентоні Руссо пояснили, що такий хід дозволяє показати протистояння найкращого героя та найсильнішого лиходія MCU.\n\n🔗 <a href=\"https://www.slashfilm.com/2355780/avengers-doomsday-tony-stark-ending-scene-explained-directors/\">/Film</a> · #кіно_і_серіали #Marvel #Avengers",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2355780/avengers-doomsday-tony-stark-ending-scene-explained-directors/",
     "orig": "Avengers: Doomsday's Tony Stark Ending Scene Explained By The Directors"
@@ -9941,6 +9918,48 @@
     "link": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
     "orig": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview"
    }
+  ],
+  [
+   1798155089.3545454,
+   9750,
+   "🎮",
+   "Roblox виплатить $75 млн для врегулювання позову щодо безпеки дітей",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎮 <b>Roblox виплатить $75 млн для врегулювання позову щодо безпеки дітей</b>\n\nКомпанія Roblox погодилася виплатити $75 млн для врегулювання судового позову, поданого американським штатом Техас. У межах угоди компанія зобов&#x27;язалася посилити захист дітей від сексуальних злочинців, неприйнятного контенту та інших загроз в інтернеті.\n\n🔗 <a href=\"https://mezha.ua/news/roblox-viplatit-75-mln-dlya-vregulyuvannya-pozovu-shchodo-bezpeki-ditey-318595/\">Mezha</a> · #ігри",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/roblox-viplatit-75-mln-dlya-vregulyuvannya-pozovu-shchodo-bezpeki-ditey-318595/",
+    "orig": "Roblox виплатить $75 млн для врегулювання позову щодо безпеки дітей"
+   }
+  ],
+  [
+   1798155121.4282453,
+   9751,
+   "🎮",
+   "Escape from Tarkov: Arena отримає власний Expansion Hub із патчем 0.7.0",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Escape from Tarkov: Arena отримає власний Expansion Hub із патчем 0.7.0</b>\n\nРозробники Battlestate Games підтвердили, що Escape from Tarkov: Arena отримає власний Expansion Hub разом із виходом оновлення 0.7.0 вже 26 грудня. Гравці зможуть використовувати спільний баланс TarCoins для придбання бойових пропусків, спорядження та косметики з попередніх сезонів.\n\n🔗 <a href=\"https://insider-gaming.com/tarkov-arena-expansion-hub-coming/\">Insider Gaming</a> · #ігри #EscapeFromTarkov",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
+    "orig": "Escape from Tarkov: Arena is Getting Its Own Expansion Hub"
+   }
+  ],
+  [
+   1798155174.8738167,
+   9752,
+   "🤘",
+   "Помер DJ Семмі Бі, співзасновник Jungle Brothers",
+   "Pitchfork",
+   {
+    "also": [],
+    "caption": "🤘 <b>Помер DJ Семмі Бі, співзасновник Jungle Brothers</b>\n\nПомер DJ Семмі Бі, співзасновник впливового хіп-хоп тріо Jungle Brothers, у віці 59 років. Гурт був частиною колективу Native Tongues і відомий поєднанням джазу, фанку та хаусу. Причина смерті музиканта невідома.\n\n🔗 <a href=\"https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/\">Pitchfork</a> · #музика #JungleBrothers",
+    "kind": "photo",
+    "link": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+    "orig": "Jungle Brothers’ DJ Sammy B Dies at 59"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10022,12 +10041,14 @@
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1798103058.2221315,
-   1798115659.3373768
+   1798115659.3373768,
+   1798155121.4284606
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1798084935.1037188,
    1798110175.3340008,
-   1798111889.4274342
+   1798111889.4274342,
+   1798155089.3546932
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1798079645.1310897,
@@ -10149,7 +10170,7 @@
    1798151706.4118257
   ],
   "music|Pitchfork|https://pitchfork.com/feed/feed-news/rss": [
-   1798067100.2546937
+   1798155174.8740437
   ],
   "music|Revolver|https://www.revolvermag.com/rss.xml": [
    1797397347.095635
@@ -10245,7 +10266,6 @@
   "05758caf8dcb2c58": 1798011183.6813226,
   "05825de8855b1c1b": 1797415337.0710397,
   "05c3823fc3a75c96": 1797112898.5612686,
-  "05f3b264a20a9b05": 1796945501.480175,
   "066bc63b581ae799": 1797276936.3628428,
   "06a85df138b6f6c5": 1797643886.95766,
   "06d042d027ed2699": 1797546793.4294798,
@@ -10712,6 +10732,7 @@
   "43493e0ed676be2d": 1797904862.7537916,
   "437a11fc01234913": 1797390218.878583,
   "43984369f133061b": 1797037346.198595,
+  "43ad46b466d03b5d": 1798155071.705344,
   "43b16d2f36caed9f": 1797253280.1179645,
   "44262563d85952cf": 1797307409.5522366,
   "442ebab93ffffce9": 1797941184.0834496,
@@ -10719,6 +10740,7 @@
   "447039d4f8e29f62": 1798027283.026609,
   "4477b70d0184a682": 1797043104.7972345,
   "4485a8869567d460": 1797525083.0466228,
+  "44ca5f6d45a6c8a3": 1798155087.6607513,
   "44d77c9f8905a13e": 1796992281.5655813,
   "453cf472597cf1ec": 1797948401.507309,
   "4541bab6d9308e74": 1797761081.7400923,
@@ -11140,7 +11162,6 @@
   "79aa2603bf7368d8": 1798020091.9327838,
   "79ccb08e82edbe77": 1797921200.6318154,
   "7a15a20fba5a7610": 1797914070.967223,
-  "7a160c0c69dde9df": 1796945454.2045233,
   "7a451d2864395f21": 1797175855.981526,
   "7a499e4826ac784f": 1797170538.288889,
   "7a523c011cf72411": 1796968929.5788527,
@@ -11168,6 +11189,7 @@
   "7de8a533c2bb7c7a": 1797631452.0070171,
   "7e2f49ca31d61522": 1797294720.4237618,
   "7e8637ee9ecfbd65": 1798101095.683536,
+  "7e8bca093c451f1e": 1798155121.4284196,
   "7ea2e04e14b73ddb": 1798149687.0170963,
   "7f0af403a1e425e3": 1797926483.140568,
   "7f0da2d75d146e67": 1797354055.6847894,
@@ -11350,6 +11372,7 @@
   "941e806ac3faa5c9": 1797411683.6532729,
   "944d6e793e96a6c2": 1797516085.361017,
   "944ea143efcebbee": 1797534085.4808156,
+  "948cfe83e70ba21f": 1798155089.354657,
   "94dacd2915b3a478": 1797491034.9083922,
   "94dafea302f3c602": 1797339667.2690547,
   "95003b91f894f383": 1797510856.1339874,
@@ -12005,7 +12028,6 @@
   "e4c8a61407cbf68b": 1797055333.9780688,
   "e4eed50166682dc9": 1797028429.9030843,
   "e5437c91ca8462b2": 1797994917.255562,
-  "e5693805f207d28a": 1796945475.2318985,
   "e59e83cbbb0ae019": 1797689172.7772174,
   "e5ef46a8a6985bca": 1797336354.4190807,
   "e616f2264d352e1a": 1797960751.2180703,
@@ -12087,6 +12109,7 @@
   "f0be95e5b76ad1f3": 1796963500.2924638,
   "f0df6bd82a2e1ab4": 1797085909.9315245,
   "f0e1d959b6ca87f1": 1797867082.978047,
+  "f0efb43de08c1062": 1798155174.8740063,
   "f10f6ce4d0694bc9": 1797485591.4482481,
   "f1162e2aec657c0f": 1796965280.692274,
   "f18118c7761b529b": 1797296521.8996973,
@@ -13414,7 +13437,7 @@
    "AIN.ua": 1,
    "Blabbermouth": 2,
    "Bloomberg": 14,
-   "Deadline": 5,
+   "Deadline": 6,
    "IGN": 5,
    "Insider Gaming": 17,
    "Loudwire": 3,
@@ -13445,15 +13468,15 @@
    "IGN": 8,
    "ITC.ua": 37,
    "IndieWire": 11,
-   "Insider Gaming": 9,
+   "Insider Gaming": 10,
    "Kerrang!": 3,
    "Lambgoat": 9,
    "Metal Hammer (Louder)": 17,
    "Metal Injection": 1,
-   "Mezha": 33,
+   "Mezha": 34,
    "Neformat": 8,
    "PC Gamer": 13,
-   "Pitchfork": 2,
+   "Pitchfork": 3,
    "PlayUA": 5,
    "Polygon": 20,
    "Product Hunt": 2,
@@ -13467,9 +13490,9 @@
   "translators": {
    "DeepL": 32,
    "gemini-flash-latest": 19,
-   "gemini-flash-lite-latest": 124,
+   "gemini-flash-lite-latest": 125,
    "gemma-4-26b-a4b-it": 62,
-   "gemma-4-31b-it": 109
+   "gemma-4-31b-it": 110
   },
   "week": "2026-W52"
  },
@@ -13824,6 +13847,11 @@
    "",
    1798113683.0664108
   ],
+  "q:75": [
+   0,
+   "",
+   1798155088.7396655
+  ],
   "q:90": [
    3070650,
    "群島物語 - 實習鍊金術士的 90 天之旅",
@@ -13923,11 +13951,6 @@
    1340770,
    "Artifacts",
    1796567475.0835812
-  ],
-  "q:astario": [
-   1520340,
-   "Astario",
-   1795561379.4096308
   ],
   "q:ats": [
    0,
@@ -14384,6 +14407,11 @@
    "Exoprimal",
    1795600887.1387472
   ],
+  "q:expansion hub": [
+   0,
+   "",
+   1798155097.0185666
+  ],
   "q:explains why star wars": [
    0,
    "",
@@ -14528,6 +14556,26 @@
    4000,
    "Garry's Mod",
    1797249952.4241729
+  ],
+  "q:getting its": [
+   0,
+   "",
+   1798155093.962261
+  ],
+  "q:getting its own": [
+   0,
+   "",
+   1798155093.4962847
+  ],
+  "q:getting its own expansion": [
+   0,
+   "",
+   1798155092.9440696
+  ],
+  "q:getting its own expansion hub": [
+   0,
+   "",
+   1798155092.4548938
   ],
   "q:girls' frontline 2 exilium": [
    3347400,
@@ -14749,21 +14797,6 @@
    "",
    1797982288.041657
   ],
-  "q:is how the warcraft": [
-   0,
-   "",
-   1797982287.5403843
-  ],
-  "q:is how the warcraft tv": [
-   0,
-   "",
-   1797982287.020679
-  ],
-  "q:is how the warcraft tv show": [
-   0,
-   "",
-   1797982286.4586005
-  ],
   "q:is officially": [
    0,
    "",
@@ -14798,6 +14831,21 @@
    1426210,
    "It Takes Two",
    1797672260.478043
+  ],
+  "q:its own": [
+   0,
+   "",
+   1798155095.5663006
+  ],
+  "q:its own expansion": [
+   0,
+   "",
+   1798155095.069942
+  ],
+  "q:its own expansion hub": [
+   0,
+   "",
+   1798155094.4232914
   ],
   "q:johnson's jumanji": [
    0,
@@ -15289,6 +15337,16 @@
    "Overwatch®",
    1796531548.6362429
   ],
+  "q:own expansion": [
+   0,
+   "",
+   1798155096.5488532
+  ],
+  "q:own expansion hub": [
+   0,
+   "",
+   1798155096.052191
+  ],
   "q:palworld": [
    1623730,
    "Palworld",
@@ -15443,6 +15501,11 @@
    2832370,
    "RIKI",
    1795591902.9067888
+  ],
+  "q:roblox 75": [
+   0,
+   "",
+   1798155088.2346272
   ],
   "q:rpgs": [
    0,
@@ -15764,6 +15827,16 @@
    "Tabletop Simulator",
    1796564113.5744703
   ],
+  "q:tarkov": [
+   0,
+   "",
+   1798155091.9931324
+  ],
+  "q:tarkov arena": [
+   0,
+   "",
+   1798155091.5111043
+  ],
   "q:team liquid": [
    0,
    "",
@@ -15818,26 +15891,6 @@
    4200960,
    "Thief: The Dark Project Remastered",
    1796220084.380266
-  ],
-  "q:this is": [
-   0,
-   "",
-   1797982285.96343
-  ],
-  "q:this is how": [
-   0,
-   "",
-   1797982285.399913
-  ],
-  "q:this is how the warcraft": [
-   0,
-   "",
-   1797982284.9010804
-  ],
-  "q:this is how the warcraft tv": [
-   0,
-   "",
-   1797982284.414732
   ],
   "q:thread of life": [
    0,
@@ -16118,10 +16171,6 @@
   1798153624.786252
  ],
  "titles": [
-  [
-   1797982327.0990038,
-   "This Is How the Warcraft TV Show Can Succeed Where the Movie Failed"
-  ],
   [
    1797982380.1820233,
    "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two"
@@ -16857,13 +16906,21 @@
   [
    1798153625.1480129,
    "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview"
+  ],
+  [
+   1798155089.3546586,
+   "Roblox виплатить $75 млн для врегулювання позову щодо безпеки дітей"
+  ],
+  [
+   1798155121.4284217,
+   "Escape from Tarkov: Arena is Getting Its Own Expansion Hub"
+  ],
+  [
+   1798155174.8740077,
+   "Jungle Brothers’ DJ Sammy B Dies at 59"
   ]
  ],
  "titles_uk": [
-  [
-   1797982327.0990047,
-   "Microsoft та Skydance анонсували серіал за Warcraft"
-  ],
   [
    1797982380.1820242,
    "Ryn: And the Thread of Life — метроїдванія в обгортці платформера з PS2"
@@ -17599,6 +17656,18 @@
   [
    1798153625.1480136,
    "Фільм Artificial про історію створення OpenAI виходить у обмежений прокат"
+  ],
+  [
+   1798155089.3546593,
+   "Roblox виплатить $75 млн для врегулювання позову щодо безпеки дітей"
+  ],
+  [
+   1798155121.4284222,
+   "Escape from Tarkov: Arena отримає власний Expansion Hub із патчем 0.7.0"
+  ],
+  [
+   1798155174.8740084,
+   "Помер DJ Семмі Бі, співзасновник Jungle Brothers"
   ]
  ],
  "ukrainian": {
