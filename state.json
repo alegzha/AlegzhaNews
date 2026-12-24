@@ -1,24 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798108700.263372
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798108288.570271
-  },
-  "src:music|ThePRP|https://www.theprp.com/feed/": {
-   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «ThePRP» не працює",
-   "sent": 0,
-   "since": 1798108675.3493693
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798106872.2874177,
@@ -67,14 +48,13 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-24 10:43 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-24 11:02 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-latest": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -9281,7 +9261,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>OpenAI працює над запуском ШІ-агентів Dots за допомогою кнопки живлення на смартфонах Android</b>\n\nOpenAI розробляє новий спосіб запуску персональних ШІ-помічників Dots на смартфонах Android. Повідомляється, що користувачі незабаром зможуть активувати свого ШІ-агента тривалим натисканням кнопки живлення без необхідності відкривати застосунок ChatGPT.\n\n🔗 <a href=\"https://mezha.ua/news/openai-dozvolit-aktivuvati-dots-cherez-knopku-zhivlennya-android-smartfona-318564/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/openai-dozvolit-aktivuvati-dots-cherez-knopku-zhivlennya-android-smartfona-318564/",
     "orig": "OpenAI працює над запуском ШІ-агентів Dots за допомогою кнопки живлення на смартфонах Android"
@@ -9295,7 +9274,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Творці Cupertino звинувачують Nvidia у крадіжці сюжетів для реального життя</b>\n\nШоуранери Мішель Кінг і Роберт Кінг жартівливо звинувачують керівництво Nvidia у крадіжці сюжетних ліній із їхньої нової драми Cupertino від CBS. Серіал розповідає про юридичні протистояння у світі технологій. Для роботи над проєктом автори залучають спеціальних радників із галузі технік та права.\n\n🔗 <a href=\"https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/\">Deadline</a> · #кіно_і_серіали #Cupertino #Nvidia",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/",
     "orig": "‘Cupertino’ Creators Michelle & Robert King Accuse Real-Life Tech Bros Of Stealing Plot Points From Their CBS Drama: “Find Your Own”"
@@ -10136,6 +10114,34 @@
     "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
     "orig": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\""
    }
+  ],
+  [
+   1798110171.7764268,
+   9712,
+   "🎮",
+   "Valve додала до Deadlock купу божевільних святкових предметів, що ламають баланс",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Valve додала до Deadlock купу божевільних святкових предметів, що ламають баланс</b>\n\nРіздвяне оновлення для шутера Deadlock принесло 67 тимчасових святкових предметів із надпотужними ефектами. Серед них — повне блокування шкоди для гри в сніжки, нескінченні набої та блокування 75% мапи для ворогів. Новинки доступні в усіх режимах гри, включно з рейтинговим, що викликало хвилю обговорень серед гравців.\n\n🔗 <a href=\"https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/\">PC Gamer</a> · #ігри #Deadlock #Valve",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
+    "orig": "Valve is terrorising its own MOBA with game-breaking items"
+   }
+  ],
+  [
+   1798110175.3337348,
+   9713,
+   "🎮",
+   "Користувачі Steam не запускають 44% ігор, що придбають",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🎮 <b>Користувачі Steam не запускають 44% ігор, що придбають</b>\n\nЗгідно зі статистикою сайту Video Game Backlog користувачі Steam жодного разу не запускали 44% платних ігор, що їм належать.\n\n🔗 <a href=\"https://mezha.ua/blogs/koristuvachi-steam-ne-grayut-u-44-igor-shcho-kupuyut-318582/\">Mezha</a> · #ігри",
+    "kind": "photo",
+    "link": "https://mezha.ua/blogs/koristuvachi-steam-ne-grayut-u-44-igor-shcho-kupuyut-318582/",
+    "orig": "Користувачі Steam не запускають 44% ігор, що придбають"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10218,12 +10224,13 @@
    1798103058.2221315
   ],
   "games|Mezha|https://mezha.ua/feed/": [
-   1798023687.5184278,
-   1798084935.1037188
+   1798084935.1037188,
+   1798110175.3340008
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1798079645.1310897,
-   1798092301.5618088
+   1798092301.5618088,
+   1798110171.776696
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1798011088.3957167,
@@ -10864,6 +10871,7 @@
   "3a794b64c6970cc2": 1797082256.5652924,
   "3a828f83d3420d77": 1797525083.0466228,
   "3a9a5773fc52176a": 1797501722.314862,
+  "3a9d911470cbaaf3": 1798110063.8726552,
   "3ab2460565d2f5c0": 1797645661.8131177,
   "3ab3491bf99ffacf": 1797935211.944268,
   "3ac49f4c658fc4cc": 1796907692.5280778,
@@ -10899,7 +10907,6 @@
   "4031a9daa95b9e3a": 1797804076.0858648,
   "403b6bf40d88d609": 1798034724.37559,
   "405801d3c1fa8d39": 1797498099.755789,
-  "4098de5f961160ac": 1796900489.0126758,
   "40a59d1b3126125b": 1797883305.3584735,
   "40ad65acffba41be": 1797940860.0035474,
   "40b37136bcccf069": 1797555804.7257411,
@@ -11540,7 +11547,6 @@
   "902bb3eaf171c9d6": 1797989306.801106,
   "9055e6b87ead9943": 1797690676.8897405,
   "9080296097697050": 1796923854.1375887,
-  "9090090876c278db": 1796900566.8831627,
   "909786c7698d64c2": 1797750269.1119533,
   "90a59a0afd5193a6": 1797726812.1955674,
   "90bfd97067fdd492": 1797580921.2397454,
@@ -11564,7 +11570,6 @@
   "926b9c02b60f6fbe": 1797730262.8274977,
   "927e56d5fda84f35": 1796985078.0894763,
   "9280b7bdfbe00892": 1797370260.2212749,
-  "92b2d83410ebf4ce": 1796900487.277725,
   "92c546cdb941c8a3": 1797467595.062773,
   "92e9bd903317b668": 1797199487.4072473,
   "92feb4cbd06472f4": 1797175967.1867437,
@@ -11949,6 +11954,7 @@
   "bf86ea87325ca3c5": 1797402654.5405173,
   "bfe3b83503a51f98": 1797575547.8114595,
   "c030a1d96f7a4333": 1797359614.8275898,
+  "c05e5520edfc3444": 1798110175.3339605,
   "c06510ca97f4ed87": 1797598701.5241518,
   "c09e705fce99449b": 1798088485.588909,
   "c0b49c8204ae02f4": 1797545022.9077282,
@@ -12043,6 +12049,7 @@
   "ccd091d4f366d30c": 1797883262.9654121,
   "cd0825f4a2430426": 1797003054.115037,
   "cd141a4f6a77d5e9": 1797949863.2875543,
+  "cd1e340524ab839e": 1798110171.7766535,
   "cdbbfedbc6514b99": 1797087654.471236,
   "cdc54b59e3b121fd": 1797125633.950916,
   "cde5137b9857c5ea": 1797019256.6029534,
@@ -12257,7 +12264,6 @@
   "e8b264e96b65d2be": 1797244278.519875,
   "e8f6ef9307b46c45": 1797213796.3090231,
   "e8fe631b5211e21c": 1797895860.3407004,
-  "e96e6d8009097f32": 1796900458.5815754,
   "e9aefc5d9ba28526": 1796992278.6162915,
   "e9cf2acee5885d9c": 1797089810.5903726,
   "e9d410e5bec818da": 1797647693.6431918,
@@ -13651,7 +13657,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 5,
-   "Polygon": 26,
+   "Polygon": 27,
    "The Decoder": 3,
    "VGC": 1,
    "Variety": 7
@@ -13680,9 +13686,9 @@
    "Lambgoat": 9,
    "Metal Hammer (Louder)": 15,
    "Metal Injection": 1,
-   "Mezha": 28,
+   "Mezha": 29,
    "Neformat": 6,
-   "PC Gamer": 11,
+   "PC Gamer": 12,
    "Pitchfork": 2,
    "PlayUA": 4,
    "Polygon": 19,
@@ -13696,7 +13702,7 @@
   },
   "translators": {
    "DeepL": 32,
-   "gemini-flash-latest": 17,
+   "gemini-flash-latest": 18,
    "gemini-flash-lite-latest": 117,
    "gemma-4-26b-a4b-it": 58,
    "gemma-4-31b-it": 101
@@ -13969,16 +13975,6 @@
    "초동수사 추리게임 - 에피소드 3, 4",
    1795923076.88205
   ],
-  "q:3 episode dune sequel is": [
-   0,
-   "",
-   1797937294.1381536
-  ],
-  "q:3 episode dune sequel is a stealth": [
-   0,
-   "",
-   1797937293.642794
-  ],
   "q:4": [
    0,
    "",
@@ -14008,6 +14004,11 @@
    0,
    "",
    1798023693.2946362
+  ],
+  "q:44": [
+   0,
+   "",
+   1798110174.2454894
   ],
   "q:5": [
    0,
@@ -15044,31 +15045,6 @@
    "It Takes Two",
    1797672260.478043
   ],
-  "q:james mcavoy": [
-   0,
-   "",
-   1797937290.3471477
-  ],
-  "q:james mcavoy's 3 episode": [
-   0,
-   "",
-   1797937289.8509338
-  ],
-  "q:james mcavoy's 3 episode dune": [
-   0,
-   "",
-   1797937289.3395514
-  ],
-  "q:james mcavoy's 3 episode dune sequel": [
-   0,
-   "",
-   1797937288.8195653
-  ],
-  "q:james mcavoy's 3 episode dune sequel is": [
-   0,
-   "",
-   1797937288.321053
-  ],
   "q:johnson's jumanji": [
    0,
    "",
@@ -15304,31 +15280,6 @@
    "Mass Effect™ Legendary Edition",
    1795892493.061329
   ],
-  "q:mcavoy": [
-   0,
-   "",
-   1797937293.0790107
-  ],
-  "q:mcavoy's 3 episode": [
-   0,
-   "",
-   1797937292.529455
-  ],
-  "q:mcavoy's 3 episode dune": [
-   0,
-   "",
-   1797937291.9300597
-  ],
-  "q:mcavoy's 3 episode dune sequel": [
-   0,
-   "",
-   1797937291.432723
-  ],
-  "q:mcavoy's 3 episode dune sequel is": [
-   0,
-   "",
-   1797937290.9302783
-  ],
   "q:meaningful": [
    0,
    "",
@@ -15358,6 +15309,11 @@
    0,
    "",
    1798108706.030762
+  ],
+  "q:moba": [
+   0,
+   "",
+   1798110096.0613883
   ],
   "q:momento": [
    2474770,
@@ -15643,11 +15599,6 @@
    4115450,
    "Phantom Blade Zero",
    1797730437.5652184
-  ],
-  "q:pilgrim": [
-   2965660,
-   "PILGRIM",
-   1795518085.1831534
   ],
   "q:plarium 2": [
    0,
@@ -16083,6 +16034,11 @@
    1340720,
    "State of Decay 3",
    1796301129.7795641
+  ],
+  "q:steam 44": [
+   0,
+   "",
+   1798110173.7522523
   ],
   "q:steam controller": [
    4165870,
@@ -16547,38 +16503,41 @@
  },
  "tag_hints": {
   "Mezha": [
+   "bloomberg",
    "caesar",
    "chatgpt",
    "codex",
-   "cybercab",
    "delta",
    "hator",
    "k9 thunder",
    "mac",
    "olx",
    "openai",
-   "tesla",
+   "steam",
    "xiaomi 18 pro",
    "youtube",
    "youtube music",
-   "авто",
    "артилерія",
+   "блоги",
+   "боєприпаси",
    "відео",
    "відкриті дані",
    "військова допомога",
    "естонія",
    "залізо",
    "зв'язок",
+   "кндр",
    "комплектуючі",
    "кібербезпека",
    "міноборони",
    "новини",
    "оборонка",
+   "озброєння",
    "оптимальні конфігурації",
    "пк для ігор",
    "пк місяця",
    "південна корея",
-   "роботаксі",
+   "росія",
    "сау",
    "смартфони",
    "софт",
@@ -16589,6 +16548,7 @@
    "україна",
    "цифровізація",
    "штучний інтелект",
+   "ігри",
    "ігрова періферія"
   ]
  },
@@ -17385,6 +17345,14 @@
   [
    1798109009.93032,
    "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\""
+  ],
+  [
+   1798110171.7766552,
+   "Valve is terrorising its own MOBA with game-breaking items"
+  ],
+  [
+   1798110175.3339624,
+   "Користувачі Steam не запускають 44% ігор, що придбають"
   ]
  ],
  "titles_uk": [
@@ -18175,6 +18143,14 @@
   [
    1798109009.930321,
    "Crimson Desert вийде на Switch 2, а Pearl Abyss розробляє нову Desert MMO"
+  ],
+  [
+   1798110171.776656,
+   "Valve додала до Deadlock купу божевільних святкових предметів, що ламають баланс"
+  ],
+  [
+   1798110175.333963,
+   "Користувачі Steam не запускають 44% ігор, що придбають"
   ]
  ],
  "ukrainian": {
