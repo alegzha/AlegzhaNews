@@ -1,5 +1,24 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|Digital Foundry|https://www.digitalfoundry.net/feed": {
+   "detail": "https://www.digitalfoundry.net/feed → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/feed.xml → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.eurogamer.net/feed/digitalfoundry → 404 Client Error: Not Found for url: https://www.eurogamer.net/feed/digitalfoundry",
+   "label": "Джерело «Digital Foundry» не працює",
+   "sent": 0,
+   "since": 1798140688.7936797
+  },
+  "src:games|VGC|https://www.videogameschronicle.com/feed/": {
+   "detail": "https://www.videogameschronicle.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «VGC» не працює",
+   "sent": 0,
+   "since": 1798140675.469582
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798140695.0330195
+  }
+ },
  "daily_digest_date": "2026-12-24",
  "freebies": {
   "last_check": 1798138889.7079048,
@@ -10589,7 +10608,6 @@
   "25ee50a12eb8e06a": 1797361305.55531,
   "25f57617447358f0": 1798130064.6844118,
   "25ff96433d4c57d4": 1797377681.3923995,
-  "262db149ef819a7b": 1796931066.3634858,
   "263143ee6e5aee9b": 1798032657.5349474,
   "2631be462742f65d": 1797967957.749064,
   "264b0430e935c486": 1797949907.669934,
@@ -12090,7 +12108,6 @@
   "e2d71af19bcb9d16": 1798056089.0962431,
   "e2d7da28cd254c63": 1797717954.07099,
   "e2e203fbbb2d2e3a": 1797481992.9572585,
-  "e30c53a47c71795d": 1796931083.2806928,
   "e32dbc603665e049": 1797926530.1712673,
   "e34ed57c91790561": 1796956502.965223,
   "e351fc27a32c0e63": 1797044728.4112444,
@@ -12756,7 +12773,7 @@
   ],
   "artists_checked": 1798137245.994143,
   "blocked_until": 1798135504.891364,
-  "cursor": 25,
+  "cursor": 35,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -16276,22 +16293,6 @@
  ],
  "titles": [
   [
-   1797966104.2880957,
-   "«Я вас підвів»: Дженсен Хуанг звернувся до співробітників NVIDIA"
-  ],
-  [
-   1797966295.324764,
-   "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit"
-  ],
-  [
-   1797967626.7972565,
-   "Anthropic’s AI Infeasible For Humans To Fully Monitor, Evaluator Warns"
-  ],
-  [
-   1797967628.7004442,
-   "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок"
-  ],
-  [
    1797967953.4214463,
    "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
   ],
@@ -17041,22 +17042,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1797966104.2880964,
-   "«Я вас підвів»: Дженсен Хуанг звернувся до співробітників NVIDIA"
-  ],
-  [
-   1797966295.3247645,
-   "Акції Anthropic падають на тлі загального охолодження інтересу до ШІ"
-  ],
-  [
-   1797967626.7972572,
-   "Люди не здатні повністю контролювати поведінку ШІ-агентів Anthropic"
-  ],
-  [
-   1797967628.700445,
-   "У фільмі \"Майкл\" непомітно змінили 20 сцен за допомогою ШІ, щоб уникнути перезйомок"
-  ],
   [
    1797967953.4214475,
    "GPT-6.2 Cyber від OpenAI самостійно зламує прошивки та виправляє вразливості"
@@ -18585,8 +18570,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1798119212.8774536,
-  "with_uk": 102
+  "last_check": 1798140706.9703887,
+  "with_uk": 101
  },
  "weekly_releases_week": "2026-W52",
  "wishlist": {
