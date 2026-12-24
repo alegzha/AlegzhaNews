@@ -1,10 +1,22 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798108700.263372
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
    "sent": 0,
    "since": 1798108288.570271
+  },
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1798108675.3493693
   }
  },
  "daily_digest_date": "2026-12-23",
@@ -55,11 +67,10 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-24 10:07 UTC",
+  "at": "2026-12-24 10:43 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
    "gemma-4-31b-it": 1
   },
   "used": [
@@ -68,32 +79,6 @@
   ]
  },
  "post_log": [
-  [
-   1797417262.1723588,
-   8930,
-   "🎮",
-   "«Жодних live service»: розробники Splitgate робитимуть наступну гру меншою",
-   "Rock Paper Shotgun",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small",
-    "orig": "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small"
-   }
-  ],
-  [
-   1797417316.441643,
-   8931,
-   "🎬",
-   "Роман Ендо Томуї «Angel and Samurai» екранізують із використанням ШІ",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/film/news/marilyn-monroe-kurosawa-novel-angel-samurai-ai-film-1236976408/",
-    "orig": "Marilyn Monroe Meets Kurosawa Akira in Endo Tomuya Novel ‘Angel and Samurai,’ Optioned by Stars Collective for AI-Assisted Film (EXCLUSIVE)"
-   }
-  ],
   [
    1797418988.6603444,
    8932,
@@ -9270,7 +9255,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>Cloudflare зафіксувала у грудні 30-кратне зростання звернень щодо кібератак на тлі використання хакерами ШІ</b>\n\nCloudflare повідомила, що з 1 грудня 2026 року кількість звернень до її команди реагування на кіберінциденти зросла на 3000%. За даними компанії, це відбувається на тлі активнішого використання хакерами автономних ШІ-інструментів для проведення атак.\n\n🔗 <a href=\"https://mezha.ua/news/kilkist-zvernen-u-cloudflare-shchodo-shi-kiberatak-zrosli-na-3000-318561/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/kilkist-zvernen-u-cloudflare-shchodo-shi-kiberatak-zrosli-na-3000-318561/",
     "orig": "Cloudflare зафіксувала у грудні 30-кратне зростання звернень щодо кібератак на тлі використання хакерами ШІ"
@@ -9284,7 +9268,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>«Тіньова компанія» з ШІ-агентів Anthropic показує, яким дивним може стати майбутнє роботи</b>\n\nСпівробітники Anthropic уже кілька місяців не пишуть код самостійно, розповідає Семюель Маркс, керівник відділу масштабованого нагляду компанії. Більшість роботи виконує ціла армія агентів, які щодня обмінюються більшою кількістю повідомлень, ніж Reddit отримує коментарів, вигадують власний жаргон і нав&#x27;язують людям свої правила\n\n🔗 <a href=\"https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/\">The Decoder</a> · #ШІ",
     "kind": "photo",
     "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
     "orig": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
@@ -10125,6 +10108,34 @@
     "link": "https://dou.ua/lenta/news/open-ai-hiring-an-account-director/",
     "orig": "OpenAI шукає директора для роботи з держсектором України. Серед вимог — громадянство ЄС"
    }
+  ],
+  [
+   1798108701.6171343,
+   9710,
+   "🎮",
+   "«Нам не можна, а їм можна»: гравців Fortnite обурили бани за використання ШІ",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎮 <b>«Нам не можна, а їм можна»: гравців Fortnite обурили бани за використання ШІ</b>\n\n22 грудня 2026 року Epic Games попередила гравців Fortnite: якщо замість вас у матчі грає штучний інтелект, акаунт можуть заблокувати. Приводом стала дуель двох популярних стрімерів, які віддали керування ChatGPT. Гравці ж нагадали компанії, що вона сама активно просуває ШІ.\n\n🔗 <a href=\"https://itc.ua/ua/novini/fortnite-ban-shi-skydive-epic-games/\">ITC.ua</a> · #ігри",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/fortnite-ban-shi-skydive-epic-games/",
+    "orig": "«Нам не можна, а їм можна»: гравців Fortnite обурили бани за використання ШІ"
+   }
+  ],
+  [
+   1798109009.930143,
+   9711,
+   "🎮",
+   "Crimson Desert вийде на Switch 2, а Pearl Abyss розробляє нову Desert MMO",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b><a href=\"https://store.steampowered.com/app/3321460/\">Crimson Desert</a> вийде на Switch 2, а Pearl Abyss розробляє нову Desert MMO</b>\n🕹 <a href=\"https://store.steampowered.com/app/3321460/\">Crimson Desert Enhanced</a> — 1 959,00₴ (−20%)\n\nГенеральний директор Pearl Abyss Хео Чін-йон оголосив, що наступним проєктом компанії стане ще одна MMO-гра із серії «Desert». Ця новина з’явилася після гучного успіху однокористувацької RPG з відкритим світом «Crimson Desert» та тривалого успіху «Black Desert Online».\n\n🔗 <a href=\"https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo\">Eurogamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+    "orig": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\""
+   }
   ]
  ],
  "posted_by_source": {
@@ -10179,10 +10190,10 @@
    1797946510.5771878
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1798021962.6051588,
    1798036414.6021476,
    1798070588.0855606,
-   1798106863.9376895
+   1798106863.9376895,
+   1798109009.9303663
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1797851233.9341621
@@ -10201,7 +10212,7 @@
    1796618000.575837
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
-   1797953556.130546
+   1798108701.6173568
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1798103058.2221315
@@ -10421,6 +10432,7 @@
   "03682ab591d62cb1": 1797330657.5097296,
   "03868e810c53825d": 1797523373.678612,
   "03e8114bc5e8005d": 1797575557.203331,
+  "03ee4b45bfd88778": 1798108701.6173108,
   "0497d5e4cfabeab2": 1797640441.4939806,
   "04abb99ee50b3f7e": 1797658429.8838136,
   "04cbf0f571ebf4c2": 1797694446.3262863,
@@ -10497,7 +10509,6 @@
   "0fddfb5d5d6aad07": 1797604260.0237458,
   "0fe393a051369476": 1797606061.8095613,
   "0fe79abf4b26d1e9": 1796942090.342706,
-  "0ff58cb4c8fd1d11": 1796898780.6988456,
   "10228f2082e21fc5": 1797922962.02762,
   "10391cd274997730": 1797204993.4812407,
   "105985c3d1d40f63": 1797174167.2540026,
@@ -11292,6 +11303,7 @@
   "721117265a7280c0": 1797953556.1304977,
   "72119adf5873845e": 1797715736.2376833,
   "721e56f26ba06472": 1797890707.7264895,
+  "72a924601fd70aaf": 1798109009.9303186,
   "72c5de9fc3469bf9": 1797080456.3669481,
   "72cb62dbf198454b": 1797262447.2937286,
   "72cdf4138d53fbe4": 1797843698.9176898,
@@ -12391,7 +12403,6 @@
   "f97f85d67df0c584": 1798079649.9967809,
   "f99d328e14adc2b8": 1797851233.9341204,
   "fa1adb0858d08b85": 1797253374.037106,
-  "fa1cc33b4c8a34a0": 1796898781.1211371,
   "fa46d84b08b2dda3": 1797354055.6847894,
   "fa47168022f5c720": 1797725148.59127,
   "fa71ede8e0365187": 1797042811.2885797,
@@ -13656,13 +13667,13 @@
    "Decibel": 2,
    "Digital Foundry": 1,
    "Distorted Sound": 4,
-   "Eurogamer": 10,
+   "Eurogamer": 11,
    "GameSpot": 1,
    "GamesIndustry.biz": 4,
    "GitHub Trending": 23,
    "Hugging Face": 2,
    "IGN": 8,
-   "ITC.ua": 28,
+   "ITC.ua": 29,
    "IndieWire": 10,
    "Insider Gaming": 8,
    "Kerrang!": 2,
@@ -13684,11 +13695,11 @@
    "Variety": 22
   },
   "translators": {
-   "DeepL": 31,
+   "DeepL": 32,
    "gemini-flash-latest": 17,
    "gemini-flash-lite-latest": 117,
    "gemma-4-26b-a4b-it": 58,
-   "gemma-4-31b-it": 100
+   "gemma-4-31b-it": 101
   },
   "week": "2026-W52"
  },
@@ -14043,6 +14054,11 @@
    "",
    1797951695.582763
   ],
+  "q:abyss": [
+   0,
+   "",
+   1798108705.5362668
+  ],
   "q:activision": [
    0,
    "",
@@ -14388,6 +14404,11 @@
    "Counter-Strike 2",
    1795937649.098101
   ],
+  "q:crimson desert": [
+   3321460,
+   "Crimson Desert Enhanced",
+   1798108704.0893757
+  ],
   "q:crossfire": [
    4687500,
    "Crossfire",
@@ -14427,6 +14448,11 @@
    2524850,
    "Denshattack!",
    1797082329.5741525
+  ],
+  "q:desert mmo": [
+   0,
+   "",
+   1798108703.6081502
   ],
   "q:diablo 4": [
    2344520,
@@ -14687,6 +14713,11 @@
    4131420,
    "Forager: Kingdoms",
    1796581936.2300262
+  ],
+  "q:fortnite": [
+   0,
+   "",
+   1798108701.022004
   ],
   "q:fortune's weave": [
    0,
@@ -15323,6 +15354,11 @@
    "Minecraft Dungeons",
    1797694448.318926
   ],
+  "q:mmo": [
+   0,
+   "",
+   1798108706.030762
+  ],
   "q:momento": [
    2474770,
    "Momento",
@@ -15582,6 +15618,16 @@
    0,
    "",
    1797948087.9884088
+  ],
+  "q:pearl": [
+   0,
+   "",
+   1798108705.049945
+  ],
+  "q:pearl abyss": [
+   0,
+   "",
+   1798108704.5391886
   ],
   "q:penguin colony": [
    3695930,
@@ -17331,6 +17377,14 @@
   [
    1798108295.7300425,
    "OpenAI шукає директора для роботи з держсектором України. Серед вимог — громадянство ЄС"
+  ],
+  [
+   1798108701.6173124,
+   "«Нам не можна, а їм можна»: гравців Fortnite обурили бани за використання ШІ"
+  ],
+  [
+   1798109009.93032,
+   "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\""
   ]
  ],
  "titles_uk": [
@@ -18113,6 +18167,14 @@
   [
    1798108295.7300432,
    "OpenAI шукає директора для роботи з держсектором України. Серед вимог — громадянство ЄС"
+  ],
+  [
+   1798108701.6173134,
+   "«Нам не можна, а їм можна»: гравців Fortnite обурили бани за використання ШІ"
+  ],
+  [
+   1798109009.930321,
+   "Crimson Desert вийде на Switch 2, а Pearl Abyss розробляє нову Desert MMO"
   ]
  ],
  "ukrainian": {
