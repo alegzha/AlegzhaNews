@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|ThePRP|https://www.theprp.com/feed/": {
+   "detail": "https://www.theprp.com/feed/ → HTTPSConnectionPool(host='www.theprp.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «ThePRP» не працює",
+   "sent": 0,
+   "since": 1798138494.508667
+  }
+ },
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798131731.9196055,
@@ -12756,7 +12763,7 @@
   ],
   "artists_checked": 1798137245.994143,
   "blocked_until": 1798135504.891364,
-  "cursor": 5,
+  "cursor": 15,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
