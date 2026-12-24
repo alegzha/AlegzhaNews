@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798124511.7588139
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798124489.8593154
+  }
+ },
  "daily_digest_date": "2026-12-23",
  "freebies": {
-  "last_check": 1798115694.9162393,
+  "last_check": 1798124521.5986884,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -59,58 +72,6 @@
   ]
  },
  "post_log": [
-  [
-   1797429738.4440198,
-   8943,
-   "🎮",
-   "Palworld отримала перше велике оновлення Side by Side",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/palworld-v1-1-side-by-side-update-patch-notes/",
-    "orig": "Palworld’s Side By Side Update Officially Arrives With Big Changes"
-   }
-  ],
-  [
-   1797429824.4799078,
-   8944,
-   "💾",
-   "vLLM Ascend дозволяє запускати ШІ-моделі на NPU від Huawei",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/vllm-project/vllm-ascend",
-    "orig": "vllm-project/vllm-ascend"
-   }
-  ],
-  [
-   1797431481.1589186,
-   8945,
-   "🤖",
-   "Бойлер на RTX 4090: компанія Superheat анонсує сервери ШІ з підігрівом води",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/boyler-2x-rtx-4090-superheat-i2c-318314/",
-    "orig": "Бойлер на RTX 4090: компанія Superheat анонсує сервери ШІ з підігрівом води"
-   }
-  ],
-  [
-   1797431555.8071277,
-   8946,
-   "💾",
-   "Trivy — універсальний сканер безпеки від Aqua Security",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/aquasecurity/trivy",
-    "orig": "aquasecurity/trivy"
-   }
-  ],
   [
    1797433426.9246187,
    8947,
@@ -9287,7 +9248,6 @@
    "IGN",
    {
     "also": [],
-    "caption": "🎮 <b>Рейд-лідер Team Liquid використовує ШІ для підготовки до наступного рейду у WoW</b>\n\nПопри затримку фінального сезону World of Warcraft Midnight від Blizzard, топові гільдії готуються до Race to World First. Рейд-лідер Team Liquid розповів, як команда використовує ШІ для підготовки до наступного рейду.\n\n🔗 <a href=\"https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding\">IGN</a> · #ігри #WorldOfWarcraft #TeamLiquid",
     "kind": "photo",
     "link": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
     "orig": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First"
@@ -10142,6 +10102,20 @@
     "link": "https://stereogum.com/2641614/sky-ferreira-shares-old-justin-raisen-emails-in-ongoing-dispute-with-charli-xcx/news/",
     "orig": "Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Dispute With Charli XCX"
    }
+  ],
+  [
+   1798124512.3072598,
+   9725,
+   "💾",
+   "1Password позбавиться робочих ПК з Linux після останнього зламу",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>1Password позбавиться робочих ПК з Linux після останнього зламу</b>\n\nПісля зламу у листопаді 1Password вирішила відмовиться від комп&#x27;ютерів з Linux. Компанія пояснює це недоліками безпеки, що можуть призвести до виконання непідписаного коду.\n\n🔗 <a href=\"https://mezha.ua/news/1password-pozbavlyayetsya-linux-318579/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/1password-pozbavlyayetsya-linux-318579/",
+    "orig": "1Password позбавиться робочих ПК з Linux після останнього зламу"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10396,10 +10370,10 @@
    1798106484.9297385
   ],
   "software|Mezha|https://mezha.ua/feed/": [
-   1798036288.603589,
    1798041690.8740013,
    1798050694.6430776,
-   1798108293.3040884
+   1798108293.3040884,
+   1798124512.3074763
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1798101159.024588,
@@ -10689,6 +10663,7 @@
   "23e8bfc9c2166ea2": 1797483681.99273,
   "23f91945b56a5aba": 1797552224.1890156,
   "240256e6786e1a22": 1797755635.5994694,
+  "2442310b276c5576": 1798124512.3074317,
   "2445e57c922bd73d": 1797022889.2178588,
   "247a937b0eb81b63": 1797041294.591402,
   "248779ac849e0087": 1797440484.121827,
@@ -10789,6 +10764,7 @@
   "303b43cf06be3da8": 1798045266.0287948,
   "303f49ef7f22e567": 1796974280.0236065,
   "30465f5179cf9bac": 1797062463.687553,
+  "30a6a74d990ec65d": 1798124474.5041516,
   "30cb277019d44eb3": 1797739423.9001355,
   "312076e2863a3f41": 1797217429.8906093,
   "312d9a6b693cafbe": 1797489073.366172,
@@ -11087,7 +11063,6 @@
   "575bf8e522d2c6f2": 1797629459.723783,
   "57676b4ec1f736f7": 1797208308.8357143,
   "576a4ac359c7b2eb": 1797251560.2453024,
-  "57a1fc930b7b8402": 1796913351.9767458,
   "57afe7f941b883aa": 1797717685.472285,
   "57ca6a11cc958bb7": 1797618659.7832842,
   "57d6fe6668c477ea": 1797806018.9381545,
@@ -11284,7 +11259,6 @@
   "6ffcb21fd450a0e7": 1797437119.000053,
   "7000161ad22bc210": 1797903292.0623436,
   "7003eb3f7f959a45": 1798106852.126741,
-  "7010ecbeacd0fece": 1796913146.788793,
   "70130871abb99ce3": 1797647637.3784783,
   "7029a22fc8f84ff0": 1797703377.7609637,
   "704aa6c474ec2547": 1797048139.651789,
@@ -11417,7 +11391,6 @@
   "815624e12b456405": 1797400880.402476,
   "819f30a45fa8645f": 1797386533.7447772,
   "81b6e95d01a55246": 1797683477.8047905,
-  "81d972ce0d8bd080": 1796913142.487456,
   "81e7a1c0b88de429": 1797454954.9250164,
   "81fbe6480a5b3d4e": 1797610360.9594228,
   "823042bcaf5bca89": 1797746481.2710674,
@@ -11633,7 +11606,6 @@
   "99c6ff4894be5ba8": 1797505440.1395981,
   "99ebc9841684a00a": 1797685874.1464899,
   "99ef4d054bda1770": 1797759063.1740873,
-  "9a2251085bfff4de": 1796914859.686235,
   "9a529ebbd00d9c41": 1798075881.749572,
   "9aaa5d0b92f3ebe1": 1797998827.672878,
   "9ab04462e561aca1": 1797820441.5825496,
@@ -11707,7 +11679,6 @@
   "a32acab29ef1e5a7": 1797616860.3689327,
   "a351e3cc58175dbc": 1797318230.815631,
   "a37a49873ad82db3": 1797570140.6601038,
-  "a3976d0bf313c4c0": 1796913212.5038702,
   "a39c4ce0af8a7a28": 1797554048.283375,
   "a3a1122f087ff283": 1797165169.148257,
   "a3ec553640a604b0": 1797935449.5715923,
@@ -12114,7 +12085,6 @@
   "d68a3517e474b55c": 1798043482.3907335,
   "d6daa9f4eec334c0": 1797919487.9467278,
   "d6eca0fa50046592": 1797069673.087889,
-  "d6ece7994dac9d64": 1796913497.3465154,
   "d7185ea5b9e127b4": 1797874398.2215302,
   "d71a422476e42938": 1797312742.8092866,
   "d76961b7ca81aa02": 1797507342.840936,
@@ -12222,7 +12192,6 @@
   "e351fc27a32c0e63": 1797044728.4112444,
   "e37aad414e5ea2aa": 1797563129.220616,
   "e37e85053f2fe8bb": 1797231739.0937834,
-  "e3c62d8eb154031c": 1796914859.686235,
   "e3df5d94f65e3f9c": 1797721356.3679345,
   "e40c3624a2a7f326": 1797874304.3953454,
   "e449546d268f870d": 1797899462.4110048,
@@ -12232,7 +12201,6 @@
   "e4be4183d75a596f": 1796970653.3082497,
   "e4c8a61407cbf68b": 1797055333.9780688,
   "e4eed50166682dc9": 1797028429.9030843,
-  "e510e63e2be74e8c": 1796914859.686235,
   "e5437c91ca8462b2": 1797994917.255562,
   "e5693805f207d28a": 1796945475.2318985,
   "e59e83cbbb0ae019": 1797689172.7772174,
@@ -12345,6 +12313,7 @@
   "f33d1256eee47635": 1797840490.661151,
   "f35602003571bd2d": 1797580862.5393977,
   "f3964810ac432af2": 1797372136.5473309,
+  "f399ad7f4804b2cd": 1798124474.5041516,
   "f3ace85c9f4a6e0b": 1797004886.9276109,
   "f3b29d722a176837": 1796936546.7021255,
   "f3c0466b75ca649a": 1797366662.6512523,
@@ -12419,6 +12388,7 @@
   "fc1ce1e0fbb2d91a": 1797269484.0516255,
   "fcaca55f2fdab642": 1797737475.1476645,
   "fcb3171f0da7876f": 1797321680.0884893,
+  "fcd880d6c8acd52f": 1798124474.5041516,
   "fcf2213de8756e4e": 1797521476.3524296,
   "fd0b5ad667049372": 1797751974.367278,
   "fd1588c7b3a25532": 1798050659.2830706,
@@ -13644,11 +13614,11 @@
    "Bloomberg": 12,
    "Deadline": 3,
    "IGN": 5,
-   "Insider Gaming": 14,
+   "Insider Gaming": 15,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 5,
-   "Polygon": 30,
+   "Polygon": 32,
    "The Decoder": 3,
    "VGC": 1,
    "Variety": 7
@@ -13677,7 +13647,7 @@
    "Lambgoat": 9,
    "Metal Hammer (Louder)": 16,
    "Metal Injection": 1,
-   "Mezha": 30,
+   "Mezha": 31,
    "Neformat": 6,
    "PC Gamer": 12,
    "Pitchfork": 2,
@@ -13916,16 +13886,6 @@
    "",
    1798079483.578659
   ],
-  "q:2026 94": [
-   0,
-   "",
-   1797951695.0429375
-  ],
-  "q:2026 94 steam": [
-   0,
-   "",
-   1797951694.5051548
-  ],
   "q:2029": [
    0,
    "",
@@ -14075,11 +14035,6 @@
    3070650,
    "群島物語 - 實習鍊金術士的 90 天之旅",
    1797332480.0306056
-  ],
-  "q:94 steam": [
-   0,
-   "",
-   1797951695.582763
   ],
   "q:abyss": [
    0,
@@ -14390,11 +14345,6 @@
    4938940,
    "Coinflict",
    1797717852.188438
-  ],
-  "q:columbine": [
-   4814480,
-   "Columbine",
-   1795532499.9640963
   ],
   "q:command conquer renegade": [
    2229890,
@@ -15196,11 +15146,6 @@
    "Laika",
    1796734883.030866
   ],
-  "q:legend of zelda": [
-   0,
-   "",
-   1797949889.2382214
-  ],
   "q:lego": [
    0,
    "",
@@ -15285,11 +15230,6 @@
    3065800,
    "Marathon",
    1797910286.6325574
-  ],
-  "q:marathon's symbiosis": [
-   0,
-   "",
-   1797949910.0596976
   ],
   "q:marvel": [
    0,
@@ -15700,11 +15640,6 @@
    0,
    "",
    1797982330.0695426
-  ],
-  "q:pve": [
-   0,
-   "",
-   1797949910.5137475
   ],
   "q:queen's domain": [
    1799840,
@@ -16301,11 +16236,6 @@
    "",
    1797989461.9347754
   ],
-  "q:we broke some bones to reset them": [
-   0,
-   "",
-   1797949909.6151233
-  ],
   "q:we feared for the safety of brotato modded players": [
    0,
    "",
@@ -16440,26 +16370,21 @@
    846870,
    "Yooka-Laylee and the Impossible Lair",
    1795824077.3287742
-  ],
-  "q:zelda": [
-   0,
-   "",
-   1797949889.7626438
   ]
  },
  "tag_hints": {
   "Mezha": [
    "1password",
    "apple",
+   "brave1",
    "f-15",
    "google",
    "iphone duo",
-   "lg",
    "linux",
+   "mesh",
    "nvidia",
    "pixel",
    "shield ai",
-   "webos",
    "авіація",
    "аудіо",
    "безпілотники",
@@ -16467,22 +16392,30 @@
    "бпла",
    "бізнес",
    "військова допомога",
+   "військові технології",
+   "двигун",
    "донати",
+   "зв'язок",
+   "комплектуючі",
    "кібербезпека",
    "літаки",
+   "міноборони",
+   "мінцифри",
+   "наземні дрони",
    "новини",
+   "нрк",
    "оборонка",
    "озброєння",
    "перехоплювачі",
    "повернись живим",
    "ппо",
    "підсумки 2026",
+   "реактивні безпілотники",
    "сили оборони",
    "складані смартфони",
    "смартфони",
    "софт",
    "сша",
-   "телевізори",
    "ударні безпілотники",
    "фонд",
    "штучний інтелект",
@@ -16495,18 +16428,6 @@
   1798119145.4515688
  ],
  "titles": [
-  [
-   1797949907.669936,
-   "Nintendo reveals the first trailer from The Legend of Zelda movie"
-  ],
-  [
-   1797949914.5961099,
-   "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says"
-  ],
-  [
-   1797951692.473714,
-   "\"Велике зло піднімається з глибини\": вийшов трейлер \"Легенда про Зельду\" / The Legend of Zelda"
-  ],
   [
    1797953552.6166575,
    "Wedbush Sees Long-Term Opportunity for Anthropic Shares"
@@ -17278,21 +17199,13 @@
   [
    1798120932.90659,
    "Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Dispute With Charli XCX"
+  ],
+  [
+   1798124512.3074338,
+   "1Password позбавиться робочих ПК з Linux після останнього зламу"
   ]
  ],
  "titles_uk": [
-  [
-   1797949907.6699367,
-   "Nintendo показала перший трейлер фільму The Legend of Zelda"
-  ],
-  [
-   1797949914.5961106,
-   "Оновлення Symbiosis принесло Marathon рекордну задоволеність гравців"
-  ],
-  [
-   1797951692.4737153,
-   "\"Велике зло піднімається з глибини\": вийшов трейлер \"Легенда про Зельду\" / The Legend of Zelda"
-  ],
   [
    1797953552.6166582,
    "Wedbush бачить потенціал для зростання акцій Anthropic"
@@ -18064,6 +17977,10 @@
   [
    1798120932.9065905,
    "Sky Ferreira опублікувала старі листи Justin Raisen через конфликт із Charli XCX"
+  ],
+  [
+   1798124512.3074346,
+   "1Password позбавиться робочих ПК з Linux після останнього зламу"
   ]
  ],
  "ukrainian": {
@@ -20665,7 +20582,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798119202.9670267,
+  "last_check": 1798124521.3047192,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
