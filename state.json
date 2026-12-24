@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798092084.5373688
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798090348.8530505,
@@ -55,30 +48,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-24 06:05 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-24 06:33 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemma-4-31b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797402742.8763354,
-   8912,
-   "🤖",
-   "ШІ-кібератаки можуть заморозити банківські рахунки, попереджає Енді Бернем",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns",
-    "orig": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns"
-   }
-  ],
   [
    1797402858.0280793,
    8913,
@@ -9268,7 +9248,6 @@
    "Stereogum",
    {
     "also": [],
-    "caption": "🤘 <b>Помер співзасновник The Blue Nile Роберт Белл</b>\n\nУ віці 74 років помер Роберт Белл, один із засновників та учасник глзгоуського тріо The Blue Nile. Колектив здобув визнання завдяки альбомам на кшталт A Walk Across the Rooftops та Hats, перш ніж піти на безстрокову перерву у 2005 році.\n\n🔗 <a href=\"https://stereogum.com/2639768/the-blue-nile-co-founder-robert-bell-dead-at-74/news/\">Stereogum</a> · #музика #TheBlueNile",
     "kind": "photo",
     "link": "https://stereogum.com/2639768/the-blue-nile-co-founder-robert-bell-dead-at-74/news/",
     "orig": "The Blue Nile Co-Founder Robert Bell Dead At 74"
@@ -10123,6 +10102,20 @@
     "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
     "orig": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'"
    }
+  ],
+  [
+   1798094005.3957777,
+   9692,
+   "🎬",
+   "Ашлі Парк вважає, що 6 сезон Emily in Paris не стане останнім",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Ашлі Парк вважає, що 6 сезон Emily in Paris не стане останнім</b>\n\nХоча 6 сезон Emily in Paris оголошений фінальним, акторка Ашлі Парк зазначає, що потенціал для продовження залишається. Лілі Колінз також відкрита до ідеї спіноффа. Прем&#x27;єра останнього сезону на Netflix відбудеться цього четверга.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/\">Variety</a> · #кіно_і_серіали #EmilyInParis #Netflix",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
+    "orig": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10281,9 +10274,9 @@
    1798079649.9968557
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
-   1798006014.573873,
    1798065449.196894,
-   1798072284.372435
+   1798072284.372435,
+   1798094005.3962762
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
    1798009462.5125487,
@@ -11447,7 +11440,6 @@
   "875e5b4b2b92e1dd": 1797233483.7430716,
   "876f4401e17e3a11": 1798013098.7988946,
   "879f034058bfe72c": 1798072298.9957805,
-  "87a205fc4d503228": 1796884370.6299136,
   "87da3c96032d6333": 1797692500.4141803,
   "87e04fc02f810cab": 1797422468.9196956,
   "8805de85d4106e0c": 1796916700.0042605,
@@ -11574,6 +11566,7 @@
   "95a044565a6b6b8b": 1797652861.342429,
   "95cd7746b2eb5dd3": 1797321655.8454108,
   "9621c682114e045a": 1797780770.9251776,
+  "964ef38a8cd756b5": 1798094005.3962197,
   "9662565203df6259": 1797545780.3850868,
   "9665edd9ee2b99e7": 1797584485.586561,
   "966807f520cda1b1": 1797121921.9413755,
@@ -12260,6 +12253,7 @@
   "ec16d988121e7585": 1797512485.1266499,
   "ec4eb42393fe6984": 1797262274.665489,
   "ec8d4293d53545cf": 1796934681.8095112,
+  "ec9683d435f4d268": 1798093951.5944047,
   "ec982e467cfc9a38": 1797071534.3256626,
   "ecb606637a326a8f": 1797404527.7261586,
   "ecc7c3c2382e9867": 1797898133.0039556,
@@ -13674,14 +13668,14 @@
    "The Decoder": 10,
    "ThePRP": 1,
    "VGC": 5,
-   "Variety": 20
+   "Variety": 21
   },
   "translators": {
    "DeepL": 30,
    "gemini-flash-latest": 17,
    "gemini-flash-lite-latest": 113,
    "gemma-4-26b-a4b-it": 56,
-   "gemma-4-31b-it": 95
+   "gemma-4-31b-it": 97
   },
   "week": "2026-W52"
  },
@@ -16482,14 +16476,6 @@
  ],
  "titles": [
   [
-   1797921128.8084633,
-   "Siamese announce UK and European tour"
-  ],
-  [
-   1797921200.6318169,
-   "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama ‘Baawri’ (EXCLUSIVE)"
-  ],
-  [
    1797922962.0276217,
    "LEAVES' EYES Announces New Lead Singer ZOË MARIE FEDEROFF Following ELINA SIIRALA's Departure"
   ],
@@ -17260,17 +17246,13 @@
   [
    1798092301.5617607,
    "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'"
+  ],
+  [
+   1798094005.3962224,
+   "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’"
   ]
  ],
  "titles_uk": [
-  [
-   1797921128.808464,
-   "SIAMESE анонсували масштабний тур Великою Британією та Європою"
-  ],
-  [
-   1797921200.6318178,
-   "Тапсі Панну та Сакші Танвар зіграють у новому детективі Baawri"
-  ],
   [
    1797922962.0276225,
    "LEAVES' EYES представили нову вокалистку Зої Марі Федерофф після відходу Еліни Сіірали"
@@ -18042,6 +18024,10 @@
   [
    1798092301.5617616,
    "Для Brotato тимчасово призупинили підтримку Steam Workshop через шкідливі моди"
+  ],
+  [
+   1798094005.3962235,
+   "Ашлі Парк вважає, що 6 сезон Emily in Paris не стане останнім"
   ]
  ],
  "ukrainian": {
