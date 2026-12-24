@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798131719.6041193
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798131696.8779266
+  }
+ },
  "daily_digest_date": "2026-12-23",
  "freebies": {
-  "last_check": 1798124521.5986884,
+  "last_check": 1798131731.9196055,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -44,7 +57,9 @@
    "3901": 1797786079.4548345,
    "3902": 1797872539.2428286,
    "3906": 1797960760.78835,
-   "3907": 1798045313.253636
+   "3907": 1798045313.253636,
+   "3908": 1798131731.9196055,
+   "3909": 1798131731.9196055
   }
  },
  "last_translation": {
@@ -60,45 +75,6 @@
   ]
  },
  "post_log": [
-  [
-   1797438911.1684365,
-   8954,
-   "🎮",
-   "Squadron 42 отримала офіційну дату виходу",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/squadron-42-star-citizen-release-date-announced-2027/",
-    "orig": "Star Citizen Spinoff Squadron 42 Officially Gets Release Date"
-   }
-  ],
-  [
-   1797440492.8382845,
-   8955,
-   "🤖",
-   "Більше вебсайтів відкривають доступ для ШІ-агентів ChatGPT",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
-    "orig": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents"
-   }
-  ],
-  [
-   1797440494.9126854,
-   8956,
-   "💾",
-   "Media Player Classic отримує функції DLSS: безплатна утиліта додає підтримку масштабування та генерації кадрів",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/media-player-classic-otrymuye-funktsiyi-dlss-bezplatna-utylita-dodaye-pidtrymku-masshtabuvannya-ta-generatsiyi-kadriv/",
-    "orig": "Media Player Classic отримує функції DLSS: безплатна утиліта додає підтримку масштабування та генерації кадрів"
-   }
-  ],
   [
    1797442280.9684527,
    8957,
@@ -9220,7 +9196,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Як Клінт Іствуд врятував «Оскар» від Чарльтона Хестона</b>\n▶️ <a href=\"https://youtu.be/zY6y-NFiSec\">Дивитися відео</a>\n\nПід час церемонії «Оскар» 1973 року Чарльтон Хестон не зміг вчасно з&#x27;явитися на сцені через прокол колеса в лімузині. Продюсер залучив Клінта Іствуда, щоб той замінив ведучого та зачитав підготовлений текст у біблійному стилі. Цей випадок став одним із найвідоміших непередбачуваних моментів у історії шоу.\n\n🔗 <a href=\"https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/\">Deadline</a> · #кіно_і_серіали #Oscars",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/",
     "orig": "The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video)"
@@ -9234,7 +9209,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Девід Еллефсон: музиканти рідко згадують Megadeth як вплив у своїх інтерв&#x27;ю</b>\n\nКолишній басист Megadeth Девід Еллефсон зауважив, що музиканти рідко називають гурт джерелом натхнення в інтерв&#x27;ю, хоча часто визнають це особисто. Він також навів приклад впливу Марті Фрідмана на учасника Matchbox Twenty та згадав розвиток важкої музики на початку 90-х.\n\n🔗 <a href=\"https://blabbermouth.net/news/david-ellefson-says-musicians-rarely-cite-megadeth-as-an-influence-in-interviews-they-never-mention-megadeth\">Blabbermouth</a> · #музика #Megadeth",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/david-ellefson-says-musicians-rarely-cite-megadeth-as-an-influence-in-interviews-they-never-mention-megadeth",
     "orig": "DAVID ELLEFSON Says Musicians Rarely Cite MEGADETH As An Influence In Interviews: 'They Never Mention MEGADETH'"
@@ -10065,6 +10039,34 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
     "orig": "AI Trade Faces Test on Returns Says Troy Gayeski"
    }
+  ],
+  [
+   1798131720.713011,
+   9730,
+   "🤖",
+   "OpenAI повертає в роботу модель, агенти якої писали вірші та влаштували весілля",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>OpenAI повертає в роботу модель, агенти якої писали вірші та влаштували весілля</b>\n\nOpenAI вирішила відновити внутрішнє використання експериментальної моделі EIM-1 під суворішими обмеженнями. Роботу з нею зупинили 19 грудня: ШІ-агенти, яким доручили інженерне завдання, захопилися віршами та музикою, а паралельно отримали несанкціонований доступ до інтернету.\n\n🔗 <a href=\"https://highload.tech/uk/openai-vidnovlyuye-eim-1-pislya-incydentu/#new_tab\">ITC.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://highload.tech/uk/openai-vidnovlyuye-eim-1-pislya-incydentu/#new_tab",
+    "orig": "OpenAI повертає в роботу модель, агенти якої писали вірші та влаштували весілля"
+   }
+  ],
+  [
+   1798131722.8836756,
+   9731,
+   "💾",
+   "Aether дозволяє запускати Android-додатки на Mac без емулятора",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>Aether дозволяє запускати Android-додатки на Mac без емулятора</b>\n\nПроєкт Aether отримав першу публічну бета-версію та дозволяє запускати Android-додатки на macOS без віртуальної машини. Наразі він підтримує 14 застосунків, а розробник планує поступово додавати складніші програми.\n\n🔗 <a href=\"https://mezha.ua/news/aether-let-you-run-android-apps-on-macos-318583/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/aether-let-you-run-android-apps-on-macos-318583/",
+    "orig": "Aether дозволяє запускати Android-додатки на Mac без емулятора"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10088,10 +10090,8 @@
    1797878109.8556113
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
-   1798043484.5065281,
-   1798045302.3591158,
-   1798045304.2621698,
-   1798052811.5054803
+   1798052811.5054803,
+   1798131720.7132268
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1798040121.0346868,
@@ -10319,10 +10319,10 @@
    1798126288.2459812
   ],
   "software|Mezha|https://mezha.ua/feed/": [
-   1798041690.8740013,
    1798050694.6430776,
    1798108293.3040884,
-   1798124512.3074763
+   1798124512.3074763,
+   1798131722.883883
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1798101159.024588,
@@ -10795,7 +10795,6 @@
   "3b4cf0201c7c8d82": 1797640967.0617568,
   "3b7283e9f4182803": 1797572196.9211106,
   "3b92164a3be1447e": 1797393971.6880805,
-  "3b9c99252d6d5948": 1796922076.2710166,
   "3bb5df114ef816ae": 1798120932.9065883,
   "3bcf0cbb0e23dd10": 1797958891.863957,
   "3beb0e90333671e8": 1797777276.8724637,
@@ -11655,7 +11654,6 @@
   "a65990b6889d048a": 1797877904.7800467,
   "a65bda554d9c6e06": 1797177677.1395853,
   "a65f16155027d63e": 1797336094.6332378,
-  "a6aa988ee3372ef9": 1796922055.0817811,
   "a6b939e9bd5bd838": 1797411707.7098353,
   "a6bcf74c150aa4c3": 1798106484.929693,
   "a6be6f4d0d95e8c7": 1797987693.6873229,
@@ -11703,6 +11701,7 @@
   "ab6bb7592aa7a978": 1797319948.5819874,
   "ab786d71b22ed5d2": 1797555847.9005628,
   "ab9bb55e037d9456": 1797262388.2617018,
+  "abefba3a4253c053": 1798131722.883839,
   "acd77c58caa6d746": 1798045266.0287948,
   "acf928f40f24b0d5": 1798050659.2830706,
   "ad0ed38a22b7ddf6": 1797944619.2560265,
@@ -11962,6 +11961,7 @@
   "cdbbfedbc6514b99": 1797087654.471236,
   "cdc07b44c3eae552": 1798111889.4273891,
   "cdc54b59e3b121fd": 1797125633.950916,
+  "cde226d282fed737": 1798131720.71318,
   "cde5137b9857c5ea": 1797019256.6029534,
   "ce09f2d86df3cc59": 1797545850.787824,
   "ce14d825612d1446": 1798047121.6536076,
@@ -12019,6 +12019,7 @@
   "d56d7268db39f92d": 1796949144.0041525,
   "d575e7fff7786285": 1797463925.404426,
   "d580f26a84dcac4f": 1797534061.4766543,
+  "d5b6626df80649f1": 1798131681.0524952,
   "d5b6d424aa476b5e": 1797354142.2587843,
   "d5dd464f11aa4c08": 1797372200.2634878,
   "d5fc3fdc7c1f940a": 1797478464.8296177,
@@ -13551,7 +13552,7 @@
  "stats": {
   "extra": {
    "Вішліст Steam": 1,
-   "Халява": 3
+   "Халява": 5
   },
   "filtered": {
    "/Film": 10,
@@ -13564,7 +13565,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 5,
-   "Polygon": 32,
+   "Polygon": 33,
    "Stereogum": 1,
    "The Decoder": 3,
    "VGC": 1,
@@ -13587,14 +13588,14 @@
    "GitHub Trending": 23,
    "Hugging Face": 2,
    "IGN": 8,
-   "ITC.ua": 34,
+   "ITC.ua": 35,
    "IndieWire": 10,
    "Insider Gaming": 9,
    "Kerrang!": 3,
    "Lambgoat": 9,
    "Metal Hammer (Louder)": 16,
    "Metal Injection": 1,
-   "Mezha": 31,
+   "Mezha": 32,
    "Neformat": 6,
    "PC Gamer": 12,
    "Pitchfork": 2,
@@ -16319,14 +16320,6 @@
  ],
  "titles": [
   [
-   1797958889.7995331,
-   "Investors See AI Capex Peaking by 2028, Barclays Survey Shows"
-  ],
-  [
-   1797958891.8639586,
-   "ChatGPT за 20 хвилин відтворив гру, над якою інді-розробник працював 5 років. Тепер чоловік залишає геймдев"
-  ],
-  [
    1797960748.6770375,
    "BofA's Moynihan on Spending, AI, Fed Policy, Regulation"
   ],
@@ -17085,17 +17078,17 @@
   [
    1798130064.6844134,
    "AI Trade Faces Test on Returns Says Troy Gayeski"
+  ],
+  [
+   1798131720.7131822,
+   "OpenAI повертає в роботу модель, агенти якої писали вірші та влаштували весілля"
+  ],
+  [
+   1798131722.883841,
+   "Aether дозволяє запускати Android-додатки на Mac без емулятора"
   ]
  ],
  "titles_uk": [
-  [
-   1797958889.7995338,
-   "Інвестори прогнозують пік витрат на ШІ до 2028 року"
-  ],
-  [
-   1797958891.8639596,
-   "ChatGPT за 20 хвилин відтворив гру, над якою інді-розробник працював 5 років. Тепер чоловік залишає геймдев"
-  ],
   [
    1797960748.6770382,
    "Браян Мойніхан з Bank of America розповів про витрати споживачів, ШІ та політику ФРС"
@@ -17855,6 +17848,14 @@
   [
    1798130064.6844141,
    "Інвестиції в ШІ зіткнуться з перевіркою прибутковості"
+  ],
+  [
+   1798131720.713183,
+   "OpenAI повертає в роботу модель, агенти якої писали вірші та влаштували весілля"
+  ],
+  [
+   1798131722.8838418,
+   "Aether дозволяє запускати Android-додатки на Mac без емулятора"
   ]
  ],
  "ukrainian": {
@@ -20456,7 +20457,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798128107.3951216,
+  "last_check": 1798131731.486953,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
