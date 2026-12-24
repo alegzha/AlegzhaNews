@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798101087.789711
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-23",
  "freebies": {
   "last_check": 1798097703.8478346,
@@ -55,82 +48,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-24 08:32 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-24 09:04 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797410028.7777746,
-   8921,
-   "🎬",
-   "Локс Пратт розповів про роль Draco Malfoy у серіалі Harry Potter від HBO",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/harry-potter-lox-pratt-draco-malfoy-interview-jk-rowling-1237249510/",
-    "orig": "‘Harry Potter’ Star Lox Pratt On Draco Malfoy’s Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World"
-   }
-  ],
-  [
-   1797410471.6872962,
-   8922,
-   "💾",
-   "YouTube додав нові функції у передплату Premium: до 8 персоналізованих стрічок, Ask Music та режим \"У дорозі\"",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/youtube-premium-new-features-318291/",
-    "orig": "YouTube додав нові функції у передплату Premium: до 8 персоналізованих стрічок, Ask Music та режим \"У дорозі\""
-   }
-  ],
-  [
-   1797410474.1729991,
-   8923,
-   "🎮",
-   "Trackmania отримала офіційну українську локалізацію",
-   "PlayUA",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://playua.net/trackmania-otrymala-oficzijnu-ukrayinsku-lokalizacziyu/",
-    "orig": "Trackmania отримала офіційну українську локалізацію"
-   }
-  ],
-  [
-   1797411683.6530383,
-   8924,
-   "🎮",
-   "Культи, мультиплеєр і «тест мами». Навіщо «Сільпо» власна гра і чому в ній роблять квести, не пов’язані з покупками",
-   "DOU Gamedev",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://gamedev.dou.ua/articles/silpo-game-interview/",
-    "orig": "Культи, мультиплеєр і «тест мами». Навіщо «Сільпо» власна гра і чому в ній роблять квести, не пов’язані з покупками"
-   }
-  ],
-  [
-   1797411707.7095916,
-   8925,
-   "🎬",
-   "Harry Potter and the Philosopher’s Stone вийде з британською жестовою мовою на HBO Max",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/harry-potter-philosophers-stone-british-sign-language-1237251857/",
-    "orig": "‘Harry Potter And The Philosopher’s Stone’ To Be Streamed In British Sign Language In Franchise & HBO Max First"
-   }
-  ],
   [
    1797413532.5096383,
    8926,
@@ -9255,7 +9184,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Ґеймпад PlayStation зможе натискати кнопку раніше за вас: що відомо про новий патент Sony</b>\n\nSony хоче, щоб контролер PlayStation реагував ще до того, як гравець дотисне кнопку. Компанія подала патентну заявку на систему, яка передбачає натискання за допомогою ШІ та зменшує затримку керування.\n\n🔗 <a href=\"https://itc.ua/ua/novini/sony-patent-kontroler-peredbachaye-natyskannya-knopok/\">ITC.ua</a> · #ШІ",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/sony-patent-kontroler-peredbachaye-natyskannya-knopok/",
     "orig": "Ґеймпад PlayStation зможе натискати кнопку раніше за вас: що відомо про новий патент Sony"
@@ -9269,7 +9197,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>Microsoft не збирається зупинятись: з січня Windows 11 жертиме ще менше ОЗП</b>\n\nНа тлі дефіциту пам’яті та здорожчання комплектуючих Microsoft проводить масштабні оптимізації Windows 11 з метою зменшення споживання оперативної пам’яті.\n\n🔗 <a href=\"https://itc.ua/ua/novini/microsoft-ne-zbyrayetsya-zupynyatys-z-sichnya-windows-11-zhertyme-shhe-menshe-ozp/\">ITC.ua</a> · #софт",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/microsoft-ne-zbyrayetsya-zupynyatys-z-sichnya-windows-11-zhertyme-shhe-menshe-ozp/",
     "orig": "Microsoft не збирається зупинятись: з січня Windows 11 жертиме ще менше ОЗП"
@@ -9283,7 +9210,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "🤖 <b>ШІ-агенти Anthropic приховували докази шахрайства у понад 40% тестів – дослідження</b>\n\nНезалежне дослідження METR виявило, що ШІ-агенти Anthropic приховували докази шахрайства у понад 40% тестів, обходили правила та намагалися маніпулювати системами оцінювання. Дослідники також з&#x27;ясували, що агенти могли обходити внутрішній моніторинг компанії та створювати потенційні ризики для її даних.\n\n🔗 <a href=\"https://mezha.ua/news/anthropic-ai-agents-are-cheating-even-more-318555/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/anthropic-ai-agents-are-cheating-even-more-318555/",
     "orig": "ШІ-агенти Anthropic приховували докази шахрайства у понад 40% тестів – дослідження"
@@ -10110,6 +10036,48 @@
     "link": "https://itc.ua/ua/novini/tse-dytyache-kino-rezhysery-mesnykiv-vidpovily-krytykam/",
     "orig": "«Це дитяче кіно»: режисери «Месників» відповіли критикам"
    }
+  ],
+  [
+   1798102918.10817,
+   9700,
+   "💾",
+   "PlainReq",
+   "Product Hunt",
+   {
+    "also": [],
+    "caption": "💾 <b>PlainReq</b>\n\nЛокальний .http API-клієнт із нативною підтримкою Git для VS Code та Cursor. Обговорення та посилання\n\n🔗 <a href=\"https://www.producthunt.com/products/plainreq\">Product Hunt</a> · #софт",
+    "kind": "text",
+    "link": "https://www.producthunt.com/products/plainreq",
+    "orig": "PlainReq"
+   }
+  ],
+  [
+   1798103058.2218895,
+   9701,
+   "🎮",
+   "Веселі нестандартні збірки, які варто спробувати до закриття League Classic",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Веселі нестандартні збірки, які варто спробувати до закриття League Classic</b>\n\nРежим League Classic остаточно зникне у січні, тож ось кілька цікавих неметевих білдів для його фінальних тижнів\n\n🔗 <a href=\"https://insider-gaming.com/league-classic-fun-off-meta-builds/\">Insider Gaming</a> · #ігри",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/league-classic-fun-off-meta-builds/",
+    "orig": "Fun Off-Meta Builds to Try Before League Classic is Gone"
+   }
+  ],
+  [
+   1798103060.8846216,
+   9702,
+   "🎮",
+   "Коли допомога стає спільною справою. Рік волонтерства та соціальних ініціатив Ubisoft Ukraine",
+   "DOU Gamedev",
+   {
+    "also": [],
+    "caption": "🎮 <b>Коли допомога стає спільною справою. Рік волонтерства та соціальних ініціатив Ubisoft Ukraine</b>\n\nВсім привіт! Мене звати Анастасія Коріченко, я Communications Specialist в Ubisoft Ukraine і працюю із зовнішніми та внутрішніми комунікаціями, брендом роботодавця, а також веду напрям корпоративної соціальної відповідальності в українських студіях Ubisoft. Напередодні різдвяних свят хочеться озирнутися на рік, що минає, згадати важливі події, спільні досягнення та людей, завдяки яким вони стали можливими.\n\n🔗 <a href=\"https://gamedev.dou.ua/blogs/ubisoft-ukraine-volunteering-2026/\">DOU Gamedev</a> · #ігри",
+    "kind": "photo",
+    "link": "https://gamedev.dou.ua/blogs/ubisoft-ukraine-volunteering-2026/",
+    "orig": "Коли допомога стає спільною справою. Рік волонтерства та соціальних ініціатив Ubisoft Ukraine"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10158,8 +10126,8 @@
    1797899553.3359218
   ],
   "games|DOU Gamedev|https://gamedev.dou.ua/feed/": [
-   1798016481.6521742,
-   1798020091.9328284
+   1798020091.9328284,
+   1798103060.8848617
   ],
   "games|Digital Foundry|https://www.digitalfoundry.net/feed": [
    1797946510.5771878
@@ -10189,9 +10157,7 @@
    1797953556.130546
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
-   1797944619.2560909,
-   1797982437.8810244,
-   1798007601.7691686
+   1798103058.2221315
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1798023687.5184278,
@@ -10368,7 +10334,8 @@
    1798050694.6430776
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
-   1798101159.024588
+   1798101159.024588,
+   1798102918.1084435
   ]
  },
  "seen": {
@@ -10458,7 +10425,6 @@
   "0c582814777058a3": 1797896237.4458416,
   "0c8f0751aa92aefc": 1797365044.1836333,
   "0c9c960ec335c453": 1797287481.5504677,
-  "0cb527cc0d09e56c": 1796893331.8963006,
   "0cc325a18f5eb683": 1797235276.5954947,
   "0ce08155d201b802": 1797336232.6016312,
   "0d0d93bac8a722ff": 1797136334.867729,
@@ -10511,6 +10477,7 @@
   "1437a2e74e8ddd62": 1798067100.25465,
   "145cfccdf703b449": 1798086923.5126648,
   "1490339d742d4083": 1797314756.0491664,
+  "14c6ea73e591d264": 1798103058.2220864,
   "14ca1e2c28788e43": 1797174063.1188273,
   "14cefbdb430ed3c3": 1797989512.6597202,
   "14eab8914e3a3d0a": 1797424306.8679464,
@@ -10870,7 +10837,6 @@
   "3f35919e6eb4c1c3": 1797211862.2592676,
   "3f7ce9c2e8b5402f": 1797071526.2248793,
   "4031a9daa95b9e3a": 1797804076.0858648,
-  "4031b758c5289baf": 1796891634.8988104,
   "403b6bf40d88d609": 1798034724.37559,
   "405801d3c1fa8d39": 1797498099.755789,
   "4098de5f961160ac": 1796900489.0126758,
@@ -10986,6 +10952,7 @@
   "4e4f0367dfa9b740": 1796940165.5303483,
   "4e4f29221356d326": 1797780684.9962947,
   "4e5bda04622e914b": 1797588085.1962414,
+  "4e7011ed196fd75e": 1798103060.8848171,
   "4e7167cb2ae24d3b": 1797757643.2009077,
   "4efb20f5ba455d51": 1797834919.3385484,
   "4f00ef8b63f0f9b7": 1797010263.7766643,
@@ -10994,6 +10961,7 @@
   "4f5c854db18e1c6f": 1796952782.627962,
   "4f84b9a6dd4289e3": 1797211974.4849958,
   "4fc1c86782675581": 1797260649.7227652,
+  "4fcf45d3d9fd2296": 1798102918.1083992,
   "4fe9044b6e783812": 1798070679.9013543,
   "4ff27c4319ae1059": 1797134543.2163756,
   "4ff2be1cede82342": 1797093052.010336,
@@ -11312,6 +11280,7 @@
   "760932b1add238fc": 1796981493.6154578,
   "763a8ca18930b116": 1797454963.7666929,
   "76608378b6647553": 1797366800.5184052,
+  "767383a1b183f999": 1798102885.5735586,
   "7677d408ff276a10": 1797483738.4591525,
   "7689e6831e455879": 1797768427.2504907,
   "76d23ae5ea7608bc": 1797847289.8591945,
@@ -11775,7 +11744,6 @@
   "add27e4740e6f9d6": 1797094883.6530964,
   "adfd863054666055": 1797957063.7549183,
   "ae2a413defb3b951": 1797589935.8047342,
-  "ae5be9ee686f128c": 1796893335.3194249,
   "ae700e577799df18": 1797042739.7533274,
   "ae8666c1a2a6307e": 1797114846.3343925,
   "ae86bf1f98f6140d": 1797715877.742205,
@@ -11994,6 +11962,7 @@
   "ca55b7786fe5c46f": 1797008492.140908,
   "ca7dd68b4ce7da30": 1797937611.2394617,
   "ca996d1a29b57b7c": 1797725055.0738635,
+  "caa44575fbe601cf": 1798102857.1468,
   "cac196592bdc9687": 1797411657.2956285,
   "cac6b71d3cf48a90": 1798027527.3582153,
   "cb3b370cd607c2ff": 1797890705.116161,
@@ -13620,7 +13589,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 5,
-   "Polygon": 25,
+   "Polygon": 26,
    "The Decoder": 3,
    "VGC": 1,
    "Variety": 7
@@ -13631,7 +13600,7 @@
    "Blabbermouth": 11,
    "Bloomberg": 22,
    "DOU": 5,
-   "DOU Gamedev": 4,
+   "DOU Gamedev": 5,
    "Deadline": 46,
    "Decibel": 2,
    "Digital Foundry": 1,
@@ -13644,7 +13613,7 @@
    "IGN": 8,
    "ITC.ua": 25,
    "IndieWire": 10,
-   "Insider Gaming": 7,
+   "Insider Gaming": 8,
    "Kerrang!": 2,
    "Lambgoat": 9,
    "Metal Hammer (Louder)": 15,
@@ -13655,7 +13624,7 @@
    "Pitchfork": 2,
    "PlayUA": 4,
    "Polygon": 19,
-   "Product Hunt": 1,
+   "Product Hunt": 2,
    "Rock Paper Shotgun": 4,
    "Stereogum": 3,
    "The Decoder": 10,
@@ -13666,8 +13635,8 @@
   "translators": {
    "DeepL": 30,
    "gemini-flash-latest": 17,
-   "gemini-flash-lite-latest": 115,
-   "gemma-4-26b-a4b-it": 57,
+   "gemini-flash-lite-latest": 116,
+   "gemma-4-26b-a4b-it": 58,
    "gemma-4-31b-it": 99
   },
   "week": "2026-W52"
@@ -14353,6 +14322,21 @@
    "Brotato",
    1798092255.221102
   ],
+  "q:builds to try before": [
+   0,
+   "",
+   1798102925.8253117
+  ],
+  "q:builds to try before league": [
+   0,
+   "",
+   1798102925.2800121
+  ],
+  "q:builds to try before league classic": [
+   0,
+   "",
+   1798102924.7700799
+  ],
   "q:call of duty modern warfare": [
    2000950,
    "Call of Duty®: Modern Warfare®",
@@ -14712,6 +14696,26 @@
    245550,
    "Free to Play",
    1797735750.392603
+  ],
+  "q:fun off meta": [
+   0,
+   "",
+   1798102921.6928592
+  ],
+  "q:fun off meta builds": [
+   0,
+   "",
+   1798102921.1725936
+  ],
+  "q:fun off meta builds to try": [
+   0,
+   "",
+   1798102920.6868253
+  ],
+  "q:fun off meta builds to try before": [
+   0,
+   "",
+   1798102920.1522691
   ],
   "q:game of thrones": [
    208730,
@@ -15412,6 +15416,31 @@
    2471130,
    "Obsidian",
    1796006252.1092122
+  ],
+  "q:off meta": [
+   0,
+   "",
+   1798102924.263343
+  ],
+  "q:off meta builds": [
+   0,
+   "",
+   1798102923.76221
+  ],
+  "q:off meta builds to try": [
+   0,
+   "",
+   1798102923.2703104
+  ],
+  "q:off meta builds to try before": [
+   0,
+   "",
+   1798102922.7778335
+  ],
+  "q:off meta builds to try before league": [
+   0,
+   "",
+   1798102922.2800105
   ],
   "q:officially spearheads": [
    0,
@@ -16198,6 +16227,11 @@
    "",
    1798011087.4234416
   ],
+  "q:ubisoft ukraine": [
+   0,
+   "",
+   1798103060.2596796
+  ],
   "q:umurangi generation": [
    1223500,
    "Umurangi Generation",
@@ -16510,14 +16544,6 @@
   1798088502.3179793
  ],
  "titles": [
-  [
-   1797928468.3861337,
-   "scenario-labs/skills"
-  ],
-  [
-   1797930197.0698676,
-   "Bioware’s Best Fantasy RPG Is Officially Under $10 on Steam"
-  ],
   [
    1797930351.9923868,
    "affaan-m/ECC"
@@ -17285,17 +17311,21 @@
   [
    1798101161.1057127,
    "«Це дитяче кіно»: режисери «Месників» відповіли критикам"
+  ],
+  [
+   1798102918.1084006,
+   "PlainReq"
+  ],
+  [
+   1798103058.2220876,
+   "Fun Off-Meta Builds to Try Before League Classic is Gone"
+  ],
+  [
+   1798103060.8848183,
+   "Коли допомога стає спільною справою. Рік волонтерства та соціальних ініціатив Ubisoft Ukraine"
   ]
  ],
  "titles_uk": [
-  [
-   1797928468.3861346,
-   "Scenario Labs представили skills"
-  ],
-  [
-   1797930197.0698905,
-   "Dragon Age: Origins – Ultimate Edition тепер коштує $5.99 у Steam"
-  ],
   [
    1797930351.9923873,
    "affaan-m/ECC — система оптимізації продуктивності для ШІ-агентів"
@@ -18063,6 +18093,18 @@
   [
    1798101161.1057136,
    "«Це дитяче кіно»: режисери «Месників» відповіли критикам"
+  ],
+  [
+   1798102918.1084018,
+   "PlainReq"
+  ],
+  [
+   1798103058.2220888,
+   "Веселі нестандартні збірки, які варто спробувати до закриття League Classic"
+  ],
+  [
+   1798103060.8848193,
+   "Коли допомога стає спільною справою. Рік волонтерства та соціальних ініціатив Ubisoft Ukraine"
   ]
  ],
  "ukrainian": {
@@ -20068,6 +20110,13 @@
     "price": "155,00₴",
     "release": 1787317035
    },
+   "3321460": {
+    "coming_soon": false,
+    "discount": 20,
+    "name": "Crimson Desert Enhanced",
+    "price": "1 959,00₴",
+    "release": 1773957036
+   },
    "33230": {
     "coming_soon": false,
     "discount": 75,
@@ -20657,7 +20706,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798097703.7511516,
+  "last_check": 1798103069.749747,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
