@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1798151477.0526683
+  }
+ },
  "daily_digest_date": "2026-12-24",
  "freebies": {
   "last_check": 1798146089.0075014,
@@ -50,44 +57,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-24 22:05 UTC",
+  "at": "2026-12-24 22:35 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1,
-   "gemma-4-31b-it": 1
+   "gemma-4-31b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797460344.8368924,
-   8975,
-   "🎮",
-   "Activision повернула ветерана Bungie для роботи над наступною Halo",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-    "orig": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'"
-   }
-  ],
-  [
-   1797460347.640771,
-   8976,
-   "🤘",
-   "Contaminated випустили сингл із майбутнього EP",
-   "Neformat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.neformat.com.ua/news/28531-contaminated-vipustili-singl-iz-maybutnogo-ep.html",
-    "orig": "Contaminated випустили сингл із майбутнього EP"
-   }
-  ],
   [
    1797462155.3025744,
    8977,
@@ -9082,7 +9062,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Екс-учасники Cradle Of Filth приєдналися до Leaves&#x27; Eyes і Atrocity</b>\n\nКолишні учасники Cradle Of Filth Марек Ashok Шмерда та Зої Марі Федерофф стали новими учасниками гурту Leaves&#x27; Eyes, замінивши Еліну Сііралу. Також Марек Ashok Шмерда обійняв посаду гітариста в Atrocity.\n\n🔗 <a href=\"https://lambgoat.com/news/56477/ex-cradle-of-filth-members-ashok-and-zoe-marie-federoff-join-leaves-eyes-ashok-also-joins-atrocity/\">Lambgoat</a> · #музика #CradleOfFilth #LeavesEyes",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56477/ex-cradle-of-filth-members-ashok-and-zoe-marie-federoff-join-leaves-eyes-ashok-also-joins-atrocity/",
     "orig": "Ex-Cradle Of Filth members Ashok and Zoë Marie Federoff join Leaves' Eyes, Ashok also joins Atrocity"
@@ -9096,7 +9075,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Зірки Emily in Paris натякнули на можливе продовження серіалу після фіналу</b>\n\nВиконавиці головних ролей у серіалі Emily in Paris Лілі Коллінз та Ешлі Парк зізналися, що відкриті до продовження проєкту після шостого сезону. Прем&#x27;єра нових епізодів відбудеться 24 грудня на Netflix, проте акторки радять сприймати цей сезон як емоційне завершення історії.\n\n🔗 <a href=\"https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/\">Deadline</a> · #кіно_і_серіали #EmilyInParis",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/",
     "orig": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”"
@@ -9110,7 +9088,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>М. Найт Шьямалан випустить новий фільм у 2028 році, а Animal Friends залишився без дати виходу</b>\n\nWarner Bros Pictures оголосили, що новий фільм М. Найта Шьямалана вийде восени 2028 року. Також студія разом із підрозділами New Line та Clockwork переглянула графік релізів, тому дата виходу гібридної комедії Animal Friends наразі невідома\n\n🔗 <a href=\"https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/",
     "orig": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle"
@@ -9487,7 +9464,12 @@
    "OpenAI шукає директора для роботи з держсектором України. Серед вимог — громадянство ЄС",
    "DOU",
    {
-    "also": [],
+    "also": [
+     [
+      "Mezha",
+      "https://mezha.ua/news/openai-dodala-u-chatgpt-ta-codex-funkciyu-generaciji-zvukiv-318597/"
+     ]
+    ],
     "caption": "🤖 <b>OpenAI шукає директора для роботи з держсектором України. Серед вимог — громадянство ЄС</b>\n\nOpenAI відкрила вакансію Account Director для Центральної та Східної Європи. В описі посади окремо наголошують, що фахівець відповідатиме за співпрацю з Україною. Про це йдеться у вакансії на сайті компанії. Фахівець відповідатиме за весь цикл співпраці з державними установами — від перших переговорів до впровадження продуктів OpenAI та продовження контрактів.\n\n🔗 <a href=\"https://dou.ua/lenta/news/open-ai-hiring-an-account-director/\">DOU</a> · #ШІ",
     "kind": "photo",
     "link": "https://dou.ua/lenta/news/open-ai-hiring-an-account-director/",
@@ -9927,6 +9909,48 @@
     "link": "https://www.neformat.com.ua/news/28538-svitanok-blakitniy-vipustiv-rizdvyanu-pisnyu.html",
     "orig": "світанок блакитний випустив різдвяну пісню"
    }
+  ],
+  [
+   1798151655.471595,
+   9744,
+   "🤘",
+   "Алекс Лайфсон із RUSH розповів про тур Fifty Something, одужання та оновлений склад гурту",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "🤘 <b>Алекс Лайфсон із RUSH розповів про тур Fifty Something, одужання та оновлений склад гурту</b>\n\nГітарист RUSH Алекс Лайфсон у новому випуску розсилки My Big Fat Mouth на сайті AlexLifeson.com розповів про складний дворічний шлях до етапу туру Fifty Something у 2026 році. Це буде перший виступ гурту з оновленим складом\n\n🔗 <a href=\"https://blabbermouth.net/news/rushs-alex-lifeson-reflects-on-fifty-something-tour-health-recovery-and-revamped-lineup-im-the-luckiest-boy-in-puppetland\">Blabbermouth</a> · #музика",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/rushs-alex-lifeson-reflects-on-fifty-something-tour-health-recovery-and-revamped-lineup-im-the-luckiest-boy-in-puppetland",
+    "orig": "RUSH's ALEX LIFESON Reflects On 'Fifty Something' Tour, Health Recovery And Revamped Lineup: 'I'm The Luckiest Boy In Puppetland'"
+   }
+  ],
+  [
+   1798151702.7051654,
+   9745,
+   "🎮",
+   "Фракція Karui у Path of Exile 2 готує «зброю масового зараження» на суботу",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Фракція Karui у <a href=\"https://store.steampowered.com/app/2694490/\">Path of Exile 2</a> готує «зброю масового зараження» на суботу</b>\n🕹 <a href=\"https://store.steampowered.com/app/2694490/\">Path of Exile 2</a> — безкоштовно\n\nУ лізі Conquerors of Wraeclast гри Path of Exile 2 фракція Karui планує застосувати «зброю масового зараження» цієї суботи. Можливість запустити її отримає той, хто контролюватиме відповідний замок. Це стало відповіддю Karui на поразку в боротьбі за панування над Атласом проти Ezomytes та Marraketh.\n\n🔗 <a href=\"https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/\">PC Gamer</a> · #ігри #PathOfExile2",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+    "orig": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes"
+   }
+  ],
+  [
+   1798151706.4115949,
+   9746,
+   "🤘",
+   "Wiseword.Nidaros випускає одинадцятий альбом",
+   "Neformat",
+   {
+    "also": [],
+    "caption": "🤘 <b>Wiseword.Nidaros випускає одинадцятий альбом</b>\n\nДарк-фолк-проєкт Wiseword.Nidaros оприлюднив альбом &quot;Четвер&quot; п&#x27;ятого грудня. У ньому засновник формації Сергій Гололобов &quot;перевдягає&quot; дарк-фолк в інші жанри й піджанри. Четвер by Wiseword.Nidaros Ць\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28526-wisewordnidaros-vipuskaie-odinadcyatiy-albom.html\">Neformat</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.neformat.com.ua/news/28526-wisewordnidaros-vipuskaie-odinadcyatiy-albom.html",
+    "orig": "Wiseword.Nidaros випускає одинадцятий альбом"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10018,7 +10042,8 @@
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1798079645.1310897,
    1798092301.5618088,
-   1798110171.776696
+   1798110171.776696,
+   1798151702.7054317
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1798095738.154946,
@@ -10089,10 +10114,10 @@
    1798094005.3962762
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
-   1798034867.8557932,
    1798074343.960388,
    1798086735.3160458,
-   1798097636.7162104
+   1798097636.7162104,
+   1798151655.4718342
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797469307.5808055
@@ -10132,7 +10157,8 @@
   ],
   "music|Neformat|https://www.neformat.com.ua/": [
    1798065452.957778,
-   1798149933.9623184
+   1798149933.9623184,
+   1798151706.4118257
   ],
   "music|Pitchfork|https://pitchfork.com/feed/feed-news/rss": [
    1798067100.2546937
@@ -10292,7 +10318,6 @@
   "0fd4e50dec4b9576": 1798009528.553044,
   "0fddfb5d5d6aad07": 1797604260.0237458,
   "0fe393a051369476": 1797606061.8095613,
-  "0fe79abf4b26d1e9": 1796942090.342706,
   "10228f2082e21fc5": 1797922962.02762,
   "10391cd274997730": 1797204993.4812407,
   "105985c3d1d40f63": 1797174167.2540026,
@@ -10713,6 +10738,7 @@
   "45682759e0de2a64": 1797265858.4090319,
   "45a23eb9e09084c7": 1797424284.1944067,
   "45bec738eee916b1": 1798050694.6430326,
+  "45beef07581c559f": 1798151702.7053852,
   "45c1d61bdd720138": 1798061486.4524913,
   "45db39833b188e58": 1797717850.0314064,
   "45fb128a831a27ee": 1797152971.0162048,
@@ -10896,7 +10922,6 @@
   "5bfd35571979a660": 1797496296.099112,
   "5bfd4adf1e0b0a84": 1797364881.4514458,
   "5c129fb0652c6db4": 1797759087.3229356,
-  "5c143a4c69873a38": 1796941946.0431197,
   "5c42eb739d1451a9": 1797717667.6360195,
   "5ccc9ad2cdd592a3": 1797046329.7208862,
   "5ced31f23bb5ec78": 1797472245.4094021,
@@ -11061,6 +11086,7 @@
   "721117265a7280c0": 1797953556.1304977,
   "72119adf5873845e": 1797715736.2376833,
   "721e56f26ba06472": 1797890707.7264895,
+  "7266f17d8a4d3d84": 1798151456.5833275,
   "72a924601fd70aaf": 1798109009.9303186,
   "72c5de9fc3469bf9": 1797080456.3669481,
   "72cb62dbf198454b": 1797262447.2937286,
@@ -11233,6 +11259,7 @@
   "88580479620a2989": 1797528683.798783,
   "8898dc1fb352feb7": 1797262588.8344204,
   "88d35503096682a8": 1797107473.0057914,
+  "88e386892e2f02b0": 1798151655.4717903,
   "89094a760f1e52c2": 1797724917.7576733,
   "894ac3a12cd1ee39": 1797390085.397797,
   "8956a761f60813cf": 1797219180.2841964,
@@ -11325,6 +11352,7 @@
   "92e9bd903317b668": 1797199487.4072473,
   "92feb4cbd06472f4": 1797175967.1867437,
   "931cc794ff8c9436": 1797179785.7724886,
+  "931d1d604df503af": 1798151481.7659364,
   "93231a89e2d2aa58": 1797276675.6893582,
   "934736b26d99b259": 1797681866.0180194,
   "935089a67e6866cc": 1797159686.7954526,
@@ -11598,6 +11626,7 @@
   "b28f42a347e4d42c": 1797813249.4357133,
   "b2a3c8fcef571eb3": 1797426237.1006298,
   "b2f2e3e24ee2a0d7": 1797645885.1315484,
+  "b2ffae8837289bcd": 1798151706.411784,
   "b31df415ba059ec7": 1797805898.7914865,
   "b33be8909763c031": 1798025962.4266486,
   "b3718af977585a65": 1798020183.8406575,
@@ -12172,6 +12201,7 @@
   "fbfa2643991f6d16": 1797912408.9873228,
   "fc0616a0b989fe11": 1797255066.3152332,
   "fc105bbed308ce37": 1797661983.2400618,
+  "fc1bcdc4726689a5": 1798151456.5833275,
   "fc1ce1e0fbb2d91a": 1797269484.0516255,
   "fcaca55f2fdab642": 1797737475.1476645,
   "fcb3171f0da7876f": 1797321680.0884893,
@@ -12641,7 +12671,7 @@
   ],
   "artists_checked": 1798137245.994143,
   "blocked_until": 1798135504.891364,
-  "cursor": 85,
+  "cursor": 95,
   "digest_week": "2026-W51",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13400,9 +13430,9 @@
    "AIN.ua": 1,
    "Blabbermouth": 2,
    "Bloomberg": 14,
-   "Deadline": 4,
+   "Deadline": 5,
    "IGN": 5,
-   "Insider Gaming": 16,
+   "Insider Gaming": 17,
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 5,
@@ -13415,7 +13445,7 @@
   "sources": {
    "/Film": 15,
    "AIN.ua": 2,
-   "Blabbermouth": 11,
+   "Blabbermouth": 12,
    "Bloomberg": 25,
    "DOU": 6,
    "DOU Gamedev": 5,
@@ -13437,8 +13467,8 @@
    "Metal Hammer (Louder)": 17,
    "Metal Injection": 1,
    "Mezha": 33,
-   "Neformat": 7,
-   "PC Gamer": 12,
+   "Neformat": 8,
+   "PC Gamer": 13,
    "Pitchfork": 2,
    "PlayUA": 5,
    "Polygon": 20,
@@ -13455,7 +13485,7 @@
    "gemini-flash-latest": 19,
    "gemini-flash-lite-latest": 122,
    "gemma-4-26b-a4b-it": 61,
-   "gemma-4-31b-it": 106
+   "gemma-4-31b-it": 108
   },
   "week": "2026-W52"
  },
@@ -14845,6 +14875,11 @@
    "",
    1798088493.2349937
   ],
+  "q:karui": [
+   0,
+   "",
+   1798151658.1277516
+  ],
   "q:knights": [
    0,
    "",
@@ -15329,6 +15364,11 @@
    2694490,
    "Path of Exile 2",
    1797048071.1868172
+  ],
+  "q:path of exile 2's karui": [
+   0,
+   "",
+   1798151657.6201217
   ],
   "q:pearl": [
    0,
@@ -16114,15 +16154,15 @@
  "tag_hints": {
   "Mezha": [
    "android",
-   "apple",
    "brave1",
+   "chatgpt",
    "f-16",
    "god of war",
    "gta 6",
-   "iphone duo",
    "macos",
    "mesh",
    "nvidia",
+   "openai",
    "roblox",
    "steamos",
    "авіація",
@@ -16140,8 +16180,6 @@
    "нрк",
    "оборонка",
    "реактивні безпілотники",
-   "складані смартфони",
-   "смартфони",
    "софт",
    "суд",
    "технології",
@@ -16155,10 +16193,6 @@
   1798119145.4515688
  ],
  "titles": [
-  [
-   1797978870.2854333,
-   "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever"
-  ],
   [
    1797978941.9597032,
    "Blast Worship: Yacøpsæ"
@@ -16894,13 +16928,21 @@
   [
    1798149933.9622774,
    "світанок блакитний випустив різдвяну пісню"
+  ],
+  [
+   1798151655.4717915,
+   "RUSH's ALEX LIFESON Reflects On 'Fifty Something' Tour, Health Recovery And Revamped Lineup: 'I'm The Luckiest Boy In Puppetland'"
+  ],
+  [
+   1798151702.705387,
+   "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes"
+  ],
+  [
+   1798151706.4117854,
+   "Wiseword.Nidaros випускає одинадцятий альбом"
   ]
  ],
  "titles_uk": [
-  [
-   1797978870.2854347,
-   "Avengers: Doomsday стане основою для найбільшого ігрового кросоверу в історії MCU"
-  ],
   [
    1797978941.9597042,
    "Гамбурзький гурт Yacøpsæ випустив альбом Paroxyst"
@@ -17636,6 +17678,18 @@
   [
    1798149933.9622781,
    "світанок блакитний випустив різдвяну пісню"
+  ],
+  [
+   1798151655.4717925,
+   "Алекс Лайфсон із RUSH розповів про тур Fifty Something, одужання та оновлений склад гурту"
+  ],
+  [
+   1798151702.7053878,
+   "Фракція Karui у Path of Exile 2 готує «зброю масового зараження» на суботу"
+  ],
+  [
+   1798151706.411786,
+   "Wiseword.Nidaros випускає одинадцятий альбом"
   ]
  ],
  "ukrainian": {
