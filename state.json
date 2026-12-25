@@ -1,12 +1,5 @@
 {
- "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798155083.6332555
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-24",
  "freebies": {
   "last_check": 1798153633.8878608,
@@ -57,8 +50,8 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-24 23:32 UTC",
-  "gemini_error": "",
+  "at": "2026-12-25 00:04 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
@@ -69,32 +62,6 @@
   ]
  },
  "post_log": [
-  [
-   1797464062.8169057,
-   8982,
-   "🎬",
-   "Сценарій драми Josephine: історія про дитячі травми та дорослішання",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/josephine-script-read-the-screenplay-beth-de-araujo-1237252049/",
-    "orig": "‘Josephine’: Read The Screenplay That Turns A Filmmaker’s Childhood Trauma Into A Coming-Of-Age Drama"
-   }
-  ],
-  [
-   1797465738.2943125,
-   8983,
-   "🎮",
-   "Ветеран Bungie доєднався до розробників нової гри Halo",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
-    "orig": "Bungie Veteran Officially Joins New Halo Studio"
-   }
-  ],
   [
    1797465895.3808312,
    8984,
@@ -9110,7 +9077,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Керрі Кінг наклав вето на треки Korn та інших гуртів для GTA 6</b>\n\nДатамайнери з&#x27;ясували, що з металової радіостанції GTA 6 вирішили прибрати 27 пісень. Гітарист Slayer Керрі Кінг раніше зізнався, що особисто заблокував появу деяких гуртів, серед яких називають Korn і Linkin Park.\n\n🔗 <a href=\"https://lambgoat.com/news/56480/kerry-king-vetoed-korn-26-other-bandssongs-from-being-on-gta-6s-the-chamber-1066-station/\">Lambgoat</a> · #музика #GTA6 #Slayer",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56480/kerry-king-vetoed-korn-26-other-bandssongs-from-being-on-gta-6s-the-chamber-1066-station/",
     "orig": "Kerry King vetoed Korn & 26 other bands/songs from being on GTA 6's 'The Chamber 106.6' station"
@@ -9124,7 +9090,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Керівництво Skydance анонсувало нові зміни у компанії та подякувало команді</b>\n\nДевід Еллісон та співдиректор Інон Крейз подякували співробітникам за титанічну роботу з об&#x27;єднання з Warner Bros. Discovery та відзначили успіхи у побудові нової структури й об&#x27;єднаної команди керівників\n\n🔗 <a href=\"https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/",
     "orig": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter"
@@ -9138,7 +9103,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Для <a href=\"https://store.steampowered.com/app/1942280/\">Brotato</a> тимчасово призупинили підтримку Steam Workshop через шкідливі моди</b>\n🕹 <a href=\"https://store.steampowered.com/app/1942280/\">Brotato</a> — 74,00₴ (−40%)\n\nРозробники Evil Empire та Valve тимчасово зупинили роботу Steam Workshop для гри Brotato через появу великої кількості шкідливих модів, створених за допомогою ШІ. У майбутньому всі моди проходитимуть обов&#x27;язкову перевірку розробниками перед завантаженням.\n\n🔗 <a href=\"https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/\">PC Gamer</a> · #ігри #Brotato",
     "kind": "photo",
     "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
     "orig": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'"
@@ -9319,7 +9283,12 @@
    "Звільнена зірка Marvel: «Хочу подивитися, що робить Роберт Дауні»",
    "ITC.ua",
    {
-    "also": [],
+    "also": [
+     [
+      "Polygon",
+      "https://www.polygon.com/terry-matalas-death-note-prestige-tv-adaptation/"
+     ]
+    ],
     "caption": "🎬 <b>Звільнена зірка Marvel: «Хочу подивитися, що робить Роберт Дауні»</b>\n\nДжонатан Мейджорс розповів у відеоінтерв’ю виданню TMZ, що планує подивитися й підтримати «Месників: Сходження Доктора Дума» — фільм, який узагалі з’явився лише тому, що Marvel відмовилася від послуг актора в ролі Канґа Завойовника. Актор сказав виданню: «Я б хотів побачити, як вони все це зліпили».\n\n🔗 <a href=\"https://itc.ua/ua/novini/zvilnena-zirka-marvel-hochu-podyvytysya-shho-robyt-robert-dauni/\">ITC.ua</a> · #кіно_і_серіали",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/zvilnena-zirka-marvel-hochu-podyvytysya-shho-robyt-robert-dauni/",
@@ -9960,6 +9929,48 @@
     "link": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
     "orig": "Jungle Brothers’ DJ Sammy B Dies at 59"
    }
+  ],
+  [
+   1798156985.6252189,
+   9753,
+   "🎬",
+   "Шоуранер Emily In Paris Даррен Стар розповів про новий роман у 6-му сезоні та попрощався з серіалом",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Шоуранер Emily In Paris Даррен Стар розповів про новий роман у 6-му сезоні та попрощався з серіалом</b>\n\nСпеціяльна увага: матеріал містить спойлери до фінального 6-го сезону серіалу Emily in Paris, який вийшов на Netflix у переддень Різдва 2026 року\n\n🔗 <a href=\"https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/",
+    "orig": "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series"
+   }
+  ],
+  [
+   1798157054.0403998,
+   9754,
+   "🤘",
+   "Lyrre поєднують метал та колісну ліру за підтримки Bad Omens",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Lyrre поєднують метал та колісну ліру за підтримки Bad Omens</b>\n\nГурт Lyrre, заснований Міхаліною Маліш (екс-Eluveitie) та Пьотром Мартусем, створює метал із використанням колісної ліри. Дебютний альбом Not All Who Dream Are Asleep був співпродюкований Ноа Себастьяном із Bad Omens, а нова платівка Nothing Is Promised натхненна грецькою міфологією.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/interviews/lyrre-metal-hammer-interview-2026\">Metal Hammer (Louder)</a> · #музика #Lyrre #BadOmens",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/interviews/lyrre-metal-hammer-interview-2026",
+    "orig": "Meet Lyrre: the Bad Omens endorsed, Eluveitie associated band making hurdy-gurdies metal"
+   }
+  ],
+  [
+   1798157056.411426,
+   9755,
+   "🤘",
+   "Wiseword.Nidaros презентували першу вінілову платівку",
+   "Neformat",
+   {
+    "also": [],
+    "caption": "🤘 <b>Wiseword.Nidaros презентували першу вінілову платівку</b>\n\nМиколаївський даркфолк/неофолк проєкт Wiseword.Nidaros нещодавно презентував свою першу вінілову платівку. Це ексклюзивне видання минулорічного альбому &quot;Український Епос&quot;. &quot;Для тих слухачів, хто люб\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28497-wisewordnidaros-prezentuvali-pershu-vinilovu-plativku.html\">Neformat</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.neformat.com.ua/news/28497-wisewordnidaros-prezentuvali-pershu-vinilovu-plativku.html",
+    "orig": "Wiseword.Nidaros презентували першу вінілову платівку"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10096,7 +10107,8 @@
    1798084931.9906316,
    1798092250.7833948,
    1798153556.8111024,
-   1798153625.1480584
+   1798153625.1480584,
+   1798156985.625442
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1798101161.1057587,
@@ -10153,10 +10165,10 @@
    1797577437.221913
   ],
   "music|Metal Hammer (Louder)|https://www.loudersound.com/feeds/all": [
-   1798065269.6713514,
    1798075968.7288074,
    1798119145.8013813,
-   1798149931.1773598
+   1798149931.1773598,
+   1798157054.0406063
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1797834751.4772234
@@ -10165,9 +10177,9 @@
    1793223099.157012
   ],
   "music|Neformat|https://www.neformat.com.ua/": [
-   1798065452.957778,
    1798149933.9623184,
-   1798151706.4118257
+   1798151706.4118257,
+   1798157056.4116273
   ],
   "music|Pitchfork|https://pitchfork.com/feed/feed-news/rss": [
    1798155174.8740437
@@ -10371,6 +10383,7 @@
   "161882c8d20c1e4c": 1798043484.5064864,
   "162bf11a8d8cddb7": 1797161532.6965113,
   "1641568957dc6ca0": 1797406301.0315,
+  "1653ea53ca654568": 1798157054.0405731,
   "167ec1eb35a6ad1b": 1797368634.9328904,
   "16a1b22576b49698": 1797355867.7189624,
   "16d99ca209b59f3c": 1797528658.3613665,
@@ -10397,7 +10410,6 @@
   "19603a7944779ef8": 1797971485.095386,
   "198868e385b54c84": 1796950928.9154732,
   "19a9acc75e16c422": 1797420910.6078596,
-  "19adc12aa3ba9af9": 1796947254.791791,
   "19c11b14dcdc0835": 1797962461.5424569,
   "19e31c1d63ba9b9d": 1797444115.0346189,
   "19e7482d4692d51d": 1797894187.0562015,
@@ -10510,7 +10522,6 @@
   "258dda9826a4ae80": 1797987689.5460014,
   "2595c86262305356": 1797298306.0289874,
   "259ad5f2ee271b7b": 1797091256.4124258,
-  "259afa669a688e69": 1796947357.9785776,
   "25d90bc63848cdaa": 1797780772.9109564,
   "25db9e2dd134af62": 1797574042.0845196,
   "25e90772032811c2": 1797274879.9949474,
@@ -10974,7 +10985,6 @@
   "61be02572f76cb33": 1796999831.793161,
   "61bfc85a039d9e17": 1797269482.057843,
   "61cdfcc20fbf67b4": 1797040852.6746097,
-  "61ee96316ef85c62": 1796945628.564469,
   "61fbcfe3bbe1bf27": 1797827590.3586192,
   "62505d3e16d8fd7e": 1797778858.7142537,
   "6270d1461ec76e1d": 1797937265.2811768,
@@ -11215,6 +11225,7 @@
   "81fbe6480a5b3d4e": 1797610360.9594228,
   "823042bcaf5bca89": 1797746481.2710674,
   "82503c48c9958fcd": 1796958075.9093826,
+  "8254ebe832c73afe": 1798156985.6254094,
   "826ff95d406e8277": 1797536152.0735002,
   "8296a041d09df48e": 1797131147.434653,
   "82c25bac965bd0f7": 1797561117.6207733,
@@ -11421,6 +11432,7 @@
   "98f5690d1c3136eb": 1797183058.328295,
   "98f6adb8cfd5739c": 1797066052.962477,
   "990a377704bb862a": 1797836474.6390574,
+  "9913a47d42d4670c": 1798157056.4115958,
   "991dc458fecbc419": 1798016460.7202568,
   "99463f618132ca48": 1797586327.4123116,
   "994c83d0b62bca1f": 1797775385.9517615,
@@ -11574,7 +11586,6 @@
   "aafacd75d776dae2": 1797919405.1498618,
   "ab2f8d46febe2404": 1797966295.324762,
   "ab4ad00285b4d8b3": 1797280256.918511,
-  "ab52ef58976be065": 1796945673.2480135,
   "ab6bb7592aa7a978": 1797319948.5819874,
   "ab786d71b22ed5d2": 1797555847.9005628,
   "ab9bb55e037d9456": 1797262388.2617018,
@@ -11713,7 +11724,6 @@
   "bcd8453fc3b232b7": 1798072259.1691535,
   "bcf1a84fc0462b3f": 1798065452.9577317,
   "bd0de02420049924": 1797280256.918511,
-  "bd31861cde87748c": 1796947387.8777506,
   "bd561f8eb7ac69c7": 1797854504.090441,
   "bd624c4820a21cf6": 1797679877.6652894,
   "bd6e6cbee0ce5b29": 1798115686.1243074,
@@ -11722,7 +11732,6 @@
   "be23179984c787ed": 1797579179.6921628,
   "be2cfb9f81af45e7": 1797915736.6870515,
   "be32a9d098309128": 1797341692.6566167,
-  "be583324088adff9": 1796947278.3220994,
   "be80aacf6c0ba07e": 1798108295.730041,
   "be87faad266469b1": 1798065091.4597723,
   "bead9eed8559dd34": 1797735824.856913,
@@ -11965,6 +11974,7 @@
   "dd8faa1c4cc5d6c5": 1798130004.3094375,
   "dde6cd5c94457b05": 1798090342.997856,
   "ddf542b3cbac7601": 1798106863.9376462,
+  "ddfbb1f8a8f6dc91": 1798156878.1229858,
   "de118b0e0d9ff78d": 1797645661.8131177,
   "de2022139db28768": 1798013063.9788935,
   "de46b27bb979de02": 1797201119.5794506,
@@ -12160,7 +12170,6 @@
   "f5a917f5699e05ff": 1797554087.3210382,
   "f5ea6de3ef44a624": 1797251481.5113425,
   "f625b37fde8c5de7": 1797084132.6335778,
-  "f635c527a2cca080": 1796947254.791791,
   "f64190dec4d253ab": 1797907472.0422986,
   "f64338f3162e9b68": 1797382931.5135744,
   "f64e4888740408cd": 1797365083.698323,
@@ -13456,7 +13465,7 @@
    "Bloomberg": 25,
    "DOU": 6,
    "DOU Gamedev": 5,
-   "Deadline": 48,
+   "Deadline": 49,
    "Decibel": 2,
    "Digital Foundry": 1,
    "Distorted Sound": 4,
@@ -13471,10 +13480,10 @@
    "Insider Gaming": 10,
    "Kerrang!": 3,
    "Lambgoat": 9,
-   "Metal Hammer (Louder)": 17,
+   "Metal Hammer (Louder)": 18,
    "Metal Injection": 1,
    "Mezha": 34,
-   "Neformat": 8,
+   "Neformat": 9,
    "PC Gamer": 13,
    "Pitchfork": 3,
    "PlayUA": 5,
@@ -13490,9 +13499,9 @@
   "translators": {
    "DeepL": 32,
    "gemini-flash-latest": 19,
-   "gemini-flash-lite-latest": 125,
+   "gemini-flash-lite-latest": 126,
    "gemma-4-26b-a4b-it": 62,
-   "gemma-4-31b-it": 110
+   "gemma-4-31b-it": 111
   },
   "week": "2026-W52"
  },
@@ -14747,26 +14756,6 @@
    "",
    1798070530.920004
   ],
-  "q:how the warcraft": [
-   0,
-   "",
-   1797982290.0018828
-  ],
-  "q:how the warcraft tv": [
-   0,
-   "",
-   1797982289.5123942
-  ],
-  "q:how the warcraft tv show": [
-   0,
-   "",
-   1797982289.0197473
-  ],
-  "q:how the warcraft tv show can": [
-   0,
-   "",
-   1797982288.529268
-  ],
   "q:huntsman": [
    3814680,
    "Huntsman",
@@ -14791,11 +14780,6 @@
    590380,
    "Into the Breach",
    1796592678.3589385
-  ],
-  "q:is how": [
-   0,
-   "",
-   1797982288.041657
   ],
   "q:is officially": [
    0,
@@ -15427,11 +15411,6 @@
    "Proximity",
    1795568495.30679
   ],
-  "q:ps2": [
-   0,
-   "",
-   1797982330.0695426
-  ],
   "q:queen's domain": [
    1799840,
    "Queen's Domain",
@@ -15456,26 +15435,6 @@
    4084710,
    "Rayman Legends Retold",
    1795613571.4574697
-  ],
-  "q:re signs": [
-   0,
-   "",
-   1797982386.4502676
-  ],
-  "q:re signs with": [
-   0,
-   "",
-   1797982385.9689903
-  ],
-  "q:re signs with anyone": [
-   0,
-   "",
-   1797982385.4560058
-  ],
-  "q:re signs with anyone's legend": [
-   0,
-   "",
-   1797982384.8603787
   ],
   "q:red dead redemption 2": [
    1174180,
@@ -15511,11 +15470,6 @@
    0,
    "",
    1798070531.4276767
-  ],
-  "q:ryn and the thread": [
-   0,
-   "",
-   1797982329.085711
   ],
   "q:saber": [
    0,
@@ -15576,31 +15530,6 @@
    0,
    "",
    1798078037.6757572
-  ],
-  "q:shanks": [
-   0,
-   "",
-   1797982384.2468457
-  ],
-  "q:shanks re signs": [
-   0,
-   "",
-   1797982383.7565627
-  ],
-  "q:shanks re signs with": [
-   0,
-   "",
-   1797982383.2288072
-  ],
-  "q:shanks re signs with anyone": [
-   0,
-   "",
-   1797982382.726762
-  ],
-  "q:shanks re signs with anyone's legend": [
-   0,
-   "",
-   1797982382.2064219
   ],
   "q:skate": [
    3354750,
@@ -15892,11 +15821,6 @@
    "Thief: The Dark Project Remastered",
    1796220084.380266
   ],
-  "q:thread of life": [
-   0,
-   "",
-   1797982329.565707
-  ],
   "q:timberborn": [
    1062090,
    "Timberborn",
@@ -16047,21 +15971,6 @@
    "",
    1798095734.730815
   ],
-  "q:with anyone": [
-   0,
-   "",
-   1797982387.891271
-  ],
-  "q:with anyone's legend": [
-   0,
-   "",
-   1797982387.413003
-  ],
-  "q:with anyone's legend for the lpl": [
-   0,
-   "",
-   1797982386.9262612
-  ],
   "q:wolverine": [
    0,
    "",
@@ -16171,22 +16080,6 @@
   1798153624.786252
  ],
  "titles": [
-  [
-   1797982380.1820233,
-   "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two"
-  ],
-  [
-   1797982437.8809836,
-   "Shanks Re-Signs With Anyone’s Legend for the LPL 2027"
-  ],
-  [
-   1797984085.6427383,
-   "Серія Galaxy S27 може отримати можливість запису підводного відео у форматі 4K"
-  ],
-  [
-   1797984248.5152485,
-   "FORBIDDEN's CRAIG LOCICERO Says To End Thrash Metal's 'Big Four' Label At Four Bands Is 'Lame', Calls Bay Area Hierarchy 'Impenetrable'"
-  ],
   [
    1797984385.4907348,
    "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game"
@@ -16918,25 +16811,21 @@
   [
    1798155174.8740077,
    "Jungle Brothers’ DJ Sammy B Dies at 59"
+  ],
+  [
+   1798156985.6254103,
+   "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series"
+  ],
+  [
+   1798157054.0405743,
+   "Meet Lyrre: the Bad Omens endorsed, Eluveitie associated band making hurdy-gurdies metal"
+  ],
+  [
+   1798157056.4115968,
+   "Wiseword.Nidaros презентували першу вінілову платівку"
   ]
  ],
  "titles_uk": [
-  [
-   1797982380.1820242,
-   "Ryn: And the Thread of Life — метроїдванія в обгортці платформера з PS2"
-  ],
-  [
-   1797982437.880985,
-   "Shanks продовжив контракт із Anyone’s Legend до 2027 року"
-  ],
-  [
-   1797984085.64274,
-   "Серія Galaxy S27 може отримати можливість запису підводного відео у форматі 4K"
-  ],
-  [
-   1797984248.5152495,
-   "Гітарист Forbidden Крейг Лочічеро назвав обмеження «Великої четвірки» треш-металу нудним"
-  ],
   [
    1797984385.4907353,
    "Tomb Raider: Legacy of Atlantis стане вступом до Tomb Raider: Catalyst"
@@ -17668,6 +17557,18 @@
   [
    1798155174.8740084,
    "Помер DJ Семмі Бі, співзасновник Jungle Brothers"
+  ],
+  [
+   1798156985.6254108,
+   "Шоуранер Emily In Paris Даррен Стар розповів про новий роман у 6-му сезоні та попрощався з серіалом"
+  ],
+  [
+   1798157054.0405748,
+   "Lyrre поєднують метал та колісну ліру за підтримки Bad Omens"
+  ],
+  [
+   1798157056.4115975,
+   "Wiseword.Nidaros презентували першу вінілову платівку"
   ]
  ],
  "ukrainian": {
