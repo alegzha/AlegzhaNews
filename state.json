@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798241480.57694
+  }
+ },
  "daily_digest_date": "2026-12-25",
  "freebies": {
   "last_check": 1798236425.2768288,
@@ -52,87 +59,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-25 23:01 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-25 23:36 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797548606.7960389,
-   9081,
-   "🤘",
-   "У розсекреченому листі 2003 року Кіт Річардс закликав Тоні Блера вторгнутися в Ірак",
-   "Stereogum",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://stereogum.com/2555069/in-unsealed-letter-from-2003-keith-richards-urges-tony-blair-to-invade-iraq/news/",
-    "orig": "In Unsealed Letter From 2003, Keith Richards Urges Tony Blair To Invade Iraq"
-   }
-  ],
-  [
-   1797548649.2230272,
-   9082,
-   "🎬",
-   "Продюсери LD Entertainment готують амбітні проєкти Elsinore та A Talent for Murder",
-   "IndieWire",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.indiewire.com/awards/industry/producers-elsinore-a-talent-for-murder-oscars-interview-1235237704/",
-    "orig": "The Producers Behind ‘Elsinore’ and ‘A Talent for Murder’ Are Always Ready to Take a Gamble"
-   }
-  ],
-  [
-   1797548706.072525,
-   9083,
-   "🎮",
-   "Paradox Interactive робить використання генеративного ШІ обов'язковим для розробників",
-   "Insider Gaming",
-   {
-    "also": [
-     [
-      "GamesIndustry.biz",
-      "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
-    "orig": "Paradox Forcing Generative AI Into Development, It’s Claimed"
-   }
-  ],
-  [
-   1797550287.852267,
-   9084,
-   "🎮",
-   "Двейн Джонсон хотів би знятися у фільмі за Grand Theft Auto",
-   "Insider Gaming",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role/",
-    "orig": "Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role"
-   }
-  ],
-  [
-   1797550374.6381235,
-   9085,
-   "🎬",
-   "Трейлер Narnia спровокував нову петицію щодо заміни Меріл Стріп у ролі Aslan",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
-    "orig": "‘Narnia’ Trailer Sparks Another Petition To Recast Aslan With “Male Voice Actor” Amid Meryl Streep Criticism"
-   }
-  ],
   [
    1797552219.6822588,
    9086,
@@ -8974,7 +8913,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Gabriel Iglesias випустив десятий стендап-спешл Lone Star Fluffy на Netflix</b>\n\nКомік Gabriel Iglesias презентував на Netflix свій десятий стендап-спешл під назвою Lone Star Fluffy, знятий у Сан-Антоніо. У новій програмі він жартує про переїзд жителів Каліфорнії до Техасу та захоплення Едді Мерфі. Артист також розповів про своє ставлення до популярності та прізвиська Fluffy.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/\">Variety</a> · #кіно_і_серіали #Netflix",
     "kind": "photo",
     "link": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
     "orig": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files"
@@ -8988,7 +8926,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Джеймс Майкл про вигорання та новий проєкт LOWLIGHT REVELRY</b>\n\nФронтмен SIXX:A.M. Джеймс Майкл розповів про сильне вигорання, через яке він вирішив завершити гастрольну діяльність. Після переїзду до Північної Ірландії музикант заснував новий гурт LOWLIGHT REVELRY. Він вирішив випустити дебютний альбом проєкту, оскільки вважає, що фанати SIXX:A.M. оцінять цей матеріал.\n\n🔗 <a href=\"https://blabbermouth.net/news/sixxa-m-s-james-michael-on-post-tour-burnout-and-returning-with-lowlight-revelry-i-think-sixxa-m-fans-will-really-understand-this\">Blabbermouth</a> · #музика #SixxAM #LowlightRevelry",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/sixxa-m-s-james-michael-on-post-tour-burnout-and-returning-with-lowlight-revelry-i-think-sixxa-m-fans-will-really-understand-this",
     "orig": "SIXX:A.M.'s JAMES MICHAEL On Post-Tour Burnout And Returning With LOWLIGHT REVELRY: 'I Think SIXX:A.M. Fans Will Really Understand This'"
@@ -9002,7 +8939,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Культовий трилер Scarface зникає з Netflix</b>\n\nКримінальний епос 1983 року з Аль Пачіно в головній ролі незабаром покине бібліотеку Netflix. Стрічка Браяна де Пальми та Олівера Стоуна розповідає про шлях кубинського біженця до вершини кокаїнового бізнесу в Маямі. Сюжет фільму також став основою для гри Scarface: The World Is Yours.\n\n🔗 <a href=\"https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/\">Polygon</a> · #ігри #Scarface #Netflix",
     "kind": "photo",
     "link": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
     "orig": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming"
@@ -9829,6 +9765,48 @@
     "link": "https://www.neformat.com.ua/news/28528-fornax-vipuskayut-pisnyu-iz-maybutnogo-lp.html",
     "orig": "FORNAX випускають пісню з майбутнього LP"
    }
+  ],
+  [
+   1798241625.9917867,
+   9838,
+   "🎬",
+   "Avengers: Doomsday подолала позначку в $1 мільярд у світовому прокаті",
+   "IndieWire",
+   {
+    "also": [],
+    "caption": "🎬 <b>Avengers: Doomsday подолала позначку в $1 мільярд у світовому прокаті</b>\n\nAvengers: Doomsday зібрав понад $1 мільярд у світовому прокаті, попри змішані відгуки та реакцію фанатів. Також у подкасті обговорюють касові збори Werwulf Роберта Еггерса, який наразі має $2.3 мільйона.\n\n🔗 <a href=\"https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/\">IndieWire</a> · #кіно_і_серіали #Avengers #Marvel",
+    "kind": "photo",
+    "link": "https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/",
+    "orig": "How Far Will ‘Avengers: Doomsday’ Drop at the Christmas Box Office?"
+   }
+  ],
+  [
+   1798241734.6096358,
+   9839,
+   "🎬",
+   "Саванна Гатрі поділилася щемливим дописом у Святвечір на згадку про маму",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Саванна Гатрі поділилася щемливим дописом у Святвечір на згадку про маму</b>\n\nУ своєму Instagram Саванна Гатрі опублікувала спогад про маму Ненсі, зазначивши, що в їхніх серцях залишилася порожнеча, яка ніколи не заповниться\n\n🔗 <a href=\"https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
+    "orig": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’"
+   }
+  ],
+  [
+   1798241806.435238,
+   9840,
+   "🎬",
+   "Джоан Роулінг похвалила акторський склад нового серіалу Harry Potter від HBO",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Джоан Роулінг похвалила акторський склад нового серіалу Harry Potter від HBO</b>\n\nДжоан Роулінг поділилася позитивними відгуками своєї родини про новий серіал Harry Potter від HBO. Авторка похвалила Домініка Маклаугліна, Арабеллу Стентон та Аластера Стаута, а також захистила вибір Паапи Ессідеу на роль Severus Snape, назвавши його виконання феноменальним.\n\n🔗 <a href=\"https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/\">Deadline</a> · #кіно_і_серіали #HarryPotter #HBO",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/",
+    "orig": "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9952,8 +9930,6 @@
    1798063511.0729077
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1798153556.8111024,
-   1798153625.1480584,
    1798156985.625442,
    1798158684.038838,
    1798162128.558654,
@@ -9964,16 +9940,17 @@
    1798216770.6383984,
    1798218225.2468839,
    1798218581.6719985,
-   1798236416.419928
+   1798236416.419928,
+   1798241806.4354472
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1798111891.3939385,
    1798192889.0694597
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
-   1798149872.1302524,
    1798209247.598474,
-   1798236271.4081886
+   1798236271.4081886,
+   1798241625.9920197
   ],
   "movies|Mezha|https://mezha.ua/feed/": [
    1798185683.7203362
@@ -9984,9 +9961,9 @@
    1798189596.5242796
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
-   1798153414.7803442,
    1798160575.6928508,
-   1798203682.850192
+   1798203682.850192,
+   1798241734.6098742
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
    1798162547.7775805,
@@ -10297,6 +10274,7 @@
   "1d9e5cd5ec243214": 1797564739.7091873,
   "1dd23672744d63c2": 1797366696.0396664,
   "1df7d8d9d948bc85": 1797924676.9806573,
+  "1df912273ccb40e0": 1798241806.435401,
   "1e1392534a7cc6c0": 1797143593.422372,
   "1e5fdc3221be33e8": 1798101161.1057112,
   "1e7eaf5b8301e809": 1797444086.4031649,
@@ -10522,7 +10500,6 @@
   "38c7a25486e3636b": 1797850940.3130312,
   "38c87651cdfe1789": 1797964281.921292,
   "38cca11dc3f92b72": 1797350476.0698721,
-  "390b06ce79839feb": 1797031992.9677246,
   "391845a41bc3dba1": 1797597060.2514174,
   "393413d35f2ad2de": 1797352254.3390694,
   "39342bd53ebeec2c": 1797539455.1944077,
@@ -10611,7 +10588,6 @@
   "462c20c85db03fcb": 1797721282.2728496,
   "466b910d8cd23a7a": 1797148938.348244,
   "4681c01867e37226": 1797606260.0469031,
-  "469870fbee7701c5": 1797030385.094028,
   "46a4d963b8ba3226": 1797960748.6770356,
   "46ad090b57e9c48a": 1797435325.983534,
   "46b7a54e353d17a6": 1797051745.404508,
@@ -10662,6 +10638,7 @@
   "4b7e84515af5a067": 1797793256.1710143,
   "4bfbb5d1004d1763": 1797595392.2106192,
   "4c0f9a28648ff243": 1797608095.6607919,
+  "4c9819518fa9511c": 1798241468.1770654,
   "4c9c0155cf5c8b35": 1797589875.446188,
   "4cbb76cff9d6097d": 1797984085.6427374,
   "4cfea88ff771832d": 1798129860.401793,
@@ -11319,7 +11296,6 @@
   "9f13721b35dfde10": 1797406298.7628877,
   "9f34d35776595be8": 1798201889.284331,
   "9f3770653d109866": 1797487289.1348987,
-  "9f3dcad964d22986": 1797031855.0509648,
   "9f55f41278b3670f": 1797827594.0711884,
   "9f8c667ccea002f6": 1797266063.2868903,
   "9f9030e578318994": 1797820260.5250502,
@@ -11425,6 +11401,7 @@
   "aafacd75d776dae2": 1797919405.1498618,
   "ab2f8d46febe2404": 1797966295.324762,
   "ab4ad00285b4d8b3": 1797280256.918511,
+  "ab5066475e724294": 1798241734.6098254,
   "ab5fffc119e84c97": 1798165978.7150466,
   "ab6bb7592aa7a978": 1797319948.5819874,
   "ab786d71b22ed5d2": 1797555847.9005628,
@@ -11736,6 +11713,7 @@
   "d4bb70ca0c1fa986": 1797212051.5645342,
   "d4bdb9409c5c36a7": 1798144288.8836055,
   "d4c9edfd0d16d702": 1797656566.3203542,
+  "d4fce996c686f69f": 1798241625.9919734,
   "d51d4b85e4da6986": 1797222656.198933,
   "d575e7fff7786285": 1797463925.404426,
   "d580f26a84dcac4f": 1797534061.4766543,
@@ -11744,7 +11722,6 @@
   "d5dd464f11aa4c08": 1797372200.2634878,
   "d5fc3fdc7c1f940a": 1797478464.8296177,
   "d5fe5e7707b47921": 1798047083.3191822,
-  "d6218d30341626ae": 1797030155.765867,
   "d6328234030d4e43": 1798128073.087764,
   "d63784512c5867d4": 1797850862.1525805,
   "d6616ce5e5e3374c": 1797059079.5606048,
@@ -11766,7 +11743,6 @@
   "d875e39745f20054": 1797058921.6430788,
   "d897d8873c4350ce": 1797940860.0035474,
   "d8a5c47e1107c628": 1797357655.4411507,
-  "d8eec2761f654bc6": 1797031937.684219,
   "d91ddc857471390a": 1797251525.9185941,
   "d98d2f1bd613eeb5": 1797530288.3620083,
   "d9a650738e32ea43": 1797838396.8441794,
@@ -11922,7 +11898,6 @@
   "eeb215946a894595": 1797609918.6744628,
   "eef4100b8891744e": 1797611460.284706,
   "ef0aa30029507633": 1798025792.489721,
-  "ef2434ebe854dde3": 1797030555.2662911,
   "ef4e5c2473e6a9a8": 1797986047.6974633,
   "ef65311927d7f3b9": 1797636749.5789363,
   "ef76d0319d76d31b": 1797233619.5619395,
@@ -12043,7 +12018,6 @@
   "fe37b86b2c41348d": 1797285733.432558,
   "fe517e5430fda057": 1797528658.3613665,
   "fe69f91bbd8d9c02": 1797883262.9654121,
-  "fe7b6a9292719fc8": 1797031881.753613,
   "ff0778a30586a19a": 1797741218.6479967,
   "ff28390061434e86": 1798144264.0604157,
   "ff6255440399efa7": 1797226443.0179548,
@@ -12498,8 +12472,8 @@
    "0A7d0PJxaLO7CGI94ht6PX"
   ],
   "artists_checked": 1798224514.6973197,
-  "blocked_until": 1798223705.1148386,
-  "cursor": 197,
+  "blocked_until": 1798310973.981902,
+  "cursor": 198,
   "digest_week": "2026-W52",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13254,7 +13228,7 @@
    "Халява": 7
   },
   "filtered": {
-   "/Film": 12,
+   "/Film": 13,
    "AIN.ua": 1,
    "Blabbermouth": 2,
    "Bloomberg": 14,
@@ -13277,7 +13251,7 @@
    "Bloomberg": 25,
    "DOU": 7,
    "DOU Gamedev": 6,
-   "Deadline": 59,
+   "Deadline": 60,
    "Decibel": 2,
    "Digital Foundry": 2,
    "Distorted Sound": 4,
@@ -13288,7 +13262,7 @@
    "Hugging Face": 2,
    "IGN": 9,
    "ITC.ua": 43,
-   "IndieWire": 13,
+   "IndieWire": 14,
    "Insider Gaming": 13,
    "Kerrang!": 3,
    "Lambgoat": 10,
@@ -13306,14 +13280,14 @@
    "The Decoder": 16,
    "ThePRP": 5,
    "VGC": 7,
-   "Variety": 28
+   "Variety": 29
   },
   "translators": {
    "DeepL": 39,
    "gemini-flash-latest": 27,
-   "gemini-flash-lite-latest": 161,
-   "gemma-4-26b-a4b-it": 80,
-   "gemma-4-31b-it": 125
+   "gemini-flash-lite-latest": 162,
+   "gemma-4-26b-a4b-it": 81,
+   "gemma-4-31b-it": 126
   },
   "week": "2026-W52"
  },
@@ -13718,36 +13692,6 @@
    "",
    1798110174.2454894
   ],
-  "q:5": [
-   0,
-   "",
-   1798066920.9053073
-  ],
-  "q:5 beloved": [
-   0,
-   "",
-   1798066920.4223535
-  ],
-  "q:5 beloved pop": [
-   0,
-   "",
-   1798066919.84808
-  ],
-  "q:5 beloved pop culture": [
-   0,
-   "",
-   1798066919.304627
-  ],
-  "q:5 beloved pop culture characters": [
-   0,
-   "",
-   1798066918.7171392
-  ],
-  "q:5 beloved pop culture characters who": [
-   0,
-   "",
-   1798066918.2615662
-  ],
   "q:6": [
    0,
    "",
@@ -13897,36 +13841,6 @@
    1339790,
    "Battleground",
    1795690883.7033238
-  ],
-  "q:beloved": [
-   0,
-   "",
-   1798066924.0616982
-  ],
-  "q:beloved pop": [
-   0,
-   "",
-   1798066923.3929977
-  ],
-  "q:beloved pop culture": [
-   0,
-   "",
-   1798066922.9192286
-  ],
-  "q:beloved pop culture characters": [
-   0,
-   "",
-   1798066922.4314294
-  ],
-  "q:beloved pop culture characters who": [
-   0,
-   "",
-   1798066921.8919308
-  ],
-  "q:beloved pop culture characters who wouldn't": [
-   0,
-   "",
-   1798066921.3793314
   ],
   "q:besiege together": [
    3352490,
@@ -16237,7 +16151,6 @@
   ]
  },
  "telegraph": [
-  1798153624.786252,
   1798165978.2662103,
   1798191219.0850096,
   1798202186.5218549,
@@ -16245,30 +16158,6 @@
   1798236269.1761465
  ],
  "titles": [
-  [
-   1798066916.1933098,
-   "Avengers: Doomsday's Red Hulk Post-Credits Scene Explained By Directors"
-  ],
-  [
-   1798067017.8673449,
-   "5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood"
-  ],
-  [
-   1798067100.2546523,
-   "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)"
-  ],
-  [
-   1798068825.7191648,
-   "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for"
-  ],
-  [
-   1798068829.4659812,
-   "Mike Colter's Legal Drama Series Is One Of HBO Max's Biggest Streaming Hits"
-  ],
-  [
-   1798068855.9970012,
-   "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund"
-  ],
   [
    1798070528.7897024,
    "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First"
@@ -16944,33 +16833,21 @@
   [
    1798239700.4047353,
    "FORNAX випускають пісню з майбутнього LP"
+  ],
+  [
+   1798241625.9919758,
+   "How Far Will ‘Avengers: Doomsday’ Drop at the Christmas Box Office?"
+  ],
+  [
+   1798241734.609827,
+   "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’"
+  ],
+  [
+   1798241806.435403,
+   "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast"
   ]
  ],
  "titles_uk": [
-  [
-   1798066916.1933105,
-   "Режисери пояснили сцену після титрів із Red Hulk в Avengers: Doomsday"
-  ],
-  [
-   1798067017.8673458,
-   "П'ять відомих персонажів попкультури, створених під впливом Клінта Іствуда"
-  ],
-  [
-   1798067100.254653,
-   "Діжон випустив нову компіляцію Unfinished Bizness (2023ish-2025)"
-  ],
-  [
-   1798068825.7191658,
-   "Percy Jackson and the Olympians як альтернатива перезапуску Harry Potter від HBO"
-  ],
-  [
-   1798068829.465982,
-   "Серіал Cupertino за участю Майкла Колтера став гітом на HBO Max"
-  ],
-  [
-   1798068855.997002,
-   "SK Hynix інвестує $10 мільярдів у фонд ШІ та напівпровідників"
-  ],
   [
    1798070528.7897031,
    "Рейд-лідер Team Liquid використовує ШІ для підготовки до наступного рейду у WoW"
@@ -17646,6 +17523,18 @@
   [
    1798239700.4047356,
    "FORNAX випускають пісню з майбутнього LP"
+  ],
+  [
+   1798241625.9919765,
+   "Avengers: Doomsday подолала позначку в $1 мільярд у світовому прокаті"
+  ],
+  [
+   1798241734.6098278,
+   "Саванна Гатрі поділилася щемливим дописом у Святвечір на згадку про маму"
+  ],
+  [
+   1798241806.4354036,
+   "Джоан Роулінг похвалила акторський склад нового серіалу Harry Potter від HBO"
   ]
  ],
  "ukrainian": {
@@ -20248,7 +20137,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798236425.1942027,
+  "last_check": 1798241814.6799529,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
