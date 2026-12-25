@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798187479.3187315
+  }
+ },
  "daily_digest_date": "2026-12-24",
  "freebies": {
   "last_check": 1798185752.9161084,
@@ -50,74 +57,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-25 08:02 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-25 08:40 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797494659.4827645,
-   9019,
-   "💾",
-   "Шукайте все за допомогою Context.dev",
-   "Product Hunt",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.producthunt.com/products/context-dev",
-    "orig": "Search Everything by Context.dev"
-   }
-  ],
-  [
-   1797494698.8355517,
-   9020,
-   "🎬",
-   "Хірокадзу Корееда зняв документалку про прощальний тур Arashi для Prime Video",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698/",
-    "orig": "Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi’s Farewell Tour in Prime Video Documentary: ‘A Truly Precious Opportunity’ (EXCLUSIVE)"
-   }
-  ],
-  [
-   1797496294.1302552,
-   9021,
-   "🎬",
-   "ШІ «воскресив» зірку «Віднесених вітром», і син актора це схвалив",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/shi-voskresyv-zirku-vidnesenyh-vitrom/",
-    "orig": "ШІ «воскресив» зірку «Віднесених вітром», і син актора це схвалив"
-   }
-  ],
-  [
-   1797496296.0988772,
-   9022,
-   "🤖",
-   "Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1",
-   "Mezha",
-   {
-    "also": [
-     [
-      "Product Hunt",
-      "https://www.producthunt.com/products/google"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/gemini-live-duplex-1-318336/",
-    "orig": "Gemini навчився говорити й слухати одночасно – Google представила Live Duplex 1"
-   }
-  ],
   [
    1797498175.5727472,
    9023,
@@ -9042,7 +8994,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Duck the Halls: різдвяний спецвипуск про Mickey Mouse виявився комедійним шедевром</b>\n\nСпецвипуск Duck the Halls: A Mickey Mouse Christmas Special 2016 року розповідає про перше Різдво Donald Duck. Через холод качка тяжко хворіє, поки Mickey Mouse намагається залучити його до святкових розваг. Сюжет вирізняється чорним гумором і елементами слепстіку.\n\n🔗 <a href=\"https://www.polygon.com/duck-the-halls-mickey-mouse-christmas-special/\">Polygon</a> · #ігри #Disney #MickeyMouse",
     "kind": "photo",
     "link": "https://www.polygon.com/duck-the-halls-mickey-mouse-christmas-special/",
     "orig": "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece"
@@ -9056,7 +9007,6 @@
    "Metal Hammer (Louder)",
    {
     "also": [],
-    "caption": "🤘 <b>Bleed From Within створюють найбільший метал-фестиваль Шотландії Bleed Fest</b>\n📖 <a href=\"https://telegra.ph/Bleed-From-Within-stvoryuyut-najbіlshij-metal-festival-SHotlandіi-Bleed-Fest-12-24\">Читати повністю українською</a>\n\nГурт Bleed From Within анонсував запуск власного фестивалю Bleed Fest, який відбудеться 24 липня 2027 року в Глазго. Захід стане найбільшим відкритим металевим івентом Шотландії та платформою для місцевих талантів. Окрім хедлайнерів, у складі будуть Malevolence, Dying Wish та Gun Ghaol.\n\n🔗 <a href=\"https://www.loudersound.com/features/bleed-from-within-talk-bleed-fest-scottish-metal-scene-five-finger-death-punch-malevolence\">Metal Hammer (Louder)</a> · #музика #BleedFromWithin",
     "kind": "photo",
     "link": "https://www.loudersound.com/features/bleed-from-within-talk-bleed-fest-scottish-metal-scene-five-finger-death-punch-malevolence",
     "orig": "“We’ve been losing so many festivals lately”: Glasgow heroes Bleed From Within hope to revitalise Scotland’s metal scene"
@@ -9892,6 +9842,34 @@
     "link": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
     "orig": "What we'll be playing this festive period - \"It is simply too interesting to ignore\""
    }
+  ],
+  [
+   1798187776.0263102,
+   9785,
+   "💾",
+   "Нейтрино-2",
+   "Product Hunt",
+   {
+    "also": [],
+    "caption": "💾 <b>Нейтрино-2</b>\n\nОбговорення алгоритму Frontier 26B у розділі «4,8 ГБ» | Посилання\n\n🔗 <a href=\"https://www.producthunt.com/products/neutrino-2\">Product Hunt</a> · #софт",
+    "kind": "text",
+    "link": "https://www.producthunt.com/products/neutrino-2",
+    "orig": "Neutrino-2"
+   }
+  ],
+  [
+   1798188026.5842538,
+   9786,
+   "🤖",
+   "Навіть топові ШІ-агенти не справляються з третьою повсякденних завдань — новий бенчмарк Google Deepmind",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Навіть топові ШІ-агенти не справляються з третьою повсякденних завдань — новий бенчмарк Google Deepmind</b>\n\nНовий тест MultiVerse від Google DeepMind перевіряє 12 моделей штучного інтелекту на виконання повсякденних завдань у імітованих версіях Gmail, Slack та 33 інших сервісів. GPT-6 Astra лідирує з показником успішності близько 70 відсотків. Однак майже 30 відсотків спроб закінчуються невдачею, оскільки агенти не запитують у користувачів відсутню інформацію. Стаття «Навіть найкращі агенти ШІ все ще не виконують майже третину повсякденних завдань, як показав новий тест Google DeepMind» вперше з’явилася на сайті The Decoder.\n\n🔗 <a href=\"https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "orig": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9925,10 +9903,9 @@
    1798146079.787275
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1798056173.9991364,
-   1798058018.257354,
    1798106852.1267843,
-   1798130004.3095202
+   1798130004.3095202,
+   1798188026.5845249
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10151,8 +10128,8 @@
    1798131722.883883
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
-   1798101159.024588,
-   1798102918.1084435
+   1798102918.1084435,
+   1798187776.026478
   ]
  },
  "seen": {
@@ -10218,7 +10195,6 @@
   "0876c9c2b39765c7": 1797095121.696289,
   "08b5727aeda309dc": 1797037495.4983747,
   "08e0bffa07e2cc06": 1797833191.3682392,
-  "08f0cf2c8b794182": 1796977878.539665,
   "095b68f0ff21227e": 1797440494.9129238,
   "097007df7e5f7f5c": 1797672224.0760622,
   "09d76a0216cf70a0": 1797465895.381042,
@@ -10951,6 +10927,7 @@
   "66ef82ed526f8cef": 1797931980.8285465,
   "67568f45a1fceac7": 1797994860.8339899,
   "6770b180fcad1678": 1797017463.5239642,
+  "6779a928ac0808d7": 1798188026.5844452,
   "67d663f9225b03be": 1797154304.8477116,
   "67dbf43bffe135aa": 1797127415.9606519,
   "681053f84a385b0e": 1797201115.5063956,
@@ -10964,6 +10941,7 @@
   "68cfe627e838ece6": 1797638797.8534238,
   "68edba25c630dc6b": 1797345090.9589436,
   "693eb7b3ade1a94d": 1797397347.0955753,
+  "695290f58defbfd3": 1798187776.0264363,
   "695c27d999874758": 1797075111.5197265,
   "6975908ce681c0e2": 1797057270.283989,
   "69793e6c5b980747": 1796987044.6206603,
@@ -11022,7 +11000,6 @@
   "7104f8876062c2a6": 1797642107.2804997,
   "710e97e4158db05a": 1797892353.737072,
   "7173b9de78799020": 1797912237.674361,
-  "717941a36b3c03fb": 1796977880.519839,
   "719b10b42a8ad29b": 1797166986.528655,
   "71fe235e0e985f34": 1797606061.8095613,
   "720835094b3fd6c8": 1797973317.100542,
@@ -13397,19 +13374,19 @@
    "Pitchfork": 3,
    "PlayUA": 7,
    "Polygon": 25,
-   "Product Hunt": 2,
+   "Product Hunt": 3,
    "Rock Paper Shotgun": 4,
    "Stereogum": 4,
-   "The Decoder": 12,
+   "The Decoder": 13,
    "ThePRP": 5,
    "VGC": 6,
    "Variety": 26
   },
   "translators": {
-   "DeepL": 32,
+   "DeepL": 35,
    "gemini-flash-latest": 20,
-   "gemini-flash-lite-latest": 140,
-   "gemma-4-26b-a4b-it": 68,
+   "gemini-flash-lite-latest": 141,
+   "gemma-4-26b-a4b-it": 69,
    "gemma-4-31b-it": 119
   },
   "week": "2026-W52"
@@ -16107,22 +16084,6 @@
  ],
  "titles": [
   [
-   1798013063.9788957,
-   "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion"
-  ],
-  [
-   1798013098.798896,
-   "google/skills"
-  ],
-  [
-   1798014700.7603717,
-   "«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри"
-  ],
-  [
-   1798014914.9297578,
-   "alibaba/open-code-review"
-  ],
-  [
    1798016481.6521273,
    "«Обговорював 3D-моделі техніки, а за місяць сам стрибав із БТРа». Як розробник військових стратегій служить у ЗСУ"
   ],
@@ -16833,25 +16794,17 @@
   [
    1798185751.3415549,
    "What we'll be playing this festive period - \"It is simply too interesting to ignore\""
+  ],
+  [
+   1798187776.0264385,
+   "Neutrino-2"
+  ],
+  [
+   1798188026.5844467,
+   "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
   ]
  ],
  "titles_uk": [
-  [
-   1798013063.9788969,
-   "Apple TV продовжив серіал Nocturne на другий сезон"
-  ],
-  [
-   1798013098.7988977,
-   "Google випустила репозиторій з Agent Skills"
-  ],
-  [
-   1798014700.7603726,
-   "«До нас уже звертався OpenAI». Інтервʼю з Chief AI Officer Мінцифри"
-  ],
-  [
-   1798014914.929759,
-   "Alibaba випустила Open Code Review — ШІ-інструмент для рев'ю коду"
-  ],
   [
    1798016481.6521282,
    "«Обговорював 3D-моделі техніки, а за місяць сам стрибав із БТРа». Як розробник військових стратегій служить у ЗСУ"
@@ -17563,6 +17516,14 @@
   [
    1798185751.3415556,
    "Команда ділиться списком ігор на святкові канікули"
+  ],
+  [
+   1798187776.026439,
+   "Нейтрино-2"
+  ],
+  [
+   1798188026.5844474,
+   "Навіть топові ШІ-агенти не справляються з третьою повсякденних завдань — новий бенчмарк Google Deepmind"
   ]
  ],
  "ukrainian": {
@@ -20164,7 +20125,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798183899.1547606,
+  "last_check": 1798188035.22528,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
