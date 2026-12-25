@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1798183876.6310368
+  }
+ },
  "daily_digest_date": "2026-12-24",
  "freebies": {
   "last_check": 1798176869.5698,
@@ -50,7 +57,7 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-25 06:32 UTC",
+  "at": "2026-12-25 07:31 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
@@ -61,45 +68,6 @@
   ]
  },
  "post_log": [
-  [
-   1797491034.9081755,
-   9015,
-   "🤖",
-   "Google агресивно просувала чатбот Gemini серед дітей, свідчать документи",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
-    "orig": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show"
-   }
-  ],
-  [
-   1797491143.2818334,
-   9016,
-   "🎬",
-   "CBS показала перші кадри Survivor 52 після фіналу 51 сезону",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
-    "orig": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS"
-   }
-  ],
-  [
-   1797492688.8179553,
-   9017,
-   "🤖",
-   "Reuters: SpaceX розробляє власний ШІ-чип разом із Broadcom – Маск заперечує",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/spacex-broadcom-ai-chip-318334/",
-    "orig": "Reuters: SpaceX розробляє власний ШІ-чип разом із Broadcom – Маск заперечує"
-   }
-  ],
   [
    1797492692.1355572,
    9018,
@@ -9055,7 +9023,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Результати скремів у League of Legends не відображають реальний рівень команд</b>\n\nРезультати скремів у League of Legends не є показником реальної сили команд. Оскільки тренувальні матчі використовуються для тестування стратегій і механік, їхні результати не мають контексту й не відображають справжню конкурентоспроможність.\n\n🔗 <a href=\"https://insider-gaming.com/dear-santa-league-of-legends-scrims/\">Insider Gaming</a> · #ігри #LeagueOfLegends",
     "kind": "photo",
     "link": "https://insider-gaming.com/dear-santa-league-of-legends-scrims/",
     "orig": "Dear Santa, Can We Please Never Talk About Scrims Again?"
@@ -9905,6 +9872,20 @@
     "link": "https://highload.tech/uk/profesiya-programmysta-perezhyvaye-kryzu-kod-bilshe-nihto-ne-pyshe/#new_tab",
     "orig": "Професія программиста переживає кризу: «Код більше ніхто не пише»"
    }
+  ],
+  [
+   1798183890.5168884,
+   9782,
+   "🎮",
+   "Продюсер Final Fantasy Resonance додав Гілгамеша в гру на пізніх етапах розробки",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Продюсер <a href=\"https://store.steampowered.com/app/3259780/\">Final Fantasy Resonance</a> додав Гілгамеша в гру на пізніх етапах розробки</b>\n🕹 <a href=\"https://store.steampowered.com/app/3259780/\">FINAL FANTASY RESONANCE</a> — 1 259,00₴ (−10%)\n\nПродюсер Кеісуке Накашіма розповів, що культового персонажа серії Гілгамеша додали до Final Fantasy Resonance вже наприкінці розробки. Розробник захотів додати цього колоритного героя через його поєднання комічності та справжнього героїзму.\n\n🔗 <a href=\"https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/\">Polygon</a> · #ігри #FinalFantasy",
+    "kind": "photo",
+    "link": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/",
+    "orig": "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10005,12 +9986,12 @@
    1798171293.838265
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1798095748.9141862,
    1798117348.6578052,
    1798158845.2396772,
    1798162420.79466,
    1798164300.191566,
-   1798176773.3314557
+   1798176773.3314557,
+   1798183890.5173502
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1797982380.1820652,
@@ -10194,6 +10175,7 @@
   "02315f77bfee98b6": 1797021056.695262,
   "025aed8e0b8ee567": 1797438911.168622,
   "02621d660192892f": 1797904862.7537916,
+  "02a97f962ec221bb": 1798183858.4110415,
   "02ffdfe6ae67b703": 1797098456.3927362,
   "031ce2762c7b9293": 1797977073.6010854,
   "031e33107ee0d035": 1798005676.8627317,
@@ -10540,7 +10522,6 @@
   "2ff8b81cb4a26658": 1797732121.8201752,
   "302030bf42376bde": 1797656461.5278258,
   "303b43cf06be3da8": 1798045266.0287948,
-  "303f49ef7f22e567": 1796974280.0236065,
   "30465f5179cf9bac": 1797062463.687553,
   "30a6a74d990ec65d": 1798124474.5041516,
   "30cb277019d44eb3": 1797739423.9001355,
@@ -11386,7 +11367,6 @@
   "9b32ba354bb9a96a": 1797202876.8463233,
   "9b4c31fc216955ab": 1797415334.9573076,
   "9b5fadf22314d156": 1797850184.352388,
-  "9b7d703c2b3e4983": 1796972538.982721,
   "9baffc6c461e51f3": 1797521476.3524296,
   "9beafaa682e5845d": 1797019256.6029534,
   "9bf1c0dc354005f9": 1797633238.7865422,
@@ -11534,6 +11514,7 @@
   "ab9bb55e037d9456": 1797262388.2617018,
   "abefba3a4253c053": 1798131722.883839,
   "acd77c58caa6d746": 1798045266.0287948,
+  "acdb1952aa8bc758": 1798183890.517296,
   "acf928f40f24b0d5": 1798050659.2830706,
   "ad0ed38a22b7ddf6": 1797944619.2560265,
   "ad1d4198d3afcbbc": 1797355889.4240708,
@@ -11885,7 +11866,6 @@
   "dadd269a2e52f25a": 1797462155.3028226,
   "daef2df1fac100c1": 1797571976.2607818,
   "daf0d54dece24e32": 1797017463.5239642,
-  "db246bd646318d13": 1796974280.0244863,
   "db289ea1a308d8ca": 1798081432.4276626,
   "db339f0d4f0b8549": 1798149931.177316,
   "db4797020f08070d": 1797514263.773719,
@@ -13375,7 +13355,7 @@
    "Халява": 5
   },
   "filtered": {
-   "/Film": 10,
+   "/Film": 11,
    "AIN.ua": 1,
    "Blabbermouth": 2,
    "Bloomberg": 14,
@@ -13420,7 +13400,7 @@
    "PC Gamer": 14,
    "Pitchfork": 3,
    "PlayUA": 7,
-   "Polygon": 24,
+   "Polygon": 25,
    "Product Hunt": 2,
    "Rock Paper Shotgun": 4,
    "Stereogum": 4,
@@ -13432,7 +13412,7 @@
   "translators": {
    "DeepL": 32,
    "gemini-flash-latest": 20,
-   "gemini-flash-lite-latest": 139,
+   "gemini-flash-lite-latest": 140,
    "gemma-4-26b-a4b-it": 68,
    "gemma-4-31b-it": 118
   },
@@ -14609,6 +14589,21 @@
    "FINAL FANTASY VII REVELATION",
    1798070532.4092839
   ],
+  "q:final fantasy resonance": [
+   3259780,
+   "FINAL FANTASY RESONANCE",
+   1798183881.831976
+  ],
+  "q:final fantasy resonance's producer": [
+   0,
+   "",
+   1798183881.3335564
+  ],
+  "q:final fantasy resonance's producer snuck": [
+   0,
+   "",
+   1798183880.8230128
+  ],
   "q:find out": [
    444410,
    "Find Out",
@@ -15474,6 +15469,26 @@
    "PowerWash Simulator 2",
    1796263313.3391378
   ],
+  "q:producer snuck": [
+   0,
+   "",
+   1798183883.816855
+  ],
+  "q:producer snuck a beloved": [
+   0,
+   "",
+   1798183883.3211548
+  ],
+  "q:producer snuck a beloved recurring": [
+   0,
+   "",
+   1798183882.8175795
+  ],
+  "q:producer snuck a beloved recurring character": [
+   0,
+   "",
+   1798183882.3257236
+  ],
   "q:project gg": [
    0,
    "",
@@ -15608,6 +15623,31 @@
    4475520,
    "SKINFACE",
    1797391882.1907835
+  ],
+  "q:snuck": [
+   0,
+   "",
+   1798183886.4296348
+  ],
+  "q:snuck a beloved": [
+   0,
+   "",
+   1798183885.922743
+  ],
+  "q:snuck a beloved recurring": [
+   0,
+   "",
+   1798183885.4117315
+  ],
+  "q:snuck a beloved recurring character": [
+   0,
+   "",
+   1798183884.9051983
+  ],
+  "q:snuck a beloved recurring character into": [
+   0,
+   "",
+   1798183884.3894577
   ],
   "q:solo dev who complained": [
    0,
@@ -16085,18 +16125,6 @@
   1798165978.2662103
  ],
  "titles": [
-  [
-   1798009462.5125046,
-   "RIVAL SONS To Enter California Studio Next Month To Record New Album: 'We Have Three To Four Weeks Booked'"
-  ],
-  [
-   1798009528.5530462,
-   "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech"
-  ],
-  [
-   1798011088.395662,
-   "NAVI ведуть переговори щодо трансферу Twistzz — канадець може стати новим капітаном команди"
-  ],
   [
    1798011183.681324,
    "NVIDIA/NOCA"
@@ -16816,21 +16844,13 @@
   [
    1798182081.3766105,
    "Професія программиста переживає кризу: «Код більше ніхто не пише»"
+  ],
+  [
+   1798183890.5172985,
+   "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development"
   ]
  ],
  "titles_uk": [
-  [
-   1798009462.5125055,
-   "RIVAL SONS наступного місяця вирушать до студії для запису нового альбому"
-  ],
-  [
-   1798009528.553047,
-   "Дональд Трамп вшанував пам'ять Клінта Іствуда його промовою з порожнім стільцем"
-  ],
-  [
-   1798011088.3956628,
-   "NAVI ведуть переговори щодо трансферу Twistzz — канадець може стати новим капітаном команди"
-  ],
   [
    1798011183.681325,
    "NVIDIA випустила експериментальний інструментарій NOCA для дослідників ШІ"
@@ -17550,6 +17570,10 @@
   [
    1798182081.3766112,
    "Професія программиста переживає кризу: «Код більше ніхто не пише»"
+  ],
+  [
+   1798183890.5172994,
+   "Продюсер Final Fantasy Resonance додав Гілгамеша в гру на пізніх етапах розробки"
   ]
  ],
  "ukrainian": {
@@ -20151,7 +20175,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798180370.9592416,
+  "last_check": 1798183899.1547606,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
