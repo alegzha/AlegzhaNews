@@ -1,5 +1,17 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798189321.5423596
+  },
+  "src:games|SteamDB|https://bsky.app/profile/steamdb.info/rss": {
+   "detail": "https://bsky.app/profile/steamdb.info/rss → 429 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «SteamDB» не працює",
+   "sent": 0,
+   "since": 1798189290.3969116
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -57,32 +69,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-25 08:40 UTC",
+  "at": "2026-12-25 09:06 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797498175.5727472,
-   9023,
-   "🎬",
-   "Стрімінговий підрозділ JioStar вийде на глобальний ринок",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/ambani-s-streaming-unit-to-widen-global-net-as-diaspora-tunes-in",
-    "orig": "Ambani’s Streaming Unit to Widen Global Net as Diaspora Tunes In"
-   }
-  ],
   [
    1797498543.7190726,
    9024,
@@ -9020,7 +9018,6 @@
    "Kerrang!",
    {
     "also": [],
-    "caption": "⭐ 🤘 <b>«Дивно, що Slipknot помітили нас»: Ерік Бікерстафф про свій 2026-й</b>\n\nНовий альбом Loathe вийшов навіть раніше за GTA VI. Гітарист Ерік Бікерстафф підбиває підсумки року та готується до поїздки в Америку з родиною, щоб виступити разом зі Slipknot\n\n🔗 <a href=\"https://www.kerrang.com/my-year-erik-bickerstaffe-loathe-a-stranger-to-you-christmas\">Kerrang!</a> · #музика",
     "kind": "photo",
     "link": "https://www.kerrang.com/my-year-erik-bickerstaffe-loathe-a-stranger-to-you-christmas",
     "orig": "“It’s bewildering that Slipknot have noticed us”: Inside Erik Bickerstaffe’s 2026"
@@ -9034,7 +9031,6 @@
    "Stereogum",
    {
     "also": [],
-    "caption": "🤘 <b>Sky Ferreira опублікувала старі листи Justin Raisen через конфликт із Charli XCX</b>\n\nSky Ferreira, Charli XCX та Justin Raisen сперечаються через авторські права на треки з альбому Wuthering Heights. Ferreira звинувачує учасників у використанні її старих демо та вимагає визнання свого внеску, тоді як Charli XCX заперечує це документами.\n\n🔗 <a href=\"https://stereogum.com/2641614/sky-ferreira-shares-old-justin-raisen-emails-in-ongoing-dispute-with-charli-xcx/news/\">Stereogum</a> · #музика #CharliXCX #SkyFerreira",
     "kind": "photo",
     "link": "https://stereogum.com/2641614/sky-ferreira-shares-old-justin-raisen-emails-in-ongoing-dispute-with-charli-xcx/news/",
     "orig": "Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Dispute With Charli XCX"
@@ -9048,7 +9044,6 @@
    "Mezha",
    {
     "also": [],
-    "caption": "💾 <b>1Password позбавиться робочих ПК з Linux після останнього зламу</b>\n\nПісля зламу у листопаді 1Password вирішила відмовиться від комп&#x27;ютерів з Linux. Компанія пояснює це недоліками безпеки, що можуть призвести до виконання непідписаного коду.\n\n🔗 <a href=\"https://mezha.ua/news/1password-pozbavlyayetsya-linux-318579/\">Mezha</a> · #софт",
     "kind": "photo",
     "link": "https://mezha.ua/news/1password-pozbavlyayetsya-linux-318579/",
     "orig": "1Password позбавиться робочих ПК з Linux після останнього зламу"
@@ -9870,6 +9865,48 @@
     "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
     "orig": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
    }
+  ],
+  [
+   1798189385.482405,
+   9787,
+   "💾",
+   "Hey Mint",
+   "Product Hunt",
+   {
+    "also": [],
+    "caption": "💾 <b>Hey Mint</b>\n\nВідкритий голосовий помічник для вирізу у дисплеї MacBook\n\n🔗 <a href=\"https://www.producthunt.com/products/hey-mint\">Product Hunt</a> · #софт",
+    "kind": "text",
+    "link": "https://www.producthunt.com/products/hey-mint",
+    "orig": "Hey Mint"
+   }
+  ],
+  [
+   1798189596.5240338,
+   9788,
+   "🎬",
+   "Друга частина третього сезону One-Punch Man вийде на Crunchyroll, Disney+, Hulu та Netflix",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Друга частина третього сезону One-Punch Man вийде на Crunchyroll, Disney+, Hulu та Netflix</b>\n\nАніме про героя, що перемагає будь-кого одним ударом, отримало міжнародні платформи для стрімінгу. Друга частина третього сезону One-Punch Man стартує 9 січня на Crunchyroll, Disney+, Hulu та Netflix — одночасно з прем&#x27;єрою в Японії. Про це повідомила Viz Media.\n\n🔗 <a href=\"https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+    "orig": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)"
+   }
+  ],
+  [
+   1798189601.8996146,
+   9789,
+   "🎮",
+   "Дивні рішення корпорацій, закриття BioWare та поради від ШІ на $250 млн. Головні фейли геймдеву в 2026 році",
+   "DOU Gamedev",
+   {
+    "also": [],
+    "caption": "🎮 <b>Дивні рішення корпорацій, закриття BioWare та поради від ШІ на $250 млн. Головні фейли геймдеву в 2026 році</b>\n\nЦього року в Ubisoft вирішили фактично перебудувати компанію, Microsoft почала позбуватися студій, які скуповувала роками, а Electronic Arts закрила одну з найвизначніших команд в історії рольових ігор. Паралельно ми спостерігали за спробами створити успішні ігри-сервіси, дивними управлінськими рішеннями і новою добіркою скандалів навколо генеративного ШІ.\n\n🔗 <a href=\"https://gamedev.dou.ua/articles/gamedev-fails-2026/\">DOU Gamedev</a> · #ігри",
+    "kind": "photo",
+    "link": "https://gamedev.dou.ua/articles/gamedev-fails-2026/",
+    "orig": "Дивні рішення корпорацій, закриття BioWare та поради від ШІ на $250 млн. Головні фейли геймдеву в 2026 році"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9914,8 +9951,7 @@
    1797899553.3359218
   ],
   "games|DOU Gamedev|https://gamedev.dou.ua/feed/": [
-   1798020091.9328284,
-   1798103060.8848617
+   1798189601.8998148
   ],
   "games|Digital Foundry|https://www.digitalfoundry.net/feed": [
    1797946510.5771878
@@ -10019,9 +10055,9 @@
    1798185683.7203362
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1798097695.6302896,
    1798167679.470524,
-   1798173171.7322772
+   1798173171.7322772,
+   1798189596.5242796
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1798094005.3962762,
@@ -10128,8 +10164,8 @@
    1798131722.883883
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
-   1798102918.1084435,
-   1798187776.026478
+   1798187776.026478,
+   1798189385.4825628
   ]
  },
  "seen": {
@@ -10455,6 +10491,7 @@
   "28fbec79110bb876": 1797905074.1680465,
   "290bb436ee9aedb9": 1797689103.6057951,
   "292da58229131800": 1797458579.39208,
+  "2978d778e85ac5b2": 1798189282.5297756,
   "29dec18e9215b879": 1798021962.6051154,
   "2a34e58a55b37fec": 1797027034.5204377,
   "2aa9f9d57efcb515": 1797773498.811576,
@@ -10464,6 +10501,7 @@
   "2b332e38c049e96b": 1797334254.903074,
   "2b354c49b5eb8c29": 1797770098.5770588,
   "2b359c20d576eb9c": 1797364880.8871257,
+  "2b3d302e7f04208e": 1798189596.5242321,
   "2bd7e9d50f330c29": 1797100179.8917797,
   "2c0cb1247b33287e": 1797363081.2082393,
   "2c410c7be36f89d1": 1797640924.6728587,
@@ -10778,7 +10816,6 @@
   "53d6d4d0734f81d9": 1797586254.3766866,
   "53df503c69b8926f": 1797672262.2971532,
   "540778ca161a23b0": 1797449467.2910576,
-  "542b4c9d10fdd4e5": 1796979674.8198636,
   "544856f8a87215ae": 1797325263.5861845,
   "54567582cd6205a3": 1797427859.6861656,
   "5458b3f36163bdfc": 1797694435.0190818,
@@ -10844,6 +10881,7 @@
   "5bfd4adf1e0b0a84": 1797364881.4514458,
   "5c129fb0652c6db4": 1797759087.3229356,
   "5c42eb739d1451a9": 1797717667.6360195,
+  "5c9e01eeab30b9bc": 1798189601.8997731,
   "5ccc9ad2cdd592a3": 1797046329.7208862,
   "5ced31f23bb5ec78": 1797472245.4094021,
   "5cf25aac0ace943e": 1797986092.367484,
@@ -10908,6 +10946,7 @@
   "64aebfb993483588": 1797867061.322365,
   "64af8f3aee663a30": 1798021338.2575898,
   "64b0783f384a7c58": 1797255336.0567935,
+  "64b7b95c030bcdc3": 1798189385.4825182,
   "64d6e1e72459d6f9": 1797444085.823393,
   "6505bcb40f630319": 1797665758.4891434,
   "6523fae5c1a9a17f": 1797580923.7684927,
@@ -11212,7 +11251,6 @@
   "8d218b4203a97644": 1797537663.9996874,
   "8d22611fc9258697": 1797595261.8167987,
   "8d2d7441a36d10dd": 1797409882.091887,
-  "8d38e4680b752ef1": 1796979689.3207426,
   "8d3a285cbd78e637": 1797388253.2115827,
   "8d6d9e636f32b6e6": 1797211862.2592676,
   "8d8534e8d1f8194d": 1797028381.356972,
@@ -11789,7 +11827,6 @@
   "d25b1fd483047469": 1797033925.9558806,
   "d2928a288034105d": 1797413532.509855,
   "d2f94c5eb36b20cb": 1797123713.191199,
-  "d3151bd01279503b": 1796979738.3933399,
   "d35cddea326cc219": 1798074182.7842975,
   "d399cdb32f66161a": 1797559346.5227807,
   "d40e3946f5c7aca1": 1797804116.973969,
@@ -13338,7 +13375,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 5,
-   "Polygon": 36,
+   "Polygon": 37,
    "Stereogum": 1,
    "The Decoder": 3,
    "VGC": 1,
@@ -13350,7 +13387,7 @@
    "Blabbermouth": 14,
    "Bloomberg": 25,
    "DOU": 6,
-   "DOU Gamedev": 5,
+   "DOU Gamedev": 6,
    "Deadline": 54,
    "Decibel": 2,
    "Digital Foundry": 1,
@@ -13374,19 +13411,19 @@
    "Pitchfork": 3,
    "PlayUA": 7,
    "Polygon": 25,
-   "Product Hunt": 3,
+   "Product Hunt": 4,
    "Rock Paper Shotgun": 4,
    "Stereogum": 4,
    "The Decoder": 13,
    "ThePRP": 5,
    "VGC": 6,
-   "Variety": 26
+   "Variety": 27
   },
   "translators": {
    "DeepL": 35,
    "gemini-flash-latest": 20,
-   "gemini-flash-lite-latest": 141,
-   "gemma-4-26b-a4b-it": 69,
+   "gemini-flash-lite-latest": 142,
+   "gemma-4-26b-a4b-it": 70,
    "gemma-4-31b-it": 119
   },
   "week": "2026-W52"
@@ -13677,6 +13714,11 @@
    "",
    1798079483.578659
   ],
+  "q:2026": [
+   0,
+   "",
+   1798189600.9386613
+  ],
   "q:23 minute": [
    0,
    "",
@@ -13706,6 +13748,16 @@
    0,
    "",
    1798117287.6002421
+  ],
+  "q:250": [
+   0,
+   "",
+   1798189600.471481
+  ],
+  "q:250 2026": [
+   0,
+   "",
+   1798189599.9731584
   ],
   "q:27": [
    0,
@@ -14017,10 +14069,20 @@
    "BioShock",
    1796952734.3048217
   ],
-  "q:blade runner": [
-   1678420,
-   "Blade Runner: Enhanced Edition",
-   1795597292.9836895
+  "q:bioware": [
+   0,
+   "",
+   1798189599.507043
+  ],
+  "q:bioware 250": [
+   0,
+   "",
+   1798189598.9814188
+  ],
+  "q:bioware 250 2026": [
+   0,
+   "",
+   1798189598.5273035
   ],
   "q:blight survival": [
    1774880,
@@ -16084,14 +16146,6 @@
  ],
  "titles": [
   [
-   1798016481.6521273,
-   "«Обговорював 3D-моделі техніки, а за місяць сам стрибав із БТРа». Як розробник військових стратегій служить у ЗСУ"
-  ],
-  [
-   1798016569.4783025,
-   "twbs/bootstrap"
-  ],
-  [
    1798018360.6754632,
    "ALBUM REVIEW: II – Mario Batkovic"
   ],
@@ -16802,17 +16856,21 @@
   [
    1798188026.5844467,
    "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
+  ],
+  [
+   1798189385.4825203,
+   "Hey Mint"
+  ],
+  [
+   1798189596.5242348,
+   "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)"
+  ],
+  [
+   1798189601.8997753,
+   "Дивні рішення корпорацій, закриття BioWare та поради від ШІ на $250 млн. Головні фейли геймдеву в 2026 році"
   ]
  ],
  "titles_uk": [
-  [
-   1798016481.6521282,
-   "«Обговорював 3D-моделі техніки, а за місяць сам стрибав із БТРа». Як розробник військових стратегій служить у ЗСУ"
-  ],
-  [
-   1798016569.4783032,
-   "Bootstrap перейшов до розробки шостої версії"
-  ],
   [
    1798018360.6754642,
    "Рецензія на альбом II від Маріо Батковича"
@@ -17524,6 +17582,18 @@
   [
    1798188026.5844474,
    "Навіть топові ШІ-агенти не справляються з третьою повсякденних завдань — новий бенчмарк Google Deepmind"
+  ],
+  [
+   1798189385.482521,
+   "Hey Mint"
+  ],
+  [
+   1798189596.5242355,
+   "Друга частина третього сезону One-Punch Man вийде на Crunchyroll, Disney+, Hulu та Netflix"
+  ],
+  [
+   1798189601.899776,
+   "Дивні рішення корпорацій, закриття BioWare та поради від ШІ на $250 млн. Головні фейли геймдеву в 2026 році"
   ]
  ],
  "ukrainian": {
