@@ -1,15 +1,15 @@
 {
  "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
    "sent": 0,
-   "since": 1798198284.1403084
+   "since": 1798200083.2528715
   }
  },
  "daily_digest_date": "2026-12-24",
  "freebies": {
-  "last_check": 1798192949.8525577,
+  "last_check": 1798200310.4199052,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -57,69 +57,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-25 11:34 UTC",
-  "gemini_error": "",
+  "at": "2026-12-25 12:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemma-4-26b-a4b-it": 1
+   "gemma-4-26b-a4b-it": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797507342.840755,
-   9036,
-   "🎮",
-   "GameMaker оголосила про звільнення заради «стійкішого майбутнього» свого рушія",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
-    "orig": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine"
-   }
-  ],
-  [
-   1797507387.4743848,
-   9037,
-   "🎬",
-   "RisingJoy та Sockets створюватимуть вертикальні мікро-аніме за мотивами манги та ранобе",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/vertical-micro-anime-sockets-risingjoy-japan-1237253013/",
-    "orig": "RisingJoy Partners With Sockets To Adapt Japanese Stories Into Vertical Micro-Anime"
-   }
-  ],
-  [
-   1797508882.2258778,
-   9038,
-   "💾",
-   "OpenAI хоче сховати складність ШІ-агентів за єдиним інтерфейсом ChatGPT",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/chatgpt-agents-simple-318344/",
-    "orig": "OpenAI хоче сховати складність ШІ-агентів за єдиним інтерфейсом ChatGPT"
-   }
-  ],
-  [
-   1797508895.5048327,
-   9039,
-   "🎮",
-   "Ветеран Halo Сі Джей Кован приєднався до нової студії Activision",
-   "VGC",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-    "orig": "Original Halo veteran joins Activision’s new Halo studio for franchise revival"
-   }
-  ],
   [
    1797510686.3447733,
    9040,
@@ -9109,7 +9057,6 @@
    "Neformat",
    {
     "also": [],
-    "caption": "🤘 <b>світанок блакитний випустив різдвяну пісню</b>\n\nДнями інді-гурт світанок блакитний презентував композицію &quot;до тепла&quot; — історію про повернення до батьківського дому. Попри зимову тематику пісні, музиканти написали її влітку минулого року, але при\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28538-svitanok-blakitniy-vipustiv-rizdvyanu-pisnyu.html\">Neformat</a> · #музика",
     "kind": "photo",
     "link": "https://www.neformat.com.ua/news/28538-svitanok-blakitniy-vipustiv-rizdvyanu-pisnyu.html",
     "orig": "світанок блакитний випустив різдвяну пісню"
@@ -9123,7 +9070,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Алекс Лайфсон із RUSH розповів про тур Fifty Something, одужання та оновлений склад гурту</b>\n\nГітарист RUSH Алекс Лайфсон у новому випуску розсилки My Big Fat Mouth на сайті AlexLifeson.com розповів про складний дворічний шлях до етапу туру Fifty Something у 2026 році. Це буде перший виступ гурту з оновленим складом\n\n🔗 <a href=\"https://blabbermouth.net/news/rushs-alex-lifeson-reflects-on-fifty-something-tour-health-recovery-and-revamped-lineup-im-the-luckiest-boy-in-puppetland\">Blabbermouth</a> · #музика",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/rushs-alex-lifeson-reflects-on-fifty-something-tour-health-recovery-and-revamped-lineup-im-the-luckiest-boy-in-puppetland",
     "orig": "RUSH's ALEX LIFESON Reflects On 'Fifty Something' Tour, Health Recovery And Revamped Lineup: 'I'm The Luckiest Boy In Puppetland'"
@@ -9959,6 +9905,34 @@
     "link": "https://github.com/kalil0321/reverse-api-engineer",
     "orig": "kalil0321/reverse-api-engineer"
    }
+  ],
+  [
+   1798200248.285746,
+   9804,
+   "🎮",
+   "Найкращим ігровим ноутбуком 2026 року на PC Gamer Hardware Awards став Razer Blade 16",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Найкращим ігровим ноутбуком 2026 року на PC Gamer Hardware Awards став Razer Blade <a href=\"https://store.steampowered.com/app/4655470/\">16</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/4655470/\">16叠谋杀之谜</a> — 52,00₴\n\nRazer забирає титул найкращого ігрового ноутбука вже другий рік поспіль\n\n🔗 <a href=\"https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/\">PC Gamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+    "orig": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16"
+   }
+  ],
+  [
+   1798200301.1935606,
+   9805,
+   "💾",
+   "Prompts.chat стала найбільшою бібліотекою промптів для ШІ з відкритим кодом",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Prompts.chat стала найбільшою бібліотекою промптів для ШІ з відкритим кодом</b>\n\nPrompts.chat — це найбільша бібліотека промптів з відкритим кодом, що працює з ChatGPT, Claude, Gemini та іншими моделями. Проєкт має понад 143 тисячі зірок на GitHub і пропонує безкоштовний інтерактивний посібник із промпт-інжинірингу.\n\n🔗 <a href=\"https://github.com/f/prompts.chat\">GitHub Trending</a> · #софт #PromptsChat",
+    "kind": "photo",
+    "link": "https://github.com/f/prompts.chat",
+    "orig": "f/prompts.chat"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10044,10 +10018,9 @@
    1798155089.3546932
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1798092301.5618088,
-   1798110171.776696,
    1798151702.7054317,
-   1798167686.3709683
+   1798167686.3709683,
+   1798200248.286002
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1798142478.6916528,
@@ -10192,7 +10165,8 @@
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
    1798195621.2055936,
    1798196657.1329992,
-   1798198466.23139
+   1798198466.23139,
+   1798200301.1938047
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1798126288.2459812,
@@ -10232,7 +10206,6 @@
   "017cb2dbd6755957": 1797748548.8759437,
   "0214d1bea078d8c9": 1797076908.5590107,
   "0214dc314bcd61ba": 1797197458.7821732,
-  "021ab08de10710d7": 1796990460.4719343,
   "02315f77bfee98b6": 1797021056.695262,
   "025aed8e0b8ee567": 1797438911.168622,
   "02621d660192892f": 1797904862.7537916,
@@ -10716,6 +10689,7 @@
   "43239b156ab8362c": 1797910489.410503,
   "433775e0dbc79efa": 1797771685.0863826,
   "43493e0ed676be2d": 1797904862.7537916,
+  "4367fc86a7a0ff08": 1798200061.7820158,
   "437a11fc01234913": 1797390218.878583,
   "43984369f133061b": 1797037346.198595,
   "43ad46b466d03b5d": 1798155071.705344,
@@ -11117,6 +11091,7 @@
   "756dfeb62e3a6304": 1797132721.1467597,
   "758d27ded187c4c4": 1797208369.1433046,
   "759810453b4f6a93": 1797496294.1304874,
+  "75d306061c699a0c": 1798200248.2859557,
   "760842170578a578": 1797093052.010336,
   "763a8ca18930b116": 1797454963.7666929,
   "76608378b6647553": 1797366800.5184052,
@@ -11362,6 +11337,7 @@
   "94dacd2915b3a478": 1797491034.9083922,
   "94dafea302f3c602": 1797339667.2690547,
   "95003b91f894f383": 1797510856.1339874,
+  "951e467dcf0c88f6": 1798200301.1937556,
   "954532095fb30021": 1797244256.507245,
   "9545b35209dde13e": 1797373854.8491201,
   "9562f788143eba6a": 1797357684.1239088,
@@ -11910,7 +11886,6 @@
   "d927c41de7dd7e02": 1797019256.6029534,
   "d98d2f1bd613eeb5": 1797530288.3620083,
   "d9a650738e32ea43": 1797838396.8441794,
-  "d9b7d83bddf3a7be": 1796990481.1545875,
   "da546a59d8be2d9d": 1797440458.3694355,
   "da54707c345d38b6": 1797487447.4951715,
   "da6de31b790f5d5e": 1797550374.6383455,
@@ -11932,7 +11907,6 @@
   "dc0b81d607b6fdd3": 1796997988.9074833,
   "dc2157ca9f502ba5": 1797420658.8619552,
   "dc24a4fc90b2bbcd": 1797422468.9196956,
-  "dc2a1ce4d72fb05c": 1796990546.0202298,
   "dc974ff6c8d40cb8": 1797892351.7513413,
   "dc9b36ca990579ba": 1797053575.470583,
   "dcb15de260f3018e": 1796994255.683923,
@@ -13417,7 +13391,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 5,
-   "Polygon": 38,
+   "Polygon": 39,
    "Stereogum": 1,
    "The Decoder": 3,
    "VGC": 1,
@@ -13437,7 +13411,7 @@
    "Eurogamer": 12,
    "GameSpot": 1,
    "GamesIndustry.biz": 4,
-   "GitHub Trending": 26,
+   "GitHub Trending": 27,
    "Hugging Face": 2,
    "IGN": 9,
    "ITC.ua": 42,
@@ -13449,7 +13423,7 @@
    "Metal Injection": 1,
    "Mezha": 36,
    "Neformat": 9,
-   "PC Gamer": 14,
+   "PC Gamer": 15,
    "Pitchfork": 3,
    "PlayUA": 8,
    "Polygon": 25,
@@ -13465,7 +13439,7 @@
    "DeepL": 35,
    "gemini-flash-latest": 25,
    "gemini-flash-lite-latest": 143,
-   "gemma-4-26b-a4b-it": 72,
+   "gemma-4-26b-a4b-it": 74,
    "gemma-4-31b-it": 119
   },
   "week": "2026-W52"
@@ -14085,6 +14059,16 @@
    0,
    "",
    1798189598.5273035
+  ],
+  "q:blade": [
+   0,
+   "",
+   1798200094.310234
+  ],
+  "q:blade 16": [
+   0,
+   "",
+   1798200093.776469
   ],
   "q:blight survival": [
    1774880,
@@ -14731,6 +14715,21 @@
    "Game of Thrones",
    1796022252.6059515
   ],
+  "q:gamer": [
+   0,
+   "",
+   1798200091.1833827
+  ],
+  "q:gamer hardware": [
+   0,
+   "",
+   1798200090.5517604
+  ],
+  "q:gamer hardware awards": [
+   0,
+   "",
+   1798200090.0695448
+  ],
   "q:gamesindustry biz": [
    0,
    "",
@@ -14825,6 +14824,11 @@
    4887250,
    "Hamlet",
    1796916686.7548854
+  ],
+  "q:hardware awards": [
+   0,
+   "",
+   1798200091.6690497
   ],
   "q:hbo max": [
    0,
@@ -15526,6 +15530,16 @@
    "",
    1798151657.6201217
   ],
+  "q:pc gamer hardware": [
+   0,
+   "",
+   1798200089.594435
+  ],
+  "q:pc gamer hardware awards": [
+   0,
+   "",
+   1798200089.0830014
+  ],
   "q:pearl": [
    0,
    "",
@@ -15625,6 +15639,21 @@
    4084710,
    "Rayman Legends Retold",
    1795613571.4574697
+  ],
+  "q:razer": [
+   0,
+   "",
+   1798200093.25353
+  ],
+  "q:razer blade": [
+   0,
+   "",
+   1798200092.7208793
+  ],
+  "q:razer blade 16": [
+   0,
+   "",
+   1798200092.2094247
   ],
   "q:red dead redemption 2": [
    1174180,
@@ -16208,14 +16237,6 @@
   1798191219.0850096
  ],
  "titles": [
-  [
-   1798025792.4897232,
-   "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins"
-  ],
-  [
-   1798025962.4266508,
-   "hacksider/Deep-Live-Cam"
-  ],
   [
    1798027527.358217,
    "Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next"
@@ -16947,17 +16968,17 @@
   [
    1798198466.2313418,
    "kalil0321/reverse-api-engineer"
+  ],
+  [
+   1798200248.2859569,
+   "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16"
+  ],
+  [
+   1798200301.1937573,
+   "f/prompts.chat"
   ]
  ],
  "titles_uk": [
-  [
-   1798025792.4897242,
-   "У наступному доповненні до гри Hollow Knight: Silksong під назвою «Steelslayer» на Хорнета полюють таємничі вбивці"
-  ],
-  [
-   1798025962.4266524,
-   "Deep-Live-Cam дозволяє робити заміну облич у реальному часі"
-  ],
   [
    1798027527.3582182,
    "Шведський режисер Алекс Шульман готує нову сімейну драму після успіху стрічки Adult Supervision"
@@ -17689,6 +17710,14 @@
   [
    1798198466.2313423,
    "reverse-api-engineer перетворює вебсайти на API"
+  ],
+  [
+   1798200248.285958,
+   "Найкращим ігровим ноутбуком 2026 року на PC Gamer Hardware Awards став Razer Blade 16"
+  ],
+  [
+   1798200301.1937587,
+   "Prompts.chat стала найбільшою бібліотекою промптів для ШІ з відкритим кодом"
   ]
  ],
  "ukrainian": {
@@ -20290,7 +20319,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798196665.4469063,
+  "last_check": 1798200309.9784803,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
