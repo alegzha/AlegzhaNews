@@ -1,22 +1,10 @@
 {
  "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
+  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
+   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Kerrang!» не працює",
    "sent": 0,
-   "since": 1798189321.5423596
-  },
-  "src:games|SteamDB|https://bsky.app/profile/steamdb.info/rss": {
-   "detail": "https://bsky.app/profile/steamdb.info/rss → 429 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «SteamDB» не працює",
-   "sent": 0,
-   "since": 1798189290.3969116
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798187479.3187315
+   "since": 1798191076.6128361
   }
  },
  "daily_digest_date": "2026-12-24",
@@ -69,31 +57,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-25 09:06 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "at": "2026-12-25 09:33 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797498543.7190726,
-   9024,
-   "🎬",
-   "Колишній керівник TikTok у Європі очолить комерційний підрозділ компанії на глобальному рівні",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/global-chief-commercial-officer-stuart-flint-tiktok-europe-1237252964/",
-    "orig": "Former TikTok Europe Boss To Run Commercial For Global"
-   }
-  ],
   [
    1797500175.953508,
    9025,
@@ -9057,7 +9031,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>Google хоче, щоб процесори працювали як відеокарти: що відомо про новий драйвер VROOOM</b>\n\nGoogle розробляє драйвер VROOOM, який виконує графічні завдання Vulkan 1.4 силами процесора, без участі відеокарти. Проєкт написаний на Rust і розрахований на Linux та Android.\n\n🔗 <a href=\"https://itc.ua/ua/novini/google-hoche-shhob-protsesory-pratsyuvaly-yak-videokarty-shho-vidomo-pro-novyj-drajver-vrooom/\">ITC.ua</a> · #софт",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/google-hoche-shhob-protsesory-pratsyuvaly-yak-videokarty-shho-vidomo-pro-novyj-drajver-vrooom/",
     "orig": "Google хоче, щоб процесори працювали як відеокарти: що відомо про новий драйвер VROOOM"
@@ -9071,7 +9044,6 @@
    "AIN.ua",
    {
     "also": [],
-    "caption": "🤖 <b>Сем Альтман з OpenAI закликає американський уряд створити комісію, що контролюватиме ШІ</b>\n\nГендиректор компанії пропонує принципи для створення окремого федерального органу для контролю за штучним інтелектом.\n\n🔗 <a href=\"https://ain.ua/2026/12/24/sem-altman-z-openai-zaklikaje-amerikanskii-uriad-stvoriti-komisiiu-shho-kontroliuvatime-si/\">AIN.ua</a> · #ШІ",
     "kind": "photo",
     "link": "https://ain.ua/2026/12/24/sem-altman-z-openai-zaklikaje-amerikanskii-uriad-stvoriti-komisiiu-shho-kontroliuvatime-si/",
     "orig": "Сем Альтман з OpenAI закликає американський уряд створити комісію, що контролюватиме ШІ"
@@ -9907,6 +9879,34 @@
     "link": "https://gamedev.dou.ua/articles/gamedev-fails-2026/",
     "orig": "Дивні рішення корпорацій, закриття BioWare та поради від ШІ на $250 млн. Головні фейли геймдеву в 2026 році"
    }
+  ],
+  [
+   1798191084.02037,
+   9790,
+   "🤖",
+   "OpenAI шукає фахівця для співпраці з урядом України. Які вимоги?",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>OpenAI шукає фахівця для співпраці з урядом України. Які вимоги?</b>\n\nOpenAI відкрила вакансію Account Director для роботи з урядами у Центральній та Східній Європі з окремою відповідальністю за Україну. Він працюватиме з міністерствами та державними установами, допомагаючи впроваджувати штучний інтелект у сферах державних послуг, освіти й охорони здоров&#x27;я.\n\n🔗 <a href=\"https://mezha.ua/news/openai-regional-director-ukraine-318598/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/openai-regional-director-ukraine-318598/",
+    "orig": "OpenAI шукає фахівця для співпраці з урядом України. Які вимоги?"
+   }
+  ],
+  [
+   1798191219.5698423,
+   9791,
+   "🤖",
+   "Slashy Labs та EcoGPT створили моделі для обману ШІ-детекторів",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Slashy Labs та EcoGPT створили моделі для обману ШІ-детекторів</b>\n📖 <a href=\"https://telegra.ph/Slashy-Labs-ta-EcoGPT-stvorili-modelі-dlya-obmanu-SHІ-detektorіv-12-25\">Читати повністю українською</a>\n\nКомпанії Slashy Labs та EcoGPT випустили мовні моделі Prose та EcoHuman-1, які переписують згенерований ШІ текст, маскуючи його під людський для обходу детекторів на кшталт GPTZero. Разом із цим EcoGPT виклала у відкритий доступ детектор EcoSlop-9B, розрахований на виявлення саме таких замаскованих чернеток.\n\n🔗 <a href=\"https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/\">The Decoder</a> · #ШІ #SlashyLabs #EcoGPT",
+    "kind": "photo",
+    "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+    "orig": "New text models aim to fool AI detectors into thinking a human wrote the text"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9936,13 +9936,14 @@
    1798133485.8454714
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1798061486.4525387,
-   1798146079.787275
+   1798146079.787275,
+   1798191084.0206175
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1798106852.1267843,
    1798130004.3095202,
-   1798188026.5845249
+   1798188026.5845249,
+   1798191219.5700805
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10333,7 +10334,6 @@
   "174956e87be22175": 1797096706.7174797,
   "17946cbb92da873d": 1797863495.815652,
   "17a9e462a02de435": 1797793278.5145724,
-  "17e2be9c58bfc6d2": 1796981599.6994483,
   "17eadcc44d0e9741": 1797635000.7912173,
   "181ed2b3ca47c672": 1798023663.6046774,
   "1826f5f1b50bae00": 1797744123.6662235,
@@ -10385,6 +10385,7 @@
   "1e7eaf5b8301e809": 1797444086.4031649,
   "1e8c833eec8c9750": 1797883262.9654121,
   "1e9af3c6ce64139d": 1797435055.15881,
+  "1ec34defe9fc5ab7": 1798191219.5700383,
   "1ef2aef0ec61660e": 1798047122.2445161,
   "1f03c87007f1d3e2": 1797928468.386132,
   "1f0415e9591f2ff4": 1797348518.3730552,
@@ -10512,7 +10513,6 @@
   "2cb89a14b5895f69": 1797480180.0978608,
   "2cca6725d8d88ace": 1797406253.9025729,
   "2d09b223ae4834c1": 1797442259.8693404,
-  "2d317116a3bcdb29": 1796981452.9916527,
   "2d73e53217080226": 1798000366.1142504,
   "2df8df67d9e5642c": 1797427900.9340515,
   "2e0158f9858cb00f": 1797678090.3140757,
@@ -10559,6 +10559,7 @@
   "329dc3d9e85e107c": 1797824041.1318924,
   "32a171194b54ad83": 1797366662.6512523,
   "32a1d8c5de00442d": 1797219070.8686395,
+  "32d312bc946514ca": 1798191084.0205731,
   "333653ce1df1ec31": 1797158033.194282,
   "33665656f8f373e5": 1797804057.37727,
   "336a3a127c6f8fc0": 1798005775.5670931,
@@ -10654,7 +10655,6 @@
   "40a59d1b3126125b": 1797883305.3584735,
   "40ad65acffba41be": 1797940860.0035474,
   "40b37136bcccf069": 1797555804.7257411,
-  "40c9b773789f35f0": 1796981514.0547705,
   "40cc151a84a865b9": 1797957086.783925,
   "40e6915f487a4cf2": 1797456652.8519583,
   "4100a40f95dd06f1": 1797924705.0498307,
@@ -11080,7 +11080,6 @@
   "758d27ded187c4c4": 1797208369.1433046,
   "759810453b4f6a93": 1797496294.1304874,
   "760842170578a578": 1797093052.010336,
-  "760932b1add238fc": 1796981493.6154578,
   "763a8ca18930b116": 1797454963.7666929,
   "76608378b6647553": 1797366800.5184052,
   "767383a1b183f999": 1798102885.5735586,
@@ -11445,6 +11444,7 @@
   "a30b1332a63b6f50": 1797073257.7935073,
   "a32acab29ef1e5a7": 1797616860.3689327,
   "a351e3cc58175dbc": 1797318230.815631,
+  "a36b6869cc15a0cf": 1798191057.750356,
   "a37a49873ad82db3": 1797570140.6601038,
   "a39c4ce0af8a7a28": 1797554048.283375,
   "a3a1122f087ff283": 1797165169.148257,
@@ -11616,6 +11616,7 @@
   "b684a47247e3aa51": 1797942714.8143692,
   "b6b03316d635ede1": 1797949888.716227,
   "b6be213b38ec5690": 1797530267.5810897,
+  "b71d48462d417cb4": 1798191057.750356,
   "b7239b6cdc8a4e5e": 1797824035.264875,
   "b73383081be5f81b": 1797700301.8109465,
   "b7784f405241563c": 1797861919.50607,
@@ -11882,7 +11883,6 @@
   "db4797020f08070d": 1797514263.773719,
   "db5e703f8852e910": 1797593567.8350143,
   "db8fe1da15bacc79": 1797805970.4844098,
-  "db9c894064d246ff": 1796981452.9916527,
   "dbbf7d171f796075": 1797159945.6787994,
   "dbc024050f675872": 1798104685.3196347,
   "dbd5adafc4073948": 1797014030.1994615,
@@ -13365,7 +13365,7 @@
    "Халява": 5
   },
   "filtered": {
-   "/Film": 11,
+   "/Film": 12,
    "AIN.ua": 1,
    "Blabbermouth": 2,
    "Bloomberg": 14,
@@ -13375,7 +13375,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 5,
-   "Polygon": 37,
+   "Polygon": 38,
    "Stereogum": 1,
    "The Decoder": 3,
    "VGC": 1,
@@ -13405,7 +13405,7 @@
    "Lambgoat": 10,
    "Metal Hammer (Louder)": 20,
    "Metal Injection": 1,
-   "Mezha": 35,
+   "Mezha": 36,
    "Neformat": 9,
    "PC Gamer": 14,
    "Pitchfork": 3,
@@ -13414,14 +13414,14 @@
    "Product Hunt": 4,
    "Rock Paper Shotgun": 4,
    "Stereogum": 4,
-   "The Decoder": 13,
+   "The Decoder": 14,
    "ThePRP": 5,
    "VGC": 6,
    "Variety": 27
   },
   "translators": {
    "DeepL": 35,
-   "gemini-flash-latest": 20,
+   "gemini-flash-latest": 22,
    "gemini-flash-lite-latest": 142,
    "gemma-4-26b-a4b-it": 70,
    "gemma-4-31b-it": 119
@@ -16142,13 +16142,10 @@
  "telegraph": [
   1798119145.4515688,
   1798153624.786252,
-  1798165978.2662103
+  1798165978.2662103,
+  1798191219.0850096
  ],
  "titles": [
-  [
-   1798018360.6754632,
-   "ALBUM REVIEW: II – Mario Batkovic"
-  ],
   [
    1798018556.1955328,
    "nextlevelbuilder/ui-ux-pro-max-skill"
@@ -16868,13 +16865,17 @@
   [
    1798189601.8997753,
    "Дивні рішення корпорацій, закриття BioWare та поради від ШІ на $250 млн. Головні фейли геймдеву в 2026 році"
+  ],
+  [
+   1798191084.0205748,
+   "OpenAI шукає фахівця для співпраці з урядом України. Які вимоги?"
+  ],
+  [
+   1798191219.57004,
+   "New text models aim to fool AI detectors into thinking a human wrote the text"
   ]
  ],
  "titles_uk": [
-  [
-   1798018360.6754642,
-   "Рецензія на альбом II від Маріо Батковича"
-  ],
   [
    1798018556.1955333,
    "UI UX Pro Max — ШІ-інструмент для професійного UI/UX дизайну"
@@ -17594,6 +17595,14 @@
   [
    1798189601.899776,
    "Дивні рішення корпорацій, закриття BioWare та поради від ШІ на $250 млн. Головні фейли геймдеву в 2026 році"
+  ],
+  [
+   1798191084.0205758,
+   "OpenAI шукає фахівця для співпраці з урядом України. Які вимоги?"
+  ],
+  [
+   1798191219.570041,
+   "Slashy Labs та EcoGPT створили моделі для обману ШІ-детекторів"
   ]
  ],
  "ukrainian": {
