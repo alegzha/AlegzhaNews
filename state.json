@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:movies|/Film|https://www.slashfilm.com/feed/": {
+   "detail": "https://www.slashfilm.com/feed/\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
+   "label": "Джерело «/Film» не працює",
+   "sent": 0,
+   "since": 1798207275.1614878
+  }
+ },
  "daily_digest_date": "2026-12-24",
  "freebies": {
-  "last_check": 1798200310.4199052,
+  "last_check": 1798207516.1312666,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -50,43 +57,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-25 13:34 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-25 14:05 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemma-4-31b-it": 2
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797516085.3607264,
-   9045,
-   "🎮",
-   "Squadron 42 нарешті має дату релізу: коли вийде гра з Гемілом, Олдменом і Кавіллом",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://itc.ua/ua/novini/squadron-42-data-relizu-30-chervnya-2027/",
-    "orig": "Squadron 42 нарешті має дату релізу: коли вийде гра з Гемілом, Олдменом і Кавіллом"
-   }
-  ],
-  [
-   1797516282.5714471,
-   9046,
-   "🎮",
-   "GTA 6 стала наймасштабнішим релізом відеоігор в історії США, підтягнувши за собою всю індустрію",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-    "orig": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
-   }
-  ],
   [
    1797517877.3117793,
    9047,
@@ -9089,7 +9071,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Escape from Tarkov: Arena отримає власний Expansion Hub із патчем 0.7.0</b>\n\nРозробники Battlestate Games підтвердили, що Escape from Tarkov: Arena отримає власний Expansion Hub разом із виходом оновлення 0.7.0 вже 26 грудня. Гравці зможуть використовувати спільний баланс TarCoins для придбання бойових пропусків, спорядження та косметики з попередніх сезонів.\n\n🔗 <a href=\"https://insider-gaming.com/tarkov-arena-expansion-hub-coming/\">Insider Gaming</a> · #ігри #EscapeFromTarkov",
     "kind": "photo",
     "link": "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
     "orig": "Escape from Tarkov: Arena is Getting Its Own Expansion Hub"
@@ -9103,7 +9084,6 @@
    "Pitchfork",
    {
     "also": [],
-    "caption": "🤘 <b>Помер DJ Семмі Бі, співзасновник Jungle Brothers</b>\n\nПомер DJ Семмі Бі, співзасновник впливового хіп-хоп тріо Jungle Brothers, у віці 59 років. Гурт був частиною колективу Native Tongues і відомий поєднанням джазу, фанку та хаусу. Причина смерті музиканта невідома.\n\n🔗 <a href=\"https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/\">Pitchfork</a> · #музика #JungleBrothers",
     "kind": "photo",
     "link": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
     "orig": "Jungle Brothers’ DJ Sammy B Dies at 59"
@@ -9944,6 +9924,34 @@
     "link": "https://github.com/pingdotgg/t3code",
     "orig": "pingdotgg/t3code"
    }
+  ],
+  [
+   1798207384.8517377,
+   9812,
+   "🎮",
+   "GameSir Nova Lite 2 отримав нагороду найкращого ПК-контролера 2026 року",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>GameSir Nova Lite 2 отримав нагороду найкращого ПК-контролера 2026 року</b>\n\nГеймпад GameSir Nova Lite 2 визнали найкращим ПК-контролером 2026 року за версією PC Gamer Hardware Awards. За ціною від $30 він пропонує стіки та тригери на ефекті Голла, частоту опитування 1 000 Гц, бездротове підключення та механічну хрестовину.\n\n🔗 <a href=\"https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/\">PC Gamer</a> · #ігри #GameSir",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
+    "orig": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2"
+   }
+  ],
+  [
+   1798207514.3394878,
+   9813,
+   "💾",
+   "Anthropic представила sandbox-runtime для ізоляції ШІ-агентів",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Anthropic представила sandbox-runtime для ізоляції ШІ-агентів</b>\n\nAnthropic випустила sandbox-runtime — легкий інструмент для обмеження доступу до файлів та мережі на рівні ОС без використання контейнерів. Він розроблений для підвищення безпеки Claude Code та MCP-серверів. Проєкт доступний як раннє дослідження з відкритим кодом.\n\n🔗 <a href=\"https://github.com/anthropics/sandbox-runtime\">GitHub Trending</a> · #софт #Anthropic",
+    "kind": "photo",
+    "link": "https://github.com/anthropics/sandbox-runtime",
+    "orig": "anthropics/sandbox-runtime"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10031,7 +10039,8 @@
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1798151702.7054317,
    1798167686.3709683,
-   1798200248.286002
+   1798200248.286002,
+   1798207384.8520637
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1798142478.6916528,
@@ -10179,7 +10188,8 @@
    1798200301.1938047,
    1798202187.3104286,
    1798203762.0965724,
-   1798205687.0019975
+   1798205687.0019975,
+   1798207514.3398094
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1798126288.2459812,
@@ -10305,6 +10315,7 @@
   "0fddfb5d5d6aad07": 1797604260.0237458,
   "0fe393a051369476": 1797606061.8095613,
   "10228f2082e21fc5": 1797922962.02762,
+  "1031ad480b8f030e": 1798207384.8520117,
   "10391cd274997730": 1797204993.4812407,
   "105985c3d1d40f63": 1797174167.2540026,
   "1065fc88f52ff61e": 1798137241.1148262,
@@ -11272,6 +11283,7 @@
   "8c9655e18223ab93": 1797694255.96789,
   "8cb89ae665976f69": 1797210152.6226237,
   "8cc4c87f8c2c1ccd": 1797852789.126361,
+  "8cd0995ef5c1bec9": 1798207514.3397586,
   "8cdfbdb117d60a87": 1797024731.1367455,
   "8ce43c5a1e76e11b": 1798195621.205549,
   "8ce61130928248c4": 1797833110.507194,
@@ -12077,7 +12089,6 @@
   "f1bf6547dee40cf9": 1797338244.1865082,
   "f1c00942386820a4": 1797464062.8171477,
   "f1dd475e8d44183a": 1797337861.1473515,
-  "f1f472e9b9df68db": 1796997854.1110904,
   "f1f6f0b9359f0173": 1797076872.410131,
   "f1fab4f444d72529": 1797852695.5985582,
   "f204836ffec02d24": 1797442259.8693404,
@@ -13422,7 +13433,7 @@
    "Eurogamer": 12,
    "GameSpot": 1,
    "GamesIndustry.biz": 4,
-   "GitHub Trending": 30,
+   "GitHub Trending": 31,
    "Hugging Face": 2,
    "IGN": 9,
    "ITC.ua": 42,
@@ -13434,7 +13445,7 @@
    "Metal Injection": 1,
    "Mezha": 36,
    "Neformat": 9,
-   "PC Gamer": 15,
+   "PC Gamer": 16,
    "Pitchfork": 3,
    "PlayUA": 8,
    "Polygon": 26,
@@ -13449,8 +13460,8 @@
   "translators": {
    "DeepL": 35,
    "gemini-flash-latest": 25,
-   "gemini-flash-lite-latest": 146,
-   "gemma-4-26b-a4b-it": 76,
+   "gemini-flash-lite-latest": 147,
+   "gemma-4-26b-a4b-it": 77,
    "gemma-4-31b-it": 122
   },
   "week": "2026-W52"
@@ -13710,6 +13721,11 @@
    4655470,
    "16叠谋杀之谜",
    1795783350.4280343
+  ],
+  "q:2": [
+   0,
+   "",
+   1798207283.6564853
   ],
   "q:2 is": [
    0,
@@ -14521,11 +14537,6 @@
    "Edgefield",
    1797163274.4487302
   ],
-  "q:embargo": [
-   4760650,
-   "Embargo",
-   1795613575.2611945
-  ],
   "q:emblem": [
    0,
    "",
@@ -14746,10 +14757,25 @@
    "",
    1798200090.0695448
   ],
-  "q:gamesindustry biz": [
+  "q:gamesir": [
    0,
    "",
-   1798032692.311435
+   1798207280.5742784
+  ],
+  "q:gamesir nova": [
+   0,
+   "",
+   1798207280.0854
+  ],
+  "q:gamesir nova lite": [
+   0,
+   "",
+   1798207279.587621
+  ],
+  "q:gamesir nova lite 2": [
+   0,
+   "",
+   1798207279.1087508
   ],
   "q:garry's mod": [
    4000,
@@ -15136,6 +15162,16 @@
    "",
    1798070495.1489449
   ],
+  "q:lite": [
+   0,
+   "",
+   1798207283.1479402
+  ],
+  "q:lite 2": [
+   0,
+   "",
+   1798207282.5765855
+  ],
   "q:lords of the fallen 2": [
    4767480,
    "Lords of the Fallen II",
@@ -15370,6 +15406,21 @@
    3810210,
    "North Shore",
    1796338885.578484
+  ],
+  "q:nova": [
+   0,
+   "",
+   1798207282.0601244
+  ],
+  "q:nova lite": [
+   0,
+   "",
+   1798207281.5611732
+  ],
+  "q:nova lite 2": [
+   0,
+   "",
+   1798207281.05335
   ],
   "q:npc": [
    0,
@@ -15645,11 +15696,6 @@
    0,
    "",
    1798070492.0464435
-  ],
-  "q:rayman legends retold": [
-   4084710,
-   "Rayman Legends Retold",
-   1795613571.4574697
   ],
   "q:razer": [
    0,
@@ -16186,17 +16232,12 @@
   ]
  },
  "telegraph": [
-  1798119145.4515688,
   1798153624.786252,
   1798165978.2662103,
   1798191219.0850096,
   1798202186.5218549
  ],
  "titles": [
-  [
-   1798034724.3755915,
-   "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone"
-  ],
   [
    1798034867.8557436,
    "CLUTCH Drummer JEAN-PAUL GASTER On A.I. In Music: 'There's Not Going To Be An A.I. JIMI HENDRIX'"
@@ -16924,13 +16965,17 @@
   [
    1798205687.0019507,
    "pingdotgg/t3code"
+  ],
+  [
+   1798207384.852013,
+   "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2"
+  ],
+  [
+   1798207514.3397603,
+   "anthropics/sandbox-runtime"
   ]
  ],
  "titles_uk": [
-  [
-   1798034724.3755934,
-   "xQc розкритикував соло-розробника через скарги на ШІ-клон гри"
-  ],
   [
    1798034867.8557446,
    "Барабанщик Clutch Жан-Поль Гастер: «ШІ-Джимі Хендрікса не існуватиме»"
@@ -17658,6 +17703,14 @@
   [
    1798205687.0019515,
    "T3 Code: зручний спосіб керувати Claude Code та Codex з будь-якого пристрою"
+  ],
+  [
+   1798207384.852014,
+   "GameSir Nova Lite 2 отримав нагороду найкращого ПК-контролера 2026 року"
+  ],
+  [
+   1798207514.3397613,
+   "Anthropic представила sandbox-runtime для ізоляції ШІ-агентів"
   ]
  ],
  "ukrainian": {
@@ -18439,8 +18492,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1798185762.6140597,
-  "with_uk": 103
+  "last_check": 1798207524.8484604,
+  "with_uk": 102
  },
  "weekly_releases_week": "2026-W52",
  "wishlist": {
