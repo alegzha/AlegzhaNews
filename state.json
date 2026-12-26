@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798322452.121167
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798322429.4680774
+  }
+ },
  "daily_digest_date": "2026-12-26",
  "freebies": {
   "last_check": 1798318894.5542512,
@@ -55,147 +68,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-26 18:31 UTC",
-  "gemini_error": "",
+  "at": "2026-12-26 22:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 3
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797618794.8425014,
-   9164,
-   "💾",
-   "Microsoft прискорює захист систем від зломів за допомогою ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking",
-    "orig": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking"
-   }
-  ],
-  [
-   1797618846.9610622,
-   9165,
-   "💾",
-   "Salesforce купує Rune Technologies для розвитку оборонного напряму",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/salesforce-s-million-dollar-defense-bet-video",
-    "orig": "Salesforce’s Million Dollar Defense Bet"
-   }
-  ],
-  [
-   1797622281.7097855,
-   9169,
-   "💾",
-   "Користувачам Windows 11 може знадобитися перевстановлення ОС, щоб позбутися проблем з оновленням – Microsoft",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/windows-11-mozhe-znadobitisya-perevstanovlennya-318414/",
-    "orig": "Користувачам Windows 11 може знадобитися перевстановлення ОС, щоб позбутися проблем з оновленням – Microsoft"
-   }
-  ],
-  [
-   1797623395.361695,
-   9170,
-   "🤖",
-   "ШІ-колонка OpenAI дебютує навесні 2027 року й коштуватиме понад $300 – ЗМІ",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://mezha.ua/news/openai-delayed-its-first-ai-device-318405/",
-    "orig": "ШІ-колонка OpenAI дебютує навесні 2027 року й коштуватиме понад $300 – ЗМІ"
-   }
-  ],
-  [
-   1797623503.4247882,
-   9171,
-   "💾",
-   "Nvidia планує нову бізнес-модель для хмарних сервісів",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
-    "orig": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts"
-   }
-  ],
-  [
-   1797623585.7797623,
-   9172,
-   "🤖",
-   "Synopsys святкує 40-річчя на тлі трансформації дизайну чипів за допомогою ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
-    "orig": "Synopsys Marks 40 Years as AI Reshapes Chip Design"
-   }
-  ],
-  [
-   1797625888.0047774,
-   9173,
-   "🤖",
-   "Microsoft перенесла дедлайн квантово-безпечного шифрування на кінець 2027 року",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-    "orig": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
-   }
-  ],
-  [
-   1797627993.83368,
-   9174,
-   "🤖",
-   "Прогрес Китаю в галузі ШІ випробовує на міцність американський контроль над чипами",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
-    "orig": "China’s AI Advances Put US Chip Controls to the Test"
-   }
-  ],
-  [
-   1797631449.6233575,
-   9175,
-   "🎬",
-   "Grammy відзначать Jimmy Jam & Terry Lewis, а BMG та Big Loud оновили керівництво",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/music/news/grammy-pe-wing-to-honor-jimmy-jam-terry-lewis-1236979340/",
-    "orig": "Music Industry Moves: Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis; BMG Announces Publishing Leadership for Americas; Warner Unveils Unified Sync Team"
-   }
-  ],
-  [
-   1797631452.006756,
-   9176,
-   "🤘",
-   "LYKHO випустив перший EP за три роки",
-   "Neformat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.neformat.com.ua/news/28532-lykho-vipustiv-pershiy-ep-za-tri-roki.html",
-    "orig": "LYKHO випустив перший EP за три роки"
-   }
-  ],
   [
    1797633238.7863219,
    9177,
@@ -8856,7 +8740,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Серіал Harry Potter від HBO змінює сцену появи магії у Hermione Granger</b>\n📖 <a href=\"https://telegra.ph/Serіal-Harry-Potter-vіd-HBO-zmіnyuye-scenu-poyavi-magіi-u-Hermione-Granger-12-26\">Читати повністю українською</a>\n\nУ перших епізодах серіалу Harry Potter від HBO показують сцену, як професорка Minerva McGonagall особисто відвідує родину Granger, щоб пояснити батькам походження магії Hermione. У книгах цей момент згадувався лише побіжно, тоді як екранізація детально демонструє їхню реакцію на новину про чаклунство.\n\n🔗 <a href=\"https://www.slashfilm.com/2354170/harry-potter-hbo-premiere-hermione-granger-witch-discovery-change/\">/Film</a> · #кіно_і_серіали #HarryPotter",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2354170/harry-potter-hbo-premiere-hermione-granger-witch-discovery-change/",
     "orig": "HBO's Harry Potter Premiere Changes How Hermione Granger Discovers She's A Witch"
@@ -8870,7 +8753,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Evergreen Terrace перенесли концерт у Коста-Риці на квітень</b>\n\nМеталькор-гурт Evergreen Terrace переніс свій виступ у Коста-Риці з 22 січня 2027 року на квітень. Організатори підтвердили, що концерт не скасовано, а нову дату та деталі оголосять найближчими днями.\n\n🔗 <a href=\"https://lambgoat.com/news/56487/evergreen-terrace-postpone-costa-rica-show-to-april/\">Lambgoat</a> · #музика #EvergreenTerrace",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56487/evergreen-terrace-postpone-costa-rica-show-to-april/",
     "orig": "Evergreen Terrace postpone Costa Rica show to April"
@@ -8884,7 +8766,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Роберт Еггерс назвав свій фільм Werwulf глибокою трагедією</b>\n\nРежисер Роберт Еггерс розповів, що його новий фільм Werwulf зовсім не є злим чи агресивним, а сприймається ним як сумна історія. Стрічка занурює глядачів у жорстокий світ Середньовіччя та досліджує темні сторони людської природи.\n\n🔗 <a href=\"https://www.slashfilm.com/2354011/werwulf-director-robert-eggers-view-movie-tragedy/\">/Film</a> · #кіно_і_серіали #Werwulf",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2354011/werwulf-director-robert-eggers-view-movie-tragedy/",
     "orig": "Werwulf Director Robert Eggers Views The Movie As A Tragedy: 'I See It As Sad' [Exclusive]"
@@ -9701,6 +9582,48 @@
     "link": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
     "orig": "What to Expect From Nintendo in 2027"
    }
+  ],
+  [
+   1798322700.3693557,
+   9911,
+   "🤘",
+   "Помер Келвін Сміт із The Safety Fire",
+   "ThePRP",
+   {
+    "also": [],
+    "caption": "🤘 <b>Помер Келвін Сміт із The Safety Fire</b>\n\nСвіт сколихнула сумна звістка\n\n🔗 <a href=\"https://www.theprp.com/2026/12/26/news/the-safety-fires-calvin-smith-has-passed-away/\">ThePRP</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.theprp.com/2026/12/26/news/the-safety-fires-calvin-smith-has-passed-away/",
+    "orig": "The Safety Fire’s Calvin Smith Has Passed Away"
+   }
+  ],
+  [
+   1798322715.0792046,
+   9912,
+   "🤘",
+   "Помер фронтмен гурту Venom Cronos",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Помер фронтмен гурту Venom Cronos</b>\n📖 <a href=\"https://telegra.ph/Pomer-frontmen-gurtu-Venom-Cronos-12-26\">Читати повністю українською</a>\n\nНе стало Конрада Ланта, відомого як Cronos, засновника, басиста і вокалиста культового метал-гурту Venom. Музикант пішов з життя у віці 63 років, причину смерті не розголошують. Нещодавно колектив випустив новий альбом Into Oblivion, який став першим за вісім років.\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/remembering-cronos-venom-tribute\">Metal Hammer (Louder)</a> · #музика #Venom",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/remembering-cronos-venom-tribute",
+    "orig": "Late Venom frontman Cronos remembered by friends, fans and collaborators"
+   }
+  ],
+  [
+   1798322717.3475952,
+   9913,
+   "🤖",
+   "В Японії представили безкоштовну локальну ШІ-модель з 8,6 млрд параметрами, яка займає лише 5,5 ГБ",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "🤖 <b>В Японії представили безкоштовну локальну ШІ-модель з 8,6 млрд параметрами, яка займає лише 5,5 ГБ</b>\n\nНаціональний інститут інформатики Японії випустив нову відкриту модель штучного інтелекту LLM-jp-4.2 8B Thinking, призначену для локального запуску. Вона має 8,59 млрд параметрів, підтримує контекстне вікно на 65 536 токенів і доступна безкоштовно за ліцензією Apache 2.0.\n\n🔗 <a href=\"https://mezha.ua/news/u-yaponiji-anonsuvali-kompaktnu-ai-model-llm-jp-4-2-8b-rozmirom-5-5-gb-318618/\">Mezha</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/u-yaponiji-anonsuvali-kompaktnu-ai-model-llm-jp-4-2-8b-rozmirom-5-5-gb-318618/",
+    "orig": "В Японії представили безкоштовну локальну ШІ-модель з 8,6 млрд параметрами, яка займає лише 5,5 ГБ"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9721,8 +9644,7 @@
    1798286484.9297879
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
-   1798146079.787275,
-   1798191084.0206175
+   1798322717.3477955
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1798277644.4000027,
@@ -9885,7 +9807,8 @@
    1798237992.84698,
    1798257814.2402782,
    1798280286.9801612,
-   1798295537.9575064
+   1798295537.9575064,
+   1798322715.0794091
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1797834751.4772234
@@ -9907,10 +9830,7 @@
    1798245131.9787376
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
-   1798095730.925675,
-   1798165978.7150953,
-   1798169597.3832605,
-   1798171289.045003
+   1798322700.3695984
   ],
   "software|AIN.ua|https://ain.ua/feed/": [
    1797510686.3449914
@@ -9991,7 +9911,6 @@
   "05530ccf4dae1b6a": 1797545605.3934832,
   "05758caf8dcb2c58": 1798011183.6813226,
   "05825de8855b1c1b": 1797415337.0710397,
-  "05c3823fc3a75c96": 1797112898.5612686,
   "066bc63b581ae799": 1797276936.3628428,
   "06a85df138b6f6c5": 1797643886.95766,
   "06d042d027ed2699": 1797546793.4294798,
@@ -10316,6 +10235,7 @@
   "2f91c8a51ea74a94": 1797158031.3078256,
   "2fcec4a93691727e": 1797305544.3447015,
   "2ff8b81cb4a26658": 1797732121.8201752,
+  "2ffd52a17607483e": 1798322452.335274,
   "302030bf42376bde": 1797656461.5278258,
   "3026e4b388c6be44": 1798210946.132491,
   "303b43cf06be3da8": 1798045266.0287948,
@@ -10471,6 +10391,7 @@
   "45c1d61bdd720138": 1798061486.4524913,
   "45db39833b188e58": 1797717850.0314064,
   "45fb128a831a27ee": 1797152971.0162048,
+  "460df0076e3efa32": 1798322717.3477511,
   "461be75477a3426c": 1797611482.485781,
   "462c20c85db03fcb": 1797721282.2728496,
   "466b910d8cd23a7a": 1797148938.348244,
@@ -11007,7 +10928,6 @@
   "8b41d2981bf628ec": 1797233466.0655565,
   "8b4fe0544a48463d": 1797278495.157238,
   "8ba1310f323bf230": 1797552054.4036844,
-  "8c1075c8c1e12732": 1797112908.0763974,
   "8c22249547f0ec00": 1797422541.190322,
   "8c302ea5a6e76964": 1797271286.045782,
   "8c6ba0a06a3235e9": 1798077890.9820378,
@@ -11099,6 +11019,7 @@
   "9545b35209dde13e": 1797373854.8491201,
   "9562f788143eba6a": 1797357684.1239088,
   "95805cad6f435488": 1797743909.710717,
+  "958ea81d5e5f9876": 1798322715.0793629,
   "95a044565a6b6b8b": 1797652861.342429,
   "95cd7746b2eb5dd3": 1797321655.8454108,
   "9621c682114e045a": 1797780770.9251776,
@@ -11146,6 +11067,7 @@
   "99c6ff4894be5ba8": 1797505440.1395981,
   "99ebc9841684a00a": 1797685874.1464899,
   "99ef4d054bda1770": 1797759063.1740873,
+  "9a192ac7256d5c42": 1798322700.3695273,
   "9a529ebbd00d9c41": 1798075881.749572,
   "9aaa5d0b92f3ebe1": 1797998827.672878,
   "9ab04462e561aca1": 1797820441.5825496,
@@ -11172,6 +11094,7 @@
   "9ce91c9b245a393d": 1797971567.6472373,
   "9d1af512e0aa93bf": 1797813339.2534866,
   "9d48d8c88e8913c5": 1797733954.95499,
+  "9d918e9fc60e7b99": 1798322452.3343937,
   "9dc4500d40d6fbde": 1797517854.4694626,
   "9e390eee3cbcbbd3": 1797890460.9266646,
   "9e5b152fb5835db4": 1798254193.5931723,
@@ -11511,7 +11434,6 @@
   "c7d84b7195941c7b": 1798104687.256011,
   "c7fc05c10c7e114a": 1797699658.497657,
   "c84f46fea38abbbb": 1797350453.8146029,
-  "c8604813aa1de544": 1797112884.9370432,
   "c89e6703e838b244": 1798243582.5309944,
   "c8ed220a0b922259": 1798166199.857794,
   "c90e9290a02ab1eb": 1797469307.5807607,
@@ -12361,7 +12283,7 @@
   ],
   "artists_checked": 1798311710.3677232,
   "blocked_until": 1798310973.981902,
-  "cursor": 258,
+  "cursor": 268,
   "digest_week": "2026-W52",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13157,9 +13079,9 @@
    "Insider Gaming": 16,
    "Kerrang!": 3,
    "Lambgoat": 14,
-   "Metal Hammer (Louder)": 24,
+   "Metal Hammer (Louder)": 25,
    "Metal Injection": 1,
-   "Mezha": 38,
+   "Mezha": 39,
    "Neformat": 10,
    "PC Gamer": 20,
    "Pitchfork": 3,
@@ -13170,14 +13092,14 @@
    "SteamDB": 1,
    "Stereogum": 5,
    "The Decoder": 20,
-   "ThePRP": 5,
+   "ThePRP": 6,
    "VGC": 8,
    "Variety": 33
   },
   "translators": {
    "DeepL": 46,
-   "gemini-flash-latest": 31,
-   "gemini-flash-lite-latest": 205,
+   "gemini-flash-latest": 32,
+   "gemini-flash-lite-latest": 208,
    "gemma-4-26b-a4b-it": 94,
    "gemma-4-31b-it": 131
   },
@@ -16310,13 +16232,10 @@
   1798245145.481162,
   1798254193.2023573,
   1798295537.186634,
-  1798295658.7374644
+  1798295658.7374644,
+  1798322714.3434873
  ],
  "titles": [
-  [
-   1798149872.1302063,
-   "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’"
-  ],
   [
    1798149931.1773174,
    "Why Dream Theater feared they’d missed the boat to the big time"
@@ -16968,13 +16887,21 @@
   [
    1798309905.8450058,
    "What to Expect From Nintendo in 2027"
+  ],
+  [
+   1798322700.3695292,
+   "The Safety Fire’s Calvin Smith Has Passed Away"
+  ],
+  [
+   1798322715.0793648,
+   "Late Venom frontman Cronos remembered by friends, fans and collaborators"
+  ],
+  [
+   1798322717.347753,
+   "В Японії представили безкоштовну локальну ШІ-модель з 8,6 млрд параметрами, яка займає лише 5,5 ГБ"
   ]
  ],
  "titles_uk": [
-  [
-   1798149872.1302078,
-   "Режисери Арі та Чуко Есірі розповіли про адаптацію ‘Mrs. Dalloway’ у сучасній Нігерії"
-  ],
   [
    1798149931.177318,
    "Джон Петруччі згадав, чому Dream Theater боялися, що пропустили свій шанс на успіх"
@@ -17626,6 +17553,18 @@
   [
    1798309905.8450067,
    "Що готує Nintendo на 2027 рік"
+  ],
+  [
+   1798322700.3695304,
+   "Помер Келвін Сміт із The Safety Fire"
+  ],
+  [
+   1798322715.079366,
+   "Помер фронтмен гурту Venom Cronos"
+  ],
+  [
+   1798322717.3477535,
+   "В Японії представили безкоштовну локальну ШІ-модель з 8,6 млрд параметрами, яка займає лише 5,5 ГБ"
   ]
  ],
  "ukrainian": {
@@ -20228,7 +20167,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798318894.167715,
+  "last_check": 1798322726.252733,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
