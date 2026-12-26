@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798255884.7863233
+  }
+ },
  "daily_digest_date": "2026-12-25",
  "freebies": {
   "last_check": 1798250846.9830134,
@@ -53,70 +60,19 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-26 03:03 UTC",
-  "gemini_error": "",
+  "at": "2026-12-26 03:37 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 2,
-   "gemma-4-26b-a4b-it": 1
+   "gemma-4-31b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797563045.705614,
-   9098,
-   "🎬",
-   "Аарон Тейлор-Джонсон шість тижнів не розмовляв і ходив на чотирьох заради ролі у Werwulf",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/aaron-taylor-johnson-learned-walk-all-fours-werwulf-1237253935/",
-    "orig": "Aaron Taylor-Johnson Learned To “Walk On All Fours” For ‘Werwulf’, “Didn’t Speak A Single Word” For Six Weeks"
-   }
-  ],
-  [
-   1797563129.220421,
-   9099,
-   "🤘",
-   "Розбираємо гітарні секрети Stairway To Heaven від Led Zeppelin",
-   "Metal Hammer (Louder)",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.loudersound.com/features/led-zeppelin-jimmy-page-stairway-to-heaven-breakdown",
-    "orig": "Led Zeppelin and Stairway To Heaven: A comprehensive breakdown for guitar nerds"
-   }
-  ],
-  [
-   1797564734.8743815,
-   9100,
-   "🎬",
-   "Тімоті Шаламе пожартував про те, що не виграв Оскар, у новому промо SNL",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/",
-    "orig": "‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar"
-   }
-  ],
-  [
-   1797564739.7089963,
-   9101,
-   "🎬",
-   "Померла візажистка Blue Bloods Ніколь Серро",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/",
-    "orig": "Donnie Wahlberg Mourns Death Of ‘Blue Bloods’ Makeup Artist Nicole Cerro: “Truly A Special Person”"
-   }
-  ],
   [
    1797566710.575826,
    9102,
@@ -9002,7 +8958,6 @@
    "Rock Paper Shotgun",
    {
     "also": [],
-    "caption": "🎮 <b>Rock Paper Shotgun анонсує різдвяний випуск RPS Christmas Cracker 2026</b>\n\nРедакція RPS випускає святковий матеріал RPS Christmas Cracker 2026. На читачів чекають жарти та добірки від команди в кінці року.\n\n🔗 <a href=\"https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026\">Rock Paper Shotgun</a> · #ігри #RockPaperShotgun",
     "kind": "photo",
     "link": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
     "orig": "The first RPS Christmas Cracker 2026"
@@ -9857,6 +9812,20 @@
     "link": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
     "orig": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94"
    }
+  ],
+  [
+   1798256235.0033607,
+   9858,
+   "🎬",
+   "Зірка «Harry Potter» Нік Фрост про Гегріді, дублера зростом 2,26 метра та культову фразу",
+   "Variety",
+   {
+    "also": [],
+    "caption": "🎬 <b>Зірка «Harry Potter» Нік Фрост про Гегріді, дублера зростом 2,26 метра та культову фразу</b>\n\nУВАГА, СПОЙЛЕРИ: Цей матеріал містить деталі сюжету перших двох епізодів «Harry Potter and the Philosopher’s Stone», які вже доступні на HBO Max\n\n🔗 <a href=\"https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/\">Variety</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/",
+    "orig": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10006,9 +9975,9 @@
    1798185683.7203362
   ],
   "movies|Variety|https://variety.com/v/film/feed/": [
-   1798167679.470524,
    1798173171.7322772,
-   1798189596.5242796
+   1798189596.5242796,
+   1798256235.0035975
   ],
   "movies|Variety|https://variety.com/v/tv/feed/": [
    1798203682.850192,
@@ -10817,7 +10786,6 @@
   "5c129fb0652c6db4": 1797759087.3229356,
   "5c42eb739d1451a9": 1797717667.6360195,
   "5c9e01eeab30b9bc": 1798189601.8997731,
-  "5ccc9ad2cdd592a3": 1797046329.7208862,
   "5ced31f23bb5ec78": 1797472245.4094021,
   "5cf25aac0ace943e": 1797986092.367484,
   "5cfc61b640c510bc": 1797447767.2583094,
@@ -11028,6 +10996,7 @@
   "77e304a7683ef90e": 1798176867.638587,
   "77e96b4f72927ef6": 1797681677.378575,
   "77f45b7a2e7ff424": 1797345091.5203233,
+  "78791d7015b65840": 1798256142.0600593,
   "788d608cd89adf9a": 1798068855.997,
   "78c0793d9f275f75": 1797685609.9961827,
   "790ebb77ba7fc471": 1798088502.7719226,
@@ -11470,6 +11439,7 @@
   "add27e4740e6f9d6": 1797094883.6530964,
   "adfd863054666055": 1797957063.7549183,
   "ae2a413defb3b951": 1797589935.8047342,
+  "ae5a4e095788b650": 1798256235.0035481,
   "ae8666c1a2a6307e": 1797114846.3343925,
   "ae86bf1f98f6140d": 1797715877.742205,
   "ae97bf6022e77f79": 1797611460.284706,
@@ -11519,7 +11489,6 @@
   "b3ef0c474a5f0897": 1797329200.7151155,
   "b3fef23eb75bb233": 1797181339.9266355,
   "b42f2f282c68cc2b": 1797242528.5230384,
-  "b4321d43b01d347b": 1797046398.8049529,
   "b47006210cd0bf7f": 1798067017.867343,
   "b49b15c09854b375": 1797931860.3506804,
   "b4c4d88536834518": 1797418988.6605325,
@@ -11874,7 +11843,6 @@
   "e2d7da28cd254c63": 1797717954.07099,
   "e2e203fbbb2d2e3a": 1797481992.9572585,
   "e32dbc603665e049": 1797926530.1712673,
-  "e351fc27a32c0e63": 1797044728.4112444,
   "e37aad414e5ea2aa": 1797563129.220616,
   "e37e85053f2fe8bb": 1797231739.0937834,
   "e3df5d94f65e3f9c": 1797721356.3679345,
@@ -13331,14 +13299,14 @@
    "The Decoder": 16,
    "ThePRP": 5,
    "VGC": 7,
-   "Variety": 30
+   "Variety": 31
   },
   "translators": {
-   "DeepL": 40,
+   "DeepL": 41,
    "gemini-flash-latest": 28,
-   "gemini-flash-lite-latest": 174,
+   "gemini-flash-lite-latest": 176,
    "gemma-4-26b-a4b-it": 84,
-   "gemma-4-31b-it": 129
+   "gemma-4-31b-it": 130
   },
   "week": "2026-W52"
  },
@@ -13712,21 +13680,6 @@
    0,
    "",
    1798189599.9731584
-  ],
-  "q:27": [
-   0,
-   "",
-   1798083088.2951717
-  ],
-  "q:27 years": [
-   0,
-   "",
-   1798083087.7611148
-  ],
-  "q:27 years since": [
-   0,
-   "",
-   1798083087.2165356
   ],
   "q:3": [
    0,
@@ -16256,22 +16209,6 @@
  ],
  "titles": [
   [
-   1798081432.4276638,
-   "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production"
-  ],
-  [
-   1798083095.6764812,
-   "27 Years Since its Launch, LEGO Racers Just Got New Tracks"
-  ],
-  [
-   1798083123.956593,
-   "Ex-Cradle Of Filth members Ashok and Zoë Marie Federoff join Leaves' Eyes, Ashok also joins Atrocity"
-  ],
-  [
-   1798083131.1963515,
-   "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”"
-  ],
-  [
    1798084931.9905808,
    "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle"
   ],
@@ -16950,25 +16887,13 @@
   [
    1798254193.5931742,
    "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94"
+  ],
+  [
+   1798256235.0035498,
+   "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery"
   ]
  ],
  "titles_uk": [
-  [
-   1798081432.427665,
-   "Розпочато виробництво короткометражного фільму Bouffons"
-  ],
-  [
-   1798083095.6764817,
-   "Фанати відтворили LEGO Racers із новими трасами за участю оригінальних розробників"
-  ],
-  [
-   1798083123.956594,
-   "Екс-учасники Cradle Of Filth приєдналися до Leaves' Eyes і Atrocity"
-  ],
-  [
-   1798083131.1963522,
-   "Зірки Emily in Paris натякнули на можливе продовження серіалу після фіналу"
-  ],
   [
    1798084931.9905815,
    "М. Найт Шьямалан випустить новий фільм у 2028 році, а Animal Friends залишився без дати виходу"
@@ -17648,6 +17573,10 @@
   [
    1798254193.5931754,
    "Помер впливовий телевізійний критик Рік Дю Броу"
+  ],
+  [
+   1798256235.003551,
+   "Зірка «Harry Potter» Нік Фрост про Гегріді, дублера зростом 2,26 метра та культову фразу"
   ]
  ],
  "ukrainian": {
@@ -20250,7 +20179,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798250846.8794866,
+  "last_check": 1798256243.5024116,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
