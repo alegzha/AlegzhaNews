@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
-   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
-   "label": "Джерело «Distorted Sound» не працює",
-   "sent": 0,
-   "since": 1798277493.8491683
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798279308.7278452
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-25",
  "freebies": {
   "last_check": 1798273888.438529,
@@ -67,14 +54,13 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-26 10:09 UTC",
+  "at": "2026-12-26 10:18 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-flash-latest": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -8855,7 +8841,6 @@
    "IndieWire",
    {
     "also": [],
-    "caption": "🎬 <b>Coward — нова драма Лукаса Д&#x27;онта про кохання солдатів під час Першої світової</b>\n\nФільм Coward режисера Лукаса Д&#x27;онта розповідає про кохання двох солдатів на бельгійському фронті під час Першої світової війни. Сюжет зосереджений на стосунках Френсіса та П&#x27;єра в умовах військової театральної трупи. Стрічка вийде на MUBI 25 грудня.\n\n🔗 <a href=\"https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/\">IndieWire</a> · #кіно_і_серіали #Coward #LukasDhont",
     "kind": "photo",
     "link": "https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/",
     "orig": "‘Coward’ Review: Lukas Dhont’s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet"
@@ -9715,6 +9700,20 @@
     "link": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
     "orig": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest"
    }
+  ],
+  [
+   1798280286.9799168,
+   9879,
+   "🤘",
+   "Джей Постоунз із TesseracT готовий опустити руки: за концерт кожен заробляє близько $34",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Джей Постоунз із TesseracT готовий опустити руки: за концерт кожен заробляє близько $34</b>\n\nБарабанщик розповів про фінансовий тиск на колектив: гурт приносить більше грошей, ніж будь-коли, але майже весь дохід іде на покриття витрат, аби просто триматися на плаву\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/tesseract-jay-postones-music-industry\">Metal Hammer (Louder)</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/tesseract-jay-postones-music-industry",
+    "orig": "TesseracT’s Jay Postones close to giving up: “We’ll each make about $34 per show”"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9900,9 +9899,9 @@
    1797577437.221913
   ],
   "music|Metal Hammer (Louder)|https://www.loudersound.com/feeds/all": [
-   1798176867.6386352,
    1798237992.84698,
-   1798257814.2402782
+   1798257814.2402782,
+   1798280286.9801612
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1797834751.4772234
@@ -10422,6 +10421,7 @@
   "3ab2460565d2f5c0": 1797645661.8131177,
   "3ab3491bf99ffacf": 1797935211.944268,
   "3af14879fe9c3cb4": 1797978941.9597018,
+  "3b0704d580d56e35": 1798280286.9801073,
   "3b4cf0201c7c8d82": 1797640967.0617568,
   "3b7283e9f4182803": 1797572196.9211106,
   "3b7bfeb98ea6cdb1": 1798216257.1774344,
@@ -13169,7 +13169,7 @@
    "Insider Gaming": 14,
    "Kerrang!": 3,
    "Lambgoat": 14,
-   "Metal Hammer (Louder)": 22,
+   "Metal Hammer (Louder)": 23,
    "Metal Injection": 1,
    "Mezha": 37,
    "Neformat": 10,
@@ -13187,7 +13187,7 @@
   },
   "translators": {
    "DeepL": 44,
-   "gemini-flash-latest": 28,
+   "gemini-flash-latest": 29,
    "gemini-flash-lite-latest": 190,
    "gemma-4-26b-a4b-it": 84,
    "gemma-4-31b-it": 131
@@ -14370,21 +14370,6 @@
    "Edgefield",
    1797163274.4487302
   ],
-  "q:emblem": [
-   0,
-   "",
-   1798106856.6879385
-  ],
-  "q:emblem fortune": [
-   0,
-   "",
-   1798106856.1965356
-  ],
-  "q:emblem fortune's weave": [
-   0,
-   "",
-   1798106855.7466197
-  ],
   "q:ence": [
    0,
    "",
@@ -14530,21 +14515,6 @@
    "Find Out",
    1797638491.3780851
   ],
-  "q:fire emblem": [
-   0,
-   "",
-   1798106855.1881433
-  ],
-  "q:fire emblem fortune": [
-   0,
-   "",
-   1798106854.6735592
-  ],
-  "q:fire emblem fortune's weave": [
-   0,
-   "",
-   1798106854.155071
-  ],
   "q:firefight": [
    500190,
    "Firefight",
@@ -14564,11 +14534,6 @@
    0,
    "",
    1798108701.022004
-  ],
-  "q:fortune's weave": [
-   0,
-   "",
-   1798106857.1548147
   ],
   "q:forza horizon 6": [
    2483190,
@@ -16025,11 +15990,6 @@
    "",
    1798115484.4352605
   ],
-  "q:weave": [
-   0,
-   "",
-   1798106857.6751487
-  ],
   "q:whiskerwood": [
    2489330,
    "Whiskerwood",
@@ -16835,6 +16795,10 @@
   [
    1798279766.8724189,
    "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest"
+  ],
+  [
+   1798280286.9801095,
+   "TesseracT’s Jay Postones close to giving up: “We’ll each make about $34 per show”"
   ]
  ],
  "titles_uk": [
@@ -17493,6 +17457,10 @@
   [
    1798279766.8724194,
    "Редакція Eurogamer згадує свої улюблені ігрові моменти року"
+  ],
+  [
+   1798280286.9801102,
+   "Джей Постоунз із TesseracT готовий опустити руки: за концерт кожен заробляє близько $34"
   ]
  ],
  "ukrainian": {
