@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798297308.19704
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798295475.909587
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-25",
  "freebies": {
   "last_check": 1798295667.9585454,
@@ -67,14 +54,13 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-26 15:07 UTC",
+  "at": "2026-12-26 15:34 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -8929,7 +8915,6 @@
    "Variety",
    {
     "also": [],
-    "caption": "🎬 <b>Саванна Гатрі поділилася щемливим дописом у Святвечір на згадку про маму</b>\n\nУ своєму Instagram Саванна Гатрі опублікувала спогад про маму Ненсі, зазначивши, що в їхніх серцях залишилася порожнеча, яка ніколи не заповниться\n\n🔗 <a href=\"https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/\">Variety</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
     "orig": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’"
@@ -9779,6 +9764,20 @@
     "link": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
     "orig": "Remember when copy protection was fun?"
    }
+  ],
+  [
+   1798299251.2741637,
+   9902,
+   "🎮",
+   "Новий мод на Path Tracing для Final Fantasy 7 Rebirth виглядає неймовірно",
+   "Digital Foundry",
+   {
+    "also": [],
+    "caption": "🎮 <b>Новий мод на Path Tracing для <a href=\"https://store.steampowered.com/app/2909400/\">Final Fantasy 7 Rebirth</a> виглядає неймовірно</b>\n🕹 <a href=\"https://store.steampowered.com/app/2909400/\">FINAL FANTASY VII REBIRTH</a> — 254,00₴ (−85%)\n\nЦе тривожний сигнал для Square Enix? Final Fantasy 7 Rebirth — визнана гра легендарної серії, проте через застарілу базу Unreal Engine 4 та певні технічні рішення якість освітлення не відповідає загальному візуальному рівню гри.\n\n🔗 <a href=\"https://www.digitalfoundry.net/features/final-fantasy-7-rebirths-new-path-tracing-mod-is-incredible\">Digital Foundry</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.digitalfoundry.net/features/final-fantasy-7-rebirths-new-path-tracing-mod-is-incredible",
+    "orig": "Feature: Final Fantasy 7 Rebirth's New Path Tracing Mod Is Incredible"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9819,7 +9818,8 @@
   ],
   "games|Digital Foundry|https://www.digitalfoundry.net/feed": [
    1798214604.0085618,
-   1798291977.9788847
+   1798291977.9788847,
+   1798299251.2744162
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
    1798279766.8724625
@@ -10116,6 +10116,7 @@
   "0c582814777058a3": 1797896237.4458416,
   "0c8f0751aa92aefc": 1797365044.1836333,
   "0c9c960ec335c453": 1797287481.5504677,
+  "0cbb6100f8b9a955": 1798299057.3437586,
   "0cc325a18f5eb683": 1797235276.5954947,
   "0cc539269072ce5a": 1798169532.561738,
   "0ce08155d201b802": 1797336232.6016312,
@@ -11994,10 +11995,12 @@
   "fe517e5430fda057": 1797528658.3613665,
   "fe69f91bbd8d9c02": 1797883262.9654121,
   "fe6af76317f98ee6": 1798246879.5721781,
+  "fefba13cd2e40c09": 1798299057.3437586,
   "ff0778a30586a19a": 1797741218.6479967,
   "ff28390061434e86": 1798144264.0604157,
   "ff6255440399efa7": 1797226443.0179548,
   "ff63c7d37f72bdf2": 1797323482.508524,
+  "ff66b92b4b98efa0": 1798299251.274372,
   "ff7c6d149c1754c1": 1797235331.1088555,
   "ff9ce7dc8d773923": 1798153625.1480107,
   "ffa9800d5ce45672": 1798282858.0396233
@@ -13217,7 +13220,7 @@
    "Metal Hammer (Louder)": 5,
    "Mezha": 1,
    "PC Gamer": 7,
-   "Polygon": 45,
+   "Polygon": 47,
    "Stereogum": 1,
    "The Decoder": 3,
    "VGC": 1,
@@ -13232,7 +13235,7 @@
    "DOU Gamedev": 6,
    "Deadline": 65,
    "Decibel": 2,
-   "Digital Foundry": 3,
+   "Digital Foundry": 4,
    "Distorted Sound": 5,
    "Eurogamer": 13,
    "GameSpot": 1,
@@ -13266,7 +13269,7 @@
    "DeepL": 45,
    "gemini-flash-latest": 31,
    "gemini-flash-lite-latest": 200,
-   "gemma-4-26b-a4b-it": 91,
+   "gemma-4-26b-a4b-it": 92,
    "gemma-4-31b-it": 131
   },
   "week": "2026-W52"
@@ -14487,6 +14490,26 @@
    "Far Cry®",
    1796911289.9029868
   ],
+  "q:feature final": [
+   0,
+   "",
+   1798299078.8078735
+  ],
+  "q:feature final fantasy": [
+   0,
+   "",
+   1798299078.2497938
+  ],
+  "q:feature final fantasy 7": [
+   0,
+   "",
+   1798299077.7391598
+  ],
+  "q:feature final fantasy 7 rebirth": [
+   0,
+   "",
+   1798299077.1742043
+  ],
   "q:feature the john": [
    0,
    "",
@@ -14506,6 +14529,21 @@
    1173770,
    "FINAL FANTASY",
    1796281281.0820277
+  ],
+  "q:final fantasy 7 rebirth": [
+   2909400,
+   "FINAL FANTASY VII REBIRTH",
+   1798299080.6598947
+  ],
+  "q:final fantasy 7 rebirth's new": [
+   0,
+   "",
+   1798299080.0586545
+  ],
+  "q:final fantasy 7 rebirth's new path": [
+   0,
+   "",
+   1798299079.4994843
   ],
   "q:final fantasy 7 revelation": [
    4354570,
@@ -15241,6 +15279,31 @@
    0,
    "",
    1798194684.1475604
+  ],
+  "q:new path": [
+   0,
+   "",
+   1798299083.3369713
+  ],
+  "q:new path tracing": [
+   0,
+   "",
+   1798299082.752921
+  ],
+  "q:new path tracing mod": [
+   0,
+   "",
+   1798299082.2456238
+  ],
+  "q:new path tracing mod is": [
+   0,
+   "",
+   1798299081.7428443
+  ],
+  "q:new path tracing mod is incredible": [
+   0,
+   "",
+   1798299081.2302847
   ],
   "q:night and day": [
    1292440,
@@ -16135,7 +16198,7 @@
    "apple",
    "fpv-дрони",
    "iphone 18",
-   "microsoft",
+   "spacex",
    "starlink",
    "the angry birds movie 3",
    "twitter",
@@ -16154,14 +16217,15 @@
    "нрк",
    "оборонка",
    "огляди",
-   "операційні системи",
    "росія",
    "смартфони",
    "софт",
    "соціальні мережі",
    "статті",
    "стрілецька зброя",
+   "супутниковий зв'язок",
    "супутниковий інтернет",
+   "технології",
    "туреччина",
    "фільми",
    "ігри",
@@ -16177,10 +16241,6 @@
   1798295658.7374644
  ],
  "titles": [
-  [
-   1798126288.2459385,
-   "Google хоче, щоб процесори працювали як відеокарти: що відомо про новий драйвер VROOOM"
-  ],
   [
    1798128098.1546667,
    "Сем Альтман з OpenAI закликає американський уряд створити комісію, що контролюватиме ШІ"
@@ -16852,13 +16912,13 @@
   [
    1798297622.1892388,
    "Remember when copy protection was fun?"
+  ],
+  [
+   1798299251.2743733,
+   "Feature: Final Fantasy 7 Rebirth's New Path Tracing Mod Is Incredible"
   ]
  ],
  "titles_uk": [
-  [
-   1798126288.2459395,
-   "Google хоче, щоб процесори працювали як відеокарти: що відомо про новий драйвер VROOOM"
-  ],
   [
    1798128098.1546676,
    "Сем Альтман з OpenAI закликає американський уряд створити комісію, що контролюватиме ШІ"
@@ -17530,6 +17590,10 @@
   [
    1798297622.1892395,
    "Пам'ятаєте часи, коли захист від копіювання був цікавим"
+  ],
+  [
+   1798299251.2743742,
+   "Новий мод на Path Tracing для Final Fantasy 7 Rebirth виглядає неймовірно"
   ]
  ],
  "ukrainian": {
@@ -20132,7 +20196,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798295667.8501542,
+  "last_check": 1798299260.1337583,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
