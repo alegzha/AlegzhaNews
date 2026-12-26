@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798322452.121167
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798322429.4680774
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-26",
  "freebies": {
   "last_check": 1798318894.5542512,
@@ -68,31 +55,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-26 22:05 UTC",
+  "at": "2026-12-26 22:35 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1,
-   "gemini-flash-lite-latest": 3
+   "gemini-flash-lite-latest": 2,
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797633238.7863219,
-   9177,
-   "🎬",
-   "Семюел Л. Джексон обурений відсутністю Ніка Ф'юрі у фільмі Avengers: Doomsday",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2351150/samuel-l-jackson-nick-fury-avengers-doomsday-absence/",
-    "orig": "Samuel L. Jackson Isn't Happy About Nick Fury's Avengers: Doomsday Absence"
-   }
-  ],
   [
    1797633383.1240165,
    9178,
@@ -8779,7 +8753,6 @@
    "PlayUA",
    {
     "also": [],
-    "caption": "🎮 <b>NAVI представили оновлений склад із League of Legends на сезон 2027 року</b>\n\nУкраїнський кіберспортивний клуб NAVI здійснив три заміни у складі з League of Legends напередодні початку нового сезону LEC. До команди приєдналися південнокорейці Кім «Zest» Тон Мін і Кім «Karis» Хон Джо, а також іспанець Давід «Supa» Мартінес Гарсія. Свої місця в основному складі зберегли Rhilech та Parus.\n\n🔗 <a href=\"https://playua.net/navi-predstavyly-onovlenyj-sklad-iz-league-of-legends-na-sezon-2027-roku/\">PlayUA</a> · #ігри",
     "kind": "photo",
     "link": "https://playua.net/navi-predstavyly-onovlenyj-sklad-iz-league-of-legends-na-sezon-2027-roku/",
     "orig": "NAVI представили оновлений склад із League of Legends на сезон 2027 року"
@@ -8793,7 +8766,6 @@
    "Lambgoat",
    {
     "also": [],
-    "caption": "🤘 <b>Вінні Вінсент підтвердив ціну свого альбому в $2 мільйони</b>\n\nЕксгітарист KISS Вінні Вінсент спростував чутки про зниження ціни сольного альбому Guitarmageddon до $250. Він наголосив, що вартість платівки незмінна і призначена лише для колекціонерів та фінансових груп, а $250 коштують зовсім інші демозаписи 1989 року.\n\n🔗 <a href=\"https://lambgoat.com/news/56489/vinnie-vincent-former-kiss-guitarist/\">Lambgoat</a> · #музика #KISS #VinnieVincent",
     "kind": "photo",
     "link": "https://lambgoat.com/news/56489/vinnie-vincent-former-kiss-guitarist/",
     "orig": "Former KISS guitarist Vinnie Vincent doubles down on $2 million album price"
@@ -8807,7 +8779,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Фантастичний блокбастер The Fifth Element зникає з безплатного стрімінгу</b>\n\nКультова стрічка Люка Бессона The Fifth Element залишає стрімінговий сервіс Tubi. Останнім днем для перегляду фільму з рекламою стане 31 грудня. Це вже другий вихід картини зі стрімінгів цього року після видалення з Netflix у жовтні.\n\n🔗 <a href=\"https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/\">Polygon</a> · #ігри #TheFifthElement",
     "kind": "photo",
     "link": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
     "orig": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming"
@@ -9624,6 +9595,48 @@
     "link": "https://mezha.ua/news/u-yaponiji-anonsuvali-kompaktnu-ai-model-llm-jp-4-2-8b-rozmirom-5-5-gb-318618/",
     "orig": "В Японії представили безкоштовну локальну ШІ-модель з 8,6 млрд параметрами, яка займає лише 5,5 ГБ"
    }
+  ],
+  [
+   1798324363.2794435,
+   9914,
+   "🎮",
+   "Стали відомі кількість місій та тривалість сюжету GTA 6",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Стали відомі кількість місій та тривалість сюжету GTA 6</b>\n\nСюжетна кампанія Grand Theft Auto 6 складається з п&#x27;яти розділів і містить 93 основні місії. Проходження головної історії займе близько 50 годин, проте повне дослідження світу Leonida та виконання всіх додаткових активностей потребуватиме значно більше часу.\n\n🔗 <a href=\"https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained/\">Insider Gaming</a> · #ігри #GTA6 #Rockstar",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained/",
+    "orig": "Every Chapter & Story Mission In GTA 6—Game Length, Explained"
+   }
+  ],
+  [
+   1798324366.8154619,
+   9915,
+   "🎬",
+   "Дені Вільнев розповів про прихований відсилок до The Godfather у Dune: Part Three",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Дені Вільнев розповів про прихований відсилок до The Godfather у Dune: Part Three</b>\n\nРежисер Дені Вільнев зізнався, що на створення фільмів «Dune» сильно вплинула трилогія The Godfather. Зокрема, сцена на початку «Dune: Part Three», де Пол розмовляє біля каміна з леді Джессіка, є прямою відсилкою на аналогічний епізод із The Godfather Part II за участю Майкла та його матері.\n\n🔗 <a href=\"https://www.slashfilm.com/2353955/dune-part-three-godfather-homage-director-denis-villeneuve/\">/Film</a> · #кіно_і_серіали #Dune #TheGodfather",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2353955/dune-part-three-godfather-homage-director-denis-villeneuve/",
+    "orig": "Dune: Part Three's Secret Godfather Homage Explained By Director Denis Villeneuve"
+   }
+  ],
+  [
+   1798324505.2615113,
+   9916,
+   "🤘",
+   "Закк Вайлд виконав гімн США на різдвяному матчі NFL",
+   "Metal Hammer (Louder)",
+   {
+    "also": [],
+    "caption": "🤘 <b>Закк Вайлд виконав гімн США на різдвяному матчі NFL</b>\n\nГітарист Black Label Society, Ozzy Osbourne та Pantera зіграв національний гімн США на матчі LA Rams проти Seattle Seahawks\n\n🔗 <a href=\"https://www.loudersound.com/bands-artists/watch-zakk-wylde-perform-us-national-anthem-the-star-spangled-banner-at-christmas-day-nfl-game-in-seattle\">Metal Hammer (Louder)</a> · #музика",
+    "kind": "photo",
+    "link": "https://www.loudersound.com/bands-artists/watch-zakk-wylde-perform-us-national-anthem-the-star-spangled-banner-at-christmas-day-nfl-game-in-seattle",
+    "orig": "Watch Zakk Wylde perform US national anthem at Christmas Day NFL game"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9688,10 +9701,10 @@
    1798273886.830961
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
-   1798236309.4634411,
    1798268597.264608,
    1798288412.2699258,
-   1798301206.1625345
+   1798301206.1625345,
+   1798324363.2796974
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1798304479.2699614
@@ -9726,12 +9739,12 @@
    1798302896.8050714
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1798218221.421719,
    1798238161.1334257,
    1798239698.1916173,
    1798245145.7954557,
    1798246940.030556,
-   1798290290.1159048
+   1798290290.1159048,
+   1798324366.8157136
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1798063511.0729077
@@ -9804,11 +9817,11 @@
    1797577437.221913
   ],
   "music|Metal Hammer (Louder)|https://www.loudersound.com/feeds/all": [
-   1798237992.84698,
    1798257814.2402782,
    1798280286.9801612,
    1798295537.9575064,
-   1798322715.0794091
+   1798322715.0794091,
+   1798324505.2617702
   ],
   "music|Metal Injection|https://metalinjection.net/feed": [
    1797834751.4772234
@@ -10212,6 +10225,7 @@
   "2cb89a14b5895f69": 1797480180.0978608,
   "2cca6725d8d88ace": 1797406253.9025729,
   "2d09b223ae4834c1": 1797442259.8693404,
+  "2d25942fef3f7c40": 1798324505.2617283,
   "2d73e53217080226": 1798000366.1142504,
   "2df8df67d9e5642c": 1797427900.9340515,
   "2e0158f9858cb00f": 1797678090.3140757,
@@ -10798,6 +10812,7 @@
   "7ab054b4996babcd": 1798317059.6986005,
   "7ab23505dcc78be0": 1797991257.7717745,
   "7aba2ed7583474e1": 1797728455.6577852,
+  "7ad883e0aa5b88eb": 1798324366.8156712,
   "7ae08e556eb838a1": 1797615059.874876,
   "7af23a4a7268cf9c": 1797577437.2218692,
   "7af82587df1b1015": 1797291207.0928266,
@@ -11230,7 +11245,6 @@
   "adfd863054666055": 1797957063.7549183,
   "ae2a413defb3b951": 1797589935.8047342,
   "ae5a4e095788b650": 1798256235.0035481,
-  "ae8666c1a2a6307e": 1797114846.3343925,
   "ae86bf1f98f6140d": 1797715877.742205,
   "ae97bf6022e77f79": 1797611460.284706,
   "aeb7a3dc673784bb": 1797706883.21479,
@@ -11426,6 +11440,7 @@
   "c6a3f680206660d7": 1798081290.7505164,
   "c6b95fc145df589a": 1797442280.9686542,
   "c6e69fca27523566": 1797265858.4090319,
+  "c6f2974367ff98cc": 1798324363.279653,
   "c71b62238449c818": 1797211862.2592676,
   "c74c0812372c8dfd": 1797937459.2827713,
   "c7845f7530697147": 1798228856.8970664,
@@ -12283,7 +12298,7 @@
   ],
   "artists_checked": 1798311710.3677232,
   "blocked_until": 1798310973.981902,
-  "cursor": 268,
+  "cursor": 278,
   "digest_week": "2026-W52",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13058,7 +13073,7 @@
    "Variety": 10
   },
   "sources": {
-   "/Film": 23,
+   "/Film": 24,
    "AIN.ua": 2,
    "Blabbermouth": 18,
    "Bloomberg": 26,
@@ -13076,10 +13091,10 @@
    "IGN": 10,
    "ITC.ua": 47,
    "IndieWire": 17,
-   "Insider Gaming": 16,
+   "Insider Gaming": 17,
    "Kerrang!": 3,
    "Lambgoat": 14,
-   "Metal Hammer (Louder)": 25,
+   "Metal Hammer (Louder)": 26,
    "Metal Injection": 1,
    "Mezha": 39,
    "Neformat": 10,
@@ -13099,9 +13114,9 @@
   "translators": {
    "DeepL": 46,
    "gemini-flash-latest": 32,
-   "gemini-flash-lite-latest": 208,
+   "gemini-flash-lite-latest": 210,
    "gemma-4-26b-a4b-it": 94,
-   "gemma-4-31b-it": 131
+   "gemma-4-31b-it": 132
   },
   "week": "2026-W52"
  },
@@ -13911,6 +13926,21 @@
    "",
    1798158790.2720711
   ],
+  "q:chapter story": [
+   0,
+   "",
+   1798324287.3916197
+  ],
+  "q:chapter story mission": [
+   0,
+   "",
+   1798324286.934883
+  ],
+  "q:chapter story mission in gta": [
+   0,
+   "",
+   1798324286.4825256
+  ],
   "q:christmas cracker": [
    0,
    "",
@@ -14251,6 +14281,21 @@
    "EVE Online",
    1797166883.5623934
   ],
+  "q:every chapter": [
+   0,
+   "",
+   1798324285.9629297
+  ],
+  "q:every chapter story": [
+   0,
+   "",
+   1798324285.490733
+  ],
+  "q:every chapter story mission": [
+   0,
+   "",
+   1798324285.0162232
+  ],
   "q:every escape": [
    0,
    "",
@@ -14590,6 +14635,11 @@
    3387410,
    "Griffin 「グリフォン」",
    1797850215.3479164
+  ],
+  "q:gta 6": [
+   0,
+   "",
+   1798324290.3326683
   ],
   "q:guild wars 3": [
    4743930,
@@ -15115,6 +15165,16 @@
    1672970,
    "Minecraft Dungeons",
    1797694448.318926
+  ],
+  "q:mission in gta": [
+   0,
+   "",
+   1798324289.8610752
+  ],
+  "q:mission in gta 6": [
+   0,
+   "",
+   1798324289.4163036
   ],
   "q:modifier": [
    0,
@@ -15836,6 +15896,21 @@
    "Steam Machine",
    1798295540.043555
   ],
+  "q:story mission": [
+   0,
+   "",
+   1798324288.8946657
+  ],
+  "q:story mission in gta": [
+   0,
+   "",
+   1798324288.3232613
+  ],
+  "q:story mission in gta 6": [
+   0,
+   "",
+   1798324287.8706424
+  ],
   "q:stranger than heaven": [
    4260840,
    "STRANGER THAN HEAVEN",
@@ -16228,7 +16303,6 @@
   ]
  },
  "telegraph": [
-  1798236269.1761465,
   1798245145.481162,
   1798254193.2023573,
   1798295537.186634,
@@ -16236,26 +16310,6 @@
   1798322714.3434873
  ],
  "titles": [
-  [
-   1798149931.1773174,
-   "Why Dream Theater feared they’d missed the boat to the big time"
-  ],
-  [
-   1798149933.9622774,
-   "світанок блакитний випустив різдвяну пісню"
-  ],
-  [
-   1798151655.4717915,
-   "RUSH's ALEX LIFESON Reflects On 'Fifty Something' Tour, Health Recovery And Revamped Lineup: 'I'm The Luckiest Boy In Puppetland'"
-  ],
-  [
-   1798151702.705387,
-   "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes"
-  ],
-  [
-   1798151706.4117854,
-   "Wiseword.Nidaros випускає одинадцятий альбом"
-  ],
   [
    1798153414.7802887,
    "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time"
@@ -16899,29 +16953,21 @@
   [
    1798322717.347753,
    "В Японії представили безкоштовну локальну ШІ-модель з 8,6 млрд параметрами, яка займає лише 5,5 ГБ"
+  ],
+  [
+   1798324363.2796545,
+   "Every Chapter & Story Mission In GTA 6—Game Length, Explained"
+  ],
+  [
+   1798324366.815673,
+   "Dune: Part Three's Secret Godfather Homage Explained By Director Denis Villeneuve"
+  ],
+  [
+   1798324505.2617297,
+   "Watch Zakk Wylde perform US national anthem at Christmas Day NFL game"
   ]
  ],
  "titles_uk": [
-  [
-   1798149931.177318,
-   "Джон Петруччі згадав, чому Dream Theater боялися, що пропустили свій шанс на успіх"
-  ],
-  [
-   1798149933.9622781,
-   "світанок блакитний випустив різдвяну пісню"
-  ],
-  [
-   1798151655.4717925,
-   "Алекс Лайфсон із RUSH розповів про тур Fifty Something, одужання та оновлений склад гурту"
-  ],
-  [
-   1798151702.7053878,
-   "Фракція Karui у Path of Exile 2 готує «зброю масового зараження» на суботу"
-  ],
-  [
-   1798151706.411786,
-   "Wiseword.Nidaros випускає одинадцятий альбом"
-  ],
   [
    1798153414.7802896,
    "Emily in Paris завершилася: як серіал став гімном сучасного капіталізму"
@@ -17565,6 +17611,18 @@
   [
    1798322717.3477535,
    "В Японії представили безкоштовну локальну ШІ-модель з 8,6 млрд параметрами, яка займає лише 5,5 ГБ"
+  ],
+  [
+   1798324363.2796557,
+   "Стали відомі кількість місій та тривалість сюжету GTA 6"
+  ],
+  [
+   1798324366.8156738,
+   "Дені Вільнев розповів про прихований відсилок до The Godfather у Dune: Part Three"
+  ],
+  [
+   1798324505.2617302,
+   "Закк Вайлд виконав гімн США на різдвяному матчі NFL"
   ]
  ],
  "ukrainian": {
