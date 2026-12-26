@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Distorted Sound» не працює",
+   "sent": 0,
+   "since": 1798277493.8491683
+  }
+ },
  "daily_digest_date": "2026-12-25",
  "freebies": {
   "last_check": 1798273888.438529,
@@ -54,44 +61,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-26 09:06 UTC",
+  "at": "2026-12-26 09:34 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-31b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797586327.4121037,
-   9126,
-   "🎮",
-   "ArenaNet показала четверту ігрову расу Guild Wars 3 — Vahti",
-   "Eurogamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-    "orig": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series"
-   }
-  ],
-  [
-   1797586369.2814505,
-   9127,
-   "🎮",
-   "The Game Awards 2026 зібрала 205 мільйонів переглядів",
-   "GamesIndustry.biz",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
-    "orig": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures"
-   }
-  ],
   [
    1797588085.1960201,
    9128,
@@ -8842,7 +8822,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Сцена з дзеркалом у Harry Potter: The Sorcerer&#x27;s Stone як еталон емоційності перед ребутом від HBO</b>\n\nСцена з дзеркалом у фільмі Harry Potter: The Sorcerer&#x27;s Stone вважається одним із найсильніших моментів франшизи. Режисер Кріс Колумбус спростив книжкову версію, щоб зосередити увагу лише на батьках Гаррі, що підкреслило його самотність. Це створює високу планку для майбутнього перезапуску від HBO.\n\n🔗 <a href=\"https://www.polygon.com/hbo-harry-potter-reboot-already-has-an-impossible-christmas-scene-to-beat/\">Polygon</a> · #ігри #HarryPotter #HBO",
     "kind": "photo",
     "link": "https://www.polygon.com/hbo-harry-potter-reboot-already-has-an-impossible-christmas-scene-to-beat/",
     "orig": "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped"
@@ -8856,7 +8835,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>T3 Code: зручний спосіб керувати Claude Code та Codex з будь-якого пристрою</b>\n\nЦе open-source платформа для керування ШІ-агентами, що працюють на вашому пристрої. Вона надає єдиний швидкий інтерфейс: можна розпочати потік завдань за комп&#x27;ютером, а підтвердити наступний крок уже з телефона. Доступно для iOS, Android та Web.\n\n🔗 <a href=\"https://github.com/pingdotgg/t3code\">GitHub Trending</a> · #софт",
     "kind": "photo",
     "link": "https://github.com/pingdotgg/t3code",
     "orig": "pingdotgg/t3code"
@@ -9702,6 +9680,34 @@
     "link": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
     "orig": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’"
    }
+  ],
+  [
+   1798277644.3997314,
+   9875,
+   "🤖",
+   "Дослідники перевірили, чи зможуть ШІ-агенти клонувати open-source софт без вихідного коду",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Дослідники перевірили, чи зможуть ШІ-агенти клонувати open-source софт без вихідного коду</b>\n\nУ рамках ProgramBench Pro 11 моделей ШІ мали вісім годин, щоб відтворити 37 open-source застосунків, як-от Audacity. Claude Sonnet 5.5 впорався з 69% завдань (середня ціна — $580 за застосунок), а GPT-6.1 Sol показав схожий результат лише за $38. Поки що клони припускаються помилок у деталях, але в майбутньому можуть замінити дорогі підписки на ПЗ\n\n🔗 <a href=\"https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "orig": "Researchers test AI agents on cloning popular open-source software without source code"
+   }
+  ],
+  [
+   1798277653.1702092,
+   9876,
+   "🎮",
+   "Supercell роздасть Brawl Pass Plus усім гравцям Brawl Stars за виконання святкового випробування",
+   "PlayUA",
+   {
+    "also": [],
+    "caption": "🎮 <b>Supercell роздасть Brawl Pass Plus усім гравцям Brawl Stars за виконання святкового випробування</b>\n\nКомпанія Supercell оголосила про запуск спільного випробування у межах святкової події Brawlidays 2026 у Brawl Stars. Якщо спільнота здобуде загалом 16 мільйонів перемог, усі гравці безкоштовно отримають преміальну бойову перепустку Brawl Pass Plus. За словами розробників, це найбільша безкоштовна винагорода в історії гри.\n\n🔗 <a href=\"https://playua.net/gravczi-brawl-stars-mozhut-bezkoshtovno-otrymaty-brawl-pass-plus-u-mezhah-svyatkovoyi-podiyi/\">PlayUA</a> · #ігри",
+    "kind": "photo",
+    "link": "https://playua.net/gravczi-brawl-stars-mozhut-bezkoshtovno-otrymaty-brawl-pass-plus-u-mezhah-svyatkovoyi-podiyi/",
+    "orig": "Supercell роздасть Brawl Pass Plus усім гравцям Brawl Stars за виконання святкового випробування"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9729,10 +9735,9 @@
    1798191084.0206175
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1798188026.5845249,
-   1798191219.5700805,
    1798194923.3901477,
-   1798219951.4647326
+   1798219951.4647326,
+   1798277644.4000027
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -9788,10 +9793,10 @@
    1798259494.3833642
   ],
   "games|PlayUA|https://playua.net/feed/": [
-   1798171293.838265,
    1798194927.9224515,
    1798239678.733418,
-   1798247873.1572278
+   1798247873.1572278,
+   1798277653.1704552
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
    1798205637.1523087,
@@ -10119,7 +10124,6 @@
   "167ec1eb35a6ad1b": 1797368634.9328904,
   "16a1b22576b49698": 1797355867.7189624,
   "16d99ca209b59f3c": 1797528658.3613665,
-  "16e4b3caf132e04b": 1797067925.1250865,
   "1722d168d0df73ee": 1797809537.6649451,
   "173026c6226677b5": 1798045304.2621195,
   "173caa84916ba1bb": 1797953552.616655,
@@ -10375,6 +10379,7 @@
   "3685a2e2dccfcc74": 1797075107.9961777,
   "36963d006f2c0ee9": 1797096757.2109675,
   "369731e9ece2dde6": 1797431555.8073723,
+  "36b9d8d96e7a4e51": 1798277653.1704226,
   "36bbb3531ec0b4ec": 1797410028.777943,
   "36df934ccda7cde9": 1797238878.5982163,
   "370cd344ce3e1546": 1797892357.6657097,
@@ -10494,7 +10499,6 @@
   "472333b8c345aecb": 1797535860.0579023,
   "473e08cb4a78f71a": 1797894128.4678397,
   "4747a804fd458486": 1798196657.132951,
-  "474b11fdaee99bab": 1797067866.8188653,
   "475fc6cfaddbe2b5": 1797287453.0951266,
   "477361028624db29": 1797649289.3279827,
   "4777bae5ea9b20e7": 1797467538.664805,
@@ -10968,6 +10972,7 @@
   "8627d18ae4dd7a7e": 1797787880.5966325,
   "8652cd6a606a25e5": 1797418861.5854106,
   "865f23044dc77464": 1797980705.183507,
+  "8684381252e60ae5": 1798277644.3999646,
   "86adb09602db0614": 1798079645.1310365,
   "86c8eb5cecde76ee": 1797940860.0035474,
   "86cbdac3a223a05e": 1797876120.6942742,
@@ -11459,6 +11464,7 @@
   "c06510ca97f4ed87": 1797598701.5241518,
   "c09e705fce99449b": 1798088485.588909,
   "c0b49c8204ae02f4": 1797545022.9077282,
+  "c0b7b25854d02333": 1798277454.77514,
   "c113320623643a54": 1797352379.0770683,
   "c140b0eb369c2187": 1797078662.2869072,
   "c1609649a98cd562": 1797982437.8809814,
@@ -11741,6 +11747,7 @@
   "e77a3ed1323fb389": 1797203039.9184299,
   "e7bfa757a11dfb9c": 1797721490.4417534,
   "e7e05a3902f2b331": 1797606061.8095613,
+  "e8277e2be1ee0caf": 1798277454.77514,
   "e83a27f22b3371d9": 1797825709.872749,
   "e89429a8a69ff782": 1797789696.7141755,
   "e8b264e96b65d2be": 1797244278.519875,
@@ -13116,7 +13123,7 @@
    "Халява": 9
   },
   "filtered": {
-   "/Film": 13,
+   "/Film": 14,
    "AIN.ua": 1,
    "Blabbermouth": 2,
    "Bloomberg": 14,
@@ -13126,7 +13133,7 @@
    "Loudwire": 3,
    "Metal Hammer (Louder)": 5,
    "PC Gamer": 6,
-   "Polygon": 42,
+   "Polygon": 43,
    "Stereogum": 1,
    "The Decoder": 3,
    "VGC": 1,
@@ -13160,12 +13167,12 @@
    "Neformat": 10,
    "PC Gamer": 18,
    "Pitchfork": 3,
-   "PlayUA": 10,
+   "PlayUA": 11,
    "Polygon": 31,
    "Product Hunt": 4,
    "Rock Paper Shotgun": 5,
    "Stereogum": 5,
-   "The Decoder": 16,
+   "The Decoder": 17,
    "ThePRP": 5,
    "VGC": 7,
    "Variety": 32
@@ -13175,7 +13182,7 @@
    "gemini-flash-latest": 28,
    "gemini-flash-lite-latest": 189,
    "gemma-4-26b-a4b-it": 84,
-   "gemma-4-31b-it": 130
+   "gemma-4-31b-it": 131
   },
   "week": "2026-W52"
  },
@@ -13905,6 +13912,31 @@
    "Bosorka",
    1798095734.214061
   ],
+  "q:brawl": [
+   0,
+   "",
+   1798277651.3216674
+  ],
+  "q:brawl pass": [
+   0,
+   "",
+   1798277650.7450585
+  ],
+  "q:brawl pass plus": [
+   0,
+   "",
+   1798277650.1892383
+  ],
+  "q:brawl pass plus brawl": [
+   0,
+   "",
+   1798277649.6491983
+  ],
+  "q:brawl pass plus brawl stars": [
+   0,
+   "",
+   1798277649.1364439
+  ],
   "q:brotato": [
    1942280,
    "Brotato",
@@ -13934,21 +13966,6 @@
    0,
    "",
    1798250484.0839458
-  ],
-  "q:builds to try before": [
-   0,
-   "",
-   1798102925.8253117
-  ],
-  "q:builds to try before league": [
-   0,
-   "",
-   1798102925.2800121
-  ],
-  "q:builds to try before league classic": [
-   0,
-   "",
-   1798102924.7700799
   ],
   "q:call of duty modern warfare": [
    2000950,
@@ -14574,26 +14591,6 @@
    0,
    "",
    1798268590.5433125
-  ],
-  "q:fun off meta": [
-   0,
-   "",
-   1798102921.6928592
-  ],
-  "q:fun off meta builds": [
-   0,
-   "",
-   1798102921.1725936
-  ],
-  "q:fun off meta builds to try": [
-   0,
-   "",
-   1798102920.6868253
-  ],
-  "q:fun off meta builds to try before": [
-   0,
-   "",
-   1798102920.1522691
   ],
   "q:game of thrones": [
    208730,
@@ -15340,31 +15337,6 @@
    "Obsidian",
    1796006252.1092122
   ],
-  "q:off meta": [
-   0,
-   "",
-   1798102924.263343
-  ],
-  "q:off meta builds": [
-   0,
-   "",
-   1798102923.76221
-  ],
-  "q:off meta builds to try": [
-   0,
-   "",
-   1798102923.2703104
-  ],
-  "q:off meta builds to try before": [
-   0,
-   "",
-   1798102922.7778335
-  ],
-  "q:off meta builds to try before league": [
-   0,
-   "",
-   1798102922.2800105
-  ],
   "q:one more": [
    4869190,
    "One More",
@@ -15434,6 +15406,16 @@
    1623730,
    "Palworld",
    1797429689.9306319
+  ],
+  "q:pass plus brawl": [
+   0,
+   "",
+   1798277652.379305
+  ],
+  "q:pass plus brawl stars": [
+   0,
+   "",
+   1798277651.8601463
   ],
   "q:patch notes": [
    0,
@@ -15810,6 +15792,31 @@
    "Successor",
    1797249955.1487143
   ],
+  "q:supercell brawl": [
+   0,
+   "",
+   1798277648.55404
+  ],
+  "q:supercell brawl pass": [
+   0,
+   "",
+   1798277648.0534558
+  ],
+  "q:supercell brawl pass plus": [
+   0,
+   "",
+   1798277647.5423937
+  ],
+  "q:supercell brawl pass plus brawl": [
+   0,
+   "",
+   1798277647.0236723
+  ],
+  "q:supercell brawl pass plus brawl stars": [
+   0,
+   "",
+   1798277646.4651804
+  ],
   "q:superhero": [
    1455100,
    "SuperHero",
@@ -15899,11 +15906,6 @@
    364360,
    "Total War: WARHAMMER",
    1797514321.343216
-  ],
-  "q:ubisoft ukraine": [
-   0,
-   "",
-   1798103060.2596796
   ],
   "q:umurangi generation": [
    1223500,
@@ -16074,6 +16076,8 @@
    "безпілотники",
    "винищувач",
    "генерал черешня",
+   "зв'язок",
+   "космос",
    "кіно",
    "літак",
    "мультфільми",
@@ -16109,14 +16113,6 @@
   1798254193.2023573
  ],
  "titles": [
-  [
-   1798104685.3196373,
-   "«Яндекс Карти» приховали понад 230 військових об’єктів росії під намальованими лісами"
-  ],
-  [
-   1798104687.2560122,
-   "Звільнена зірка Marvel: «Хочу подивитися, що робить Роберт Дауні»"
-  ],
   [
    1798106484.9296951,
    "Mac за $200? Ентузіасти запустили macOS 27.2.1 на Raspberry Pi 5"
@@ -16768,17 +16764,17 @@
   [
    1798275954.1720004,
    "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’"
+  ],
+  [
+   1798277644.3999658,
+   "Researchers test AI agents on cloning popular open-source software without source code"
+  ],
+  [
+   1798277653.1704237,
+   "Supercell роздасть Brawl Pass Plus усім гравцям Brawl Stars за виконання святкового випробування"
   ]
  ],
  "titles_uk": [
-  [
-   1798104685.3196383,
-   "«Яндекс Карти» приховали понад 230 військових об’єктів росії під намальованими лісами"
-  ],
-  [
-   1798104687.2560134,
-   "Звільнена зірка Marvel: «Хочу подивитися, що робить Роберт Дауні»"
-  ],
   [
    1798106484.929696,
    "Mac за $200? Ентузіасти запустили macOS 27.2.1 на Raspberry Pi 5"
@@ -17430,6 +17426,14 @@
   [
    1798275954.1720014,
    "«Avengers: Doomsday» може підготувати ґрунт для появі Rune King Thor у «Secret Wars»"
+  ],
+  [
+   1798277644.3999665,
+   "Дослідники перевірили, чи зможуть ШІ-агенти клонувати open-source софт без вихідного коду"
+  ],
+  [
+   1798277653.1704245,
+   "Supercell роздасть Brawl Pass Plus усім гравцям Brawl Stars за виконання святкового випробування"
   ]
  ],
  "ukrainian": {
