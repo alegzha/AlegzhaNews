@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|DOU Gamedev|https://gamedev.dou.ua/feed/": {
+   "detail": "https://gamedev.dou.ua/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «DOU Gamedev» не працює",
+   "sent": 0,
+   "since": 1798326079.856666
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798326095.0293117
+  }
+ },
  "daily_digest_date": "2026-12-26",
  "freebies": {
-  "last_check": 1798318894.5542512,
+  "last_check": 1798326362.2012718,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -55,9 +68,9 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-26 22:35 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-26 23:06 UTC",
+  "gemini_error": "",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 2,
    "gemma-4-31b-it": 1
@@ -67,71 +80,6 @@
   ]
  },
  "post_log": [
-  [
-   1797633383.1240165,
-   9178,
-   "🎮",
-   "Steam заборонив стороннім івентам замінити скасований Next Fest через затримки з перевіркою білдів",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
-    "orig": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place"
-   }
-  ],
-  [
-   1797633509.307418,
-   9179,
-   "🎬",
-   "Для третього сезону Beef почали підбирати акторів",
-   "Variety",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/",
-    "orig": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin"
-   }
-  ],
-  [
-   1797634886.1871886,
-   9181,
-   "🤘",
-   "PSYCHO-FRAME приєдналися до північноамериканського туру thrown",
-   "ThePRP",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.theprp.com/2026/12/18/news/psycho-frame-added-to-thrown-guilt-trip-fromjoy-north-american-tour/",
-    "orig": "PSYCHO-FRAME Added To Thrown, Guilt Trip & Fromjoy North American Tour"
-   }
-  ],
-  [
-   1797634939.7444868,
-   9182,
-   "🎬",
-   "Семюел Л. Джексон дивується відсутності Nick Fury в Avengers: Endgame",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
-    "orig": "Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?”"
-   }
-  ],
-  [
-   1797635000.7910192,
-   9183,
-   "🎬",
-   "Стала відома причина смерті зірки Hawaii Five-0 Чі Макбрайда",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/",
-    "orig": "‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed"
-   }
-  ],
   [
    1797636690.4472353,
    9184,
@@ -8792,7 +8740,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Заборону на спалення деревини в окрузі LA та прилеглих районах продовжили до півночі</b>\n\nМожливо, вам доведеться відмовитися від романтичного каміна, який мав би стати чудовим завершенням вашого Різдва: обов’язкова заборона на спалювання дров продовжена до 23:59 сьогодні ввечері. Газета «Los Angeles Times» повідомляє, що попередження про день заборони спалювання було спочатку оголошено на грудень.\n\n🔗 <a href=\"https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704/\">Deadline</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704/",
     "orig": "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight"
@@ -8806,7 +8753,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Кіану Рівз офіційно повертається до John Wick в анімаційному приквелі</b>\n\nКіану Рівз підписав контракт на участь в анімаційному приквелі John Wick від Lionsgate. Сюжет розкриє історію «Неможливого завдання» — ночі, коли герой знищив усіх суперників, щоб звільнитися від High Table. Режисером стрічки стане Шеннон Тіндл.\n\n🔗 <a href=\"https://www.polygon.com/john-wick-animated-movie-keanu-reeves/\">Polygon</a> · #ігри #JohnWick #Lionsgate",
     "kind": "photo",
     "link": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
     "orig": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie"
@@ -8820,7 +8766,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Опубліковано список найкращих ігор для Switch 2</b>\n\nВидання Polygon склало добірку 25 найкращих ігор для консолі Switch 2. До списку увійшли проєкти різних жанрів, зокрема аркадний шутер Sektori та ремейк культової The Legend of Zelda: Ocarina of Time.\n\n🔗 <a href=\"https://www.polygon.com/best-switch-2-games-december-2026/\">Polygon</a> · #ігри #Nintendo #Zelda",
     "kind": "photo",
     "link": "https://www.polygon.com/best-switch-2-games-december-2026/",
     "orig": "The 25 Best Switch 2 Games"
@@ -9637,6 +9582,48 @@
     "link": "https://www.loudersound.com/bands-artists/watch-zakk-wylde-perform-us-national-anthem-the-star-spangled-banner-at-christmas-day-nfl-game-in-seattle",
     "orig": "Watch Zakk Wylde perform US national anthem at Christmas Day NFL game"
    }
+  ],
+  [
+   1798326192.4658093,
+   9917,
+   "🤘",
+   "Рей Галлер розповів, як METALLICA врятували SWEET SAVAGE через кавер на Killing Time",
+   "Blabbermouth",
+   {
+    "also": [],
+    "caption": "🤘 <b>Рей Галлер розповів, як METALLICA врятували SWEET SAVAGE через кавер на Killing Time</b>\n\nБасист SWEET SAVAGE Рей Галлер згадав, як METALLICA відкрили їхню пісню Killing Time завдяки касетному андеграунду. Музиканти записали трек як бісайд до синглу The Unforgiven у 1991 році, що врятувало гурт від забуття.\n\n🔗 <a href=\"https://blabbermouth.net/news/sweet-savages-ray-haller-recalls-how-metallica-discovered-killing-time-through-bootleg-demos-and-kept-belfast-pioneers-alive\">Blabbermouth</a> · #музика #Metallica #SweetSavage",
+    "kind": "photo",
+    "link": "https://blabbermouth.net/news/sweet-savages-ray-haller-recalls-how-metallica-discovered-killing-time-through-bootleg-demos-and-kept-belfast-pioneers-alive",
+    "orig": "SWEET SAVAGE's RAY HALLER Recalls How METALLICA Discovered 'Killing Time' Through Bootleg Demos And Kept Belfast Pioneers Alive"
+   }
+  ],
+  [
+   1798326286.282742,
+   9918,
+   "🎬",
+   "Чому у фільмі Avengers: Doomsday не з'явився Spider-Man Ендрю Гарфілда",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Чому у фільмі Avengers: Doomsday не з&#x27;явився Spider-Man Ендрю Гарфілда</b>\n\nРежисери Ентоні та Джо Руссо пояснили відсутність Ендрю Гарфілда у фільмі Avengers: Doomsday тим, що загибель персонажа Тобі Магвайра мала б набагато сильніший емоційний вплив на глядачів. На початку стрічки Людина-павук у виконанні Магвайра гине в битві з Росомахом, проте режисери зазначили, що загинув варіант героя з іншого всесвіту.\n\n🔗 <a href=\"https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/\">/Film</a> · #кіно_і_серіали #Marvel #SpiderMan",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/",
+    "orig": "Why Andrew Garfield's Spider-Man Wasn't In Avengers: Doomsday"
+   }
+  ],
+  [
+   1798326353.295354,
+   9919,
+   "🎬",
+   "Режисерка Айша Тайлер розповіла про «чистий жах» у сцені з походженням лісів у Yellowjackets",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Режисерка Айша Тайлер розповіла про «чистий жах» у сцені з походженням лісів у Yellowjackets</b>\n\nРежисерка Айша Тайлер розповіла про зйомки епізоду «Other Ty» 4-го сезону Yellowjackets. Сюжет включає флешбек 1808 року, що розкриває походження містичного символу та природу лісів як «петлі». Сцена завершується вбивством батька та жертвоприношенням у тій самій ямі, де пізніше команда ховала кістки.\n\n🔗 <a href=\"https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/\">Deadline</a> · #кіно_і_серіали #Yellowjackets",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
+    "orig": "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9739,28 +9726,23 @@
    1798302896.8050714
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1798238161.1334257,
-   1798239698.1916173,
    1798245145.7954557,
    1798246940.030556,
    1798290290.1159048,
-   1798324366.8157136
+   1798324366.8157136,
+   1798326286.2829564
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1798063511.0729077
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1798212899.2111602,
-   1798216770.6383984,
-   1798218225.2468839,
-   1798218581.6719985,
-   1798236416.419928,
    1798241806.4354472,
    1798243586.3271427,
    1798250836.8198678,
    1798263095.2334287,
    1798268586.5531015,
-   1798293856.6145442
+   1798293856.6145442,
+   1798326353.295557
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1798282933.557306,
@@ -9788,10 +9770,10 @@
    1798254193.59322
   ],
   "music|Blabbermouth|https://blabbermouth.net/feed": [
-   1798238157.777864,
    1798243582.5310378,
    1798254129.3087265,
-   1798263099.4796503
+   1798263099.4796503,
+   1798326192.4660296
   ],
   "music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1797469307.5808055
@@ -9894,7 +9876,6 @@
   "00c8a5c574da71ad": 1797123914.49273,
   "00cd5136e5f1ad13": 1797208324.0639253,
   "00d2924f76ab7044": 1798160487.0803888,
-  "00e71805f127ca3d": 1797116688.190404,
   "0102b6735b83ee43": 1797289257.8080041,
   "01300e671961da54": 1798129860.401793,
   "0153f06d610fb212": 1798090346.9751577,
@@ -10135,7 +10116,6 @@
   "213d309703005fcc": 1797330880.7288554,
   "21498b856bc1a6fd": 1797287484.861386,
   "21531bc5a20d3afc": 1797238876.5649147,
-  "216184fdfa4ba0f8": 1797115047.6696136,
   "217830a4ae54efde": 1797145274.5252612,
   "217b6c07180ea4ac": 1797885101.4429991,
   "2187de31b3ac7611": 1797636870.7594588,
@@ -10592,7 +10572,6 @@
   "5dd98d2280d70950": 1797195660.9028444,
   "5e0aef6b088118d9": 1797355867.7189624,
   "5e126a8c2aaaf02d": 1797498543.7193124,
-  "5e14f42be5fcb145": 1797116532.4776535,
   "5e6a41be030b5009": 1797339742.6969461,
   "5e7e69f33cad6796": 1797159661.5460637,
   "5ea7ab4a42803e2c": 1797726674.0373487,
@@ -10846,7 +10825,6 @@
   "7fb8a495b5d7dc6e": 1797384677.9824998,
   "7fe7a4ab51fb2a69": 1798045302.35907,
   "7fe90d7f3a83f6d5": 1797265858.4090319,
-  "8024c076b355307b": 1797114921.0469792,
   "8037d64d95e64c31": 1797831457.4193108,
   "803fd80c4e418d1a": 1797633509.307758,
   "804e613997e1a331": 1798209247.598428,
@@ -11054,6 +11032,7 @@
   "96dcd023a8665849": 1798115461.0245295,
   "96df87eff45a1ddd": 1797294661.0944533,
   "96ecbc32a90490dc": 1797611529.018962,
+  "97030bd553f2442d": 1798326192.4659824,
   "970dd2e4a8aa7def": 1797744677.0183632,
   "9732178303a76ade": 1797856310.2777023,
   "974392ff5bc42782": 1797980701.4237251,
@@ -11478,6 +11457,7 @@
   "cc1dc7456fa8317f": 1798007829.0174558,
   "cc1fb3f0f996ed7e": 1797687073.7051427,
   "cc265d0b2b3d7d83": 1797674827.053359,
+  "cc2d3734d498c22d": 1798326286.2829092,
   "cc944b814a07e731": 1798239698.1915832,
   "ccad9e89743e45ca": 1798040118.9457254,
   "ccb8e2ae148d382d": 1797420658.8619552,
@@ -11630,7 +11610,6 @@
   "e0ac7fa758be7907": 1797688854.6847367,
   "e0b4356fcf04bf1e": 1798117283.0037763,
   "e145575d049ae1bf": 1797500185.2058997,
-  "e14b61a1e3b3416d": 1797116731.320522,
   "e16c72d9e99c65e7": 1797667298.5204291,
   "e16e61cb5999436d": 1797346883.2620335,
   "e17682f064860c4d": 1797608043.760174,
@@ -11710,6 +11689,7 @@
   "ecdf60147fea709a": 1797962486.709644,
   "ece004daec76327a": 1798245131.9786985,
   "ece16072051783fc": 1797190254.4109895,
+  "ece3161f5dca2b12": 1798326353.2955167,
   "ecfcda1139607cd1": 1797433453.0697784,
   "ed0f87b31fc3e716": 1797967953.4214444,
   "ed34abd309d50de4": 1797202924.5186152,
@@ -11736,7 +11716,6 @@
   "f0224b55aa05ad14": 1797957063.7549183,
   "f02a34403d2a0150": 1798006014.5738254,
   "f06e5997cc06c5a4": 1797991619.8847835,
-  "f0714a8b6109b6f4": 1797116456.7436688,
   "f0e1d959b6ca87f1": 1797867082.978047,
   "f0efb43de08c1062": 1798155174.8740063,
   "f10f6ce4d0694bc9": 1797485591.4482481,
@@ -12298,7 +12277,7 @@
   ],
   "artists_checked": 1798311710.3677232,
   "blocked_until": 1798310973.981902,
-  "cursor": 278,
+  "cursor": 288,
   "digest_week": "2026-W52",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13073,13 +13052,13 @@
    "Variety": 10
   },
   "sources": {
-   "/Film": 24,
+   "/Film": 25,
    "AIN.ua": 2,
-   "Blabbermouth": 18,
+   "Blabbermouth": 19,
    "Bloomberg": 26,
    "DOU": 7,
    "DOU Gamedev": 6,
-   "Deadline": 65,
+   "Deadline": 66,
    "Decibel": 2,
    "Digital Foundry": 4,
    "Distorted Sound": 5,
@@ -13114,9 +13093,9 @@
   "translators": {
    "DeepL": 46,
    "gemini-flash-latest": 32,
-   "gemini-flash-lite-latest": 210,
+   "gemini-flash-lite-latest": 212,
    "gemma-4-26b-a4b-it": 94,
-   "gemma-4-31b-it": 132
+   "gemma-4-31b-it": 133
   },
   "week": "2026-W52"
  },
@@ -14216,11 +14195,6 @@
    "Dungeon Crawler",
    1795845865.0363433
   ],
-  "q:dungoku": [
-   5554930,
-   "Dungoku",
-   1795734079.1025527
-  ],
   "q:dying light": [
    239140,
    "Dying Light",
@@ -14896,11 +14870,6 @@
    "",
    1798293863.0557585
   ],
-  "q:karui": [
-   0,
-   "",
-   1798151658.1277516
-  ],
   "q:keanu": [
    0,
    "",
@@ -15500,11 +15469,6 @@
    2694490,
    "Path of Exile 2",
    1797048071.1868172
-  ],
-  "q:path of exile 2's karui": [
-   0,
-   "",
-   1798151657.6201217
   ],
   "q:pc gamer hardware": [
    0,
@@ -16311,14 +16275,6 @@
  ],
  "titles": [
   [
-   1798153414.7802887,
-   "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time"
-  ],
-  [
-   1798153556.8110557,
-   "‘Emily In Paris’ Stars Lily Collins & Ashley Park Discuss “Delicious” Cameos In Show’s Final Season: “It Felt Like A Breath Of Fresh Air”"
-  ],
-  [
    1798153625.1480129,
    "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview"
   ],
@@ -16965,17 +16921,21 @@
   [
    1798324505.2617297,
    "Watch Zakk Wylde perform US national anthem at Christmas Day NFL game"
+  ],
+  [
+   1798326192.4659846,
+   "SWEET SAVAGE's RAY HALLER Recalls How METALLICA Discovered 'Killing Time' Through Bootleg Demos And Kept Belfast Pioneers Alive"
+  ],
+  [
+   1798326286.2829113,
+   "Why Andrew Garfield's Spider-Man Wasn't In Avengers: Doomsday"
+  ],
+  [
+   1798326353.2955184,
+   "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”"
   ]
  ],
  "titles_uk": [
-  [
-   1798153414.7802896,
-   "Emily in Paris завершилася: як серіал став гімном сучасного капіталізму"
-  ],
-  [
-   1798153556.8110566,
-   "Зірки Emily In Paris Лілі Коллінз та Ешлі Парк розповіли про камео у фінальному сезоні"
-  ],
   [
    1798153625.1480136,
    "Фільм Artificial про історію створення OpenAI виходить у обмежений прокат"
@@ -17623,6 +17583,18 @@
   [
    1798324505.2617302,
    "Закк Вайлд виконав гімн США на різдвяному матчі NFL"
+  ],
+  [
+   1798326192.4659853,
+   "Рей Галлер розповів, як METALLICA врятували SWEET SAVAGE через кавер на Killing Time"
+  ],
+  [
+   1798326286.2829118,
+   "Чому у фільмі Avengers: Doomsday не з'явився Spider-Man Ендрю Гарфілда"
+  ],
+  [
+   1798326353.2955189,
+   "Режисерка Айша Тайлер розповіла про «чистий жах» у сцені з походженням лісів у Yellowjackets"
   ]
  ],
  "ukrainian": {
@@ -20225,7 +20197,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798322726.252733,
+  "last_check": 1798326362.0884058,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
