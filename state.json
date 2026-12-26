@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798297308.19704
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -61,57 +67,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-26 14:34 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-26 15:07 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 3,
    "gemma-4-26b-a4b-it": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797604619.6156406,
-   9146,
-   "🎮",
-   "Анонсовано розробку продовження 007 First Light",
-   "Insider Gaming",
-   {
-    "also": [
-     [
-      "VGC",
-      "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
-     ],
-     [
-      "Polygon",
-      "https://www.polygon.com/007-first-light-sequel-james-bond-game-io-interactive/"
-     ],
-     [
-      "Rock Paper Shotgun",
-      "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://insider-gaming.com/007-first-light-sequel-confirmed-to-be-in-development/",
-    "orig": "007 First Light Sequel Confirmed to Be in Development"
-   }
-  ],
-  [
-   1797606260.046673,
-   9148,
-   "🎮",
-   "Нова гра від Critical Role змусить гравців побути негідниками",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/critical-role-new-game-rockbeasts-wants-you-to-be-a-jerk/",
-    "orig": "Critical Role's New Game Wants You to Be a Jerk"
-   }
-  ],
   [
    1797609918.6742501,
    9149,
@@ -8936,7 +8903,6 @@
    "Neformat",
    {
     "also": [],
-    "caption": "🤘 <b>FORNAX випускають пісню з майбутнього LP</b>\n\nСьогодні мелодез-метал-гурт FORNAX оприлюднив сингл &quot;Space Odyssey&quot;, уже другий зі свого анонсованого альбому. Навздогін нещодавно випущеному дебютному синглу, &quot;UFO&quot;, колектив видав його музичне й т\n\n🔗 <a href=\"https://www.neformat.com.ua/news/28528-fornax-vipuskayut-pisnyu-iz-maybutnogo-lp.html\">Neformat</a> · #музика",
     "kind": "photo",
     "link": "https://www.neformat.com.ua/news/28528-fornax-vipuskayut-pisnyu-iz-maybutnogo-lp.html",
     "orig": "FORNAX випускають пісню з майбутнього LP"
@@ -8950,7 +8916,6 @@
    "IndieWire",
    {
     "also": [],
-    "caption": "🎬 <b>Avengers: Doomsday подолала позначку в $1 мільярд у світовому прокаті</b>\n\nAvengers: Doomsday зібрав понад $1 мільярд у світовому прокаті, попри змішані відгуки та реакцію фанатів. Також у подкасті обговорюють касові збори Werwulf Роберта Еггерса, який наразі має $2.3 мільйона.\n\n🔗 <a href=\"https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/\">IndieWire</a> · #кіно_і_серіали #Avengers #Marvel",
     "kind": "photo",
     "link": "https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/",
     "orig": "How Far Will ‘Avengers: Doomsday’ Drop at the Christmas Box Office?"
@@ -9786,6 +9751,34 @@
     "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
     "orig": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns"
    }
+  ],
+  [
+   1798297493.9566119,
+   9900,
+   "🎮",
+   "Демоверсія ALL PASSENGERS BUCKLE UP вперше досягла 132 010 одночасних гравців у Steam (рейтинг 44,14 %)",
+   "SteamDB",
+   {
+    "also": [],
+    "caption": "🎮 <b>Демоверсія <a href=\"https://store.steampowered.com/app/5604610/\">ALL PASSENGERS BUCKLE UP</a> вперше досягла 132 010 одночасних гравців у Steam (рейтинг 44,14 %)</b>\n🕹 <a href=\"https://store.steampowered.com/app/5604610/\">ALL PASSENGERS BUCKLE UP</a> — ще не вийшла\n\n🔗 <a href=\"https://bsky.app/profile/steamdb.info/post/3n5legkfmeq2c\">SteamDB</a> · #ігри",
+    "kind": "photo",
+    "link": "https://bsky.app/profile/steamdb.info/post/3n5legkfmeq2c",
+    "orig": "ALL PASSENGERS BUCKLE UP Demo has reached 132,010 concurrent players on Steam for the first time (44.14% rating)"
+   }
+  ],
+  [
+   1798297622.1891246,
+   9901,
+   "🎮",
+   "Пам'ятаєте часи, коли захист від копіювання був цікавим",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Пам&#x27;ятаєте часи, коли захист від копіювання був цікавим</b>\n\n30 років тому заходи проти піратства робили значно більше, ніж просто сповільнювали ігри\n\n🔗 <a href=\"https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/\">PC Gamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+    "orig": "Remember when copy protection was fun?"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9864,7 +9857,8 @@
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1798257788.928125,
    1798259494.3833642,
-   1798295659.2207012
+   1798295659.2207012,
+   1798297622.189278
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1798239678.733418,
@@ -9884,7 +9878,7 @@
    1798192941.5218349
   ],
   "games|SteamDB|https://bsky.app/profile/steamdb.info/rss": [
-   1797372136.5473738
+   1798297493.956823
   ],
   "games|VGC|https://www.videogameschronicle.com/feed/": [
    1798210946.132543
@@ -10365,6 +10359,7 @@
   "292da58229131800": 1797458579.39208,
   "2978d778e85ac5b2": 1798189282.5297756,
   "29dec18e9215b879": 1798021962.6051154,
+  "2a157402365439ed": 1798297276.610604,
   "2aa9f9d57efcb515": 1797773498.811576,
   "2aafe92a1d9a615e": 1797274851.9695857,
   "2af98105263b1198": 1797977075.696645,
@@ -10413,6 +10408,7 @@
   "30cb277019d44eb3": 1797739423.9001355,
   "312076e2863a3f41": 1797217429.8906093,
   "312d9a6b693cafbe": 1797489073.366172,
+  "3154379e4127e44b": 1798297493.9567776,
   "315b1944e606573b": 1797093454.4654481,
   "315d5749ef0e730e": 1797472320.9282367,
   "316b1eee3f1f729d": 1797856587.958678,
@@ -10445,6 +10441,7 @@
   "34c4465bc20aa1a3": 1797255066.3152332,
   "35104a1cb6147bfe": 1797951692.4737124,
   "3525398752d94088": 1797598859.303089,
+  "352da41356fc8b38": 1798297622.1892376,
   "352f76ea40c12e73": 1797665622.7534237,
   "3566476ddb8e602c": 1798194927.9224076,
   "359749e702a8251c": 1797334274.7671423,
@@ -11645,7 +11642,6 @@
   "cd1e340524ab839e": 1798110171.7766535,
   "cd92cd0ca1795056": 1798263095.2333646,
   "cda9810fa5fe23e8": 1798167686.3709276,
-  "cdbbfedbc6514b99": 1797087654.471236,
   "cdc07b44c3eae552": 1798111889.4273891,
   "cdc54b59e3b121fd": 1797125633.950916,
   "cde226d282fed737": 1798131720.71318,
@@ -11824,7 +11820,6 @@
   "e655b0e8fecd9447": 1797787880.1751685,
   "e66587626cb3c791": 1797503455.0278034,
   "e66a91cd87af147c": 1798238157.777829,
-  "e68a7271c5e6a11a": 1797087809.5275316,
   "e692f4f8191916be": 1797282054.3892636,
   "e694a919500d1284": 1797907526.2118425,
   "e6a025fdde07398e": 1797177851.3446815,
@@ -13218,7 +13213,7 @@
    "Eurogamer": 1,
    "IGN": 5,
    "Insider Gaming": 21,
-   "Loudwire": 3,
+   "Loudwire": 4,
    "Metal Hammer (Louder)": 5,
    "Mezha": 1,
    "PC Gamer": 7,
@@ -13254,12 +13249,13 @@
    "Metal Injection": 1,
    "Mezha": 37,
    "Neformat": 10,
-   "PC Gamer": 19,
+   "PC Gamer": 20,
    "Pitchfork": 3,
    "PlayUA": 12,
    "Polygon": 32,
    "Product Hunt": 4,
    "Rock Paper Shotgun": 5,
+   "SteamDB": 1,
    "Stereogum": 5,
    "The Decoder": 19,
    "ThePRP": 5,
@@ -13267,10 +13263,10 @@
    "Variety": 33
   },
   "translators": {
-   "DeepL": 44,
+   "DeepL": 45,
    "gemini-flash-latest": 31,
    "gemini-flash-lite-latest": 200,
-   "gemma-4-26b-a4b-it": 90,
+   "gemma-4-26b-a4b-it": 91,
    "gemma-4-31b-it": 131
   },
   "week": "2026-W52"
@@ -13471,6 +13467,11 @@
    "007 First Light",
    1797847288.005351
   ],
+  "q:010": [
+   0,
+   "",
+   1798297311.0901847
+  ],
   "q:1 4": [
    0,
    "",
@@ -13575,6 +13576,11 @@
    0,
    "",
    1798162285.788705
+  ],
+  "q:132": [
+   0,
+   "",
+   1798297310.58226
   ],
   "q:16": [
    4655470,
@@ -13686,6 +13692,11 @@
    "",
    1798210886.0140333
   ],
+  "q:44 14": [
+   0,
+   "",
+   1798297311.5799997
+  ],
   "q:5": [
    0,
    "",
@@ -13735,6 +13746,16 @@
    4665290,
    "Alien: Isolation 2",
    1795916130.7190757
+  ],
+  "q:all passengers buckle up": [
+   5604610,
+   "ALL PASSENGERS BUCKLE UP",
+   1798297309.4112527
+  ],
+  "q:all passengers buckle up demo": [
+   0,
+   "",
+   1798297308.891006
   ],
   "q:all will rise": [
    3165340,
@@ -14165,6 +14186,11 @@
    3898620,
    "Dark Knight",
    1796783627.6330988
+  ],
+  "q:demo": [
+   0,
+   "",
+   1798297310.0442145
   ],
   "q:denshattack": [
    2524850,
@@ -16152,10 +16178,6 @@
  ],
  "titles": [
   [
-   1798124512.3074338,
-   "1Password позбавиться робочих ПК з Linux після останнього зламу"
-  ],
-  [
    1798126288.2459385,
    "Google хоче, щоб процесори працювали як відеокарти: що відомо про новий драйвер VROOOM"
   ],
@@ -16822,13 +16844,17 @@
   [
    1798295659.22066,
    "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns"
+  ],
+  [
+   1798297493.95678,
+   "ALL PASSENGERS BUCKLE UP Demo has reached 132,010 concurrent players on Steam for the first time (44.14% rating)"
+  ],
+  [
+   1798297622.1892388,
+   "Remember when copy protection was fun?"
   ]
  ],
  "titles_uk": [
-  [
-   1798124512.3074346,
-   "1Password позбавиться робочих ПК з Linux після останнього зламу"
-  ],
   [
    1798126288.2459395,
    "Google хоче, щоб процесори працювали як відеокарти: що відомо про новий драйвер VROOOM"
@@ -17496,6 +17522,14 @@
   [
    1798295659.2206607,
    "Чому Steam Machine від Valve може стати кращою альтернативою консолям"
+  ],
+  [
+   1798297493.9567811,
+   "Демоверсія ALL PASSENGERS BUCKLE UP вперше досягла 132 010 одночасних гравців у Steam (рейтинг 44,14 %)"
+  ],
+  [
+   1798297622.1892395,
+   "Пам'ятаєте часи, коли захист від копіювання був цікавим"
   ]
  ],
  "ukrainian": {
