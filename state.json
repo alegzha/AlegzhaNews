@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1798403481.4445777
+  }
+ },
  "daily_digest_date": "2026-12-27",
  "freebies": {
-  "last_check": 1798394695.2746,
+  "last_check": 1798403540.448596,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -56,7 +63,7 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-27 18:32 UTC",
+  "at": "2026-12-27 20:32 UTC",
   "gemini_error": "",
   "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
@@ -67,19 +74,6 @@
   ]
  },
  "post_log": [
-  [
-   1797706883.214612,
-   9258,
-   "💾",
-   "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/google-predstavila-novu-shi-model-gemini-helium-318429/",
-    "orig": "Google представила ШІ-модель Gemini Helium, яка швидша та дешевша за Gemini Hydrogen"
-   }
-  ],
   [
    1797715736.2374935,
    9260,
@@ -8803,7 +8797,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Тім Бёртон розробляв амбітний серіал Lost in Oz за мотивами книг про країну Оз</b>\n\nТім Бёртон мав стати виконавчим продюсером серіалу Lost in Oz, що є адаптацією книг Л. Френка Баума. Сюжет розповідав про сучасних старшокласників, які потрапляють до країни Оз через торнадо. Проєкт зупинився на стадії пілотної серії, ймовірно, через високу вартість виробництва.\n\n🔗 <a href=\"https://www.slashfilm.com/2350653/tim-burton-wizard-of-oz-series-canceled/\">/Film</a> · #кіно_і_серіали #TimBurton #WizardOfOz",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2350653/tim-burton-wizard-of-oz-series-canceled/",
     "orig": "Tim Burton's Ambitious Wizard Of Oz Series Sounds Both Bizarre And Fascinating"
@@ -9648,6 +9641,20 @@
     "link": "https://deadline.com/2026/12/denosh-bennett-dies-making-the-band-1237259043/",
     "orig": "Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50"
    }
+  ],
+  [
+   1798403530.8315191,
+   9999,
+   "🎮",
+   "Чи потрібне нове покоління консолей Sony та Microsoft уже у 2027 році",
+   "Insider Gaming",
+   {
+    "also": [],
+    "caption": "🎮 <b>Чи потрібне нове покоління консолей Sony та Microsoft уже у 2027 році</b>\n\nОбговорюється доцільність випуску PS6 та XBOX Project Helix уже у 2027 році, адже поточне покоління ще не вичерпало свій потенціал. СЕО Sony Хірокі Тотокі заявляє, що компанія не поспішає з переходом на нове залізо. Водночас Microsoft наголошує на важливості збереження ігор через функцію disc-to-digital.\n\n🔗 <a href=\"https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/\">Insider Gaming</a> · #ігри #PlayStation #Xbox",
+    "kind": "photo",
+    "link": "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
+    "orig": "Do We Really Need PS6 or XBOX Project Helix in 2027?"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9714,10 +9721,10 @@
    1798273886.830961
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
-   1798301206.1625345,
    1798324363.2796974,
    1798374814.5138087,
-   1798380143.2615867
+   1798380143.2615867,
+   1798403530.8317611
   ],
   "games|Mezha|https://mezha.ua/feed/": [
    1798304479.2699614
@@ -11221,6 +11228,7 @@
   "a81a8c730b39f485": 1797571927.7043889,
   "a8487c37d6f785cd": 1798374814.51376,
   "a853d42df38c6cff": 1797233621.6902082,
+  "a87c1b3a3821e3e9": 1798403530.8317244,
   "a87c9118595cd653": 1798230671.0445077,
   "a884cf2b6d7de04a": 1797310965.6308305,
   "a8e7284e2b5e1c03": 1797312687.3332996,
@@ -12338,7 +12346,7 @@
   ],
   "artists_checked": 1798398187.6841972,
   "blocked_until": 1798398169.4809654,
-  "cursor": 339,
+  "cursor": 349,
   "digest_week": "2026-W52",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13132,7 +13140,7 @@
    "IGN": 10,
    "ITC.ua": 49,
    "IndieWire": 19,
-   "Insider Gaming": 19,
+   "Insider Gaming": 20,
    "Kerrang!": 3,
    "Lambgoat": 18,
    "Metal Hammer (Louder)": 28,
@@ -13156,7 +13164,7 @@
    "DeepL": 49,
    "gemini-flash-latest": 39,
    "gemini-flash-lite-latest": 258,
-   "gemma-4-26b-a4b-it": 109,
+   "gemma-4-26b-a4b-it": 110,
    "gemma-4-31b-it": 148
   },
   "week": "2026-W52"
@@ -14046,6 +14054,26 @@
    2650890,
    "DMZ",
    1796205681.9571238
+  ],
+  "q:do we": [
+   0,
+   "",
+   1798403488.1019647
+  ],
+  "q:do we really": [
+   0,
+   "",
+   1798403487.5864832
+  ],
+  "q:do we really need": [
+   0,
+   "",
+   1798403487.1079652
+  ],
+  "q:do we really need ps6": [
+   0,
+   "",
+   1798403486.6293268
   ],
   "q:don't expect": [
    0,
@@ -15007,6 +15035,11 @@
    "Need for Speed™",
    1796139088.0380082
   ],
+  "q:need ps6": [
+   0,
+   "",
+   1798403491.0883923
+  ],
   "q:new dawn": [
    1644970,
    "NEW DAWN",
@@ -15267,6 +15300,11 @@
    "Prologue: Go Wayback!",
    1796583685.54381
   ],
+  "q:ps6": [
+   0,
+   "",
+   1798403491.5789604
+  ],
   "q:pursue further legal action": [
    0,
    "",
@@ -15321,6 +15359,16 @@
    0,
    "",
    1798383743.7794518
+  ],
+  "q:really need": [
+   0,
+   "",
+   1798403490.5296412
+  ],
+  "q:really need ps6": [
+   0,
+   "",
+   1798403490.0287898
   ],
   "q:rebooting": [
    0,
@@ -15817,6 +15865,21 @@
    "Walk Hero",
    1796202149.7636957
   ],
+  "q:we really": [
+   0,
+   "",
+   1798403489.5352783
+  ],
+  "q:we really need": [
+   0,
+   "",
+   1798403489.05468
+  ],
+  "q:we really need ps6": [
+   0,
+   "",
+   1798403488.5761771
+  ],
   "q:what happens": [
    0,
    "",
@@ -15971,6 +16034,11 @@
    3513350,
    "Wuthering Waves",
    1797307280.2037132
+  ],
+  "q:xbox project helix in 2027": [
+   0,
+   "",
+   1798403492.1246197
   ],
   "q:y2k": [
    5166490,
@@ -16727,6 +16795,10 @@
   [
    1798396320.5650647,
    "Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50"
+  ],
+  [
+   1798403530.8317258,
+   "Do We Really Need PS6 or XBOX Project Helix in 2027?"
   ]
  ],
  "titles_uk": [
@@ -17377,6 +17449,10 @@
   [
    1798396320.5650651,
    "Померла Denosh Bennett, учасниця Making the Band та танцівниця для Missy Elliott і Rihanna"
+  ],
+  [
+   1798403530.8317266,
+   "Чи потрібне нове покоління консолей Sony та Microsoft уже у 2027 році"
   ]
  ],
  "ukrainian": {
@@ -19980,7 +20056,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798399886.4207418,
+  "last_check": 1798403540.1009014,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
