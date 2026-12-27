@@ -1,11 +1,5 @@
 {
  "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798381897.8247066
-  },
   "src:movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": {
    "detail": "https://www.bloomberg.com/feeds/industries/news.rss\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
    "label": "Джерело «Bloomberg» не працює",
@@ -17,12 +11,6 @@
    "label": "Джерело «Bloomberg» не працює",
    "sent": 0,
    "since": 1798358496.361879
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798381876.2087872
   }
  },
  "daily_digest_date": "2026-12-26",
@@ -80,30 +68,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-27 14:31 UTC",
+  "at": "2026-12-27 15:02 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797692500.4139905,
-   9247,
-   "🎮",
-   "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)",
-   "PlayUA",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://playua.net/chomu-sonik-najkrashha-gra-dlya-autystiv-rendaros-ua/",
-    "orig": "Чому Сонік — найкраща гра для аутистів? (Rendaros UA)"
-   }
-  ],
   [
    1797694435.0188515,
    9248,
@@ -8751,7 +8727,6 @@
    "Stereogum",
    {
     "also": [],
-    "caption": "🤘 <b>Doja Cat випустила несподіваний мікстейп GIRLJUNK</b>\n\nВиконавиця несподівано презентувала новий мікстейп GIRLJUNK із 20 треків тривалістю понад годину. До релізу увійшли злиті раніше композиції та демо з різних періодів творчості співачки, зведені продюсером Y2K.\n\n🔗 <a href=\"https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/\">Stereogum</a> · #музика #DojaCat",
     "kind": "photo",
     "link": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
     "orig": "Doja Cat Drops Surprise Mixtape GIRLJUNK"
@@ -8774,7 +8749,6 @@
       "https://lambgoat.com/news/56497/august-burns-red-frontman-jake-luhrs-shares-his-opinion-on-satanic-metal-bands/"
      ]
     ],
-    "caption": "🤘 <b>Фронтмен August Burns Red Джейк Лурс розкритикував сатанинську тематику в металі</b>\n\nУ подкасті BRUTALITY PODCAST Джейк Лурс виступив проти використання сатанинських та демонічних образів у металі. Музикан вважає, що романтизація зла є неприпустимою, оскільки справжнє зло проявляється у тяжких злочинах. Натомість він закликає до безумовної любові та віри в Ісуса.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/26/news/august-burns-reds-jake-luhrs-decries-satanic-metal-artists-its-wild-how-evil-is-cool/\">ThePRP</a> · #музика #AugustBurnsRed",
     "kind": "photo",
     "link": "https://www.theprp.com/2026/12/26/news/august-burns-reds-jake-luhrs-decries-satanic-metal-artists-its-wild-how-evil-is-cool/",
     "orig": "August Burns Red’s Jake Luhrs Decries Satanic Metal Artists: “It’s Wild How Evil Is ‘Cool'”"
@@ -8793,7 +8767,6 @@
       "https://www.polygon.com/russo-brothers-avengers-doomsday-directors-cut/"
      ]
     ],
-    "caption": "🎬 <b>Режисери Avengers: Doomsday спростували чутки про ліміт тривалості від Marvel Studios</b>\n\nДжо Руссо заперечив інформацію про те, що Marvel Studios встановила обов&#x27;язкову тривалість для Avengers: Doomsday. Режисер пояснив, що 150-хвилинний хронометраж був свідомим вибором для створення динамічного трилера, а не результатом внутрішніх вимог студії.\n\n🔗 <a href=\"https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/\">/Film</a> · #кіно_і_серіали #Marvel #AvengersDoomsday",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/",
     "orig": "Avengers: Doomsday Directors Respond To Rumors Of A Marvel-Mandated Runtime"
@@ -9620,11 +9593,53 @@
     "link": "https://github.com/NVIDIA/warp",
     "orig": "NVIDIA/warp"
    }
+  ],
+  [
+   1798383738.756173,
+   9984,
+   "🎮",
+   "Режисер Metaphor: ReFantazio працює над новою JRPG",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Режисер <a href=\"https://store.steampowered.com/app/2679460/\">Metaphor: ReFantazio</a> працює над новою JRPG</b>\n🕹 <a href=\"https://store.steampowered.com/app/2679460/\">Metaphor: ReFantazio</a> — 1 079,00₴ (−20%)\n\nРежисер Metaphor: ReFantazio Кацура Хашіно підтвердив, що працює над новою JRPG, яку він називає «JRPG 3.0». Проєкт має розвинути унікальні сильні сторони жанру, проте офіційного анонсу варто чекати ще довго.\n\n🔗 <a href=\"https://www.polygon.com/metaphor-refantazio-director-new-project/\">Polygon</a> · #ігри #Atlus #MetaphorReFantazio",
+    "kind": "photo",
+    "link": "https://www.polygon.com/metaphor-refantazio-director-new-project/",
+    "orig": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon"
+   }
+  ],
+  [
+   1798383741.2072542,
+   9985,
+   "🤖",
+   "OpenAI шукає працівників для фізичного магазину: компанія пропонує до $423 000 та акції",
+   "AIN.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>OpenAI шукає працівників для фізичного магазину: компанія пропонує до $423 000 та акції</b>\n\nКого наймає OpenAI та скільки платить?\n\n🔗 <a href=\"https://ain.ua/2026/12/24/openai-sukaje-pracivnikiv-dlia-fizicnogo-magazinu-proponuje-do-423-000-ta-akciyi/\">AIN.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://ain.ua/2026/12/24/openai-sukaje-pracivnikiv-dlia-fizicnogo-magazinu-proponuje-do-423-000-ta-akciyi/",
+    "orig": "OpenAI шукає працівників для фізичного магазину: компанія пропонує до $423 000 та акції"
+   }
+  ],
+  [
+   1798383756.7678075,
+   9986,
+   "🎮",
+   "Фільм The Man With the Bag з Аланом Річсоном встановив рекорд на Prime Video",
+   "Polygon",
+   {
+    "also": [],
+    "caption": "🎮 <b>Фільм The Man With the Bag з Аланом Річсоном встановив рекорд на Prime Video</b>\n\nНова різдвяна комедія The Man With the Bag з Аланом Річсоном і Арнольдом Шварценеггером у головних ролях зібрала 1,9 мільярда переглянутих хвилин на Prime Video. Попри розгромні відгуки критиків, стрічка очолила чарти платформи та стала першим фільмом актора з таким показником за два тижні.\n\n🔗 <a href=\"https://www.polygon.com/man-with-the-bag-alan-ritchson-streaming-prime-video/\">Polygon</a> · #ігри #Reacher #PrimeVideo",
+    "kind": "photo",
+    "link": "https://www.polygon.com/man-with-the-bag-alan-ritchson-streaming-prime-video/",
+    "orig": "'Reacher' Star Alan Ritchson's Critically Panned Christmas Movie Just Shattered a Massive Prime Video Streaming Record"
+   }
   ]
  ],
  "posted_by_source": {
   "ai|AIN.ua|https://ain.ua/feed/": [
-   1798128098.1547172
+   1798383741.2075086
   ],
   "ai|Bloomberg|https://www.bloomberg.com/feeds/technology/news.rss": [
    1798340574.8731427,
@@ -9705,11 +9720,12 @@
    1798378427.0152144
   ],
   "games|Polygon|https://www.polygon.com/feed/": [
-   1798293870.9568367,
    1798342326.286188,
    1798344141.3544466,
    1798344216.6496468,
-   1798364128.564204
+   1798364128.564204,
+   1798383738.756451,
+   1798383756.7680774
   ],
   "games|Rock Paper Shotgun|https://www.rockpapershotgun.com/feed/news": [
    1798192941.5218349
@@ -10008,7 +10024,6 @@
   "145cfccdf703b449": 1798086923.5126648,
   "1490339d742d4083": 1797314756.0491664,
   "14c6ea73e591d264": 1798103058.2220864,
-  "14ca1e2c28788e43": 1797174063.1188273,
   "14cefbdb430ed3c3": 1797989512.6597202,
   "14dc7ebeb13c9c90": 1798133483.8362124,
   "14eab8914e3a3d0a": 1797424306.8679464,
@@ -10272,6 +10287,7 @@
   "3525398752d94088": 1797598859.303089,
   "352da41356fc8b38": 1798297622.1892376,
   "352f76ea40c12e73": 1797665622.7534237,
+  "353a8c85b777aca2": 1798383738.7564032,
   "3566476ddb8e602c": 1798194927.9224076,
   "359749e702a8251c": 1797334274.7671423,
   "36246240d5eebb6a": 1798074343.9603243,
@@ -10417,7 +10433,6 @@
   "484b9e99c3ae9ad2": 1798018261.0629337,
   "48517858b39b030e": 1798169478.510217,
   "4852d84b97cd6883": 1797984248.5152473,
-  "485c836f566c05ed": 1797174063.1188273,
   "48613bd31a9c7b50": 1797220938.627869,
   "48695be7659da523": 1797447659.9636943,
   "48a04cfc5ad04b3d": 1797998641.4476233,
@@ -10429,6 +10444,7 @@
   "4962f6472fc0c035": 1797521495.787223,
   "49c4141c8597c979": 1797355867.7189624,
   "49de054d448d98b1": 1797273114.809601,
+  "4a222a0e64b08a59": 1798383741.2074645,
   "4a3141e52198d5a2": 1798374963.7083905,
   "4a576ac57b3e2b01": 1797487360.4320712,
   "4a7f22aee26e2155": 1798115461.0245295,
@@ -10642,7 +10658,6 @@
   "6596e6a02f65901f": 1797354199.0660079,
   "65a16fa6e09b7b76": 1797595261.8167987,
   "65a4f971c11a7395": 1798025460.5945175,
-  "65d89d4e29698fe7": 1797174063.1188273,
   "65ea8d19ca752c7b": 1797508882.2261193,
   "6651ca367e59e3d4": 1797998488.9859235,
   "6689246954e1c71f": 1797870685.9409544,
@@ -10679,7 +10694,6 @@
   "6afc558d39d48210": 1797341695.5236075,
   "6b28f042475eaf05": 1797410471.687522,
   "6b40ddfc21d90c4a": 1797327076.1320403,
-  "6b4171f76da84ff0": 1797172464.2222626,
   "6bf45c962188fac8": 1797514318.2433436,
   "6c0372989393d4e9": 1797456673.6232755,
   "6c088da1d1fe5042": 1798369257.915095,
@@ -10917,6 +10931,7 @@
   "8956a761f60813cf": 1797219180.2841964,
   "89606e00bf447be6": 1797289468.120148,
   "899b615ffc5f336e": 1797512490.0651083,
+  "89a86d745cfe4d37": 1798383756.7680311,
   "89bb88c6be37e77a": 1798266685.7996125,
   "89c7f279d4ab6511": 1797491143.2820456,
   "89c956ab1bb35fa4": 1798293877.3090434,
@@ -11413,7 +11428,6 @@
   "c4c61aa5c95ee8f3": 1797454902.9348235,
   "c4ebd33e7f5b4ff6": 1797841893.8175056,
   "c4ec6805aa677c10": 1797228212.997826,
-  "c50ff20e5aab473f": 1797174145.4183269,
   "c53e8cc6ceaaa648": 1798304479.2699282,
   "c5428311d4f0dd36": 1797615272.6966417,
   "c5710112d4dd747a": 1797291428.9803154,
@@ -13081,7 +13095,7 @@
   },
   "sources": {
    "/Film": 29,
-   "AIN.ua": 2,
+   "AIN.ua": 3,
    "Blabbermouth": 20,
    "Bloomberg": 30,
    "DOU": 7,
@@ -13108,7 +13122,7 @@
    "PC Gamer": 22,
    "Pitchfork": 3,
    "PlayUA": 15,
-   "Polygon": 36,
+   "Polygon": 38,
    "Product Hunt": 6,
    "Rock Paper Shotgun": 5,
    "SteamDB": 1,
@@ -13121,8 +13135,8 @@
   "translators": {
    "DeepL": 49,
    "gemini-flash-latest": 39,
-   "gemini-flash-lite-latest": 252,
-   "gemma-4-26b-a4b-it": 104,
+   "gemini-flash-lite-latest": 253,
+   "gemma-4-26b-a4b-it": 105,
    "gemma-4-31b-it": 145
   },
   "week": "2026-W52"
@@ -13457,11 +13471,6 @@
    0,
    "",
    1798210886.5077646
-  ],
-  "q:3 songs of the past": [
-   0,
-   "",
-   1798210886.0140333
   ],
   "q:3d": [
    0,
@@ -14053,6 +14062,21 @@
    "DMZ",
    1796205681.9571238
   ],
+  "q:don't expect": [
+   0,
+   "",
+   1798383687.9712307
+  ],
+  "q:don't expect a metaphor": [
+   0,
+   "",
+   1798383687.4213793
+  ],
+  "q:don't expect a metaphor refantazio": [
+   0,
+   "",
+   1798383686.9255507
+  ],
   "q:doom": [
    379720,
    "DOOM",
@@ -14218,6 +14242,21 @@
    "EXODUS",
    1796031075.7572908
   ],
+  "q:expect a metaphor": [
+   0,
+   "",
+   1798383689.4818194
+  ],
+  "q:expect a metaphor refantazio": [
+   0,
+   "",
+   1798383688.9659793
+  ],
+  "q:expect a metaphor refantazio follow": [
+   0,
+   "",
+   1798383688.4699025
+  ],
   "q:expect from": [
    0,
    "",
@@ -14347,6 +14386,16 @@
    0,
    "",
    1798351066.7992973
+  ],
+  "q:follow up announcement anytime": [
+   0,
+   "",
+   1798383692.591478
+  ],
+  "q:follow up announcement anytime soon": [
+   0,
+   "",
+   1798383692.077625
   ],
   "q:forager kingdoms": [
    4131420,
@@ -14958,6 +15007,26 @@
    "Mega Man: Dual Override",
    1797481952.556794
   ],
+  "q:metaphor refantazio": [
+   2679460,
+   "Metaphor: ReFantazio",
+   1798383691.5809567
+  ],
+  "q:metaphor refantazio follow": [
+   0,
+   "",
+   1798383691.0657
+  ],
+  "q:metaphor refantazio follow up": [
+   0,
+   "",
+   1798383690.5659287
+  ],
+  "q:metaphor refantazio follow up announcement": [
+   0,
+   "",
+   1798383690.0683072
+  ],
   "q:metro 2039": [
    2590240,
    "METRO 2039",
@@ -15338,6 +15407,41 @@
    "",
    1798344146.5673168
   ],
+  "q:reacher": [
+   0,
+   "",
+   1798383743.2146087
+  ],
+  "q:reacher'": [
+   0,
+   "",
+   1798383746.5390809
+  ],
+  "q:reacher' star": [
+   0,
+   "",
+   1798383745.989419
+  ],
+  "q:reacher' star alan": [
+   0,
+   "",
+   1798383745.4648952
+  ],
+  "q:reacher' star alan ritchson": [
+   0,
+   "",
+   1798383744.9078035
+  ],
+  "q:reacher' star alan ritchson's critically": [
+   0,
+   "",
+   1798383744.3060756
+  ],
+  "q:reacher' star alan ritchson's critically panned": [
+   0,
+   "",
+   1798383743.7794518
+  ],
   "q:rebooting": [
    0,
    "",
@@ -15572,6 +15676,31 @@
    3585490,
    "Standard Procedures",
    1797505308.7422743
+  ],
+  "q:star alan": [
+   0,
+   "",
+   1798383749.0420856
+  ],
+  "q:star alan ritchson": [
+   0,
+   "",
+   1798383748.5456722
+  ],
+  "q:star alan ritchson's critically": [
+   0,
+   "",
+   1798383748.044682
+  ],
+  "q:star alan ritchson's critically panned": [
+   0,
+   "",
+   1798383747.5486014
+  ],
+  "q:star alan ritchson's critically panned christmas": [
+   0,
+   "",
+   1798383747.0404952
   ],
   "q:stars who": [
    0,
@@ -15933,21 +16062,6 @@
    "",
    1798378425.7077987
   ],
-  "q:witcher 3": [
-   0,
-   "",
-   1798210885.2664943
-  ],
-  "q:witcher 3 songs": [
-   0,
-   "",
-   1798210884.7746356
-  ],
-  "q:witcher 3 songs of the past": [
-   0,
-   "",
-   1798210884.2795467
-  ],
   "q:world beyond": [
    0,
    "",
@@ -16057,26 +16171,12 @@
   ]
  },
  "telegraph": [
-  1798295537.186634,
-  1798295658.7374644,
   1798322714.3434873,
   1798349519.8548977,
   1798374962.7496064,
   1798380130.67165
  ],
  "titles": [
-  [
-   1798209247.5984297,
-   "‘Coward’ Review: Lukas Dhont’s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet"
-  ],
-  [
-   1798209254.0226588,
-   "pydantic/monty"
-  ],
-  [
-   1798210946.1324933,
-   "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory"
-  ],
   [
    1798211021.3606386,
    "Thysrael/Horizon"
@@ -16708,21 +16808,21 @@
   [
    1798381913.1495218,
    "NVIDIA/warp"
+  ],
+  [
+   1798383738.7564049,
+   "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon"
+  ],
+  [
+   1798383741.2074668,
+   "OpenAI шукає працівників для фізичного магазину: компанія пропонує до $423 000 та акції"
+  ],
+  [
+   1798383756.768033,
+   "'Reacher' Star Alan Ritchson's Critically Panned Christmas Movie Just Shattered a Massive Prime Video Streaming Record"
   ]
  ],
  "titles_uk": [
-  [
-   1798209247.5984304,
-   "Coward — нова драма Лукаса Д'онта про кохання солдатів під час Першої світової"
-  ],
-  [
-   1798209254.0226593,
-   "Pydantic представила Monty для безпечного виконання коду LLM"
-  ],
-  [
-   1798210946.132494,
-   "The Witcher 3 Songs of the Past обіцяє стати одним із найвражаючих DLC за останній час"
-  ],
   [
    1798211021.3606398,
    "Horizon — open-source ШІ-радар для персоналізованого збору новин"
@@ -17354,6 +17454,18 @@
   [
    1798381913.1495225,
    "NVIDIA випустила фреймворк Warp для прискорення симуляцій на GPU"
+  ],
+  [
+   1798383738.756406,
+   "Режисер Metaphor: ReFantazio працює над новою JRPG"
+  ],
+  [
+   1798383741.2074676,
+   "OpenAI шукає працівників для фізичного магазину: компанія пропонує до $423 000 та акції"
+  ],
+  [
+   1798383756.7680337,
+   "Фільм The Man With the Bag з Аланом Річсоном встановив рекорд на Prime Video"
   ]
  ],
  "ukrainian": {
@@ -19957,7 +20069,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798380160.8271716,
+  "last_check": 1798383765.7567236,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
