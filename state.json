@@ -1,16 +1,10 @@
 {
  "alerts": {
-  "src:movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": {
-   "detail": "https://www.bloomberg.com/feeds/industries/news.rss\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
-   "label": "Джерело «Bloomberg» не працює",
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
    "sent": 0,
-   "since": 1798358496.9250107
-  },
-  "src:music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": {
-   "detail": "https://www.bloomberg.com/feeds/industries/news.rss\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
-   "label": "Джерело «Bloomberg» не працює",
-   "sent": 0,
-   "since": 1798358496.361879
+   "since": 1798390889.1061542
   }
  },
  "daily_digest_date": "2026-12-26",
@@ -68,31 +62,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-27 16:36 UTC",
+  "at": "2026-12-27 17:03 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-31b-it": 2
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797699734.3439467,
-   9252,
-   "💾",
-   "Хакери заявили про викрадення даних італійської юрфірми Chiomenti",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-19/hackers-claim-data-theft-from-italian-law-firm-chiomenti",
-    "orig": "Hackers Claim Data Theft From Italian Law Firm Chiomenti"
-   }
-  ],
   [
    1797699828.263947,
    9253,
@@ -8803,7 +8784,6 @@
    "Blabbermouth",
    {
     "also": [],
-    "caption": "🤘 <b>Joe Satriani поділився порадою для початківців: «Справжня техніка — це здатність зворушити людей музикою»</b>\n\nЛегендарний гітарист-віртуоз розповів в інтерв&#x27;ю NOR.BE Collective про те, чому технічна майстерність нічого не важить без емоційної чесності, наполегливої праці та чіткого розуміння своєї мети\n\n🔗 <a href=\"https://blabbermouth.net/news/joe-satriani-shares-advice-for-aspiring-musicians-the-real-technique-is-moving-people-with-music\">Blabbermouth</a> · #музика",
     "kind": "photo",
     "link": "https://blabbermouth.net/news/joe-satriani-shares-advice-for-aspiring-musicians-the-real-technique-is-moving-people-with-music",
     "orig": "JOE SATRIANI Shares Advice For Aspiring Musicians: 'The Real Technique Is Moving People With Music'"
@@ -9648,6 +9628,20 @@
     "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
     "orig": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million"
    }
+  ],
+  [
+   1798391018.877538,
+   9992,
+   "🎮",
+   "Ігри стають кращими, коли в них є приховані секрети",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Ігри стають кращими, коли в них є приховані секрети</b>\n📖 <a href=\"https://telegra.ph/Іgri-stayut-krashchimi-koli-v-nih-ye-prihovanі-sekreti-12-27\">Читати повністю українською</a>\n\nПриховані секрети та можливість пропустити частину контенту роблять ігровий досвід глибшим. На прикладах Dark Souls, Baldur&#x27;s Gate 3 та Cyberpunk 2077 показано, як необов&#x27;язкові деталі створюють відчуття справжнього відкриття. Головне, щоб основний ігровий процес залишався якісним навіть без цих знахідок.\n\n🔗 <a href=\"https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/\">PC Gamer</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+    "orig": "Games are better when they don't worry whether you'll see everything"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9725,7 +9719,8 @@
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
    1798347688.3826041,
    1798351074.7753708,
-   1798385645.8736792
+   1798385645.8736792,
+   1798391018.8777628
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1798376480.1976967,
@@ -10422,6 +10417,7 @@
   "461be75477a3426c": 1797611482.485781,
   "462c20c85db03fcb": 1797721282.2728496,
   "4681c01867e37226": 1797606260.0469031,
+  "469835f82903ba8a": 1798390875.584258,
   "46a4d963b8ba3226": 1797960748.6770356,
   "46ad090b57e9c48a": 1797435325.983534,
   "46c6ce18b1e2b52c": 1797289280.52967,
@@ -10953,6 +10949,7 @@
   "8a934844eac94f81": 1798295537.9574618,
   "8aa1e3f34a5829ab": 1798036414.6021051,
   "8afab09e7a610d9a": 1797588060.737753,
+  "8b17680ff3e84d01": 1798390892.2794273,
   "8b2006d2e136cf46": 1797332461.744416,
   "8b21a7ec0de5fb2a": 1797289563.177561,
   "8b3062588db4476f": 1797332484.1127367,
@@ -11308,7 +11305,6 @@
   "b3d6f6032f57d9ab": 1797618794.8427298,
   "b3ecb1bdd276536f": 1797865313.117544,
   "b3ef0c474a5f0897": 1797329200.7151155,
-  "b3fef23eb75bb233": 1797181339.9266355,
   "b42f2f282c68cc2b": 1797242528.5230384,
   "b47006210cd0bf7f": 1798067017.867343,
   "b49b15c09854b375": 1797931860.3506804,
@@ -11366,6 +11362,7 @@
   "ba3d1e7da78f669a": 1797894182.8061059,
   "ba4809713c9464bc": 1797764591.7163033,
   "ba76b9a6e3fb8380": 1798210883.5225456,
+  "baa702bb1ac5aa84": 1798391018.8777125,
   "bad364fc33da6070": 1797942683.684441,
   "baee8fa5a3ae42cd": 1797442259.8693404,
   "bb0afb8a15928643": 1797732182.4975903,
@@ -11664,7 +11661,6 @@
   "e249b3476e717f9a": 1797273056.342754,
   "e25847822f3edb32": 1797451255.6620145,
   "e25ad5184712f8f2": 1798025460.5945175,
-  "e27a28e5dc6e1388": 1797179843.0454683,
   "e27e422dafb4a788": 1797907429.9799368,
   "e2820020cd6d32b2": 1798202187.3103771,
   "e2a8425a19f84ade": 1797472902.489046,
@@ -13090,7 +13086,7 @@
    "/Film": 18,
    "AIN.ua": 1,
    "Blabbermouth": 2,
-   "Bloomberg": 16,
+   "Bloomberg": 17,
    "Deadline": 7,
    "Eurogamer": 1,
    "IGN": 6,
@@ -13132,7 +13128,7 @@
    "Metal Injection": 1,
    "Mezha": 40,
    "Neformat": 10,
-   "PC Gamer": 23,
+   "PC Gamer": 24,
    "Pitchfork": 3,
    "PlayUA": 15,
    "Polygon": 38,
@@ -13148,8 +13144,8 @@
   "translators": {
    "DeepL": 49,
    "gemini-flash-latest": 39,
-   "gemini-flash-lite-latest": 255,
-   "gemma-4-26b-a4b-it": 106,
+   "gemini-flash-lite-latest": 256,
+   "gemma-4-26b-a4b-it": 107,
    "gemma-4-31b-it": 147
   },
   "week": "2026-W52"
@@ -16026,21 +16022,21 @@
    "ces 2027",
    "f-16",
    "fp-7",
-   "hbo",
    "jumanji: open world",
    "osint",
    "playstation",
    "samsung",
+   "sk hynix",
    "sony",
-   "антидронові сітки",
+   "starlink",
+   "starshield",
    "балістика",
    "бельгія",
    "бізнес",
    "військові заводи",
-   "гаррі поттер",
    "двигун",
    "джуманджі: велика втеча",
-   "залізниця",
+   "звʼязок",
    "кинджал",
    "кібератаки",
    "кібербезпека",
@@ -16050,19 +16046,21 @@
    "новини",
    "оборонка",
    "огляди",
-   "паливо",
-   "патенти",
+   "пам'ять",
    "ракети",
+   "реб",
    "ремонт техніки",
    "росія",
    "сапсан",
-   "серіали",
    "сили оборони",
+   "супутниковий зв'язок",
    "сша",
    "технології",
    "україна",
    "фламінго",
+   "флеш",
    "фільми",
+   "чипи",
    "штучний інтелект",
    "іскандер"
   ]
@@ -16072,21 +16070,10 @@
   1798349519.8548977,
   1798374962.7496064,
   1798380130.67165,
-  1798389207.7101014
+  1798389207.7101014,
+  1798391016.3855958
  ],
  "titles": [
-  [
-   1798216770.638354,
-   "How HBO’s ‘Harry Potter’ Series Introduces Paapa Essiedu’s Professor Severus Snape"
-  ],
-  [
-   1798218221.421676,
-   "Why Avengers: Doomsday Didn't Focus On Doctor Strange And Scarlet Witch"
-  ],
-  [
-   1798218225.2468371,
-   "‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series"
-  ],
   [
    1798218581.6719525,
    "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews"
@@ -16722,21 +16709,13 @@
   [
    1798389404.8849373,
    "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million"
+  ],
+  [
+   1798391018.8777142,
+   "Games are better when they don't worry whether you'll see everything"
   ]
  ],
  "titles_uk": [
-  [
-   1798216770.6383548,
-   "Як у серіалі HBO «Гаррі Поттер» представлено професора Северуса Снейпа у виконанні Паапи Ессіеду"
-  ],
-  [
-   1798218221.4216769,
-   "Чому Avengers: Doomsday оминув увагою Doctor Strange та Scarlet Witch"
-  ],
-  [
-   1798218225.246838,
-   "Критики розділилися в думках щодо серіалу Harry Potter від HBO"
-  ],
   [
    1798218581.6719532,
    "Фільм «Судний день» зрівнявся з «Новим днем» за швидкістю досягнення позначки в півмільярда доларів у вітчизняному прокаті після того, як зібрав понад 24 млн доларів у другий за результатами день напередодні Різдва; «Джуманджі» лідирує за результатами попередніх показів"
@@ -17372,6 +17351,10 @@
   [
    1798389404.8849378,
    "Avengers: Doomsday заробляє $118 млн за різдвяні вихідні, Jumanji: Open World стартує з $56 млн"
+  ],
+  [
+   1798391018.8777149,
+   "Ігри стають кращими, коли в них є приховані секрети"
   ]
  ],
  "ukrainian": {
@@ -19975,7 +19958,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798387300.8599875,
+  "last_check": 1798391027.7385302,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
