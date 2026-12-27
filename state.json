@@ -1,10 +1,16 @@
 {
  "alerts": {
-  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
-   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
-   "label": "Джерело «Kerrang!» не працює",
+  "src:movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": {
+   "detail": "https://www.bloomberg.com/feeds/industries/news.rss\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
+   "label": "Джерело «Bloomberg» не працює",
    "sent": 0,
-   "since": 1798356682.3447196
+   "since": 1798358496.9250107
+  },
+  "src:music|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": {
+   "detail": "https://www.bloomberg.com/feeds/industries/news.rss\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
+   "label": "Джерело «Bloomberg» не працює",
+   "sent": 0,
+   "since": 1798358496.361879
   }
  },
  "daily_digest_date": "2026-12-26",
@@ -62,69 +68,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-27 07:32 UTC",
-  "gemini_error": "",
+  "at": "2026-12-27 08:03 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-latest": 1
+   "gemini-flash-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797665622.7532096,
-   9220,
-   "🎬",
-   "Збори фільму Avengers: Doomsday на старті можуть сягнути $380 млн",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-    "orig": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start – Box Office Update"
-   }
-  ],
-  [
-   1797665758.4889288,
-   9221,
-   "💾",
-   "Вийшов оновлений прототип Unity Catalog з підтримкою AI та агентами",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/unitycatalog/unitycatalog",
-    "orig": "unitycatalog/unitycatalog"
-   }
-  ],
-  [
-   1797667298.5202713,
-   9222,
-   "🎬",
-   "Нуар, якого не вистачало великій анімації. Огляд мультфільму \"Рей Ганн\" / Ray Gunn",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/reviews/oglyad-multfilmu-rey-gann-ray-gunn-318409/",
-    "orig": "Нуар, якого не вистачало великій анімації. Огляд мультфільму \"Рей Ганн\" / Ray Gunn"
-   }
-  ],
-  [
-   1797667402.335792,
-   9223,
-   "💾",
-   "fastrepl/anarlog",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/fastrepl/anarlog",
-    "orig": "fastrepl/anarlog"
-   }
-  ],
   [
    1797669078.5681407,
    9224,
@@ -8718,7 +8672,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Один із найбільш недооцінених науково-фантастичних фільмів 2026 року стає культовим</b>\n\nЦей фільм 2026 року навряд чи потрапить у поле зору широкої публіки, проте він уже поступово здобуває культовий статус\n\n🔗 <a href=\"https://www.slashfilm.com/2352346/chronovisor-2026-sci-fi-movie-cult-following/\">/Film</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2352346/chronovisor-2026-sci-fi-movie-cult-following/",
     "orig": "One Of 2026's Most Overlooked Sci-Fi Movies Is Developing A Cult Following"
@@ -8732,7 +8685,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>Arman VPN — новий безкоштовний open-source клієнт для роботи через сервери Mozilla</b>\n\nArman VPN — це безкоштовний open-source клієнт, що працює через сервери Mozilla та інфраструктуру Fastly за допомогою Firefox Account. Проєкт підтримує Android, Windows, macOS та Linux, пропонуючи функції split tunneling та TLS fragmentation для обходу мережевих блокувань.\n\n🔗 <a href=\"https://github.com/armanlife/arman-vpn-client\">GitHub Trending</a> · #софт #ArmanVPN #Mozilla",
     "kind": "photo",
     "link": "https://github.com/armanlife/arman-vpn-client",
     "orig": "armanlife/arman-vpn-client"
@@ -8746,7 +8698,6 @@
    "Digital Foundry",
    {
     "also": [],
-    "caption": "🎮 <b>Огляд Asus ROG Harpe 2 Ace Mini: чому мініатюрні миші заслуговують на більшу увагу</b>\n\nКомпактна за розміром, але не за можливостями. Бездротова миша вартістю £130 / $130 стала моєю улюбленою серед трійки нових пристроїв від Asus, які потрапили до мене на тест у грудні.\n\n🔗 <a href=\"https://www.digitalfoundry.net/reviews/asus-rog-harpe-2-ace-mini-more-people-should-try-tiny-mice\">Digital Foundry</a> · #ігри",
     "kind": "photo",
     "link": "https://www.digitalfoundry.net/reviews/asus-rog-harpe-2-ace-mini-more-people-should-try-tiny-mice",
     "orig": "Review: Asus ROG Harpe 2 Ace Mini: More People Should Try Tiny Mice"
@@ -9597,6 +9548,48 @@
     "link": "https://github.com/google/or-tools",
     "orig": "google/or-tools"
    }
+  ],
+  [
+   1798358518.6775157,
+   9953,
+   "💾",
+   "Tower of HN озвучує коментарі з Hacker News",
+   "Product Hunt",
+   {
+    "also": [],
+    "caption": "💾 <b>Tower of HN озвучує коментарі з Hacker News</b>\n\nЗавітайте на Hacker News і слухайте коментарі вголос.\n\n🔗 <a href=\"https://www.producthunt.com/products/tower-of-hn\">Product Hunt</a> · #софт",
+    "kind": "text",
+    "link": "https://www.producthunt.com/products/tower-of-hn",
+    "orig": "Tower of HN"
+   }
+  ],
+  [
+   1798358520.704201,
+   9954,
+   "🎬",
+   "«Гаррі Поттер» обійшов «Дім дракона» і майже наздогнав «Гру престолів»",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎬 <b>«Гаррі Поттер» обійшов «Дім дракона» і майже наздогнав «Гру престолів»</b>\n\nПрем’єру серіалу «Гаррі Поттер» за першу добу подивилися 2,7 млн глядачів у Великій Британії. Більшої аудиторії серіали HBO не мали там із травня 2019 року, коли вийшов фінал «Гри престолів». «Дім дракона» свого часу зібрав майже вдвічі менше.\n\n🔗 <a href=\"https://itc.ua/ua/novini/harri-potter-obiishov-dim-drakona-u-brytanii/\">ITC.ua</a> · #кіно_і_серіали",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/harri-potter-obiishov-dim-drakona-u-brytanii/",
+    "orig": "«Гаррі Поттер» обійшов «Дім дракона» і майже наздогнав «Гру престолів»"
+   }
+  ],
+  [
+   1798358625.2041943,
+   9955,
+   "💾",
+   "Anthropic представила Claude Code Action для GitHub",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Anthropic представила Claude Code Action для GitHub</b>\n\nУніверсальний GitHub Action для роботи з PR та issues, здатний відповідати на запитання та самостійно вносити зміни в код. Інструмент автоматично визначає, коли потрібно підключитися до роботи: реагує на згадки @claude, призначення завдань або виконує задачі з автоматизації за прямими промптами.\n\n🔗 <a href=\"https://github.com/anthropics/claude-code-action\">GitHub Trending</a> · #софт",
+    "kind": "photo",
+    "link": "https://github.com/anthropics/claude-code-action",
+    "orig": "anthropics/claude-code-action"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9723,7 +9716,8 @@
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1798282933.557306,
-   1798291979.8906617
+   1798291979.8906617,
+   1798358520.7044275
   ],
   "movies|IndieWire|https://www.indiewire.com/feed/": [
    1798301244.1240675,
@@ -9825,7 +9819,8 @@
    1798290407.183187,
    1798292020.2123537,
    1798293877.3090858,
-   1798356765.0432897
+   1798356765.0432897,
+   1798358625.2044225
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1798354875.2699058
@@ -9837,8 +9832,7 @@
    1798131722.883883
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
-   1798187776.026478,
-   1798189385.4825628
+   1798358518.6777735
   ]
  },
  "seen": {
@@ -10365,7 +10359,6 @@
   "460df0076e3efa32": 1798322717.3477511,
   "461be75477a3426c": 1797611482.485781,
   "462c20c85db03fcb": 1797721282.2728496,
-  "466b910d8cd23a7a": 1797148938.348244,
   "4681c01867e37226": 1797606260.0469031,
   "46a4d963b8ba3226": 1797960748.6770356,
   "46ad090b57e9c48a": 1797435325.983534,
@@ -10598,6 +10591,7 @@
   "64d6e1e72459d6f9": 1797444085.823393,
   "6505bcb40f630319": 1797665758.4891434,
   "6523fae5c1a9a17f": 1797580923.7684927,
+  "6541478e1ff33cc8": 1798358518.6777008,
   "6565b3e3bb258bec": 1797350545.8667839,
   "659397cd5f0af753": 1797393830.5669503,
   "6595e02b410bc268": 1797645711.247596,
@@ -10738,6 +10732,7 @@
   "773747e12a6c248f": 1797168788.7391202,
   "776a5fe9e841b5e6": 1797339667.2690547,
   "777175c85eaa0a0f": 1797228306.9227178,
+  "7773ad4116183320": 1798358625.2043726,
   "7783d76536e2b5aa": 1797590002.9813077,
   "77b7efd54af43bff": 1797217276.3162196,
   "77c411ba2a96ca18": 1797163308.9624496,
@@ -11108,6 +11103,7 @@
   "a45c7257f4e60357": 1797939162.3062828,
   "a46a1f25e3b96d45": 1797397412.5856893,
   "a4d8acbceb967ce3": 1797640257.6875253,
+  "a4e79ad2c8fc5838": 1798358520.7043793,
   "a4f3f99d927e4b92": 1797858095.2837212,
   "a4f62bb5f327ceb1": 1797881493.2141852,
   "a505656564c747a8": 1797404583.5232422,
@@ -13043,10 +13039,10 @@
    "Eurogamer": 13,
    "GameSpot": 1,
    "GamesIndustry.biz": 4,
-   "GitHub Trending": 40,
+   "GitHub Trending": 41,
    "Hugging Face": 2,
    "IGN": 10,
-   "ITC.ua": 48,
+   "ITC.ua": 49,
    "IndieWire": 18,
    "Insider Gaming": 17,
    "Kerrang!": 3,
@@ -13059,7 +13055,7 @@
    "Pitchfork": 3,
    "PlayUA": 12,
    "Polygon": 35,
-   "Product Hunt": 4,
+   "Product Hunt": 5,
    "Rock Paper Shotgun": 5,
    "SteamDB": 1,
    "Stereogum": 6,
@@ -13070,7 +13066,7 @@
   },
   "translators": {
    "DeepL": 46,
-   "gemini-flash-latest": 33,
+   "gemini-flash-latest": 35,
    "gemini-flash-lite-latest": 233,
    "gemma-4-26b-a4b-it": 101,
    "gemma-4-31b-it": 141
@@ -15947,14 +15943,6 @@
  ],
  "titles": [
   [
-   1798185683.720294,
-   "Apple TV закрила одразу 8 серіалів, деякі залишилися без фіналу"
-  ],
-  [
-   1798185751.3415549,
-   "What we'll be playing this festive period - \"It is simply too interesting to ignore\""
-  ],
-  [
    1798187776.0264385,
    "Neutrino-2"
   ],
@@ -16601,17 +16589,21 @@
   [
    1798356765.0432396,
    "google/or-tools"
+  ],
+  [
+   1798358518.677703,
+   "Tower of HN"
+  ],
+  [
+   1798358520.7043812,
+   "«Гаррі Поттер» обійшов «Дім дракона» і майже наздогнав «Гру престолів»"
+  ],
+  [
+   1798358625.2043743,
+   "anthropics/claude-code-action"
   ]
  ],
  "titles_uk": [
-  [
-   1798185683.7202947,
-   "Apple TV закрила одразу 8 серіалів, деякі залишилися без фіналу"
-  ],
-  [
-   1798185751.3415556,
-   "Команда ділиться списком ігор на святкові канікули"
-  ],
   [
    1798187776.026439,
    "Нейтрино-2"
@@ -17259,6 +17251,18 @@
   [
    1798356765.043241,
    "Google OR-Tools: відкритий набір інструментів для задач оптимізації"
+  ],
+  [
+   1798358518.6777036,
+   "Tower of HN озвучує коментарі з Hacker News"
+  ],
+  [
+   1798358520.7043824,
+   "«Гаррі Поттер» обійшов «Дім дракона» і майже наздогнав «Гру престолів»"
+  ],
+  [
+   1798358625.204375,
+   "Anthropic представила Claude Code Action для GitHub"
   ]
  ],
  "ukrainian": {
