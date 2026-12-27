@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798381897.8247066
+  },
   "src:movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": {
    "detail": "https://www.bloomberg.com/feeds/industries/news.rss\nСтрічка порожня — можливо, сайт змінив адресу RSS або верстку.",
    "label": "Джерело «Bloomberg» не працює",
@@ -11,6 +17,12 @@
    "label": "Джерело «Bloomberg» не працює",
    "sent": 0,
    "since": 1798358496.361879
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798381876.2087872
   }
  },
  "daily_digest_date": "2026-12-26",
@@ -68,69 +80,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-27 14:02 UTC",
+  "at": "2026-12-27 14:31 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 4
+   "gemini-flash-lite-latest": 2
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797688965.2865477,
-   9243,
-   "🎬",
-   "Фінальний твіст у Dune: Part Three перегукується з іншим фільмом Дені Вільнева",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2339635/dune-part-three-climax-twist-mirror-denis-villeneuve-sci-fi-movie-blade-runner/",
-    "orig": "Dune: Part Three's Climax Twist Mirrors Another Denis Villeneuve Sci-Fi Movie"
-   }
-  ],
-  [
-   1797689103.6055882,
-   9244,
-   "🎬",
-   "Dune: Part Three змінить стосунки Пола та Чані порівняно з книгою",
-   "/Film",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.slashfilm.com/2335059/dune-part-three-paul-chani-relationship-book-changes-explained/",
-    "orig": "How Dune: Part Three Changes (And Improves) Paul And Chani's Relationship From The Book"
-   }
-  ],
-  [
-   1797689172.7770205,
-   9245,
-   "🎮",
-   "Директор Doom впевнений, що серія має потенціал для нових ігор",
-   "PC Gamer",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-    "orig": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'"
-   }
-  ],
-  [
-   1797690676.8895438,
-   9246,
-   "🤖",
-   "Microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ШІ",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/microsoft-priskorit-perehid-na-postkvantove-shifruvannya-cherez-shi-ataki-318426/",
-    "orig": "Microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ШІ"
-   }
-  ],
   [
    1797692500.4139905,
    9247,
@@ -8765,7 +8725,6 @@
    "/Film",
    {
     "also": [],
-    "caption": "🎬 <b>Чому у фільмі Avengers: Doomsday не з&#x27;явився Spider-Man Ендрю Гарфілда</b>\n\nРежисери Ентоні та Джо Руссо пояснили відсутність Ендрю Гарфілда у фільмі Avengers: Doomsday тим, що загибель персонажа Тобі Магвайра мала б набагато сильніший емоційний вплив на глядачів. На початку стрічки Людина-павук у виконанні Магвайра гине в битві з Росомахом, проте режисери зазначили, що загинув варіант героя з іншого всесвіту.\n\n🔗 <a href=\"https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/\">/Film</a> · #кіно_і_серіали #Marvel #SpiderMan",
     "kind": "photo",
     "link": "https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/",
     "orig": "Why Andrew Garfield's Spider-Man Wasn't In Avengers: Doomsday"
@@ -8779,7 +8738,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Режисерка Айша Тайлер розповіла про «чистий жах» у сцені з походженням лісів у Yellowjackets</b>\n\nРежисерка Айша Тайлер розповіла про зйомки епізоду «Other Ty» 4-го сезону Yellowjackets. Сюжет включає флешбек 1808 року, що розкриває походження містичного символу та природу лісів як «петлі». Сцена завершується вбивством батька та жертвоприношенням у тій самій ямі, де пізніше команда ховала кістки.\n\n🔗 <a href=\"https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/\">Deadline</a> · #кіно_і_серіали #Yellowjackets",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
     "orig": "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”"
@@ -9634,6 +9592,34 @@
     "link": "https://github.com/lusor-ai/lusor",
     "orig": "lusor-ai/lusor"
    }
+  ],
+  [
+   1798381907.1182065,
+   9982,
+   "🎮",
+   "Kirby and the World Beyond розвиває ідеї 3D-платформера Forgotten Land",
+   "VGC",
+   {
+    "also": [],
+    "caption": "🎮 <b>Kirby and the World Beyond розвиває ідеї 3D-платформера <a href=\"https://store.steampowered.com/app/685990/\">Forgotten Land</a></b>\n🕹 <a href=\"https://store.steampowered.com/app/685990/\">Forgotten Land</a> — 15,00₴ (−29%)\n\nПрем&#x27;єра 2027 року: наступна 3D-гра про Kirby стане повністю відкритою пригодницькою грою\n\n🔗 <a href=\"https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/\">VGC</a> · #ігри",
+    "kind": "photo",
+    "link": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
+    "orig": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started"
+   }
+  ],
+  [
+   1798381913.1493561,
+   9983,
+   "💾",
+   "NVIDIA випустила фреймворк Warp для прискорення симуляцій на GPU",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>NVIDIA випустила фреймворк Warp для прискорення симуляцій на GPU</b>\n\nNVIDIA оновила фреймворк Warp для Python, призначений для GPU-прискореної симуляції, робототехніки та машинного навчання. Інструмент перетворює функції Python на ефективний код ядер для CPU та GPU й інтегрується з PyTorch та JAX.\n\n🔗 <a href=\"https://github.com/NVIDIA/warp\">GitHub Trending</a> · #софт #NVIDIA #Python",
+    "kind": "photo",
+    "link": "https://github.com/NVIDIA/warp",
+    "orig": "NVIDIA/warp"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9732,7 +9718,8 @@
    1798297493.956823
   ],
   "games|VGC|https://www.videogameschronicle.com/feed/": [
-   1798302896.8050714
+   1798302896.8050714,
+   1798381907.1184254
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1798324366.8157136,
@@ -9856,7 +9843,6 @@
    1797881493.21423
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1798293877.3090858,
    1798356765.0432897,
    1798358625.2044225,
    1798360573.6352465,
@@ -9865,7 +9851,8 @@
    1798373008.6417267,
    1798374963.708441,
    1798378456.896694,
-   1798380152.5436482
+   1798380152.5436482,
+   1798381913.1495647
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1798354875.2699058
@@ -11671,6 +11658,7 @@
   "e4adb5ed3112f972": 1797737475.1476645,
   "e4bd25026fc3e12e": 1797719686.0987163,
   "e5437c91ca8462b2": 1797994917.255562,
+  "e58161aef9b2aa1e": 1798381913.1495197,
   "e59e83cbbb0ae019": 1797689172.7772174,
   "e5ef46a8a6985bca": 1797336354.4190807,
   "e616f2264d352e1a": 1797960751.2180703,
@@ -11800,6 +11788,7 @@
   "f64e4888740408cd": 1797365083.698323,
   "f654ed5728d1778c": 1797381318.8016768,
   "f661906c7a21c224": 1797534139.2102127,
+  "f6660ab183000c5a": 1798381907.1183772,
   "f6832f2a2417653d": 1797809712.997875,
   "f69c3d1ffb723867": 1797791460.4913723,
   "f6a8ef93c8bd726a": 1798063511.0728636,
@@ -11809,6 +11798,7 @@
   "f6e8b92dbdf33637": 1797812933.6587782,
   "f735e085e969515f": 1797463851.6574934,
   "f77e28a635601632": 1797809751.9213068,
+  "f78bed74206c8486": 1798381897.9617574,
   "f78d98c070ab11cc": 1797955262.208993,
   "f79f7dede7147f5d": 1797901527.0761156,
   "f7b111cbe41c3337": 1797188509.3560967,
@@ -13103,7 +13093,7 @@
    "Eurogamer": 14,
    "GameSpot": 1,
    "GamesIndustry.biz": 4,
-   "GitHub Trending": 48,
+   "GitHub Trending": 49,
    "Hugging Face": 2,
    "IGN": 10,
    "ITC.ua": 49,
@@ -13125,13 +13115,13 @@
    "Stereogum": 6,
    "The Decoder": 23,
    "ThePRP": 9,
-   "VGC": 8,
+   "VGC": 9,
    "Variety": 38
   },
   "translators": {
    "DeepL": 49,
    "gemini-flash-latest": 39,
-   "gemini-flash-lite-latest": 250,
+   "gemini-flash-lite-latest": 252,
    "gemma-4-26b-a4b-it": 104,
    "gemma-4-31b-it": 145
   },
@@ -13398,11 +13388,6 @@
    "",
    1798297310.58226
   ],
-  "q:2": [
-   0,
-   "",
-   1798207283.6564853
-  ],
   "q:2 games": [
    0,
    "",
@@ -13477,6 +13462,16 @@
    0,
    "",
    1798210886.0140333
+  ],
+  "q:3d": [
+   0,
+   "",
+   1798381900.7358963
+  ],
+  "q:3d kirby": [
+   0,
+   "",
+   1798381900.1848378
   ],
   "q:44 14": [
    0,
@@ -14358,6 +14353,11 @@
    "Forager: Kingdoms",
    1796581936.2300262
   ],
+  "q:forgotten land": [
+   685990,
+   "Forgotten Land",
+   1798381902.1325774
+  ],
   "q:forza horizon 6": [
    2483190,
    "Forza Horizon 6",
@@ -14798,6 +14798,21 @@
    "",
    1798252275.588232
   ],
+  "q:kirby": [
+   0,
+   "",
+   1798381901.271487
+  ],
+  "q:kirby and the world": [
+   0,
+   "",
+   1798381898.9934206
+  ],
+  "q:kirby and the world beyond": [
+   0,
+   "",
+   1798381898.4924865
+  ],
   "q:krampus": [
    3670640,
    "Krampus",
@@ -14867,16 +14882,6 @@
    0,
    "",
    1798214483.6327648
-  ],
-  "q:lite": [
-   0,
-   "",
-   1798207283.1479402
-  ],
-  "q:lite 2": [
-   0,
-   "",
-   1798207282.5765855
   ],
   "q:lords of the fallen 2": [
    4767480,
@@ -15943,6 +15948,11 @@
    "",
    1798210884.2795467
   ],
+  "q:world beyond": [
+   0,
+   "",
+   1798381899.5742857
+  ],
   "q:wuthering waves": [
    3513350,
    "Wuthering Waves",
@@ -16008,12 +16018,14 @@
    "jumanji: open world",
    "nintendo switch 2",
    "osint",
+   "playstation",
    "samsung",
-   "spacex",
+   "sony",
    "the legend of zelda",
    "антидронові сітки",
    "балістика",
    "бельгія",
+   "бізнес",
    "військові заводи",
    "гаррі поттер",
    "двигун",
@@ -16034,7 +16046,6 @@
    "сапсан",
    "серіали",
    "сили оборони",
-   "супутниковий зв'язок",
    "сша",
    "технології",
    "україна",
@@ -16054,14 +16065,6 @@
   1798380130.67165
  ],
  "titles": [
-  [
-   1798207384.852013,
-   "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2"
-  ],
-  [
-   1798207514.3397603,
-   "anthropics/sandbox-runtime"
-  ],
   [
    1798209247.5984297,
    "‘Coward’ Review: Lukas Dhont’s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet"
@@ -16697,17 +16700,17 @@
   [
    1798380152.5436077,
    "lusor-ai/lusor"
+  ],
+  [
+   1798381907.1183798,
+   "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started"
+  ],
+  [
+   1798381913.1495218,
+   "NVIDIA/warp"
   ]
  ],
  "titles_uk": [
-  [
-   1798207384.852014,
-   "GameSir Nova Lite 2 отримав нагороду найкращого ПК-контролера 2026 року"
-  ],
-  [
-   1798207514.3397613,
-   "Anthropic представила sandbox-runtime для ізоляції ШІ-агентів"
-  ],
   [
    1798209247.5984304,
    "Coward — нова драма Лукаса Д'онта про кохання солдатів під час Першої світової"
@@ -17343,6 +17346,14 @@
   [
    1798380152.5436087,
    "Інструмент Lusor запускає реальні додатки на iOS та Android за допомогою ШІ"
+  ],
+  [
+   1798381907.1183805,
+   "Kirby and the World Beyond розвиває ідеї 3D-платформера Forgotten Land"
+  ],
+  [
+   1798381913.1495225,
+   "NVIDIA випустила фреймворк Warp для прискорення симуляцій на GPU"
   ]
  ],
  "ukrainian": {
