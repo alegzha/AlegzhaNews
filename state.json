@@ -11,6 +11,12 @@
    "label": "Джерело «Bloomberg» не працює",
    "sent": 0,
    "since": 1798358496.361879
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798365681.7293
   }
  },
  "daily_digest_date": "2026-12-26",
@@ -68,15 +74,13 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-27 09:36 UTC",
-  "gemini_error": "Expecting value: line 3 column 1 (char 54)",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-27 10:05 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-31b-it": 2
+   "gemini-flash-latest": 3
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -8718,7 +8722,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "🎮 <b>Чому <a href=\"https://store.steampowered.com/app/4165910/\">Steam Machine</a> від Valve може стати кращою альтернативою консолям</b>\n🕹 <a href=\"https://store.steampowered.com/app/4165910/\">Steam Machine</a>\n📖 <a href=\"https://telegra.ph/CHomu-Steam-Machine-vіd-Valve-mozhe-stati-krashchoyu-alternativoyu-konsolyam-12-26\">Читати повністю українською</a>\n\nНова Steam Machine на базі SteamOS 3.0 та Proton дозволяє легко використовувати модифікації та гнучко налаштовувати графіку для стабільного FPS. Попри високу ціну через дефіцит оперативної пам&#x27;яті, пристрій забезпечує свободу ПК-геймінгу на телевізорі, поєднуючи можливості комп&#x27;ютера та зручність консолі.\n\n🔗 <a href=\"https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/\">PC Gamer</a> · #ігри #Valve #SteamMachine",
     "kind": "photo",
     "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
     "orig": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns"
@@ -8732,7 +8735,6 @@
    "SteamDB",
    {
     "also": [],
-    "caption": "🎮 <b>Демоверсія <a href=\"https://store.steampowered.com/app/5604610/\">ALL PASSENGERS BUCKLE UP</a> вперше досягла 132 010 одночасних гравців у Steam (рейтинг 44,14 %)</b>\n🕹 <a href=\"https://store.steampowered.com/app/5604610/\">ALL PASSENGERS BUCKLE UP</a> — ще не вийшла\n\n🔗 <a href=\"https://bsky.app/profile/steamdb.info/post/3n5legkfmeq2c\">SteamDB</a> · #ігри",
     "kind": "photo",
     "link": "https://bsky.app/profile/steamdb.info/post/3n5legkfmeq2c",
     "orig": "ALL PASSENGERS BUCKLE UP Demo has reached 132,010 concurrent players on Steam for the first time (44.14% rating)"
@@ -9592,6 +9594,34 @@
     "link": "https://github.com/meta/astryx",
     "orig": "meta/astryx"
    }
+  ],
+  [
+   1798365917.4330933,
+   9962,
+   "🤖",
+   "Детектор ШІ від Pangram виявився значно менш надійним, ніж вважалося",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Детектор ШІ від Pangram виявився значно менш надійним, ніж вважалося</b>\n\nРедактор XDA Developers Адам Конвей за кілька тижнів тестування виявив, що сервіс Pangram визначав надиктований у Apple Voice Memos текст як на 100% згенерований ШІ — навіть після ручного редагування. Натомість текст від ChatGPT, стилізований під 2001 рік, алгоритм визнав написаним людиною. Навчальним закладам, медіа та всім іншим, хто покладається лише на Pangram (чи, що гірше, на його відсоткові оцінки) для перевірки використання ШІ, варто переглянути такий підхід.\n\n🔗 <a href=\"https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+    "orig": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
+   }
+  ],
+  [
+   1798365929.6894076,
+   9963,
+   "🎮",
+   "Фінальна битва в Onimusha: Way of the Sword вразила журналіста Eurogamer сильніше за Sekiro",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Фінальна битва в <a href=\"https://store.steampowered.com/app/2638890/\">Onimusha: Way of the Sword</a> вразила журналіста Eurogamer сильніше за Sekiro</b>\n🕹 <a href=\"https://store.steampowered.com/app/2638890/\">Onimusha: Way of the Sword</a> — 1 839,00₴ (−20%)\n\nВидання Eurogamer підбиває підсумки року та згадує найяскравіші ігрові моменти. Автор Шеріф виділив фінального боса в Onimusha: Way of the Sword, назвавши поєдинок із ним одним із найкращих у своєму житті, що зміг перевершити культову Sekiro.\n\n🔗 <a href=\"https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026\">Eurogamer</a> · #ігри #Onimusha #Sekiro",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+    "orig": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9616,10 +9646,10 @@
    1798322717.3477955
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1798277644.4000027,
    1798279681.30728,
    1798282931.6491356,
-   1798307090.7863479
+   1798307090.7863479,
+   1798365917.433305
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -9636,7 +9666,8 @@
    1798299251.2744162
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
-   1798279766.8724625
+   1798279766.8724625,
+   1798365929.6896198
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1797851233.9341621
@@ -9988,7 +10019,6 @@
   "15524b7968fc3990": 1797681676.3300357,
   "155b616f2be881cd": 1797458481.9112427,
   "1568912860ce3615": 1797548649.2232676,
-  "15993a892a3de53f": 1797156064.405722,
   "15f1148dd2ca7e60": 1797433258.0797248,
   "1618246b7b6ae399": 1797301971.6188483,
   "161882c8d20c1e4c": 1798043484.5064864,
@@ -10240,6 +10270,7 @@
   "3419ec464a7b61b0": 1797647460.8156376,
   "341b0d6fbcc3477d": 1797429824.4800868,
   "3429c7218e4f7d01": 1797930351.9923856,
+  "344ea196b406b4d1": 1798365929.689573,
   "34c4465bc20aa1a3": 1797255066.3152332,
   "35104a1cb6147bfe": 1797951692.4737124,
   "3525398752d94088": 1797598859.303089,
@@ -10831,6 +10862,7 @@
   "83f2f8fdef83bb2d": 1798264882.5374756,
   "83f4f925c142ca59": 1797687183.6830163,
   "83ff910b02222b29": 1797903082.705269,
+  "840be0a53317dcb4": 1798365685.0580208,
   "84134a858d8ab853": 1797546742.06767,
   "842d217b74062f3a": 1797406253.9025729,
   "8435e2136be350ed": 1797184933.2364566,
@@ -11360,6 +11392,7 @@
   "c242c844bb43aa9f": 1797609661.038305,
   "c25e33ffbddfeb2b": 1797247901.7932324,
   "c26f1a9067e46184": 1798196489.067361,
+  "c29a99e31d0c6fc9": 1798365917.4332612,
   "c2c4f92350b01e4b": 1797694451.0935912,
   "c2f81b669b51b31f": 1797723235.3012407,
   "c302b4d92467874a": 1797237212.4625063,
@@ -13045,7 +13078,7 @@
    "Decibel": 2,
    "Digital Foundry": 4,
    "Distorted Sound": 5,
-   "Eurogamer": 13,
+   "Eurogamer": 14,
    "GameSpot": 1,
    "GamesIndustry.biz": 4,
    "GitHub Trending": 43,
@@ -13068,14 +13101,14 @@
    "Rock Paper Shotgun": 5,
    "SteamDB": 1,
    "Stereogum": 6,
-   "The Decoder": 20,
+   "The Decoder": 21,
    "ThePRP": 9,
    "VGC": 8,
    "Variety": 38
   },
   "translators": {
    "DeepL": 49,
-   "gemini-flash-latest": 36,
+   "gemini-flash-latest": 39,
    "gemini-flash-lite-latest": 237,
    "gemma-4-26b-a4b-it": 101,
    "gemma-4-31b-it": 145
@@ -15178,6 +15211,11 @@
    "One More",
    1796835700.1364703
   ],
+  "q:onimusha way of the sword": [
+   2638890,
+   "Onimusha: Way of the Sword",
+   1798365919.9541984
+  ],
   "q:original movie": [
    0,
    "",
@@ -15482,6 +15520,11 @@
    0,
    "",
    1798275678.6599102
+  ],
+  "q:sekiro": [
+   0,
+   "",
+   1798365919.4937482
   ],
   "q:sets official return": [
    0,
@@ -15981,18 +16024,6 @@
   1798349519.8548977
  ],
  "titles": [
-  [
-   1798192889.0694168,
-   "Що подивитися з дітьми на Різдво: 23 фільми на Netflix"
-  ],
-  [
-   1798192893.18377,
-   "ШІ-помічник для суддів: як водії закриють справу про ПДР у Дії"
-  ],
-  [
-   1798192941.5217922,
-   "The first RPS Christmas Cracker 2026"
-  ],
   [
    1798194860.8096602,
    "League of Legends New Dawn: Five Updates I’m Hoping For"
@@ -16636,21 +16667,17 @@
   [
    1798364201.5612977,
    "meta/astryx"
+  ],
+  [
+   1798365917.4332626,
+   "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
+  ],
+  [
+   1798365929.6895757,
+   "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever"
   ]
  ],
  "titles_uk": [
-  [
-   1798192889.0694175,
-   "Що подивитися з дітьми на Різдво: 23 фільми на Netflix"
-  ],
-  [
-   1798192893.1837707,
-   "ШІ-помічник для суддів: як водії закриють справу про ПДР у Дії"
-  ],
-  [
-   1798192941.5217931,
-   "Rock Paper Shotgun анонсує різдвяний випуск RPS Christmas Cracker 2026"
-  ],
   [
    1798194860.809661,
    "League of Legends отримає масштабне оновлення New Dawn"
@@ -17294,6 +17321,14 @@
   [
    1798364201.5612984,
    "meta/astryx"
+  ],
+  [
+   1798365917.4332633,
+   "Детектор ШІ від Pangram виявився значно менш надійним, ніж вважалося"
+  ],
+  [
+   1798365929.6895764,
+   "Фінальна битва в Onimusha: Way of the Sword вразила журналіста Eurogamer сильніше за Sekiro"
   ]
  ],
  "ukrainian": {
