@@ -1,8 +1,15 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Kerrang!|https://www.kerrang.com/feed.rss": {
+   "detail": "https://www.kerrang.com/feed.rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Kerrang!» не працює",
+   "sent": 0,
+   "since": 1798356682.3447196
+  }
+ },
  "daily_digest_date": "2026-12-26",
  "freebies": {
-  "last_check": 1798349530.207358,
+  "last_check": 1798356774.1864543,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -55,49 +62,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-27 06:04 UTC",
+  "at": "2026-12-27 07:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemma-4-26b-a4b-it",
+  "gemini_model": "gemini-flash-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-latest": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797663693.0286922,
-   9218,
-   "🎮",
-   "Розробники Vampire Survivors несподівано випустили гру Vampire Party",
-   "IGN",
-   {
-    "also": [
-     [
-      "PC Gamer",
-      "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-    "orig": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam"
-   }
-  ],
-  [
-   1797663803.402432,
-   9219,
-   "💾",
-   "Огляд вихідного коду та правил розробки PHP",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/php/php-src",
-    "orig": "php/php-src"
-   }
-  ],
   [
    1797665622.7532096,
    9220,
@@ -8730,7 +8705,6 @@
    "Insider Gaming",
    {
     "also": [],
-    "caption": "🎮 <b>Зірки кіберспорту, які виграли чемпіонати після заяви про завершення кар&#x27;єри</b>\n\nInsider Gaming розповідає про кіберспортсменів, які оголосили про відхід зі сцени, але згодом таки здобули трофеї\n\n🔗 <a href=\"https://insider-gaming.com/esports-stars-who-won-titles-after-announcing-their-retirement/\">Insider Gaming</a> · #ігри",
     "kind": "photo",
     "link": "https://insider-gaming.com/esports-stars-who-won-titles-after-announcing-their-retirement/",
     "orig": "Esports Stars Who Won Titles After Announcing Their Retirement"
@@ -8827,7 +8801,12 @@
    "Коли Jumanji: Open World вийде на стрімінгах та носіях",
    "Polygon",
    {
-    "also": [],
+    "also": [
+     [
+      "Mezha",
+      "https://mezha.ua/reviews/oglyad-filmu-dzhumandzhi-velika-vtecha-jumanji-open-world-318609/"
+     ]
+    ],
     "caption": "🎮 <b>Коли Jumanji: Open World вийде на стрімінгах та носіях</b>\n\nФільм Jumanji: Open World вийшов у кінотеатрах на Різдво та отримав найслабші відгуки в трилогії ДЖЕЙКОБА КАСДАНА. Вихід картини в цифрові магазини очікується в лютому 2027 року, на фізичних носіях у квітні 2027 року, а на Netflix — навесні того ж року.\n\n🔗 <a href=\"https://www.polygon.com/jumanji-open-world-movie-streaming-release-date-vod-netflix/\">Polygon</a> · #ігри #Jumanji",
     "kind": "photo",
     "link": "https://www.polygon.com/jumanji-open-world-movie-streaming-release-date-vod-netflix/",
@@ -9604,6 +9583,20 @@
     "link": "https://itc.ua/ua/novini/pocketnt-programy-dlya-windows-11-na-android/",
     "orig": "Windows 11 у кишені: програми для ПК запустили на Android"
    }
+  ],
+  [
+   1798356765.0430055,
+   9952,
+   "💾",
+   "Google OR-Tools: відкритий набір інструментів для задач оптимізації",
+   "GitHub Trending",
+   {
+    "also": [],
+    "caption": "💾 <b>Google OR-Tools: відкритий набір інструментів для задач оптимізації</b>\n\nGoogle Optimization Tools (OR-Tools) — це портативний набір інструментів із відкритим кодом для розв&#x27;язання задач комбінаторної оптимізації. Проєкт написаний на C++ та має обгортки для Python, C# і Java, а також підтримує збірку через Bazel і CMake. Пакет поширюється за ліцензією Apache 2.0.\n\n🔗 <a href=\"https://github.com/google/or-tools\">GitHub Trending</a> · #софт #Google #ORTools",
+    "kind": "photo",
+    "link": "https://github.com/google/or-tools",
+    "orig": "google/or-tools"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9826,15 +9819,13 @@
    1797881493.21423
   ],
   "software|GitHub Trending|https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml": [
-   1798207514.3398094,
-   1798209254.0227022,
-   1798211021.3607132,
    1798283032.2070084,
    1798284904.9904459,
    1798286624.279961,
    1798290407.183187,
    1798292020.2123537,
-   1798293877.3090858
+   1798293877.3090858,
+   1798356765.0432897
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1798354875.2699058
@@ -10108,7 +10099,6 @@
   "2267c7ef14d5c1cf": 1797195660.9028444,
   "228b2053a802d825": 1797917593.8032794,
   "22abe2adaed9233f": 1797265858.4090319,
-  "22aedd9ed2857de6": 1797145342.9809802,
   "22c6b07656c61f9e": 1797582659.0924113,
   "22d75b5c11b4d2d6": 1798106461.801089,
   "22decd4ead6e39fd": 1797361308.210898,
@@ -11156,7 +11146,6 @@
   "a853d42df38c6cff": 1797233621.6902082,
   "a87c9118595cd653": 1798230671.0445077,
   "a884cf2b6d7de04a": 1797310965.6308305,
-  "a8aa5e0d74b37c70": 1797147082.48803,
   "a8dc1017b07288ea": 1797168920.4992158,
   "a8e7284e2b5e1c03": 1797312687.3332996,
   "a8e76d0004a71055": 1797588193.3146706,
@@ -11490,6 +11479,7 @@
   "d20987fff054af3d": 1798004162.2880793,
   "d214c7a2d6f1334f": 1797215456.7133067,
   "d24b4762c3c3510d": 1797357681.962643,
+  "d28d74b8589f1d28": 1798356693.2966733,
   "d2928a288034105d": 1797413532.509855,
   "d2a66caf9e80cb0d": 1798344216.6496103,
   "d33bdf292d03fb08": 1798239653.7335289,
@@ -11497,6 +11487,7 @@
   "d399cdb32f66161a": 1797559346.5227807,
   "d40e3946f5c7aca1": 1797804116.973969,
   "d42f6f85ae7caffe": 1797719749.2729294,
+  "d4569617c6a221be": 1798356765.043238,
   "d4bb70ca0c1fa986": 1797212051.5645342,
   "d4bdb9409c5c36a7": 1798144288.8836055,
   "d4c9edfd0d16d702": 1797656566.3203542,
@@ -13052,7 +13043,7 @@
    "Eurogamer": 13,
    "GameSpot": 1,
    "GamesIndustry.biz": 4,
-   "GitHub Trending": 39,
+   "GitHub Trending": 40,
    "Hugging Face": 2,
    "IGN": 10,
    "ITC.ua": 48,
@@ -13079,7 +13070,7 @@
   },
   "translators": {
    "DeepL": 46,
-   "gemini-flash-latest": 32,
+   "gemini-flash-latest": 33,
    "gemini-flash-lite-latest": 233,
    "gemma-4-26b-a4b-it": 101,
    "gemma-4-31b-it": 141
@@ -14252,16 +14243,6 @@
    "FINAL FANTASY RESONANCE",
    1798183881.831976
   ],
-  "q:final fantasy resonance's producer": [
-   0,
-   "",
-   1798183881.3335564
-  ],
-  "q:final fantasy resonance's producer snuck": [
-   0,
-   "",
-   1798183880.8230128
-  ],
   "q:find out": [
    444410,
    "Find Out",
@@ -15302,26 +15283,6 @@
    "",
    1798300888.6121094
   ],
-  "q:producer snuck": [
-   0,
-   "",
-   1798183883.816855
-  ],
-  "q:producer snuck a beloved": [
-   0,
-   "",
-   1798183883.3211548
-  ],
-  "q:producer snuck a beloved recurring": [
-   0,
-   "",
-   1798183882.8175795
-  ],
-  "q:producer snuck a beloved recurring character": [
-   0,
-   "",
-   1798183882.3257236
-  ],
   "q:prologue go wayback": [
    2943740,
    "Prologue: Go Wayback!",
@@ -15506,31 +15467,6 @@
    4475520,
    "SKINFACE",
    1797391882.1907835
-  ],
-  "q:snuck": [
-   0,
-   "",
-   1798183886.4296348
-  ],
-  "q:snuck a beloved": [
-   0,
-   "",
-   1798183885.922743
-  ],
-  "q:snuck a beloved recurring": [
-   0,
-   "",
-   1798183885.4117315
-  ],
-  "q:snuck a beloved recurring character": [
-   0,
-   "",
-   1798183884.9051983
-  ],
-  "q:snuck a beloved recurring character into": [
-   0,
-   "",
-   1798183884.3894577
   ],
   "q:songs of the past": [
    4825960,
@@ -16010,14 +15946,6 @@
   1798349519.8548977
  ],
  "titles": [
-  [
-   1798182081.3766105,
-   "Професія программиста переживає кризу: «Код більше ніхто не пише»"
-  ],
-  [
-   1798183890.5172985,
-   "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development"
-  ],
   [
    1798185683.720294,
    "Apple TV закрила одразу 8 серіалів, деякі залишилися без фіналу"
@@ -16669,17 +16597,13 @@
   [
    1798354875.2698624,
    "Windows 11 у кишені: програми для ПК запустили на Android"
+  ],
+  [
+   1798356765.0432396,
+   "google/or-tools"
   ]
  ],
  "titles_uk": [
-  [
-   1798182081.3766112,
-   "Професія программиста переживає кризу: «Код більше ніхто не пише»"
-  ],
-  [
-   1798183890.5172994,
-   "Продюсер Final Fantasy Resonance додав Гілгамеша в гру на пізніх етапах розробки"
-  ],
   [
    1798185683.7202947,
    "Apple TV закрила одразу 8 серіалів, деякі залишилися без фіналу"
@@ -17331,6 +17255,10 @@
   [
    1798354875.269863,
    "Windows 11 у кишені: програми для ПК запустили на Android"
+  ],
+  [
+   1798356765.043241,
+   "Google OR-Tools: відкритий набір інструментів для задач оптимізації"
   ]
  ],
  "ukrainian": {
@@ -19933,7 +19861,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798353084.9043603,
+  "last_check": 1798356773.7740643,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
