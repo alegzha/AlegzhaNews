@@ -64,12 +64,16 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-28 11:07 UTC",
+  "at": "2026-12-28 11:36 UTC",
   "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": null,
-  "gemini_models_used": {},
+  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_models_used": {
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 1
+  },
   "used": [
-   "DeepL"
+   "DeepL",
+   "Gemini"
   ]
  },
  "post_log": [
@@ -8807,7 +8811,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "🤖 <b>Французький стартап Mistral AI зазнав кібератаки у листопаді</b>\n\nФранцузька компанія Mistral AI у листопаді зіткнулася з інцидентом безпеки. Атака торкнулася деяких так званих пісочниць стартапу у сфері штучного інтелекту.\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says\">Bloomberg</a> · #ШІ #MistralAI",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
     "orig": "France’s Mistral AI Suffered Cyberattack in November, AFP Says"
@@ -8821,7 +8824,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Девід Крамхолц планує отримати ліцензію терапевта</b>\n\nАктор Девід Крамхолц не збирається покидати кінематограф назавжди, попри оголошену перерву в кар&#x27;єрі через вигорання та турботу про ментальне здоров&#x27;я. Він розглядає можливість здобути ліцензію терапевта, щоб безпосередньо допомагати людям.\n\n🔗 <a href=\"https://deadline.com/2026/12/david-krumholtz-doesnt-plan-stop-acting-considering-therapist-license-1237259065/\">Deadline</a> · #кіно_і_серіали #DavidKrumholtz",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/david-krumholtz-doesnt-plan-stop-acting-considering-therapist-license-1237259065/",
     "orig": "David Krumholtz Doesn’t Plan To “Stop Acting,” Considering Getting Therapist License To Be “More In Service”"
@@ -9657,6 +9659,34 @@
     "link": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
     "orig": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director"
    }
+  ],
+  [
+   1798457776.1250393,
+   10063,
+   "🤖",
+   "Ваша робота поки в безпеці лише тому, що ШІ не вміє працювати в команді — дослідники DeepMind",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Ваша робота поки в безпеці лише тому, що ШІ не вміє працювати в команді — дослідники DeepMind</b>\n\nСучасні моделі штучного інтелекту чудово справляються з окремими завданнями, але все ще мають труднощі зі спільною роботою. Теоретична модель, розроблена дослідниками з Google DeepMind, свідчить, що саме ця прогалина може пояснити, чому штучний інтелект ще не спричинив кардинальних змін в економіці. Наразі команди людей мають перевагу завдяки тому, що дослідники називають «мозаїчним інтелектом». Однак щойно ШІ навчиться достатньо ефективно координувати свої дії, розмір компаній, рівень зайнятості та заробітна плата можуть різко змінитися.\n\n🔗 <a href=\"https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/\">The Decoder</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+    "orig": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say"
+   }
+  ],
+  [
+   1798457778.228471,
+   10064,
+   "🎮",
+   "Intergalactic на фінішній прямій: названо можливі терміни виходу",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🎮 <b>Intergalactic на фінішній прямій: названо можливі терміни виходу</b>\n\nIntergalactic: The Heretic Prophet, нова гра авторів The Last of Us, може вийти восени 2027 року. Про це повідомило видання Bonus XP із посиланням на анонімні джерела. Реліз нібито планують на період із вересня до грудня.\n\n🔗 <a href=\"https://itc.ua/ua/novini/intergalactic-the-heretic-prophet-data-vyhodu-osin-2027/\">ITC.ua</a> · #ігри",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/intergalactic-the-heretic-prophet-data-vyhodu-osin-2027/",
+    "orig": "Intergalactic на фінішній прямій: названо можливі терміни виходу"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9685,10 +9715,9 @@
    1798453880.0424736
   ],
   "ai|The Decoder|https://the-decoder.com/feed/": [
-   1798369321.6637506,
-   1798371311.9832752,
    1798394571.0064864,
-   1798453901.7140293
+   1798453901.7140293,
+   1798457776.125283
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -9722,9 +9751,7 @@
    1796618000.575837
   ],
   "games|ITC.ua|https://itc.ua/ua/feed/": [
-   1798195555.9458199,
-   1798219879.962066,
-   1798273886.830961
+   1798457778.2286963
   ],
   "games|Insider Gaming|https://insider-gaming.com/feed/": [
    1798324363.2796974,
@@ -10593,6 +10620,7 @@
   "5b3937b8361e9010": 1797753876.5889952,
   "5bb7a3840e7896a1": 1797816859.9471838,
   "5bba5034c47940bd": 1797964282.822918,
+  "5bd73bb8d1be5976": 1798457778.2286475,
   "5bfd35571979a660": 1797496296.099112,
   "5bfd4adf1e0b0a84": 1797364881.4514458,
   "5c06bf32c26b5d2c": 1798293682.32846,
@@ -10923,6 +10951,7 @@
   "8652cd6a606a25e5": 1797418861.5854106,
   "865f23044dc77464": 1797980705.183507,
   "8684381252e60ae5": 1798277644.3999646,
+  "869ceeda78d1f3b4": 1798457776.125228,
   "86adb09602db0614": 1798079645.1310365,
   "86c8eb5cecde76ee": 1797940860.0035474,
   "86cbdac3a223a05e": 1797876120.6942742,
@@ -11191,7 +11220,6 @@
   "a54fdb3e30460d81": 1797381313.34946,
   "a5b42bce58c94d5d": 1797858063.614491,
   "a5eb2ab60c4c1182": 1797249948.1534247,
-  "a61ef08f3918a534": 1797247918.5039504,
   "a6459b13e5c6e985": 1798047127.6716123,
   "a65990b6889d048a": 1797877904.7800467,
   "a65f16155027d63e": 1797336094.6332378,
@@ -11420,7 +11448,6 @@
   "c1f987f16e26f1b7": 1797980454.992557,
   "c23c047133d652c6": 1797955290.649422,
   "c242c844bb43aa9f": 1797609661.038305,
-  "c25e33ffbddfeb2b": 1797247901.7932324,
   "c26f1a9067e46184": 1798196489.067361,
   "c29a99e31d0c6fc9": 1798365917.4332612,
   "c2c4f92350b01e4b": 1797694451.0935912,
@@ -13094,7 +13121,7 @@
    "Eurogamer": 2,
    "GitHub Trending": 2,
    "IGN": 2,
-   "ITC.ua": 2,
+   "ITC.ua": 3,
    "Lambgoat": 3,
    "Metal Hammer (Louder)": 4,
    "Mezha": 6,
@@ -13104,13 +13131,14 @@
    "Product Hunt": 3,
    "Rock Paper Shotgun": 1,
    "Stereogum": 1,
-   "The Decoder": 1,
+   "The Decoder": 2,
    "ThePRP": 2,
    "Variety": 3
   },
   "translators": {
-   "DeepL": 8,
-   "gemini-flash-lite-latest": 28,
+   "DeepL": 9,
+   "gemini-flash-latest": 1,
+   "gemini-flash-lite-latest": 29,
    "gemma-4-26b-a4b-it": 14,
    "gemma-4-31b-it": 10
   },
@@ -15785,20 +15813,19 @@
  },
  "tag_hints": {
   "Mezha": [
-   "anthropic",
    "audi q3",
    "audi q7",
    "bmw 3 series",
    "bmw 3-серії",
    "bmw 320i",
    "bmw ix3",
-   "claude",
    "f-35",
    "ford puma",
    "fp-7",
    "gemini",
    "google",
    "hyundai palisade",
+   "mesh-системи",
    "mg cyberster",
    "netflix",
    "osint",
@@ -15812,7 +15839,10 @@
    "авто",
    "балістика",
    "бпла",
+   "герань-2",
+   "герань-4",
    "залізо",
+   "зв'язок",
    "консолі",
    "кіно",
    "литва",
@@ -15825,7 +15855,6 @@
    "ракетні удари",
    "росія",
    "симулятори",
-   "софт",
    "соцмережі",
    "статті",
    "стримінгові сервіси",
@@ -15835,6 +15864,7 @@
    "тренажери",
    "ударні безпілотники",
    "україна",
+   "шахед",
    "штучний інтелект",
    "інтернет"
   ]
@@ -15848,18 +15878,6 @@
   1798437795.155589
  ],
  "titles": [
-  [
-   1798284771.2547312,
-   "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced"
-  ],
-  [
-   1798284815.6214173,
-   "Manntra release new music video for ‘Iron Storm’"
-  ],
-  [
-   1798284904.9903946,
-   "mlflow/mlflow"
-  ],
   [
    1798286482.8479447,
    "ASUS відкрила передзамовлення на ювілейний ігровий ПК із RTX 5090 вартістю майже €15 000"
@@ -16535,21 +16553,17 @@
   [
    1798456063.9961736,
    "Kingdom Hearts 4 will finish development and launch in 2027, says co-director"
+  ],
+  [
+   1798457776.1252294,
+   "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say"
+  ],
+  [
+   1798457778.2286491,
+   "Intergalactic на фінішній прямій: названо можливі терміни виходу"
   ]
  ],
  "titles_uk": [
-  [
-   1798284771.2547321,
-   "З фільму King видалять сцену через релігійні протести та скоротять тривалість"
-  ],
-  [
-   1798284815.621418,
-   "MANNTRA презентували кліп на новий сингл Iron Storm"
-  ],
-  [
-   1798284904.9903953,
-   "Open-source платформа MLflow допомагає масштабувати та контролювати ШІ-агентів"
-  ],
   [
    1798286482.847946,
    "ASUS відкрила передзамовлення на ювілейний ігровий ПК із RTX 5090 вартістю майже €15 000"
@@ -17225,6 +17239,14 @@
   [
    1798456063.9961743,
    "За словами співдиректора, розробка Kingdom Hearts 4 буде завершена, а запуск відбудеться у 2027 році"
+  ],
+  [
+   1798457776.1252308,
+   "Ваша робота поки в безпеці лише тому, що ШІ не вміє працювати в команді — дослідники DeepMind"
+  ],
+  [
+   1798457778.22865,
+   "Intergalactic на фінішній прямій: названо можливі терміни виходу"
   ]
  ],
  "ukrainian": {
