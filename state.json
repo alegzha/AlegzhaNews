@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798423298.7928295
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798423275.672228
+  }
+ },
  "daily_digest_date": "2026-12-27",
  "freebies": {
   "last_check": 1798419761.7384167,
@@ -57,69 +70,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-28 01:31 UTC",
+  "at": "2026-12-28 02:04 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2
+   "gemini-flash-lite-latest": 1,
+   "gemma-4-26b-a4b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797730434.1997654,
-   9282,
-   "🎮",
-   "Найкращі та найгірші битви у Avengers: Doomsday",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
-    "orig": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown"
-   }
-  ],
-  [
-   1797730512.9072878,
-   9283,
-   "🎮",
-   "Phantom Blade Zero отримає фізичне видання на PS5 у 2027 році",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
-    "orig": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027"
-   }
-  ],
-  [
-   1797732121.8199544,
-   9284,
-   "🤘",
-   "Gallows натякають на повернення у березні",
-   "ThePRP",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.theprp.com/2026/12/19/news/gallows-are-once-again-teasing-an-apparent-comeback-for-march/",
-    "orig": "Gallows Are Once Again Teasing An Apparent Comeback For March"
-   }
-  ],
-  [
-   1797732182.4973397,
-   9285,
-   "🤘",
-   "All Out War скасували виступ на This Is Hardcore через сімейні обставини",
-   "Lambgoat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://lambgoat.com/news/56443/all-out-war-cancel-this-is-hardcore-appearance-due-to-family-medical-emergency/",
-    "orig": "All Out War cancel This Is Hardcore appearance due to family medical emergency"
-   }
-  ],
   [
    1797733954.9547803,
    9286,
@@ -8825,7 +8787,6 @@
    "Bloomberg",
    {
     "also": [],
-    "caption": "💾 <b>Ринки Азії під новим ударом хакерів</b>\n\nВід платіжних систем Китаю до державних даних Японії: протягом святкових вихідних хакери атакували нові цілі в Азії, попри посилений нагляд регуляторів та компаній\n\n🔗 <a href=\"https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin\">Bloomberg</a> · #софт",
     "kind": "text",
     "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
     "orig": "Asian Markets Face New Cyber Attacks as Hackers Expand Targets"
@@ -8839,7 +8800,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Культова цитата з коміксу Calvin and Hobbes залишається однією з наймудріших</b>\n\nУ коміксі Calvin and Hobbes головним ворогом Келвіна є не няня Розалін, а шкільний хуліган Мо. Попри жорстокість і дурнувату поведінку Мо, Келвін часто провокує його дотепними репліками, що зазвичай закінчується бійкою.\n\n🔗 <a href=\"https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/\">Polygon</a> · #ігри #CalvinAndHobbes",
     "kind": "photo",
     "link": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
     "orig": "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History"
@@ -9670,6 +9630,34 @@
     "link": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/",
     "orig": "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her"
    }
+  ],
+  [
+   1798423383.8825505,
+   10025,
+   "🤘",
+   "Bleeding Through планують запис 10-го студійного альбому на початку 2027 року",
+   "ThePRP",
+   {
+    "also": [],
+    "caption": "🤘 <b>Bleeding Through планують запис 10-го студійного альбому на початку 2027 року</b>\n\nMetalcore-гурт Bleeding Through планує присвятити початок 2027 року написанню та запису свого 10-го повноформатного альбому. Поки гітарист Джон Арнольд одужує після серцевого нападу, музиканти зосередяться на роботі в студії.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/27/news/bleeding-through-to-focus-on-writing-and-recording-their-10th-studio-album-in-early-2027/\">ThePRP</a> · #музика #BleedingThrough",
+    "kind": "photo",
+    "link": "https://www.theprp.com/2026/12/27/news/bleeding-through-to-focus-on-writing-and-recording-their-10th-studio-album-in-early-2027/",
+    "orig": "Bleeding Through To Focus On Writing And Recording Their 10th Studio Album In Early 2027"
+   }
+  ],
+  [
+   1798423462.3511877,
+   10026,
+   "🎬",
+   "Режисери Avengers: Secret Wars розкрили графік виробництва фільму",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Режисери Avengers: Secret Wars розкрили графік виробництва фільму</b>\n\nРежисери Ентоні та Джо Руссо підтвердили, що зйомки фільму Avengers: Secret Wars почнуться у першому тижні січня 2027 року та триватимуть до кінця квітня. Прем&#x27;єра стрічки запланована на 17 грудня 2027 року, попри побоювання щодо стислих термінів постпродакшну.\n\n🔗 <a href=\"https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/\">/Film</a> · #кіно_і_серіали #Marvel",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/",
+    "orig": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9778,12 +9766,11 @@
    1798389154.9389954
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
-   1798335177.1645575,
-   1798337034.2459354,
    1798380131.2161653,
    1798412586.1081867,
    1798414512.3666866,
-   1798416310.7882042
+   1798416310.7882042,
+   1798423462.3514187
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1798063511.0729077
@@ -9880,10 +9867,7 @@
    1798417954.757853
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
-   1798322700.3695984,
-   1798328017.491744,
-   1798329835.169024,
-   1798331503.491946
+   1798423383.8827915
   ],
   "software|AIN.ua|https://ain.ua/feed/": [
    1797510686.3449914
@@ -10036,6 +10020,7 @@
   "1065fc88f52ff61e": 1798137241.1148262,
   "107d33d4809a50e8": 1797363159.7434242,
   "10a8811904c8d9ed": 1797642098.0033238,
+  "10ab86aa055cf62f": 1798423462.3513756,
   "10ba719313a0c835": 1798203762.0965145,
   "10fb7c3e972d8cc2": 1798192941.5217907,
   "1132de1158927f8e": 1797651419.5725033,
@@ -10521,7 +10506,6 @@
   "4f3ff73bb2752131": 1798340478.7067256,
   "4f595fb1f93f1180": 1797361268.762057,
   "4f79bad7b76cffdb": 1798372858.6973646,
-  "4f84b9a6dd4289e3": 1797211974.4849958,
   "4fc1c86782675581": 1797260649.7227652,
   "4fcf45d3d9fd2296": 1798102918.1083992,
   "4fe9044b6e783812": 1798070679.9013543,
@@ -10716,6 +10700,7 @@
   "68caa26a8d729704": 1798009462.5125022,
   "68cfe627e838ece6": 1797638797.8534238,
   "68edba25c630dc6b": 1797345090.9589436,
+  "692dc764f938cf2f": 1798423383.882762,
   "693eb7b3ade1a94d": 1797397347.0955753,
   "695290f58defbfd3": 1798187776.0264363,
   "6997d2bc6abec72e": 1797652883.3000789,
@@ -11164,7 +11149,6 @@
   "9eaf266c169fa465": 1797319885.5264075,
   "9ee0e8da5005ef34": 1797849084.7485263,
   "9ee12e346d08bb98": 1797359547.873646,
-  "9efc7e2451ef8dc5": 1797213727.2085056,
   "9f097799e2579de3": 1797908604.8170426,
   "9f13721b35dfde10": 1797406298.7628877,
   "9f34d35776595be8": 1798201889.284331,
@@ -11504,7 +11488,6 @@
   "c98ecbc1e203e318": 1798378456.8966494,
   "c9963b5c87c074ec": 1798128096.8059597,
   "c9cd6b6f5590f4a2": 1797242520.5390737,
-  "c9e5d8244d3e4536": 1797212121.5011363,
   "ca0e4667280a1a78": 1797602496.1390963,
   "ca34864f0f38ba42": 1797566710.576078,
   "ca5f71cab51a3763": 1798146079.787222,
@@ -11588,7 +11571,6 @@
   "d40e3946f5c7aca1": 1797804116.973969,
   "d42f6f85ae7caffe": 1797719749.2729294,
   "d4569617c6a221be": 1798356765.043238,
-  "d4bb70ca0c1fa986": 1797212051.5645342,
   "d4bdb9409c5c36a7": 1798144288.8836055,
   "d4c9edfd0d16d702": 1797656566.3203542,
   "d4fce996c686f69f": 1798241625.9919734,
@@ -11735,7 +11717,6 @@
   "e85c59cab1e91ea0": 1798291977.9788322,
   "e89429a8a69ff782": 1797789696.7141755,
   "e8b264e96b65d2be": 1797244278.519875,
-  "e8f6ef9307b46c45": 1797213796.3090231,
   "e8fe631b5211e21c": 1797895860.3407004,
   "e9d410e5bec818da": 1797647693.6431918,
   "e9ed3a19a28d4c6f": 1798097636.7161624,
@@ -13114,7 +13095,7 @@
    "Polygon": 1
   },
   "sources": {
-   "/Film": 3,
+   "/Film": 4,
    "Blabbermouth": 4,
    "Deadline": 6,
    "Distorted Sound": 1,
@@ -13124,11 +13105,12 @@
    "Mezha": 1,
    "PlayUA": 1,
    "Stereogum": 1,
+   "ThePRP": 1,
    "Variety": 1
   },
   "translators": {
-   "gemini-flash-lite-latest": 11,
-   "gemma-4-26b-a4b-it": 7,
+   "gemini-flash-lite-latest": 12,
+   "gemma-4-26b-a4b-it": 8,
    "gemma-4-31b-it": 5
   },
   "week": "2026-W53"
@@ -13494,11 +13476,6 @@
    "群島物語 - 實習鍊金術士的 90 天之旅",
    1797332480.0306056
   ],
-  "q:action sci fi cult classic is about": [
-   0,
-   "",
-   1798250490.2078571
-  ],
   "q:alien isolation 2": [
    4665290,
    "Alien: Isolation 2",
@@ -13753,31 +13730,6 @@
    0,
    "",
    1798376489.4998686
-  ],
-  "q:bruce willis'": [
-   0,
-   "",
-   1798250486.1813712
-  ],
-  "q:bruce willis' action": [
-   0,
-   "",
-   1798250485.6798105
-  ],
-  "q:bruce willis' action sci fi": [
-   0,
-   "",
-   1798250485.142407
-  ],
-  "q:bruce willis' action sci fi cult": [
-   0,
-   "",
-   1798250484.5819838
-  ],
-  "q:bruce willis' action sci fi cult classic": [
-   0,
-   "",
-   1798250484.0839458
   ],
   "q:call of duty modern warfare": [
    2000950,
@@ -15979,36 +15931,6 @@
    "",
    1798389088.580963
   ],
-  "q:willis'": [
-   0,
-   "",
-   1798250489.6519113
-  ],
-  "q:willis' action": [
-   0,
-   "",
-   1798250489.1227367
-  ],
-  "q:willis' action sci fi": [
-   0,
-   "",
-   1798250488.5081959
-  ],
-  "q:willis' action sci fi cult": [
-   0,
-   "",
-   1798250487.9467144
-  ],
-  "q:willis' action sci fi cult classic": [
-   0,
-   "",
-   1798250487.3743837
-  ],
-  "q:willis' action sci fi cult classic is": [
-   0,
-   "",
-   1798250486.789938
-  ],
   "q:windows 3 1": [
    0,
    "",
@@ -16118,10 +16040,6 @@
   1798412633.5762613
  ],
  "titles": [
-  [
-   1798250529.3950555,
-   "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming"
-  ],
   [
    1798250836.8198178,
    "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight"
@@ -16777,13 +16695,17 @@
   [
    1798421493.8630507,
    "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her"
+  ],
+  [
+   1798423383.8827631,
+   "Bleeding Through To Focus On Writing And Recording Their 10th Studio Album In Early 2027"
+  ],
+  [
+   1798423462.3513782,
+   "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns"
   ]
  ],
  "titles_uk": [
-  [
-   1798250529.3950565,
-   "Фантастичний блокбастер The Fifth Element зникає з безплатного стрімінгу"
-  ],
   [
    1798250836.8198185,
    "Заборону на спалення деревини в окрузі LA та прилеглих районах продовжили до півночі"
@@ -17439,6 +17361,14 @@
   [
    1798421493.863052,
    "Морган Іствуд поділилася спогадами про свого батька Клінта Іствуда"
+  ],
+  [
+   1798423383.8827639,
+   "Bleeding Through планують запис 10-го студійного альбому на початку 2027 року"
+  ],
+  [
+   1798423462.351379,
+   "Режисери Avengers: Secret Wars розкрили графік виробництва фільму"
   ]
  ],
  "ukrainian": {
@@ -20042,7 +19972,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798418027.674466,
+  "last_check": 1798423471.9508345,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
