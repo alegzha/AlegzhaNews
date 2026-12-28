@@ -7,21 +7,27 @@ KEY = b.GEMINI_API_KEY
 print("PROBE key set:", bool(KEY))
 r = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": KEY}, timeout=30)
 print("PROBE models:", [m["name"][7:] for m in r.json().get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])])
-for model in ["gemini-helium", "gemini-flash-latest", "gemini-4-hydrogen", "gemma-4-31b-it", "gemini-flash-lite-latest"]:
-    for t, x in ARTS:
-        t0 = time.time()
-        body = {"systemInstruction": {"parts": [{"text": b.GEMINI_REWRITE}]},
-                "contents": [{"role": "user", "parts": [{"text": json.dumps({"today": "2026-12-28", "title": t, "text": x})}]}],
-                "generationConfig": {"responseMimeType": "application/json"}}
-        try:
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              headers={"x-goog-api-key": KEY}, json=body, timeout=90)
-        except Exception as e:
-            print("PROBE", model, "ERR", type(e).__name__); continue
-        if r.status_code != 200:
-            d = re.findall(r'"(?:quotaId|quotaValue|retryDelay|model|message)": *"([^"]+)"', r.text)
-            print("PROBE", model, r.status_code, " | ".join(d)[:700].replace("\\n", " "))
-        else:
-            j = r.json()
-            print("PROBE", model, f"{time.time()-t0:.1f}s", j.get("modelVersion"), "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"] if not p.get("thought")).replace("\n", " "))
-        time.sleep(3)
+from concurrent.futures import ThreadPoolExecutor
+def one(a):
+    model, lvl, n = a
+    t, x = ARTS[n % 2]
+    cfg = {"responseMimeType": "application/json"}
+    if lvl: cfg["thinkingConfig"] = {"thinkingLevel": lvl}
+    body = {"systemInstruction": {"parts": [{"text": b.GEMINI_REWRITE}]},
+            "contents": [{"role": "user", "parts": [{"text": json.dumps({"today": "2026-12-28", "title": t, "text": x})}]}], "generationConfig": cfg}
+    t0 = time.time()
+    try:
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": KEY}, json=body, timeout=200)
+    except Exception as e:
+        return f"PROBE {model} {lvl} ERR {type(e).__name__} {time.time()-t0:.0f}s"
+    if r.status_code != 200:
+        d = re.findall(r'"(?:quotaId|quotaValue|retryDelay|message)": *"([^"]+)"', r.text)
+        return f"PROBE {model} {lvl} {r.status_code} {time.time()-t0:.0f}s " + " | ".join(d)[-420:].replace("\\n", " ")
+    j = r.json()
+    return f"PROBE {model} {lvl} {time.time()-t0:.1f}s {j.get('modelVersion')} " + "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"] if not p.get("thought")).replace("\n", " ")
+for rnd in range(3):
+    jobs = [("gemini-helium", "low", rnd), ("gemini-helium", "", rnd), ("gemini-4-hydrogen", "low", rnd), ("gemini-3.8-flash", "", rnd),
+            ("gemini-3.7-flash", "", rnd), ("gemini-3.6-flash", "", rnd), ("gemini-3.5-flash", "", rnd), ("gemini-flash-latest", "low", rnd), ("gemma-4-31b-it", "", rnd)]
+    with ThreadPoolExecutor(9) as ex:
+        for out in ex.map(one, jobs): print(out)
+    print("PROBE ---"); time.sleep(20)
