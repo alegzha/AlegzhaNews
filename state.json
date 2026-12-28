@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798426904.6514816
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798426883.1536665
+  }
+ },
  "daily_digest_date": "2026-12-27",
  "freebies": {
-  "last_check": 1798419761.7384167,
+  "last_check": 1798427283.3365242,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -57,57 +70,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-28 02:33 UTC",
-  "gemini_error": "",
-  "gemini_model": "gemma-4-31b-it",
+  "at": "2026-12-28 03:08 UTC",
+  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1,
-   "gemma-4-31b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
+   "DeepL",
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797734034.3242295,
-   9287,
-   "🤘",
-   "Snot та Silly Goose приєдналися до складу Takedown Festival",
-   "Lambgoat",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://lambgoat.com/news/56442/silly-goose-snot-and-more-added-to-uks-takedown-festival/",
-    "orig": "Silly Goose, Snot and more added to UK's Takedown Festival"
-   }
-  ],
-  [
-   1797735745.940871,
-   9288,
-   "🤘",
-   "Кендрік Ламар та Дейв Фрі залишили проєкт фільму Whitney Springs від творців South Park",
-   "Stereogum",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://stereogum.com/2572859/kendrick-lamar-dave-free-exit-long-delayed-film-from-south-park-creators/news/",
-    "orig": "Kendrick Lamar & Dave Free Exit Long-Delayed Film From South Park Creators"
-   }
-  ],
-  [
-   1797735824.8566911,
-   9289,
-   "🎮",
-   "Pokémon Unite закриється у 2027 році",
-   "Polygon",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
-    "orig": "Pokémon Free-To-Play Game Officially Shutting Down in 2027"
-   }
-  ],
   [
    1797737650.7838464,
    9290,
@@ -8813,7 +8787,6 @@
    "Eurogamer",
    {
     "also": [],
-    "caption": "🎮 <b>Фінальна битва в <a href=\"https://store.steampowered.com/app/2638890/\">Onimusha: Way of the Sword</a> вразила журналіста Eurogamer сильніше за Sekiro</b>\n🕹 <a href=\"https://store.steampowered.com/app/2638890/\">Onimusha: Way of the Sword</a> — 1 839,00₴ (−20%)\n\nВидання Eurogamer підбиває підсумки року та згадує найяскравіші ігрові моменти. Автор Шеріф виділив фінального боса в Onimusha: Way of the Sword, назвавши поєдинок із ним одним із найкращих у своєму житті, що зміг перевершити культову Sekiro.\n\n🔗 <a href=\"https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026\">Eurogamer</a> · #ігри #Onimusha #Sekiro",
     "kind": "photo",
     "link": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
     "orig": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever"
@@ -9658,6 +9631,20 @@
     "link": "https://www.slashfilm.com/2355841/werwulf-scene-director-robert-eggers-remove-studio-request/",
     "orig": "The One Werwulf Scene The Studio Wanted Director Robert Eggers To Remove"
    }
+  ],
+  [
+   1798427274.3602073,
+   10029,
+   "🎬",
+   "Фільм «Artificial» стартував з обмеженим прокатом, квитки на сеанси розпродані; «The Debut» здобуває успіх у широкому прокаті — касові збори спеціалізованих кінотеатрів",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Фільм «Artificial» стартував з обмеженим прокатом, квитки на сеанси розпродані; «The Debut» здобуває успіх у широкому прокаті — касові збори спеціалізованих кінотеатрів</b>\n\nЦе були справді інді-вихідні. У другий за величиною святковий касовий уїк-енд за всю історію прокат фільм «Artificial» від компанії Neon, знятий Лукою Гуадагніно, продемонстрував вражаючий старт у обмеженому прокаті: за три дні у п’яти кінотеатрах він зібрав, за попередніми оцінками, 456 тис. доларів, що становить у середньому 91 тис. доларів на один екран.\n\n🔗 <a href=\"https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/\">Deadline</a> · #кіно_і_серіали",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/",
+    "orig": "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9777,8 +9764,6 @@
    1798063511.0729077
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1798338784.2896655,
-   1798340640.7646537,
    1798345983.3633857,
    1798389208.1414576,
    1798392715.2470229,
@@ -9789,7 +9774,8 @@
    1798411004.8158996,
    1798416236.492928,
    1798416303.7748632,
-   1798421493.8631034
+   1798421493.8631034,
+   1798427274.3604367
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1798282933.557306,
@@ -10274,7 +10260,6 @@
   "303b43cf06be3da8": 1798045266.0287948,
   "30a6a74d990ec65d": 1798124474.5041516,
   "30cb277019d44eb3": 1797739423.9001355,
-  "312076e2863a3f41": 1797217429.8906093,
   "312d9a6b693cafbe": 1797489073.366172,
   "3154379e4127e44b": 1798297493.9567776,
   "315d5749ef0e730e": 1797472320.9282367,
@@ -10821,7 +10806,6 @@
   "777175c85eaa0a0f": 1797228306.9227178,
   "7773ad4116183320": 1798358625.2043726,
   "7783d76536e2b5aa": 1797590002.9813077,
-  "77b7efd54af43bff": 1797217276.3162196,
   "77e304a7683ef90e": 1798176867.638587,
   "77e96b4f72927ef6": 1797681677.378575,
   "77f45b7a2e7ff424": 1797345091.5203233,
@@ -10836,6 +10820,7 @@
   "79ccb08e82edbe77": 1797921200.6318154,
   "7a15a20fba5a7610": 1797914070.967223,
   "7a5299830f9502c5": 1797631449.6236074,
+  "7a7d0c0fce23ca90": 1798426911.709021,
   "7a99f670425f2721": 1798372858.6973646,
   "7ab054b4996babcd": 1798317059.6986005,
   "7ab23505dcc78be0": 1797991257.7717745,
@@ -10990,6 +10975,7 @@
   "8d3a285cbd78e637": 1797388253.2115827,
   "8da071f66be4e62a": 1797780657.637367,
   "8daaaf030bac1098": 1797379759.3570542,
+  "8e07b390379be8aa": 1798427274.36039,
   "8e09a265176d5933": 1797948087.371758,
   "8e0ef746a2c0834d": 1797975060.95448,
   "8e290cb313e91c86": 1797528682.914223,
@@ -11045,7 +11031,6 @@
   "93eb660236239134": 1798279681.3072395,
   "9401c758923f6d41": 1798117348.657762,
   "9402433413a8f2a9": 1797309158.25144,
-  "9410953d8436afbb": 1797217330.0083969,
   "941e806ac3faa5c9": 1797411683.6532729,
   "944d6e793e96a6c2": 1797516085.361017,
   "944ea143efcebbee": 1797534085.4808156,
@@ -13096,7 +13081,7 @@
   "sources": {
    "/Film": 5,
    "Blabbermouth": 4,
-   "Deadline": 6,
+   "Deadline": 7,
    "Distorted Sound": 1,
    "IGN": 2,
    "Lambgoat": 2,
@@ -13108,7 +13093,8 @@
    "Variety": 1
   },
   "translators": {
-   "gemini-flash-lite-latest": 13,
+   "DeepL": 2,
+   "gemini-flash-lite-latest": 14,
    "gemma-4-26b-a4b-it": 8,
    "gemma-4-31b-it": 6
   },
@@ -13370,40 +13356,10 @@
    "",
    1798297310.58226
   ],
-  "q:2 games": [
-   0,
-   "",
-   1798252344.8379333
-  ],
   "q:2014 modern sci fi classic is getting": [
    0,
    "",
    1798266683.0613434
-  ],
-  "q:25": [
-   0,
-   "",
-   1798252342.2664714
-  ],
-  "q:25 best": [
-   0,
-   "",
-   1798252341.7549279
-  ],
-  "q:25 best switch": [
-   0,
-   "",
-   1798252341.2606661
-  ],
-  "q:25 best switch 2": [
-   0,
-   "",
-   1798252340.7647018
-  ],
-  "q:25 best switch 2 games": [
-   0,
-   "",
-   1798252340.272198
   ],
   "q:2x2": [
    0,
@@ -13639,21 +13595,6 @@
    3352490,
    "Besiege Together",
    1796950883.249063
-  ],
-  "q:best switch": [
-   0,
-   "",
-   1798252343.7917116
-  ],
-  "q:best switch 2": [
-   0,
-   "",
-   1798252343.291833
-  ],
-  "q:best switch 2 games": [
-   0,
-   "",
-   1798252342.7673306
   ],
   "q:big walk": [
    1478500,
@@ -15340,16 +15281,6 @@
    "Red Dead Redemption 2",
    1795968222.8051455
   ],
-  "q:reeves": [
-   0,
-   "",
-   1798252280.002199
-  ],
-  "q:reeves sets": [
-   0,
-   "",
-   1798252279.4660451
-  ],
   "q:reshine": [
    4253570,
    "Reshine",
@@ -15469,21 +15400,6 @@
    0,
    "",
    1798365919.4937482
-  ],
-  "q:sets official return": [
-   0,
-   "",
-   1798252281.5578449
-  ],
-  "q:sets official return to john": [
-   0,
-   "",
-   1798252281.0647163
-  ],
-  "q:sets official return to john wick": [
-   0,
-   "",
-   1798252280.5618775
   ],
   "q:silent hill townfall": [
    1636440,
@@ -15669,11 +15585,6 @@
    1455100,
    "SuperHero",
    1797420686.3157058
-  ],
-  "q:switch 2 games": [
-   0,
-   "",
-   1798252344.326938
   ],
   "q:symbiosis": [
    2874540,
@@ -16004,14 +15915,6 @@
   1798412633.5762613
  ],
  "titles": [
-  [
-   1798254129.3086796,
-   "KILLSWITCH ENGAGE's JESSE LEACH Says Band Has Started Discussing New Music, Pushes For 'Heavy, Fast, Pissed-Off' EP"
-  ],
-  [
-   1798254193.5931742,
-   "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94"
-  ],
   [
    1798256235.0035498,
    "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery"
@@ -16663,17 +16566,13 @@
   [
    1798425198.3065424,
    "The One Werwulf Scene The Studio Wanted Director Robert Eggers To Remove"
+  ],
+  [
+   1798427274.3603916,
+   "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office"
   ]
  ],
  "titles_uk": [
-  [
-   1798254129.3086808,
-   "Jesse Leach хоче записати швидкий та агресивний EP від Killswitch Engage"
-  ],
-  [
-   1798254193.5931754,
-   "Помер впливовий телевізійний критик Рік Дю Броу"
-  ],
   [
    1798256235.003551,
    "Зірка «Harry Potter» Нік Фрост про Гегріді, дублера зростом 2,26 метра та культову фразу"
@@ -17325,6 +17224,10 @@
   [
    1798425198.3065434,
    "Студія Focus Features попросила Роберта Еггерса вирізати сцену з фільму Werwulf"
+  ],
+  [
+   1798427274.3603923,
+   "Фільм «Artificial» стартував з обмеженим прокатом, квитки на сеанси розпродані; «The Debut» здобуває успіх у широкому прокаті — касові збори спеціалізованих кінотеатрів"
   ]
  ],
  "ukrainian": {
@@ -19928,7 +19831,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798423471.9508345,
+  "last_check": 1798427283.289402,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
