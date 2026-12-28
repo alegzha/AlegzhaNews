@@ -9,7 +9,7 @@ categories:
   games:
     emoji: "🎮"
     hashtag: "#ігри"
-    max_per_day: 25             # постів рубрики на добу
+    max_per_day: 10             # постів рубрики на добу
     steam_links: true   # назви ігор у заголовку стають посиланнями на Steam
     feeds:
       - name: PC Gamer
@@ -34,22 +34,19 @@ categories:
         url: https://feeds.feedburner.com/ign/games-all
         alt_urls:
           - https://www.ign.com/rss/v2/articles/feed
-      - name: Insider Gaming
-        url: https://insider-gaming.com/feed/
-        alt_urls:
-          - https://insider-gaming.com/rss
-          - https://insider-gaming.com/feed.xml
       - name: VGC
         url: https://www.videogameschronicle.com/feed/
+      - name: Gematsu
+        url: https://www.gematsu.com/feed      # анонси, дати виходу й трейлери
       - name: GamesIndustry.biz
         url: https://www.gamesindustry.biz/feed
         alt_urls:
           - https://www.gamesindustry.biz/feed/news
           - https://www.gamesindustry.biz/rss
-        max_per_day: 5
+        max_per_day: 2
       - name: Polygon
         url: https://www.polygon.com/feed/
-        max_per_day: 6                   # Polygon публікує багато — лишаємо найсвіжіше
+        max_per_day: 3                   # кіно з Polygon редактор сам переносить у #кіно
         alt_urls:                        # запасні адреси, якщо основна не відповідає
           - https://www.polygon.com/rss/index.xml
       - name: SteamDB
@@ -67,15 +64,11 @@ categories:
       - name: Bloomberg
         url: https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss   # Джейсон Шраєр — ігрова журналістика
         max_per_day: 5
-      - name: Bloomberg
-        url: https://www.bloomberg.com/feeds/technology/news.rss
-        include_keywords: ["video game", "video games", "gaming", "Nintendo", "PlayStation", "Xbox", "Roblox", "Ubisoft", "Take-Two", "Grand Theft Auto", "GTA", "Epic Games", "Valve", "Steam", "Activision", "Electronic Arts", "Riot Games", "Embracer"]
-        max_per_day: 5
 
   music:
     emoji: "🤘"
     hashtag: "#музика"
-    max_per_day: 15             # постів рубрики на добу
+    max_per_day: 8             # постів рубрики на добу
     feeds:
       - name: Metal Injection
         url: https://metalinjection.net/feed
@@ -94,10 +87,6 @@ categories:
       - name: Metal Hammer (Louder)
         url: https://www.loudersound.com/feeds/all
         max_per_day: 6
-      - name: Revolver
-        url: https://www.revolvermag.com/rss.xml
-      - name: Decibel
-        url: https://www.decibelmagazine.com/feed/
       - name: Distorted Sound
         url: https://distortedsoundmag.com/feed/
         max_per_day: 6
@@ -122,10 +111,6 @@ categories:
       - name: Stereogum
         url: https://www.stereogum.com/feed/
         max_per_day: 3
-      - name: Bloomberg
-        url: https://www.bloomberg.com/feeds/industries/news.rss
-        include_keywords: ["music", "Spotify", "Universal Music", "Warner Music", "Sony Music", "Live Nation", "Ticketmaster", "record label", "concert", "concerts", "album", "tour", "festival"]
-        max_per_day: 3
       - name: Neformat
         url: https://www.neformat.com.ua/
         type: html                       # RSS немає — бот читає головну сторінку
@@ -135,31 +120,19 @@ categories:
   movies:
     emoji: "🎬"
     hashtag: "#кіно_і_серіали"
-    max_per_day: 25             # постів рубрики на добу
+    max_per_day: 8             # постів рубрики на добу
     feeds:
       # - name: Collider            # вимкнено: забагато підбірок і повторів
       #   url: https://collider.com/feed/
       - name: /Film
         url: https://www.slashfilm.com/feed/
-        max_per_day: 6
+        max_per_day: 2
       - name: Deadline
         url: https://deadline.com/feed/
-        max_per_day: 15                  # Deadline пише сотні новин на день
-      - name: Variety
-        url: https://variety.com/v/film/feed/
-        alt_urls:
-          - https://variety.com/feed/
-        max_per_day: 3
-      - name: Variety
-        url: https://variety.com/v/tv/feed/
-        max_per_day: 3
+        max_per_day: 4                   # Deadline пише сотні новин на день
       - name: IndieWire
         url: https://www.indiewire.com/feed/
-        max_per_day: 5
-      - name: Bloomberg
-        url: https://www.bloomberg.com/feeds/industries/news.rss
-        include_keywords: ["Netflix", "Disney", "Warner Bros", "Paramount", "Hollywood", "box office", "HBO", "film", "films", "movie", "movies", "studio", "studios", "streaming", "Pixar", "Marvel", "Lionsgate", "Comcast", "Universal Pictures"]
-        max_per_day: 5
+        max_per_day: 3
       - name: Mezha
         url: https://mezha.ua/feed/
         lang: uk
@@ -172,8 +145,12 @@ categories:
   software:
     emoji: "💾"
     hashtag: "#софт"
-    max_per_day: 15             # постів рубрики на добу
+    max_per_day: 4             # постів рубрики на добу
     feeds:
+      - name: Ars Technica
+        url: https://feeds.arstechnica.com/arstechnica/gadgets
+      - name: Ars Technica
+        url: https://arstechnica.com/security/feed/
       - name: Mezha
         url: https://mezha.ua/feed/
         lang: uk
@@ -182,19 +159,6 @@ categories:
         url: https://itc.ua/ua/feed/
         lang: uk
         include_tags: ["Софт", "Програми", "Програмне забезпечення"]
-      - name: Product Hunt
-        url: https://www.producthunt.com/feed
-        max_per_run: 1
-        max_per_day: 5                   # лише кілька новинок на день
-      - name: GitHub Trending
-        url: https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml   # github.com/trending у вигляді RSS
-        max_per_run: 1
-        max_per_day: 10
-      - name: Bloomberg
-        url: https://www.bloomberg.com/feeds/technology/news.rss
-        include_keywords: ["software", "Microsoft", "Windows", "Apple", "iPhone", "iOS", "macOS", "Android", "app", "apps", "App Store", "Adobe", "Salesforce", "Oracle", "SAP", "cybersecurity", "hackers", "hack", "open-source", "cloud"]
-        exclude_keywords: ["AI", "A.I.", "artificial intelligence", "OpenAI", "Anthropic", "ChatGPT", "Gemini", "chatbot", "chatbots", "LLM", "DeepMind", "xAI", "Grok", "Copilot", "Claude", "Mistral", "generative"]    # новини про ШІ йдуть у рубрику #ШІ
-        max_per_day: 5
       - name: Bloomberg
         url: https://www.bloomberg.com/authors/AS7Hj1mBMGM/mark-gurman.rss   # Марк Гурман — Apple
         exclude_keywords: ["AI", "A.I.", "artificial intelligence", "OpenAI", "Anthropic", "ChatGPT", "Gemini", "chatbot", "chatbots", "LLM", "DeepMind", "xAI", "Grok", "Copilot", "Claude", "Mistral", "generative"]
@@ -215,7 +179,7 @@ categories:
   ai:
     emoji: "🤖"
     hashtag: "#ШІ"
-    max_per_day: 20             # постів рубрики на добу
+    max_per_day: 5             # постів рубрики на добу
     feeds:
       - name: Mezha
         url: https://mezha.ua/feed/
@@ -227,10 +191,8 @@ categories:
         include_tags: ["Штучний інтелект", "ШІ", "AI"]
       - name: The Decoder
         url: https://the-decoder.com/feed/
-      - name: Bloomberg
-        url: https://www.bloomberg.com/feeds/technology/news.rss
-        include_keywords: ["AI", "A.I.", "artificial intelligence", "OpenAI", "Anthropic", "ChatGPT", "Gemini", "chatbot", "chatbots", "LLM", "DeepMind", "xAI", "Grok", "Copilot", "Claude", "Mistral", "generative"]
-        max_per_day: 6
+      - name: Ars Technica
+        url: https://arstechnica.com/ai/feed/
       - name: AIN.ua
         url: https://ain.ua/feed/
         lang: uk
@@ -244,6 +206,14 @@ categories:
       - name: Hugging Face
         url: https://huggingface.co/blog/feed.xml
         max_per_day: 2
+
+# ШІ-редактор: раз на запуск Gemini оцінює всі нові новини (1–10), визначає рубрику,
+# повтори й точну назву гри. Публікується лише важливе. Правила оцінювання — в editor.py.
+editor:
+  enabled: true
+  min_score: 7          # публікувати новини з цією оцінкою і вище (більше — суворіше)
+  breaking_score: 9     # від цієї оцінки — одразу, поза денними лімітами й навіть уночі
+  max_per_topic: 2      # постів на одну тему за добу; решта — у «Також пишуть»
 
 # Необов'язкові фільтри (регістр не важливий).
 # skip_keywords — новини з цими словами в заголовку не публікуються.
@@ -380,16 +350,17 @@ fetch_proxy: "https://alegzhanews.alegzha.workers.dev/feed"
 telegraph:
   enabled: true
   min_chars: 4000      # мінімальна довжина статті (символів англійською)
-  max_per_day: 6
+  max_per_day: 4
+  min_score: 8         # лише для новин з такою оцінкою редактора і вище
 
 quiet_hours: [23, 8]
 
 # Ліміти, щоб канал не перетворився на смітник
 limits:
-  max_posts_per_run: 5         # максимум постів за одну перевірку (кожні 30 хв)
-  max_per_source_per_run: 2    # максимум з одного сайту за перевірку
+  max_posts_per_run: 3         # максимум постів за одну перевірку (кожні 30 хв)
+  max_per_source_per_run: 1    # максимум з одного сайту за перевірку
   max_per_source_per_day: 4     # типовий денний ліміт для одного джерела (можна змінити в самому джерелі)
-  max_posts_per_day: 100         # усього постів новин на добу (розподіляються рівномірно)
+  max_posts_per_day: 33          # усього постів новин на добу (рівномірно з ранку до вечора)
   max_age_hours: 12            # старіші новини ігноруються
   summary_chars: 450           # довжина опису під заголовком
   summarize: true              # англомовні статті: Gemini пише короткий переказ самої статті

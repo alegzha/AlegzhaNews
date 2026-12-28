@@ -12,6 +12,7 @@
 import logging
 import re
 import time
+import unicodedata
 
 try:
     from wordfreq import zipf_frequency
@@ -57,11 +58,14 @@ SKIP_ITEM_RE = re.compile(r"\b(demo|soundtrack|ost|playtest|artbook|dedicated se
 
 ROMAN = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
 
-TOKEN_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9'’\.\-]*|&|:|[,;!?()\"“”‘—–/|]")
+# літери з діакритикою теж: інакше «Pokémon» ділиться на «Pok» і «mon», а гра POK у Steam існує
+_L = "A-Za-z0-9À-ÖØ-öø-ÿĀ-ž"
+TOKEN_RE = re.compile(r"[" + _L + r"][" + _L + r"'’\.\-]*|&|:|[,;!?()\"“”‘—–/|]")
 
 
 def norm(name):
-    s = name.lower().replace("’", "'")
+    s = unicodedata.normalize("NFKD", name.lower().replace("’", "'"))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
     s = re.sub(r"[™®©]", "", s)
     s = re.sub(r"[^a-z0-9']+", " ", s)
     words = [ROMAN.get(w, w) for w in s.split()]
@@ -111,7 +115,7 @@ class SteamLinker:
             return None
 
     def search_exact(self, phrase):
-        key = "q:" + norm(phrase)
+        key = "q2:" + norm(phrase)
         if key in self.cache:
             app_id, name, _ = self.cache[key]
             return (app_id, name) if app_id else None
@@ -123,13 +127,12 @@ class SteamLinker:
         if data is None:
             return None  # не кешуємо збої мережі
         wanted = norm(phrase)
-        found = None
-        for item in data.get("items", []):
-            if item.get("type") != "app" or SKIP_ITEM_RE.search(item.get("name", "")):
-                continue
-            if wanted in name_variants(item["name"]):
-                found = (item["id"], item["name"])
-                break
+        items = [i for i in data.get("items", [])
+                 if i.get("type") == "app" and not SKIP_ITEM_RE.search(i.get("name", ""))]
+        # спершу точна назва, і лише якщо такої немає — видання (Remastered, Director's Cut…)
+        match = next((i for i in items if norm(i["name"]) == wanted), None) \
+            or next((i for i in items if wanted in name_variants(i["name"])), None)
+        found = (match["id"], match["name"]) if match else None
         self.cache[key] = [found[0], found[1], time.time()] if found else [0, "", time.time()]
         return found
 
@@ -251,6 +254,25 @@ class SteamLinker:
                 else:
                     i += 1
         return matches
+
+    def find_named(self, game, title, text=""):
+        """
+        Гра, яку назвав ШІ-редактор: [(start, end, app_id, name)] або [], якщо є сумнів.
+        Позиція (0, 0) означає, що в заголовку назви немає. Приймаємо лише точний збіг назви в Steam
+        і лише якщо гра справді згадана в новині.
+        """
+        self.lookups = 0
+        n = norm(game)
+        if not n or n in NOT_GAMES or n in self.ignore:
+            return []
+        if not re.search(r"(?<![a-z0-9])" + re.escape(n) + r"(?![a-z0-9]| \d{1,2}\b)", norm(title + " " + text)):
+            return []
+        found = self.search_exact(game)
+        if not found:
+            return []
+        pattern = r"(?<![\w])" + r"\s+".join(re.escape(w) for w in game.split()) + r"(?![\w])"
+        m = re.search(pattern, title, re.I)
+        return [(m.start() if m else 0, m.end() if m else 0, found[0], found[1])]
 
     def find_games(self, title, article_html=""):
         """Повертає [(start, end, app_id, steam_name)] у порядку появи в заголовку."""

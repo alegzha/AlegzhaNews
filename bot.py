@@ -12,6 +12,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from calendar import timegm
 from datetime import datetime, timedelta
 
@@ -23,6 +24,7 @@ from deep_translator import GoogleTranslator
 
 from alerts import Alerts
 from steam import SteamLinker, app_url
+import editor
 import freebies
 import releases
 import spotify
@@ -105,6 +107,7 @@ def save_state(state):
     state["titles"] = [
         t for t in state["titles"] if now - t[0] < TITLE_MEMORY_HOURS * 3600
     ]
+    state["tr_wait"] = {k: v for k, v in state.get("tr_wait", {}).items() if now - v < 86400}
     state["titles_uk"] = [
         t for t in state.get("titles_uk", []) if now - t[0] < TITLE_MEMORY_HOURS * 3600
     ]
@@ -362,10 +365,13 @@ def _google_api(text):
 # ---------- Gemini (основний перекладач, якщо задано секрет GEMINI_API_KEY) ----------
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-# Порядок моделей: спершу якісніша Flash; коли її безкоштовний ліміт закінчиться — Flash-Lite.
-# Порядок моделей: Flash (найкраща, але малий денний ліміт) → Gemma 4 (той самий ключ,
-# значно більший ліміт) → Flash-Lite (запасна).
-GEMINI_MODELS = ["gemini-flash-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it", "gemini-flash-lite-latest"]
+# Тексти постів пише найсильніша безкоштовна модель — Helium. Коли її денний ліміт
+# закінчиться або вона перевантажена, — наступна за списком (ключ той самий).
+GEMINI_MODELS = ["gemini-helium", "gemini-flash-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it",
+                 "gemini-flash-lite-latest"]
+# Відбір новин і довгі статті — іншими моделями, щоб ліміт Helium лишався на пости.
+WORK_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it",
+               "gemini-helium"]
 GEMINI_PROMPT = """Ти — досвідчений редактор українського новинного Telegram-каналу про відеоігри, \
 важку й альтернативну музику, кіно, серіали, софт і штучний інтелект.
 
@@ -379,7 +385,13 @@ PlayUA, ITC). Передавай зміст, а не слова: не кальк
 - Назви ігор, гуртів, альбомів, пісень, фільмів, серіалів, компаній, продуктів, а також імена \
 персонажів залишай латиницею точно як в оригіналі. Імена й прізвища людей пиши українською \
 транслітерацією (Hideo Kojima → Хідео Кодзіма, Dan Houser → Ден Гаузер).
-- Не вигадуй фактів і не додавай нічого, чого немає в оригіналі. Суми й числа не змінюй ($150 → $150).
+- Не вигадуй фактів і не додавай нічого, чого немає в оригіналі. Суми й числа не змінюй ($150 → $150). \
+Рік чи дату пиши, лише якщо вони є в тексті.
+- Пиши так, щоб зрозуміла людина, яка не бачила оригіналу: про маловідому гру, гурт чи програму \
+кількома словами скажи, що це (якщо це є в тексті). Назви програм і брендів не перекладай (Grind → Grind).
+- Не перекладай дослівно ідіоми й жарти — передай, що мається на увазі. \
+Погано: «отримала другий подих на консолях». Добре: «вийшла на консолях».
+- Перш ніж відповісти, перечитай текст: відмінки, рід, узгодження, жодних слів російською чи іншими мовами.
 - Жодних русизмів і канцеляриту: «брати участь» (не «приймати»), «протягом» (не «на протязі»), \
 «наступний» (не «слідуючий»), «є» замість «являється», «вражаючий» лише доречно.
 - Терміни: trailer — трейлер, teaser — тизер, gameplay — геймплей, early access — ранній доступ, \
@@ -395,11 +407,14 @@ _gemini_model = None
 _gemini_exhausted = set()  # моделі, чий денний ліміт закінчився в цьому запуску
 
 
-def gemini_json(system, payload):
-    """Запит до Gemini з JSON-відповіддю. Перебирає моделі (Flash → Flash-Lite) при вичерпаному ліміті."""
+def gemini_json(system, payload, models=None, validate=None, kind="models"):
+    """
+    Запит до Gemini з JSON-відповіддю. Перебирає моделі, якщо ліміт вичерпано, модель недоступна
+    або її відповідь не пройшла перевірку validate(out) (та кидає ValueError або повертає результат).
+    """
     global _gemini_model
     last = None
-    for model in [m for m in GEMINI_MODELS if m not in _gemini_exhausted]:
+    for model in [m for m in (models or GEMINI_MODELS) if m not in _gemini_exhausted]:
         user_text = json.dumps(payload, ensure_ascii=False)
         if model.startswith("gemma"):
             # Gemma не має окремої системної інструкції й JSON-режиму — інструкція йде в сам запит
@@ -413,12 +428,17 @@ def gemini_json(system, payload):
                 "contents": [{"role": "user", "parts": [{"text": user_text}]}],
                 "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
             }
-        r = requests.post(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-            headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
-            json=body,
-            timeout=90,
-        )
+        try:
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
+                json=body,
+                timeout=90,
+            )
+        except (requests.ConnectionError, requests.Timeout):
+            log.info("Gemini %s не відповів вчасно, пробую наступну модель", model)
+            last = "Gemini не відповів вчасно"
+            continue
         if r.status_code == 404:
             last = f"модель {model} недоступна"
             _gemini_exhausted.add(model)
@@ -435,8 +455,9 @@ def gemini_json(system, payload):
             continue
         if r.status_code in (400, 401, 403) and "API key" in r.text:
             raise RuntimeError("403: ключ Gemini недійсний")
-        if r.status_code == 400 and model.startswith("gemma"):
-            log.info("Gemma відхилила запит: %s", r.text[:200])
+        if r.status_code in (400, 403):
+            log.info("%s відхилила запит (%s): %s", model, r.status_code, r.text[:200])
+            last = f"{model} відхилила запит"
             _gemini_exhausted.add(model)
             continue
         r.raise_for_status()
@@ -450,11 +471,23 @@ def gemini_json(system, payload):
             out = json.loads(text)
         except ValueError:
             m = re.search(r"(\[.*\]|\{.*\})", text, re.S)
-            if not m:
-                raise RuntimeError(f"{model} повернув не JSON")
-            out = json.loads(m.group(1))
+            try:
+                out = json.loads(m.group(1)) if m else None
+            except ValueError:
+                out = None
+            if out is None:
+                log.info("%s повернула не JSON, пробую наступну модель", model)
+                last = f"{model} повернула не JSON"
+                continue
+        if validate:
+            try:
+                out = validate(out)
+            except ValueError as e:
+                log.info("%s: %s, пробую наступну модель", model, e)
+                last = f"{model}: {e}"
+                continue
         _gemini_model = model
-        TR_STATS.setdefault("models", {})[model] = TR_STATS.setdefault("models", {}).get(model, 0) + 1
+        TR_STATS.setdefault(kind, {})[model] = TR_STATS.setdefault(kind, {}).get(model, 0) + 1
         return out
     raise RuntimeError(last or "Gemini недоступний")
 
@@ -475,7 +508,8 @@ GEMINI_REWRITE = GEMINI_PROMPT.split("Отримуєш JSON-масив")[0] + ""
 (або її короткий анонс). Напиши українською:
 - title — заголовок новини за правилами нижче;
 - summary — суть новини у 2–3 реченнях (до 350 символів): що сталося, головні деталі й чому це \
-цікаво. Тільки факти з тексту, без вступів на кшталт «У статті йдеться» і без оцінок від себе;
+цікаво. Не повторюй заголовок. Тільки факти з тексту, без вступів на кшталт «У статті йдеться» і без \
+оцінок від себе. Якщо text короткий — одне речення, якщо порожній — порожній рядок;
 - tags — 0–2 тематичні хештеги без знаку #: назва головної гри, франшизи, гурту, фільму, серіалу \
 чи компанії, про яку новина, одним словом латиницею у стилі CamelCase без пробілів і символів \
 (GTA6, Nintendo, Metallica, TheWitcher, OpenAI). Лише якщо новина справді про щось конкретне.
@@ -499,7 +533,7 @@ _telegraph_token = None
 def telegraph_page(title_uk, paragraphs, link, source, image):
     """Сторінка telegra.ph з повним перекладом — у Telegram відкривається миттєво (Instant View)."""
     global _telegraph_token
-    out = gemini_json(GEMINI_LONGREAD, {"title": title_uk, "paragraphs": paragraphs})
+    out = gemini_json(GEMINI_LONGREAD, {"title": title_uk, "paragraphs": paragraphs}, models=WORK_MODELS)
     paras = [str(p).strip() for p in (out.get("paragraphs") if isinstance(out, dict) else None) or [] if str(p).strip()]
     if len(paras) < 3 or re.search(r"Q\s*Q\s*\d+\s*Q\s*Q", " ".join(paras)):
         raise RuntimeError("Gemini не переклав статтю повністю")
@@ -523,12 +557,39 @@ def telegraph_page(title_uk, paragraphs, link, source, image):
     return data["result"]["url"]
 
 
+MAX_TITLE = 130
+
+
+def text_problem(text, source=""):
+    """Що не так з українським текстом: чужі літери, яких немає в оригіналі, або російська."""
+    for ch in text:
+        if not ch.isalpha() or ch in source:
+            continue
+        if ch in "ыэъёЫЭЪЁ":
+            return f"російська літера «{ch}»"
+        if not unicodedata.name(ch, "").startswith(("LATIN", "CYRILLIC", "GREEK")):
+            return f"чужа літера «{ch}»"
+    return ""
+
+
 def gemini_rewrite(title, text):
     """Заголовок і короткий переказ статті українською одним запитом."""
-    out = gemini_json(GEMINI_REWRITE, {"title": title, "text": text[:3000]})
-    if not isinstance(out, dict) or not str(out.get("title", "")).strip():
-        raise RuntimeError("Gemini повернув відповідь не того формату")
-    t, s_ = str(out["title"]).strip(), str(out.get("summary", "")).strip()
+    def check(out):
+        if isinstance(out, list) and len(out) == 1:
+            out = out[0]
+        if not isinstance(out, dict) or not str(out.get("title") or "").strip():
+            raise ValueError("відповідь не того формату")
+        t = str(out["title"])
+        bad = text_problem(t + " " + str(out.get("summary") or ""), title + " " + text)
+        if bad:
+            raise ValueError("брак у перекладі, " + bad)
+        if len(t) > MAX_TITLE:
+            raise ValueError("задовгий заголовок")
+        return out
+
+    today = datetime.now(wishlist.KYIV).strftime("%Y-%m-%d")
+    out = gemini_json(GEMINI_REWRITE, {"today": today, "title": title, "text": text[:4500]}, validate=check)
+    t, s_ = str(out["title"]).strip(), str(out.get("summary") or "").strip()
     if re.search(r"Q\s*Q\s*\d+\s*Q\s*Q", t + s_, re.I):
         raise RuntimeError("Gemini зіпсував назви — беру запасний перекладач")
     tags = []
@@ -850,7 +911,7 @@ def report_health(alerts, pub):
     if "Gemini" in _disabled:
         alerts.problem(
             "gemini", "Gemini не перекладає вже добу",
-            f"{_disabled['Gemini']}\nПерекладаю через DeepL і Google. Денний ліміт, що закінчився на кілька "
+            f"{_disabled['Gemini']}\nАнгломовні пости чекають до 3 годин, потім їх перекладає DeepL. Денний ліміт, що закінчився на кілька "
             "годин, — це нормально; сповіщаю лише якщо Gemini не працює цілу добу (напр., ключ недійсний).",
             after_hours=24, repeat_hours=24,
         )
@@ -898,6 +959,7 @@ def stats_add(state, kind, key, n=1):
 
 
 TRANSLATOR_NAMES = {
+    "gemini-helium": "Gemini Helium",
     "gemini-flash-latest": "Gemini Flash",
     "gemini-flash-lite-latest": "Gemini Flash-Lite",
     "gemma-4-31b-it": "Gemma 4 31B",
@@ -936,7 +998,7 @@ def weekly_report(config, state):
     filtered = st.get("filtered", {})
     if filtered:
         top_f = sorted(filtered.items(), key=lambda kv: -kv[1])[:5]
-        lines += ["", f"<b>Відсіяно як шум:</b> {sum(filtered.values())} ("
+        lines += ["", f"<b>Відсіяно як неважливе:</b> {sum(filtered.values())} ("
                   + html.escape(", ".join(f"{k} — {v}" for k, v in top_f)) + ")"]
     silent = [n for n in configured if n not in sources]
     if silent:
@@ -978,7 +1040,8 @@ def daily_digest(state, cfg):
     if GEMINI_API_KEY and "Gemini" not in _disabled:
         try:
             picked = gemini_json(DIGEST_PROMPT.replace("{n}", str(n)),
-                                 [{"n": i, "title": f"{p[2]} {p[3]}"} for i, p in enumerate(posts)])
+                                 [{"n": i, "title": f"{p[2]} {p[3]}"} for i, p in enumerate(posts)],
+                                 models=WORK_MODELS, kind="work")
             order = [int(i) for i in picked if str(i).isdigit() and int(i) < len(posts)]
         except Exception as e:  # noqa: BLE001
             log.info("Gemini не вибрав головне за день: %s", e)
@@ -996,7 +1059,7 @@ def daily_digest(state, cfg):
     return 1
 
 
-def log_post(state, msg_id, emoji, title, source, orig="", caption="", kind="text", link=""):
+def log_post(state, msg_id, emoji, title, source, orig="", caption="", kind="text", link="", topic=""):
     """Журнал опублікованих постів: для «Головного за день» і дописування «Також пишуть»."""
     now = time.time()
     plog = [p for p in state.get("post_log", []) if now - p[0] < 8 * 86400]
@@ -1004,7 +1067,7 @@ def log_post(state, msg_id, emoji, title, source, orig="", caption="", kind="tex
         if len(p) > 5:
             p[5].pop("caption", None)  # повний текст тримаємо лише для свіжих постів
     plog.append([now, msg_id, emoji, title, source,
-                 {"orig": orig, "caption": caption, "kind": kind, "link": link, "also": []}])
+                 {"orig": orig, "caption": caption, "kind": kind, "link": link, "also": [], "topic": topic}])
     state["post_log"] = plog
 
 
@@ -1023,7 +1086,8 @@ def merge_source(post, source, link):
     if not post or not post[1] or len(post) < 6:
         return False
     extra = post[5]
-    if not extra.get("caption") or source == post[4] or any(a[0] == source for a in extra["also"]):
+    if not extra.get("caption") or source == post[4] or any(a[0] == source for a in extra["also"]) \
+            or len(extra["also"]) >= 5:
         return False
     also = extra["also"] + [[source, link]]
     links = ", ".join(f'<a href="{html.escape(l, quote=True)}">{html.escape(s)}</a>' for s, l in also)
@@ -1322,7 +1386,8 @@ def entry_tags(entry):
 
 # ---------- головний цикл ----------
 
-def collect(config, state, alerts):
+def collect(config, state, alerts, wide=False):
+    """Нові новини з усіх джерел. wide — більше кандидатів із кожного джерела (вибиратиме ШІ-редактор)."""
     limits = config["limits"]
     max_age = limits["max_age_hours"] * 3600
     skip = [k.lower() for k in config.get("filters", {}).get("skip_keywords", [])]
@@ -1452,15 +1517,107 @@ def collect(config, state, alerts):
             if per_day:
                 # не більше N постів на добу з одного джерела (типово — limits.max_per_source_per_day)
                 day_log = [t for t in state.setdefault("posted_by_source", {}).get(source_id, []) if now - t < 86400]
-                take = min(take, max(0, int(per_day) - len(day_log)))
+                day_left = max(0, int(per_day) - len(day_log))
+                take = min(take, day_left)
+            else:
+                day_left = 99
+            if wide:
+                take = 15
             for f in fresh:
                 f["source_id"] = source_id
+                f["day_left"] = day_left
             candidates.extend(fresh[:take])
             log.info("✅ %s: нових %d", feed["name"], len(fresh))
 
     alerts.ok_prefix("src:", active)  # джерела, які прибрали з feeds.yaml
     candidates.sort(key=lambda c: c["ts"], reverse=True)
     return candidates
+
+
+def pick_best(config, state, reviewed, fav_match, now_k):
+    """З оцінених редактором новин вибирає, що публікувати в цьому запуску."""
+    cfg, limits = config["editor"], config["limits"]
+    cats = config["categories"]
+    now = time.time()
+    min_score = int(cfg.get("min_score", 7))
+    breaking = int(cfg.get("breaking_score", 9))
+    per_topic = int(cfg.get("max_per_topic", 2))
+    cap = int(limits.get("max_posts_per_day", 33))
+
+    # Темп: пости рівномірно розподілені між ранком і вечором; уночі — лише дуже важливе.
+    since = state["editor"].get("since", 0)
+    midnight = now_k.replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
+    wake, sleep = midnight + QUIET_HOURS[1] * 3600, midnight + QUIET_HOURS[0] * 3600
+    start = min(max(wake, since), sleep)
+    today = [p for p in state.get("post_log", []) if p[0] >= max(midnight, since)]
+    budget = 0
+    if wake <= now < sleep:
+        due = cap * (now + 1800 - start) / (sleep - wake)
+        budget = max(0, min(int(limits["max_posts_per_run"]), int(due) - len(today), cap - len(today)))
+    log.info("Сьогодні вже %d постів з %d — у цьому запуску до %d", len(today), cap, budget)
+
+    for c in reviewed:
+        ed = c["ed"]
+        if ed["section"] in cats:
+            c["cat_id"], c["cat"] = ed["section"], cats[ed["section"]]
+        c["fav"] = bool(fav_match(c["cat_id"], c["title"]))
+        c["score"] = 10 if c["fav"] else ed["score"]
+    by_title = {c["title"]: c for c in reviewed}
+    recent = [p for p in state.get("post_log", []) if now - p[0] < 86400]
+
+    def drop(c, post=None):
+        state["seen"][c["key"]] = now
+        if post:
+            merge_source(post, c["source"], c["entry"].get("link", ""))
+
+    selected, normal = [], 0
+    for c in sorted(reviewed, key=lambda c: (-c["score"], -c["ts"])):
+        ed = c["ed"]
+        if ed["dup"]:
+            post = find_post(state, title=ed["dup"]) or find_post(state, orig=ed["dup"])
+            if post:
+                log.info("↪ редактор: повтор «%s»", c["title"])
+                drop(c, post)
+                continue
+            other = by_title.get(ed["dup"])
+            if other and other is not c and other["score"] >= min_score and not other["ed"]["dup"]:
+                continue  # основна новина ще чекає — допишемо джерело, коли вона вийде
+        if not c["fav"] and (c["score"] < min_score or ed["section"] not in cats):
+            stats_add(state, "filtered", c["source"])
+            drop(c)
+            continue
+        dup = is_duplicate_story(c["title"], state["titles"])
+        if dup:
+            drop(c, find_post(state, orig=dup))
+            continue
+        if is_duplicate_story(c["title"], [(0, s["title"]) for s in selected]):
+            continue
+        if ed["topic"]:
+            same = [p for p in recent if len(p) > 5 and p[5].get("topic") == ed["topic"]]
+            if len(same) >= per_topic:
+                log.info("↪ тема «%s» на сьогодні вичерпана: %s", ed["topic"], c["title"])
+                drop(c, same[-1])
+                continue
+            if len(same) + sum(s["ed"]["topic"] == ed["topic"] for s in selected) >= per_topic \
+                    or any(s["ed"]["topic"] == ed["topic"] for s in selected):
+                continue  # не дві новини однієї теми поспіль
+        urgent = c["fav"] or c["score"] >= breaking
+        if not urgent:
+            if normal >= budget:
+                continue
+            if sum(s["source_id"] == c["source_id"] for s in selected) >= min(
+                    c["day_left"], int(limits["max_per_source_per_run"])):
+                continue
+            emoji = c["cat"].get("emoji", "")
+            used = sum(p[2] == emoji for p in today) + sum(s["cat"] is c["cat"] for s in selected)
+            if c["cat"].get("max_per_day") and used >= int(c["cat"]["max_per_day"]):
+                continue
+            normal += 1
+        elif len(selected) >= int(limits["max_posts_per_run"]) + 2:
+            continue
+        log.info("✔ %d/10 [%s] %s — %s", c["score"], c["cat_id"], c["source"], c["title"])
+        selected.append(c)
+    return sorted(selected, key=lambda c: c["ts"], reverse=True)
 
 
 def main():
@@ -1498,6 +1655,13 @@ def main():
         return int(tg_cfg.get("max_per_day", 5)) - len(state["telegraph"])
     fav_rx = _kw_regex(favorites) if favorites else None
 
+    def fav_match(cat_id, *titles):
+        for t in titles:
+            m = fav_rx and fav_rx.search(t)
+            if m and fav_only.get(m.group(0).lower(), cat_id) == cat_id:
+                return m
+        return None
+
     def post(*args, **kwargs):
         try:
             msg_id = publish(*args, **kwargs)
@@ -1509,7 +1673,9 @@ def main():
             raise
 
     weekly_report(config, state)
-    candidates = collect(config, state, alerts)
+    ed_cfg = config.get("editor") or {}
+    use_editor = bool(ed_cfg.get("enabled") and GEMINI_API_KEY)
+    candidates = collect(config, state, alerts, wide=use_editor)
     steam = SteamLinker(HTTP, state, config.get("filters", {}).get("steam_ignore", []))
 
     budget = limits["max_posts_per_run"]
@@ -1533,6 +1699,18 @@ def main():
         log.info("Перший запуск — опублікую до %d новин", budget)
 
     selected, posted = [], 0
+    if use_editor:
+        def ask(prompt, payload, validate):
+            return gemini_json(prompt, payload, models=WORK_MODELS, validate=validate, kind="work")
+
+        reviewed, ed_error = editor.review(
+            candidates, state, ask, lambda c: clean_text(c["entry"].get("summary", ""))[:220])
+        if ed_error and time.time() - state["editor"]["ok_at"] > 3 * 3600:
+            log.warning("Редактор мовчить понад 3 години — беру по одній найсвіжішій новині")
+            candidates, budget = [c for c in candidates if c["day_left"] > 0], min(budget, 1)
+        else:
+            selected = pick_best(config, state, reviewed, fav_match, now_k)
+            candidates = []
     for c in candidates:
         if len(selected) >= budget:
             break
@@ -1566,7 +1744,10 @@ def main():
             summary = ""
         summary = shorten(summary, limits["summary_chars"])
         games = []
-        if c["cat"].get("steam_links"):
+        if c.get("ed"):
+            if c["cat"].get("steam_links") and c["ed"]["game"]:
+                games = steam.find_named(c["ed"]["game"], c["title"], summary)
+        elif c["cat"].get("steam_links"):
             article = entry.get("summary", "") + " ".join(
                 part.get("value", "") for part in entry.get("content", []) or []
             )
@@ -1585,7 +1766,7 @@ def main():
         if not already_uk and GEMINI_API_KEY and "Gemini" not in _disabled and summarize:
             # короткий переказ самої статті замість обрізаного анонсу з RSS (той самий 1 запит)
             text = article_text(link) or summary
-            if len(text) >= 120:
+            if text or c["title"]:
                 try:
                     t_uk, summary_ready = gemini_rewrite(c["title"], text)
                     TR_STATS["ok"].add("Gemini")
@@ -1597,7 +1778,13 @@ def main():
                     if any(k in msg.lower() for k in BLOCKING_ERRORS):
                         _disabled["Gemini"] = msg[:200]
                     TR_STATS["gemini_error"] = msg[:300]
-                    log.info("Gemini не переписав статтю (%s) — перекладаю анонс", msg[:120])
+                    log.info("Gemini не переписав статтю (%s)", msg[:120])
+        if summary_ready is None and not already_uk and GEMINI_API_KEY and summarize:
+            # краще трохи почекати на Gemini, ніж публікувати слабкий машинний переклад
+            first = state.setdefault("tr_wait", {}).setdefault(c["key"], time.time())
+            if time.time() - first < 3 * 3600:
+                log.info("⏳ Чекаю на Gemini до наступного запуску: %s", c["title"])
+                continue
         if summary_ready is None and not already_uk and GEMINI_API_KEY and "Gemini" not in _disabled:
             # заголовок і опис — одним запитом, щоб берегти безкоштовний ліміт Gemini
             # без QQ-міток: Gemini сам лишає назви латиницею, посилання на Steam ставимо після
@@ -1614,7 +1801,9 @@ def main():
                 TR_STATS["gemini_error"] = msg[:300]
                 log.info("Gemini не переклав (%s) — беру запасний перекладач", msg[:120])
         try:
-            title_html, extra_games = linked_title(c["title"], games, tr, use_marks)
+            in_title = [g for g in games if g[1] > g[0]]
+            title_html, extra_games = linked_title(c["title"], in_title, tr, use_marks)
+            extra_games += [(g[3], g[2]) for g in games if g[1] == g[0]]
             if summary_ready is not None:
                 summary_uk = shorten(summary_ready, limits["summary_chars"])
             else:
@@ -1648,7 +1837,8 @@ def main():
                 extra_lines.append(ll)
         # лонгрід — повний переклад на telegra.ph
         if (tg_cfg.get("enabled") and summary_ready is not None and not already_uk
-                and "Gemini" not in _disabled and longreads_left() > 0):
+                and "Gemini" not in _disabled and longreads_left() > 0
+                and c.get("score", 10) >= int(tg_cfg.get("min_score", 1))):
             paras = article_paragraphs(link, 15000)
             if sum(len(p) for p in paras) >= int(tg_cfg.get("min_chars", 4000)):
                 try:
@@ -1661,9 +1851,7 @@ def main():
         spoiler = bool(spoiler_rx and spoiler_rx.search(c["title"]))
         tags = list(LAST_TAGS) if summary_ready is not None else []
         caption = build_caption(c["cat"], title_html, summary_uk, c["source"], link, extra_lines, tags, spoiler)
-        favorite = fav_rx and (fav_rx.search(c["title"]) or fav_rx.search(title_plain))
-        if favorite and fav_only.get(favorite.group(0).lower(), c["cat_id"]) != c["cat_id"]:
-            favorite = None
+        favorite = fav_match(c["cat_id"], c["title"], title_plain)
         if favorite:
             caption = "⭐ " + caption
         try:
@@ -1672,7 +1860,8 @@ def main():
             log.error("Не вдалося опублікувати «%s»: %s", c["title"], e)
             continue
         log_post(state, msg_id, c["cat"].get("emoji", ""), title_plain, c["source"],
-                 orig=c["title"], caption=caption, kind=LAST_KIND, link=link)
+                 orig=c["title"], caption=caption, kind=LAST_KIND, link=link, topic=(c.get("ed") or {}).get("topic", ""))
+        state.get("tr_wait", {}).pop(c["key"], None)
         if favorite and (ADMIN_ID or DRY_RUN):
             try:
                 url = post_link(msg_id)
