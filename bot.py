@@ -429,12 +429,16 @@ def gemini_json(system, payload, models=None, validate=None, kind="models"):
                 "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
             }
         try:
-            r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
-                json=body,
-                timeout=90,
-            )
+            for attempt in range(2):
+                r = requests.post(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
+                    json=body,
+                    timeout=90,
+                )
+                if r.status_code not in (500, 502, 503, 504) or attempt:
+                    break
+                time.sleep(8)  # «перевантажено» часто минає за кілька секунд
         except (requests.ConnectionError, requests.Timeout):
             log.info("Gemini %s не відповів вчасно, пробую наступну модель", model)
             last = "Gemini не відповів вчасно"
@@ -449,7 +453,9 @@ def gemini_json(system, payload, models=None, validate=None, kind="models"):
             last = f"{r.status_code}: Gemini тимчасово недоступний"
             continue
         if r.status_code == 429:
-            log.info("Gemini %s: ліміт вичерпано, переходжу на наступну модель", model)
+            info = re.findall(r'"(?:quotaId|quotaValue|retryDelay)": *"([^"]+)"', r.text)
+            log.info("Gemini %s: ліміт вичерпано (%s), переходжу на наступну модель", model,
+                     ", ".join(info) or r.text[:200])
             last = "429: ліміт безкоштовних запитів Gemini вичерпано"
             _gemini_exhausted.add(model)
             continue

@@ -75,8 +75,9 @@ def norm(name):
 def name_variants(steam_name):
     """Повна назва + назва без «: Definitive Edition» тощо."""
     variants = {norm(steam_name)}
-    base = EDITION_RE.sub("", steam_name).strip()
-    if base and base != steam_name:
+    base = steam_name
+    for _ in range(3):  # «The Witcher: Enhanced Edition Director's Cut» → … → «The Witcher»
+        base = EDITION_RE.sub("", base).strip()
         variants.add(norm(base))
     return {v for v in variants if v}
 
@@ -115,7 +116,7 @@ class SteamLinker:
             return None
 
     def search_exact(self, phrase):
-        key = "q2:" + norm(phrase)
+        key = "q3:" + norm(phrase)
         if key in self.cache:
             app_id, name, _ = self.cache[key]
             return (app_id, name) if app_id else None
@@ -266,7 +267,11 @@ class SteamLinker:
         if not n or n in NOT_GAMES or n in self.ignore:
             return []
         if not re.search(r"(?<![a-z0-9])" + re.escape(n) + r"(?![a-z0-9]| \d{1,2}\b)", norm(title + " " + text)):
-            return []
+            # український заголовок («Відьмак 3») може не містити англійської назви — тоді
+            # перевіряємо, що збігається бодай номер частини
+            nums = set(re.findall(r"\b\d{1,2}\b", n))
+            if not re.search(r"[іїєґа-я]", title, re.I) or not nums or not nums <= set(re.findall(r"\b\d{1,2}\b", title)):
+                return []
         found = self.search_exact(game)
         if not found:
             return []
