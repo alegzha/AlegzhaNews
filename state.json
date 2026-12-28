@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798423298.7928295
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798423275.672228
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-27",
  "freebies": {
   "last_check": 1798419761.7384167,
@@ -70,31 +57,18 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-28 02:04 UTC",
+  "at": "2026-12-28 02:33 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemma-4-31b-it",
   "gemini_models_used": {
    "gemini-flash-lite-latest": 1,
-   "gemma-4-26b-a4b-it": 1
+   "gemma-4-31b-it": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797733954.9547803,
-   9286,
-   "🎬",
-   "Avengers: Doomsday збирає $533M і обходить Star Wars: Force Awakens",
-   "Deadline",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-    "orig": "‘Avengers: Doomsday’ $533M Global Cume Already Ahead Of ‘Force Awakens’ Opening; ‘Dune 3’ At $92M+ WW – Box Office Update"
-   }
-  ],
   [
    1797734034.3242295,
    9287,
@@ -8813,7 +8787,6 @@
    "GitHub Trending",
    {
     "also": [],
-    "caption": "💾 <b>meta/astryx</b>\n\nСистема дизайну з відкритим кодом, яка повністю налаштовується та підтримує роботу з агентами http://astryx.atmeta.com Astryx — система дизайну з відкритим кодом, яка повністю налаштовується та створена з урахуванням сучасних методів розробки: силами людей та агентів, які працюють разом з ними.\n\n🔗 <a href=\"https://github.com/meta/astryx\">GitHub Trending</a> · #софт",
     "kind": "photo",
     "link": "https://github.com/meta/astryx",
     "orig": "meta/astryx"
@@ -8827,7 +8800,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Детектор ШІ від Pangram виявився значно менш надійним, ніж вважалося</b>\n\nРедактор XDA Developers Адам Конвей за кілька тижнів тестування виявив, що сервіс Pangram визначав надиктований у Apple Voice Memos текст як на 100% згенерований ШІ — навіть після ручного редагування. Натомість текст від ChatGPT, стилізований під 2001 рік, алгоритм визнав написаним людиною. Навчальним закладам, медіа та всім іншим, хто покладається лише на Pangram (чи, що гірше, на його відсоткові оцінки) для перевірки використання ШІ, варто переглянути такий підхід.\n\n🔗 <a href=\"https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/\">The Decoder</a> · #ШІ",
     "kind": "photo",
     "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
     "orig": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
@@ -9658,6 +9630,34 @@
     "link": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/",
     "orig": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns"
    }
+  ],
+  [
+   1798425129.4808133,
+   10027,
+   "🤘",
+   "Metal Allegiance працюють над новим матеріалом у студії",
+   "Lambgoat",
+   {
+    "also": [],
+    "caption": "🤘 <b>Metal Allegiance працюють над новим матеріалом у студії</b>\n\nГрупа Metal Allegiance поділилася світлиною з Vudu Studios, де гітарист Alex Skolnick, ударник Greyson Nekrutman та бас-гітарист Mark Menghi працюють із звукорежисером Frank Mitaritonna. Чи вийде з цього повноцінний альбом, наразі невідомо.\n\n🔗 <a href=\"https://lambgoat.com/news/56509/metal-allegiance-enter-studio-with-frank-mitaritonna/\">Lambgoat</a> · #музика #MetalAllegiance",
+    "kind": "photo",
+    "link": "https://lambgoat.com/news/56509/metal-allegiance-enter-studio-with-frank-mitaritonna/",
+    "orig": "Metal Allegiance enter studio with Frank Mitaritonna"
+   }
+  ],
+  [
+   1798425198.3064296,
+   10028,
+   "🎬",
+   "Студія Focus Features попросила Роберта Еггерса вирізати сцену з фільму Werwulf",
+   "/Film",
+   {
+    "also": [],
+    "caption": "🎬 <b>Студія Focus Features попросила Роберта Еггерса вирізати сцену з фільму Werwulf</b>\n\nРоберт Еггерс видалив зі свого нового фільму Werwulf сцену, де мисливець ходить у туалет у лісі, на прохання голови Focus Features Пітера Куявскі. У кінотеатрах цей епізод буде відсутній, проте його планують повернути для Blu-ray релізу.\n\n🔗 <a href=\"https://www.slashfilm.com/2355841/werwulf-scene-director-robert-eggers-remove-studio-request/\">/Film</a> · #кіно_і_серіали #Werwulf #FocusFeatures",
+    "kind": "photo",
+    "link": "https://www.slashfilm.com/2355841/werwulf-scene-director-robert-eggers-remove-studio-request/",
+    "orig": "The One Werwulf Scene The Studio Wanted Director Robert Eggers To Remove"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9770,7 +9770,8 @@
    1798412586.1081867,
    1798414512.3666866,
    1798416310.7882042,
-   1798423462.3514187
+   1798423462.3514187,
+   1798425198.3065917
   ],
   "movies|Bloomberg|https://www.bloomberg.com/feeds/industries/news.rss": [
    1798063511.0729077
@@ -9832,10 +9833,10 @@
    1798119194.5094981
   ],
   "music|Lambgoat|https://feeds.feedburner.com/LambgoatcomNewsHeadlines": [
-   1798336886.1736836,
    1798340509.3674684,
    1798351447.7446551,
-   1798420819.3965554
+   1798420819.3965554,
+   1798425129.4810977
   ],
   "music|Loudwire|https://loudwire.com/feed/": [
    1797546786.1481607,
@@ -10150,7 +10151,6 @@
   "20937c809864f692": 1797224560.3647418,
   "20aa4d4474bbabfa": 1797471633.240105,
   "20d023991d43463c": 1798090261.3503532,
-  "2101807c02b81d43": 1797215567.2068713,
   "211175d1e11c456d": 1797318079.6680894,
   "21268f4e98f07ca8": 1798275677.1508799,
   "21289d5813719373": 1797683608.3059738,
@@ -10658,6 +10658,7 @@
   "631fb60ec4e32478": 1798301244.1240249,
   "6340dda458add95b": 1797454860.5623274,
   "6340e5277be492fd": 1798295659.2206585,
+  "634cdccc3136cda8": 1798425198.3065403,
   "6377fa43b67f9968": 1798113688.799189,
   "63ab365c89ef7ea1": 1798349482.229403,
   "63b5638e82c5f12b": 1798086735.3159983,
@@ -10896,7 +10897,6 @@
   "8313574084bc2bbc": 1798169478.510468,
   "8324ba338d8f718c": 1797589875.446188,
   "8333f788d5f85ed1": 1798111891.3938944,
-  "83871ede4b352935": 1797215480.690034,
   "83b1e2f199ebbbbd": 1797870735.4753325,
   "83b2c06467c3ab2a": 1798243586.3271003,
   "83c102ad2e693854": 1798396320.565062,
@@ -11179,6 +11179,7 @@
   "a351e3cc58175dbc": 1797318230.815631,
   "a36b6869cc15a0cf": 1798191057.750356,
   "a37a49873ad82db3": 1797570140.6601038,
+  "a39044c7e10c5ef8": 1798425129.4810488,
   "a39c4ce0af8a7a28": 1797554048.283375,
   "a3ec553640a604b0": 1797935449.5715923,
   "a3f4c19d175f3821": 1797535860.0579023,
@@ -11427,7 +11428,6 @@
   "c1609649a98cd562": 1797982437.8809814,
   "c1b65eeb63ec9954": 1797508854.39722,
   "c1e00258721efe2e": 1798068829.4659796,
-  "c1f5031fe398d76a": 1797215556.24757,
   "c1f987f16e26f1b7": 1797980454.992557,
   "c23c047133d652c6": 1797955290.649422,
   "c242c844bb43aa9f": 1797609661.038305,
@@ -11560,7 +11560,6 @@
   "d1eae8dec517d06f": 1797537854.4569693,
   "d205c89165296e2f": 1798331571.6077976,
   "d20987fff054af3d": 1798004162.2880793,
-  "d214c7a2d6f1334f": 1797215456.7133067,
   "d24b4762c3c3510d": 1797357681.962643,
   "d28d74b8589f1d28": 1798356693.2966733,
   "d2928a288034105d": 1797413532.509855,
@@ -13095,12 +13094,12 @@
    "Polygon": 1
   },
   "sources": {
-   "/Film": 4,
+   "/Film": 5,
    "Blabbermouth": 4,
    "Deadline": 6,
    "Distorted Sound": 1,
    "IGN": 2,
-   "Lambgoat": 1,
+   "Lambgoat": 2,
    "Metal Hammer (Louder)": 2,
    "Mezha": 1,
    "PlayUA": 1,
@@ -13109,9 +13108,9 @@
    "Variety": 1
   },
   "translators": {
-   "gemini-flash-lite-latest": 12,
+   "gemini-flash-lite-latest": 13,
    "gemma-4-26b-a4b-it": 8,
-   "gemma-4-31b-it": 5
+   "gemma-4-31b-it": 6
   },
   "week": "2026-W53"
  },
@@ -14756,26 +14755,6 @@
    "",
    1798293863.0557585
   ],
-  "q:keanu": [
-   0,
-   "",
-   1798252277.2829742
-  ],
-  "q:keanu reeves sets": [
-   0,
-   "",
-   1798252276.7324784
-  ],
-  "q:keanu reeves sets official": [
-   0,
-   "",
-   1798252276.1400988
-  ],
-  "q:keanu reeves sets official return": [
-   0,
-   "",
-   1798252275.588232
-  ],
   "q:kirby": [
    0,
    "",
@@ -15370,21 +15349,6 @@
    0,
    "",
    1798252279.4660451
-  ],
-  "q:reeves sets official": [
-   0,
-   "",
-   1798252278.957376
-  ],
-  "q:reeves sets official return": [
-   0,
-   "",
-   1798252278.2918682
-  ],
-  "q:reeves sets official return to john": [
-   0,
-   "",
-   1798252277.7731645
   ],
   "q:reshine": [
    4253570,
@@ -16041,18 +16005,6 @@
  ],
  "titles": [
   [
-   1798250836.8198178,
-   "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight"
-  ],
-  [
-   1798252338.2693703,
-   "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie"
-  ],
-  [
-   1798252346.5157263,
-   "The 25 Best Switch 2 Games"
-  ],
-  [
    1798254129.3086796,
    "KILLSWITCH ENGAGE's JESSE LEACH Says Band Has Started Discussing New Music, Pushes For 'Heavy, Fast, Pissed-Off' EP"
   ],
@@ -16703,21 +16655,17 @@
   [
    1798423462.3513782,
    "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns"
+  ],
+  [
+   1798425129.4810507,
+   "Metal Allegiance enter studio with Frank Mitaritonna"
+  ],
+  [
+   1798425198.3065424,
+   "The One Werwulf Scene The Studio Wanted Director Robert Eggers To Remove"
   ]
  ],
  "titles_uk": [
-  [
-   1798250836.8198185,
-   "Заборону на спалення деревини в окрузі LA та прилеглих районах продовжили до півночі"
-  ],
-  [
-   1798252338.269371,
-   "Кіану Рівз офіційно повертається до John Wick в анімаційному приквелі"
-  ],
-  [
-   1798252346.5157268,
-   "Опубліковано список найкращих ігор для Switch 2"
-  ],
   [
    1798254129.3086808,
    "Jesse Leach хоче записати швидкий та агресивний EP від Killswitch Engage"
@@ -17369,6 +17317,14 @@
   [
    1798423462.351379,
    "Режисери Avengers: Secret Wars розкрили графік виробництва фільму"
+  ],
+  [
+   1798425129.4810517,
+   "Metal Allegiance працюють над новим матеріалом у студії"
+  ],
+  [
+   1798425198.3065434,
+   "Студія Focus Features попросила Роберта Еггерса вирізати сцену з фільму Werwulf"
   ]
  ],
  "ukrainian": {
