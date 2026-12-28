@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798426904.6514816
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798426883.1536665
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-27",
  "freebies": {
   "last_check": 1798427283.3365242,
@@ -70,14 +57,14 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-28 03:08 UTC",
-  "gemini_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "gemini_model": "gemini-flash-lite-latest",
+  "at": "2026-12-28 03:33 UTC",
+  "gemini_error": "503: Gemini тимчасово недоступний",
+  "gemini_model": "gemma-4-26b-a4b-it",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemma-4-26b-a4b-it": 1,
+   "gemma-4-31b-it": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -8800,7 +8787,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>OpenAI заявляє, що її ШІ розв&#x27;язав складнішу версію задачі тисячоліття</b>\n\nOpenAI оголосила, що її штучний інтелект довів сильну форму гіпотези Берча — Свіннертона-Дайера з проблем тисячоліття. Модель витратила всього шість днів на перехід від слабшого до сильнішого доведення, розробивши при цьому дві нові математичні теорії. Обидва доведення ще мають пройти незалежну перевірку.\n\n🔗 <a href=\"https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/\">The Decoder</a> · #ШІ #OpenAI",
     "kind": "photo",
     "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
     "orig": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem"
@@ -9583,7 +9569,12 @@
    "Bleeding Through планують запис 10-го студійного альбому на початку 2027 року",
    "ThePRP",
    {
-    "also": [],
+    "also": [
+     [
+      "Lambgoat",
+      "https://lambgoat.com/news/56508/bleeding-through-to-write-and-record-new-album-to-kick-2027-off/"
+     ]
+    ],
     "caption": "🤘 <b>Bleeding Through планують запис 10-го студійного альбому на початку 2027 року</b>\n\nMetalcore-гурт Bleeding Through планує присвятити початок 2027 року написанню та запису свого 10-го повноформатного альбому. Поки гітарист Джон Арнольд одужує після серцевого нападу, музиканти зосередяться на роботі в студії.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/27/news/bleeding-through-to-focus-on-writing-and-recording-their-10th-studio-album-in-early-2027/\">ThePRP</a> · #музика #BleedingThrough",
     "kind": "photo",
     "link": "https://www.theprp.com/2026/12/27/news/bleeding-through-to-focus-on-writing-and-recording-their-10th-studio-album-in-early-2027/",
@@ -9644,6 +9635,20 @@
     "kind": "photo",
     "link": "https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/",
     "orig": "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office"
+   }
+  ],
+  [
+   1798428832.1305554,
+   10030,
+   "🎬",
+   "Джо Руссо пояснив значення сцени після титрів у Avengers: Doomsday",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Джо Руссо пояснив значення сцени після титрів у Avengers: Doomsday</b>\n\nДжо Руссо розкрив деталі сцени після титрів Avengers: Doomsday, яка веде до Avengers: Secret Wars. У ролику показано Battleworld, зокрема регіон The Savage Land із динозаврами. Режисер зазначив, що це анонсує перехід до high fantasy та демонструє рівень загрози, з якою зіткнуться герої.\n\n🔗 <a href=\"https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/\">Deadline</a> · #кіно_і_серіали #Marvel #Avengers",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
+    "orig": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”"
    }
   ]
  ],
@@ -9775,7 +9780,8 @@
    1798416236.492928,
    1798416303.7748632,
    1798421493.8631034,
-   1798427274.3604367
+   1798427274.3604367,
+   1798428832.1308093
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1798282933.557306,
@@ -10275,7 +10281,6 @@
   "32989bcc647fbc30": 1797229942.0560987,
   "329dc3d9e85e107c": 1797824041.1318924,
   "32a171194b54ad83": 1797366662.6512523,
-  "32a1d8c5de00442d": 1797219070.8686395,
   "32d312bc946514ca": 1798191084.0205731,
   "3357cf6eb5a0ebb7": 1798396260.4238155,
   "33665656f8f373e5": 1797804057.37727,
@@ -10571,7 +10576,6 @@
   "59e64096821433c7": 1797548606.7963145,
   "59eaf5243851b0d3": 1797309080.5735624,
   "5a00ce2dd5f047da": 1797458590.2194734,
-  "5a106eb4c1f10332": 1797219129.1953752,
   "5a2381710fadc653": 1797750220.0404217,
   "5a2c2f488dfb184d": 1797791540.7512832,
   "5a433e920d5f06c2": 1797508881.8109355,
@@ -10706,6 +10710,7 @@
   "6afc558d39d48210": 1797341695.5236075,
   "6b28f042475eaf05": 1797410471.687522,
   "6b40ddfc21d90c4a": 1797327076.1320403,
+  "6b6d9b957bf7533c": 1798428765.9532151,
   "6bf45c962188fac8": 1797514318.2433436,
   "6c0372989393d4e9": 1797456673.6232755,
   "6c088da1d1fe5042": 1798369257.915095,
@@ -10936,7 +10941,6 @@
   "88f13926d419d7ee": 1798270276.0145764,
   "89094a760f1e52c2": 1797724917.7576733,
   "894ac3a12cd1ee39": 1797390085.397797,
-  "8956a761f60813cf": 1797219180.2841964,
   "89606e00bf447be6": 1797289468.120148,
   "899b615ffc5f336e": 1797512490.0651083,
   "89a86d745cfe4d37": 1798383756.7680311,
@@ -11114,6 +11118,7 @@
   "9c5bb632c927b86c": 1797615059.874876,
   "9c5ed22850351949": 1798072306.2135432,
   "9c9565a6addd6aea": 1797616957.6733534,
+  "9c968498d3c99cd0": 1798428832.1307638,
   "9ca012ebdb346ab8": 1797402742.8765733,
   "9ca6e18b6b349904": 1797625888.0049562,
   "9cc9a4bad4736277": 1797685563.2672255,
@@ -11738,7 +11743,6 @@
   "ee0747f1bf46c3ce": 1797975116.8123212,
   "ee1bf037a79d83f9": 1798335177.1645122,
   "ee26fdc8de946e15": 1798394686.014498,
-  "ee34fdd178f4a319": 1797219059.1907911,
   "ee77207b77d28b93": 1797292883.7850354,
   "ee887251edd3f5d8": 1798374660.7009616,
   "ee9515056c542c77": 1797680262.0487595,
@@ -13081,7 +13085,7 @@
   "sources": {
    "/Film": 5,
    "Blabbermouth": 4,
-   "Deadline": 7,
+   "Deadline": 8,
    "Distorted Sound": 1,
    "IGN": 2,
    "Lambgoat": 2,
@@ -13095,8 +13099,8 @@
   "translators": {
    "DeepL": 2,
    "gemini-flash-lite-latest": 14,
-   "gemma-4-26b-a4b-it": 8,
-   "gemma-4-31b-it": 6
+   "gemma-4-26b-a4b-it": 9,
+   "gemma-4-31b-it": 7
   },
   "week": "2026-W53"
  },
@@ -16570,6 +16574,10 @@
   [
    1798427274.3603916,
    "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office"
+  ],
+  [
+   1798428832.1307657,
+   "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”"
   ]
  ],
  "titles_uk": [
@@ -17228,6 +17236,10 @@
   [
    1798427274.3603923,
    "Фільм «Artificial» стартував з обмеженим прокатом, квитки на сеанси розпродані; «The Debut» здобуває успіх у широкому прокаті — касові збори спеціалізованих кінотеатрів"
+  ],
+  [
+   1798428832.1307664,
+   "Джо Руссо пояснив значення сцени після титрів у Avengers: Doomsday"
   ]
  ],
  "ukrainian": {
