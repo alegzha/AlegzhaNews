@@ -78,10 +78,11 @@ def _valid(out, ids):
     return rows
 
 
-def review(candidates, state, ask, summary_of):
+def review(candidates, state, ask, summary_of, every=0):
     """
     Додає кожному кандидату c["ed"]. Повертає лише оцінених.
     ask(prompt, payload, validate) — запит до Gemini; summary_of(c) — короткий текст новини.
+    every — не питати частіше, ніж раз на стільки секунд, якщо нового мало (бережемо ліміт).
     """
     now = time.time()
     st = state.setdefault("editor", {})
@@ -105,6 +106,10 @@ def review(candidates, state, ask, summary_of):
         pub_rows.append({"id": f"w{i}", "title": c["title"], "topic": cache[c["key"]]["topic"]})
         titles[f"w{i}"] = c["title"]
 
+    if len(todo) < 15 and now - st.get("asked", 0) < every:
+        todo = []
+    if todo:
+        st["asked"] = now
     error = None
     for n in range(0, min(len(todo), CHUNK * MAX_CHUNKS), CHUNK):
         part = {f"c{n + i}": c for i, c in enumerate(todo[n:n + CHUNK])}

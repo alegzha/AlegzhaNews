@@ -365,13 +365,18 @@ def _google_api(text):
 # ---------- Gemini (основний перекладач, якщо задано секрет GEMINI_API_KEY) ----------
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-# Тексти постів пише найсильніша безкоштовна модель — Helium. Коли її денний ліміт
-# закінчиться або вона перевантажена, — наступна за списком (ключ той самий).
-GEMINI_MODELS = ["gemini-helium", "gemini-flash-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it",
+# Безкоштовно кожна модель дає лише 20 запитів на добу (на весь проєкт Google, разом з іншими
+# ботами на цьому ж проєкті), тому різні завдання мають різні моделі.
+# Тексти постів: найсильніші моделі, далі запасні.
+GEMINI_MODELS = ["gemini-helium", "gemini-3.6-flash", "gemini-4-hydrogen", "gemma-4-31b-it",
                  "gemini-flash-lite-latest"]
-# Відбір новин і довгі статті — іншими моделями, щоб ліміт Helium лишався на пости.
-WORK_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it",
-               "gemini-helium"]
+# Відбір новин і «Головне за день»
+EDITOR_MODELS = ["gemini-flash-latest", "gemma-4-31b-it", "gemini-flash-lite-latest"]
+# Повний переклад довгих статей
+LONG_MODELS = ["gemma-4-31b-it", "gemini-flash-lite-latest"]
+# Без «low» ці моделі думають по 2–3 хвилини над кожним постом
+THINKING = {"gemini-helium": "low", "gemini-4-hydrogen": "low"}
+TIMEOUTS = {"gemini-4-hydrogen": 170}
 GEMINI_PROMPT = """Ти — досвідчений редактор українського новинного Telegram-каналу про відеоігри, \
 важку й альтернативну музику, кіно, серіали, софт і штучний інтелект.
 
@@ -428,20 +433,19 @@ def gemini_json(system, payload, models=None, validate=None, kind="models"):
                 "contents": [{"role": "user", "parts": [{"text": user_text}]}],
                 "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
             }
+        if model in THINKING:
+            body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": THINKING[model]}
         try:
-            for attempt in range(2):
-                r = requests.post(
-                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                    headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
-                    json=body,
-                    timeout=90,
-                )
-                if r.status_code not in (500, 502, 503, 504) or attempt:
-                    break
-                time.sleep(8)  # «перевантажено» часто минає за кілька секунд
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
+                json=body,
+                timeout=TIMEOUTS.get(model, 75),
+            )
         except (requests.ConnectionError, requests.Timeout):
             log.info("Gemini %s не відповів вчасно, пробую наступну модель", model)
             last = "Gemini не відповів вчасно"
+            _gemini_exhausted.add(model)  # не чекаємо на неї знову в цьому запуску
             continue
         if r.status_code == 404:
             last = f"модель {model} недоступна"
@@ -539,7 +543,7 @@ _telegraph_token = None
 def telegraph_page(title_uk, paragraphs, link, source, image):
     """Сторінка telegra.ph з повним перекладом — у Telegram відкривається миттєво (Instant View)."""
     global _telegraph_token
-    out = gemini_json(GEMINI_LONGREAD, {"title": title_uk, "paragraphs": paragraphs}, models=WORK_MODELS)
+    out = gemini_json(GEMINI_LONGREAD, {"title": title_uk, "paragraphs": paragraphs}, models=LONG_MODELS)
     paras = [str(p).strip() for p in (out.get("paragraphs") if isinstance(out, dict) else None) or [] if str(p).strip()]
     if len(paras) < 3 or re.search(r"Q\s*Q\s*\d+\s*Q\s*Q", " ".join(paras)):
         raise RuntimeError("Gemini не переклав статтю повністю")
@@ -966,6 +970,8 @@ def stats_add(state, kind, key, n=1):
 
 TRANSLATOR_NAMES = {
     "gemini-helium": "Gemini Helium",
+    "gemini-3.6-flash": "Gemini 3.6 Flash",
+    "gemini-4-hydrogen": "Gemini Hydrogen",
     "gemini-flash-latest": "Gemini Flash",
     "gemini-flash-lite-latest": "Gemini Flash-Lite",
     "gemma-4-31b-it": "Gemma 4 31B",
@@ -1047,7 +1053,7 @@ def daily_digest(state, cfg):
         try:
             picked = gemini_json(DIGEST_PROMPT.replace("{n}", str(n)),
                                  [{"n": i, "title": f"{p[2]} {p[3]}"} for i, p in enumerate(posts)],
-                                 models=WORK_MODELS, kind="work")
+                                 models=EDITOR_MODELS, kind="work")
             order = [int(i) for i in picked if str(i).isdigit() and int(i) < len(posts)]
         except Exception as e:  # noqa: BLE001
             log.info("Gemini не вибрав головне за день: %s", e)
@@ -1707,10 +1713,11 @@ def main():
     selected, posted = [], 0
     if use_editor:
         def ask(prompt, payload, validate):
-            return gemini_json(prompt, payload, models=WORK_MODELS, validate=validate, kind="work")
+            return gemini_json(prompt, payload, models=EDITOR_MODELS, validate=validate, kind="work")
 
         reviewed, ed_error = editor.review(
-            candidates, state, ask, lambda c: clean_text(c["entry"].get("summary", ""))[:220])
+            candidates, state, ask, lambda c: clean_text(c["entry"].get("summary", ""))[:220],
+            every=50 * 60 if not quiet_now() else 110 * 60)
         if ed_error and time.time() - state["editor"]["ok_at"] > 3 * 3600:
             log.warning("Редактор мовчить понад 3 години — беру по одній найсвіжішій новині")
             candidates, budget = [c for c in candidates if c["day_left"] > 0], min(budget, 1)
