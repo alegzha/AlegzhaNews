@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:music|Decibel|https://www.decibelmagazine.com/feed/": {
+   "detail": "https://www.decibelmagazine.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Decibel» не працює",
+   "sent": 0,
+   "since": 1798461088.1816616
+  },
   "src:music|Revolver|https://www.revolvermag.com/rss.xml": {
    "detail": "https://www.revolvermag.com/rss.xml → 404 Client Error: Not Found for url: https://www.revolvermag.com/rss.xml",
    "label": "Джерело «Revolver» не працює",
@@ -64,15 +70,13 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-28 12:09 UTC",
-  "gemini_error": "503: Gemini тимчасово недоступний",
+  "at": "2026-12-28 12:31 UTC",
+  "gemini_error": "",
   "gemini_model": "gemini-flash-lite-latest",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 2,
-   "gemma-4-26b-a4b-it": 1
+   "gemini-flash-lite-latest": 1
   },
   "used": [
-   "DeepL",
    "Gemini"
   ]
  },
@@ -8863,7 +8867,6 @@
    "Deadline",
    {
     "also": [],
-    "caption": "🎬 <b>Емма Вотсон здобула ступінь магістра творчого письма в Оксфорді та запустила Substack</b>\n\nЕмма Вотсон здобула ступінь магістра творчого письма в Оксфордському університеті. Також акторка запустила Substack, де планує публікувати свою поезію. Вона зазначила, що хоче більше зосереджуватися на мистецтві, оскільки бізнес-сторона акторської кар&#x27;єри її виснажує.\n\n🔗 <a href=\"https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/\">Deadline</a> · #кіно_і_серіали #EmmaWatson",
     "kind": "photo",
     "link": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/",
     "orig": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack"
@@ -8877,7 +8880,6 @@
    "Distorted Sound",
    {
     "also": [],
-    "caption": "🤘 <b>NO CURE та PSYCHO-FRAME оголосили про спільний тур Європою та Британією</b>\n\nАмериканський хардкор-гурт NO CURE та PSYCHO-FRAME проведуть спільний тур Європою та Британією у травні наступного року. Поїздка на 22 дати розпочнеться 6 травня в Німеччині та завершиться 29 травня в Нідерландах. Підтримку туру забезпечать гурти GATES TO HELL та BOLTCUTTER.\n\n🔗 <a href=\"https://distortedsoundmag.com/no-cure-and-psycho-frame-announce-co-headline-uk-and-european-tour/\">Distorted Sound</a> · #музика #NoCure #PsychoFrame",
     "kind": "photo",
     "link": "https://distortedsoundmag.com/no-cure-and-psycho-frame-announce-co-headline-uk-and-european-tour/",
     "orig": "No Cure and Psycho-Frame announce co-headline UK and European Tour"
@@ -9713,6 +9715,34 @@
     "link": "https://www.polygon.com/hottest-men-video-games-2026/",
     "orig": "Polygon's Sexiest (Digital) Man (Not) Alive 2026"
    }
+  ],
+  [
+   1798461093.911589,
+   10069,
+   "🤖",
+   "Що станеться, якщо штучний інтелект навчати на біблійних текстах? Дослідник перевірив",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "🤖 <b>Що станеться, якщо штучний інтелект навчати на біблійних текстах? Дослідник перевірив</b>\n\nБіблійні тексти в промпті здатні змінити рішення LLM-моделі: Gemma 4 12B після 23-го псалма набагато частіше ділила гроші порівну. Такі досліди описує Тім Хванг з Institute for a Christian Machine Intelligence (ICMI) у робочих статтях інституту.\n\n🔗 <a href=\"https://highload.tech/uk/bibliya-v-prompti-povedinka-shi-modelej/#new_tab\">ITC.ua</a> · #ШІ",
+    "kind": "photo",
+    "link": "https://highload.tech/uk/bibliya-v-prompti-povedinka-shi-modelej/#new_tab",
+    "orig": "Що станеться, якщо штучний інтелект навчати на біблійних текстах? Дослідник перевірив"
+   }
+  ],
+  [
+   1798461101.3303154,
+   10070,
+   "🎮",
+   "Game Freak повідомила про активну розробку Pokémon Winds and Waves",
+   "Eurogamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Game Freak повідомила про активну розробку Pokémon Winds and Waves</b>\n🕹 <a href=\"https://store.steampowered.com/app/4513280/\">POK</a> — безкоштовно\n\nРозробники з Game Freak заявили, що створення Pokémon Winds and Waves іде за планом, проте не уточнили точну дату релізу, який наразі заплановано на 2027 рік. Заява пролунала на тлі витоків геймплею, що сталися під час різдвяних свят.\n\n🔗 <a href=\"https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak\">Eurogamer</a> · #ігри #Pokemon",
+    "kind": "photo",
+    "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+    "orig": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9732,7 +9762,8 @@
    1797878109.8556113
   ],
   "ai|ITC.ua|https://itc.ua/ua/feed/": [
-   1798443080.7956676
+   1798443080.7956676,
+   1798461093.91186
   ],
   "ai|Mezha|https://mezha.ua/feed/": [
    1798387291.393373,
@@ -9761,7 +9792,8 @@
   ],
   "games|Eurogamer|https://www.eurogamer.net/feed": [
    1798452480.6623921,
-   1798456063.9962146
+   1798456063.9962146,
+   1798461101.3305984
   ],
   "games|GameSpot|https://www.gamespot.com/feeds/game-news": [
    1797851233.9341621
@@ -10335,6 +10367,7 @@
   "31dac2079786885b": 1797895981.7692175,
   "31fb5024ddce117a": 1797295176.860466,
   "3203b1a7de55e0b4": 1797748614.1283062,
+  "320cbbcf1d4ef0eb": 1798461101.3305535,
   "32800af6ef829daf": 1798022020.9153764,
   "329dc3d9e85e107c": 1797824041.1318924,
   "32a171194b54ad83": 1797366662.6512523,
@@ -10879,6 +10912,7 @@
   "78c0793d9f275f75": 1797685609.9961827,
   "790ebb77ba7fc471": 1798088502.7719226,
   "791a8a5c314d6851": 1797503484.5138052,
+  "792c971b6fa5fe37": 1798461093.911812,
   "79610d12c6190363": 1798043459.3885736,
   "79a09d6ca6e8a443": 1797908610.2832816,
   "79aa2603bf7368d8": 1798020091.9327838,
@@ -11857,7 +11891,6 @@
   "f56ca7dde319f005": 1798099265.194655,
   "f570d49243ef714e": 1797485684.6947057,
   "f5a917f5699e05ff": 1797554087.3210382,
-  "f5ea6de3ef44a624": 1797251481.5113425,
   "f5fd8b3b42fa8a78": 1798374660.7009616,
   "f64190dec4d253ab": 1797907472.0422986,
   "f64338f3162e9b68": 1797382931.5135744,
@@ -13150,11 +13183,11 @@
    "DOU Gamedev": 1,
    "Deadline": 10,
    "Distorted Sound": 1,
-   "Eurogamer": 2,
+   "Eurogamer": 3,
    "GamesIndustry.biz": 1,
    "GitHub Trending": 2,
    "IGN": 2,
-   "ITC.ua": 3,
+   "ITC.ua": 4,
    "Lambgoat": 3,
    "Metal Hammer (Louder)": 4,
    "Mezha": 6,
@@ -13171,7 +13204,7 @@
   "translators": {
    "DeepL": 10,
    "gemini-flash-latest": 1,
-   "gemini-flash-lite-latest": 32,
+   "gemini-flash-lite-latest": 33,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 10
   },
@@ -14093,36 +14126,6 @@
    "",
    1798435887.3489904
   ],
-  "q:esports": [
-   0,
-   "",
-   1798288283.1602502
-  ],
-  "q:esports stars": [
-   0,
-   "",
-   1798288282.51718
-  ],
-  "q:esports stars who": [
-   0,
-   "",
-   1798288281.9829054
-  ],
-  "q:esports stars who won": [
-   0,
-   "",
-   1798288281.4665751
-  ],
-  "q:esports stars who won titles": [
-   0,
-   "",
-   1798288280.9506361
-  ],
-  "q:esports stars who won titles after": [
-   0,
-   "",
-   1798288280.4382257
-  ],
   "q:euro truck simulator 2": [
    227300,
    "Euro Truck Simulator 2",
@@ -14308,6 +14311,11 @@
    "Forza Horizon 6",
    1796981498.1857502
   ],
+  "q:freak": [
+   0,
+   "",
+   1798461097.0468423
+  ],
   "q:free to play": [
    245550,
    "Free to Play",
@@ -14328,6 +14336,11 @@
    "",
    1798458551.3639662
   ],
+  "q:game freak": [
+   0,
+   "",
+   1798461096.4814644
+  ],
   "q:game of thrones": [
    208730,
    "Game of Thrones",
@@ -14347,6 +14360,11 @@
    404790,
    "Godot Engine",
    1796202080.1663597
+  ],
+  "q:going strong": [
+   0,
+   "",
+   1798461095.9814696
   ],
   "q:gothic 2": [
    39510,
@@ -15073,6 +15091,11 @@
    "",
    1798409069.4294713
   ],
+  "q:pok": [
+   4513280,
+   "POK",
+   1798461097.552753
+  ],
   "q:polygon's sexiest": [
    0,
    "",
@@ -15518,31 +15541,6 @@
    "STAR WARS: Galactic Racer™",
    1798458553.158963
   ],
-  "q:stars who": [
-   0,
-   "",
-   1798288285.817287
-  ],
-  "q:stars who won": [
-   0,
-   "",
-   1798288285.2902248
-  ],
-  "q:stars who won titles": [
-   0,
-   "",
-   1798288284.7499428
-  ],
-  "q:stars who won titles after": [
-   0,
-   "",
-   1798288284.2101352
-  ],
-  "q:stars who won titles after announcing": [
-   0,
-   "",
-   1798288283.6748378
-  ],
   "q:state of decay 3": [
    1340720,
    "State of Decay 3",
@@ -15783,11 +15781,6 @@
    "Whiskerwood",
    1796918486.1816494
   ],
-  "q:who won titles after announcing their": [
-   0,
-   "",
-   1798288286.3189862
-  ],
   "q:who's aller": [
    5615070,
    "Who's Aller",
@@ -15832,6 +15825,11 @@
    0,
    "",
    1798378425.7077987
+  ],
+  "q:winds and waves": [
+   0,
+   "",
+   1798461098.0392053
   ],
   "q:world beyond": [
    0,
@@ -15894,14 +15892,12 @@
    "bmw ix3",
    "f-35",
    "ford puma",
-   "fp-7",
    "gemini",
    "google",
    "hyundai palisade",
    "mesh-системи",
    "mg cyberster",
-   "netflix",
-   "osint",
+   "nothing",
    "seat ibiza",
    "skoda kodiaq",
    "steam deck",
@@ -15909,34 +15905,34 @@
    "volkswagen t-roc",
    "volkswagen tiguan",
    "авто",
-   "балістика",
    "бпла",
+   "бізнес",
+   "військовослужбовці",
    "герань-2",
    "герань-4",
+   "дрони",
    "залізо",
    "зв'язок",
    "китай",
    "консолі",
-   "кіно",
    "месенджери",
    "морські дрони",
+   "міноборони",
    "новини",
-   "нові злощасні пригоди кліффа бута",
    "оборонка",
    "перехоплювачі",
-   "ракетні удари",
    "роботи",
-   "росія",
    "симулятори",
+   "смартфони",
    "соцмережі",
    "статті",
-   "стримінгові сервіси",
    "сша",
    "технології",
    "трамп",
    "тренажери",
    "ударні безпілотники",
    "україна",
+   "українська зброя",
    "шахед",
    "штучний інтелект",
    "інтернет"
@@ -16638,6 +16634,14 @@
   [
    1798459744.2215567,
    "Polygon's Sexiest (Digital) Man (Not) Alive 2026"
+  ],
+  [
+   1798461093.9118133,
+   "Що станеться, якщо штучний інтелект навчати на біблійних текстах? Дослідник перевірив"
+  ],
+  [
+   1798461101.330555,
+   "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas"
   ]
  ],
  "titles_uk": [
@@ -17328,6 +17332,14 @@
   [
    1798459744.2215579,
    "Найсексуальніший (цифровий) чоловік 2026 року за версією Polygon"
+  ],
+  [
+   1798461093.9118152,
+   "Що станеться, якщо штучний інтелект навчати на біблійних текстах? Дослідник перевірив"
+  ],
+  [
+   1798461101.3305557,
+   "Game Freak повідомила про активну розробку Pokémon Winds and Waves"
   ]
  ],
  "ukrainian": {
