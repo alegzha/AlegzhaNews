@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798585322.953917
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -12289,7 +12295,6 @@
   "3566476ddb8e602c": 1798194927.9224076,
   "35dcebfd1fada4f9": 1798547532.7725914,
   "36246240d5eebb6a": 1798074343.9603243,
-  "364b2d46a90fe2d6": 1797374053.7588086,
   "3677b695d56c2477": 1797845459.4726608,
   "368fbbbc182f1d3b": 1798549279.702743,
   "369731e9ece2dde6": 1797431555.8073723,
@@ -12920,7 +12925,6 @@
   "8461933a542b48ad": 1798560105.1418395,
   "846821c4441303be": 1797996746.4114652,
   "8469d16d274b140c": 1798016481.6521254,
-  "8493683dfa4ff41a": 1797373940.5632465,
   "849be3359bb94372": 1798216770.6383522,
   "84d677692092dcf1": 1797623585.7799268,
   "84ebd4ccd9bea7d2": 1797568502.711789,
@@ -13613,7 +13617,6 @@
   "d76aca2a70961433": 1798279766.872417,
   "d772ba40764adbac": 1797654690.6136968,
   "d779737f1c82406e": 1797760921.7208261,
-  "d7df4da877a41360": 1797374215.9866307,
   "d7e9d48e24067f39": 1797759257.0427039,
   "d80e1560c3ad7c58": 1797850207.709887,
   "d84112efcd937fba": 1798029279.4967473,
@@ -14372,7 +14375,7 @@
   ],
   "artists_checked": 1798572948.6868117,
   "blocked_until": 1798572754.084242,
-  "cursor": 197,
+  "cursor": 207,
   "digest_week": "2026-W52",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -15474,16 +15477,6 @@
    "Alundra",
    1797600827.9195616
   ],
-  "q:apologizes to square enix after": [
-   0,
-   "",
-   1798410852.5342212
-  ],
-  "q:apologizes to square enix after unleashing": [
-   0,
-   "",
-   1798410852.027598
-  ],
   "q:arc raiders": [
    1808500,
    "ARC Raiders",
@@ -15573,26 +15566,6 @@
    2651130,
    "Canceled",
    1795997170.536263
-  ],
-  "q:cat apologizes": [
-   0,
-   "",
-   1798410851.4433186
-  ],
-  "q:cat apologizes to square": [
-   0,
-   "",
-   1798410850.8087866
-  ],
-  "q:cat apologizes to square enix": [
-   0,
-   "",
-   1798410850.2181408
-  ],
-  "q:cat apologizes to square enix after": [
-   0,
-   "",
-   1798410849.5808022
   ],
   "q:christmas cracker": [
    0,
@@ -15703,31 +15676,6 @@
    0,
    "",
    1798419688.7533212
-  ],
-  "q:doja": [
-   0,
-   "",
-   1798410848.858803
-  ],
-  "q:doja cat": [
-   0,
-   "",
-   1798410848.2301328
-  ],
-  "q:doja cat apologizes": [
-   0,
-   "",
-   1798410847.7004287
-  ],
-  "q:doja cat apologizes to square": [
-   0,
-   "",
-   1798410847.1543932
-  ],
-  "q:doja cat apologizes to square enix": [
-   0,
-   "",
-   1798410846.5930793
   ],
   "q:doom": [
    379720,
@@ -16229,11 +16177,6 @@
    "Path of Exile 2",
    1797048071.1868172
   ],
-  "q:pathetic": [
-   0,
-   "",
-   1798410845.9611142
-  ],
   "q:pattinson": [
    0,
    "",
@@ -16696,18 +16639,6 @@
  ],
  "titles": [
   [
-   1798410843.739327,
-   "MOONSPELL's FERNANDO RIBEIRO Says Next Album 'Will Definitely Not Take Five Years' To Make"
-  ],
-  [
-   1798410932.986348,
-   "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'"
-  ],
-  [
-   1798411004.8158586,
-   "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack"
-  ],
-  [
    1798412582.6018968,
    "No Cure and Psycho-Frame announce co-headline UK and European Tour"
   ],
@@ -17145,18 +17076,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1798410843.7393277,
-   "Фернанду Рібейру запевнив, що наступний альбом Moonspell не займе п'яти років"
-  ],
-  [
-   1798410932.9863489,
-   "Доджа Кет вибачилася перед Square Enix за те, що назвала студію «жалюгідною»"
-  ],
-  [
-   1798411004.8158596,
-   "Емма Вотсон здобула ступінь магістра творчого письма в Оксфорді та запустила Substack"
-  ],
   [
    1798412582.6018977,
    "NO CURE та PSYCHO-FRAME оголосили про спільний тур Європою та Британією"
@@ -20182,7 +20101,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798581699.8994415,
+  "last_check": 1798585330.8549447,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
