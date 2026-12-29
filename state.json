@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798569113.4617262
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798569090.6782508
+  }
+ },
  "daily_digest_date": "2026-12-28",
  "editor": {
-  "asked": 1798564992.27562,
+  "asked": 1798569113.7541046,
   "items": {
    "004c2fe741abee62": {
     "dup": "",
@@ -2239,82 +2252,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-29 18:03 UTC",
+  "at": "2026-12-29 18:32 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemini-helium",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-helium": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797874304.395175,
-   9436,
-   "🤖",
-   "Позов звинувачує Meta у піратському розповсюдженні 82 ТіБ книг з Anna’s Archive: компанія роздавала торенти",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/pozov-zvinuvachuye-meta-u-piratskomu-rozpovsyudzhenni-knig-z-anna-s-archive-318477/",
-    "orig": "Позов звинувачує Meta у піратському розповсюдженні 82 ТіБ книг з Anna’s Archive: компанія роздавала торенти"
-   }
-  ],
-  [
-   1797874398.2213912,
-   9437,
-   "🤖",
-   "NVIDIA Isaac Sim отримав підтримку API Microduck для розробки роботів",
-   "Hugging Face",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "orig": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
-   }
-  ],
-  [
-   1797876120.6941102,
-   9438,
-   "💾",
-   "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/rozrobnyk-zapustyv-dlss-5-u-vlasnomu-brauzeri-u-nvidia-pohvalyly/",
-    "orig": "Розробник запустив DLSS 5 у власному браузері: у NVIDIA похвалили"
-   }
-  ],
-  [
-   1797876163.9478014,
-   9439,
-   "💾",
-   "Китайські хакери зламали лінію анонімних повідомлень Intercept",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-hackers-hijacked-intercept-s-tip-line-researchers-say",
-    "orig": "Chinese Hackers Hijacked Intercept’s Tip Line, Researchers Say"
-   }
-  ],
-  [
-   1797877904.779832,
-   9440,
-   "🤖",
-   "OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/openai-voyager-gpt-ada-axios-dostup-do-modelej/#new_tab",
-    "orig": "OpenAI та Anthropic пропонують платний доступ до внутрішніх моделей"
-   }
-  ],
   [
    1797878109.8553386,
    9441,
@@ -10239,7 +10187,6 @@
    "DOU Gamedev",
    {
     "also": [],
-    "caption": "🎮 <b>«За мене мій проєкт ніхто не зробить». Українські розробники у війську про підсумки 2026-го та очікування від 2027-го</b>\n\nПоки ігрова індустрія обговорює нові можливості штучного інтелекту, скорочення команд та цьогорічні релізи, частина українських розробників спостерігає за цими змінами зі служби. Ми поспілкувалися з представниками українського геймдеву, які є частиною Сил оборони України. Наші герої розповіли, чим їм запам’ятався 2026-й, як вони оцінюють зміни в індустрії, чи вдається їм поєднувати службу з розробкою ігор та на що сподіваються у 2027 році.\n\n🔗 <a href=\"https://gamedev.dou.ua/articles/ukrainian-gamedev-in-military-2026/\">DOU Gamedev</a> · #ігри",
     "kind": "photo",
     "link": "https://gamedev.dou.ua/articles/ukrainian-gamedev-in-military-2026/",
     "orig": "«За мене мій проєкт ніхто не зробить». Українські розробники у війську про підсумки 2026-го та очікування від 2027-го"
@@ -11193,6 +11140,21 @@
     "orig": "ШІ-компанія Mistral повідомила про витік даних: користувачів закликають змінити паролі",
     "topic": "mistral-data-leak"
    }
+  ],
+  [
+   1798569144.5823748,
+   10116,
+   "🎮",
+   "Розробник Marbles on Stream відмовився поступатися попри критику за ШІ",
+   "IGN",
+   {
+    "also": [],
+    "caption": "🎮 <b>Розробник <a href=\"https://store.steampowered.com/app/1170970/\">Marbles on Stream</a> відмовився поступатися попри критику за ШІ</b>\n🕹 <a href=\"https://store.steampowered.com/app/1170970/\">Marbles on Stream</a> — безкоштовно\n\nІнді-гру Marbles on Stream розкритикували за використання ШІ, проте її творець не збирається відступати від свого рішення.\n\n🔗 <a href=\"https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash\">IGN</a> · #ігри #MarblesOnStream",
+    "kind": "photo",
+    "link": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
+    "orig": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
+    "topic": "marbles-on-stream"
+   }
   ]
  ],
  "posted_by_source": {
@@ -11249,8 +11211,8 @@
    1798560105.1418824
   ],
   "games|IGN|https://feeds.feedburner.com/ign/games-all": [
-   1798477438.806078,
-   1798538619.9236999
+   1798538619.9236999,
+   1798569144.5825794
   ],
   "games|IGN|https://www.ign.com/rss/articles/feed?tags=games": [
    1796543409.2516217,
@@ -13276,6 +13238,7 @@
   "e83a27f22b3371d9": 1797825709.872749,
   "e84f9b152f9bd409": 1798531365.734655,
   "e85c59cab1e91ea0": 1798291977.9788322,
+  "e878f613da38e564": 1798569144.58251,
   "e89429a8a69ff782": 1797789696.7141755,
   "e8fe631b5211e21c": 1797895860.3407004,
   "e9895273148a29c1": 1798558359.1102462,
@@ -14702,7 +14665,7 @@
    "GamesIndustry.biz": 1,
    "Gematsu": 3,
    "GitHub Trending": 2,
-   "IGN": 4,
+   "IGN": 5,
    "ITC.ua": 13,
    "Lambgoat": 5,
    "Metal Hammer (Louder)": 5,
@@ -14724,7 +14687,7 @@
    "gemini-4-hydrogen": 4,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 39,
-   "gemini-helium": 11,
+   "gemini-helium": 12,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 12
   },
@@ -14935,6 +14898,11 @@
    0,
    "",
    1798484563.5914931
+  ],
+  "q3:marbles on stream": [
+   1170970,
+   "Marbles on Stream",
+   1798569119.5236728
   ],
   "q3:onimusha way of the sword": [
    2638890,
@@ -16247,14 +16215,13 @@
    "apple",
    "fp-7",
    "geforce rtx 5090",
-   "gemini",
-   "google",
    "iphone 18",
    "iphone 18e",
    "linkedin",
    "mesh",
    "mistral",
    "mistral ai",
+   "nvidia",
    "patriot",
    "spacex",
    "starlink",
@@ -16263,6 +16230,7 @@
    "балістика",
    "безпілотники",
    "бпла",
+   "бізнес",
    "витік даних",
    "відеокарти",
    "генштаб",
@@ -16290,18 +16258,6 @@
   1798547581.186007
  ],
  "titles": [
-  [
-   1798394651.076445,
-   "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect”"
-  ],
-  [
-   1798394686.0145001,
-   "Box Office: ‘Werwulf’ Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming"
-  ],
-  [
-   1798396320.5650647,
-   "Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50"
-  ],
   [
    1798403530.8317258,
    "Do We Really Need PS6 or XBOX Project Helix in 2027?"
@@ -16753,21 +16709,13 @@
   [
    1798565004.2326047,
    "ШІ-компанія Mistral повідомила про витік даних: користувачів закликають змінити паролі"
+  ],
+  [
+   1798569144.5825117,
+   "Marbles on Stream Dev Defiant in the Face of AI Backlash"
   ]
  ],
  "titles_uk": [
-  [
-   1798394651.0764456,
-   "Біллі Лурд згадала Керрі Фішер через 10 років після її смерті"
-  ],
-  [
-   1798394686.0145006,
-   "Фільм Werwulf заробив $20 мільйонів на стартових вихідних"
-  ],
-  [
-   1798396320.5650651,
-   "Померла Denosh Bennett, учасниця Making the Band та танцівниця для Missy Elliott і Rihanna"
-  ],
   [
    1798403530.8317266,
    "Чи потрібне нове покоління консолей Sony та Microsoft уже у 2027 році"
@@ -17219,6 +17167,10 @@
   [
    1798565004.2326052,
    "ШІ-компанія Mistral повідомила про витік даних: користувачів закликають змінити паролі"
+  ],
+  [
+   1798569144.5825124,
+   "Розробник Marbles on Stream відмовився поступатися попри критику за ШІ"
   ]
  ],
  "tr_wait": {},
