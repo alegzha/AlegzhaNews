@@ -1,11 +1,5 @@
 {
  "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798576314.6552567
-  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -12002,7 +11996,6 @@
   "1faf10aa475a92dc": 1798317059.6986005,
   "1fc3de495b7556d9": 1797467533.832161,
   "1fd834cd8d18c5be": 1797417316.4419017,
-  "20322bccf3f25764": 1797368454.0869906,
   "203a35d03ae1aa3e": 1797545402.1358697,
   "2046f5e50fafe44a": 1797419188.0684106,
   "205124b14a6549a2": 1797924676.981434,
@@ -12690,7 +12683,6 @@
   "75b59b5e0df3f045": 1798212899.2111104,
   "75d306061c699a0c": 1798200248.2859557,
   "763a8ca18930b116": 1797454963.7666929,
-  "76608378b6647553": 1797366800.5184052,
   "767383a1b183f999": 1798102885.5735586,
   "7677d408ff276a10": 1797483738.4591525,
   "7689e6831e455879": 1797768427.2504907,
@@ -14249,7 +14241,7 @@
   ],
   "artists_checked": 1798572948.6868117,
   "blocked_until": 1798572754.084242,
-  "cursor": 157,
+  "cursor": 167,
   "digest_week": "2026-W52",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -16541,13 +16533,10 @@
    "google",
    "iphone 18",
    "iphone 18e",
-   "linkedin",
    "mistral",
    "mistral ai",
    "nvidia",
    "patriot",
-   "spacex",
-   "starlink",
    "tesla",
    "авто",
    "балістика",
@@ -16556,6 +16545,7 @@
    "бізнес",
    "витік даних",
    "відеокарти",
+   "дрони",
    "електромобілі",
    "залізо",
    "кібератаки",
@@ -16564,27 +16554,23 @@
    "нацгвардія",
    "новини",
    "оборонка",
+   "оборонний завод",
+   "оптоволокно",
    "ппо",
    "ракети",
    "сапсан",
    "смартфони",
-   "софт",
    "сша",
    "технології",
    "ударні безпілотники",
    "україна",
-   "штучний інтелект",
-   "інтернет"
+   "штучний інтелект"
   ]
  },
  "telegraph": [
   1798547581.186007
  ],
  "titles": [
-  [
-   1798403530.8317258,
-   "Do We Really Need PS6 or XBOX Project Helix in 2027?"
-  ],
   [
    1798407118.2109249,
    "France’s Mistral AI Suffered Cyberattack in November, AFP Says"
@@ -17051,10 +17037,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1798403530.8317266,
-   "Чи потрібне нове покоління консолей Sony та Microsoft уже у 2027 році"
-  ],
   [
    1798407118.2109256,
    "Французький стартап Mistral AI зазнав кібератаки у листопаді"
@@ -20108,7 +20090,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798574505.3185444,
+  "last_check": 1798578098.8766267,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
