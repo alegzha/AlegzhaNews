@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798504305.414616
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798504284.105787
+  }
+ },
  "daily_digest_date": "2026-12-28",
  "editor": {
   "asked": 1798502484.7344892,
@@ -11818,7 +11831,6 @@
   "477361028624db29": 1797649289.3279827,
   "4777bae5ea9b20e7": 1797467538.664805,
   "47839022cc7c6b09": 1797813335.3633184,
-  "478ef434c3878d22": 1797293026.1524913,
   "4794ac2497e33efa": 1797753701.2521675,
   "47a34ec862d5a00c": 1797613595.9722922,
   "47c4515b11190593": 1798465230.252896,
@@ -12467,7 +12479,6 @@
   "96b0d06441d0d2f8": 1798263099.4796035,
   "96b95fe1f109e2a2": 1797454902.9335492,
   "96dcd023a8665849": 1798115461.0245295,
-  "96df87eff45a1ddd": 1797294661.0944533,
   "96ecbc32a90490dc": 1797611529.018962,
   "97030bd553f2442d": 1798326192.4659824,
   "970dd2e4a8aa7def": 1797744677.0183632,
@@ -16796,15 +16807,13 @@
    "gta 6",
    "linux",
    "microsoft",
-   "nasa",
    "samsung",
    "автопілот",
    "балістика",
+   "бізнес",
    "кабмін",
-   "космос",
    "кібербезпека",
    "міноборони",
-   "місяць",
    "навушники",
    "наука",
    "новини",
@@ -16815,6 +16824,7 @@
    "розробка",
    "туреччина",
    "україна",
+   "цитрус",
    "штучний інтелект",
    "ігри",
    "інтернет"
@@ -16824,22 +16834,6 @@
   1798437795.155589
  ],
  "titles": [
-  [
-   1798329764.3497586,
-   "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’"
-  ],
-  [
-   1798329831.4013696,
-   "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’"
-  ],
-  [
-   1798329835.168989,
-   "Extended Interviews From Unauthorized ‘Static Killer: The Wayne Static And Tera Wray Love Story’ Documentary Released Online"
-  ],
-  [
-   1798331503.4918966,
-   "Gorguts, Frozen Soul, Etc. Added To 2027 ‘Milwaukee Metal Fest’"
-  ],
   [
    1798331571.6077993,
    "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account"
@@ -17462,22 +17456,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1798329764.3497593,
-   "Актори Emily in Paris згадали зворушливі моменти та поділилися планами на майбутнє"
-  ],
-  [
-   1798329831.4013703,
-   "Джоан Роулінг захистила кастинг Паапи Ессьєду на роль Северуса Снейпа у серіалі Harry Potter"
-  ],
-  [
-   1798329835.1689897,
-   "Метт Зейн випустив розширені інтерв'ю з документалки про Wayne Static"
-  ],
-  [
-   1798331503.4918973,
-   "Gorguts та Frozen Soul долучилися до Milwaukee Metal Fest 2027"
-  ],
   [
    1798331571.6078,
    "Дж. К. Роулінг розкритикували за коментар на адресу трансгендерного пародійного акаунта"
