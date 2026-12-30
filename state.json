@@ -1,21 +1,8 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798626715.2931955
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798624890.1929848
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-29",
  "editor": {
-  "asked": 1798624894.3017068,
+  "asked": 1798628493.9037282,
   "items": {
    "0050ebdce7b16193": {
     "dup": "",
@@ -168,6 +155,14 @@
     "section": "other",
     "topic": "sense-bank",
     "ts": 1798558300.6567264
+   },
+   "16d9f950ea6f713b": {
+    "dup": "",
+    "game": "",
+    "score": 7,
+    "section": "software",
+    "topic": "intel-telemetry-ssd",
+    "ts": 1798628493.9037282
    },
    "16e04245996a3299": {
     "dup": "",
@@ -337,6 +332,14 @@
     "topic": "atoll",
     "ts": 1798624894.3017068
    },
+   "260a314c45f07fe3": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "games",
+    "topic": "eurogamer-best-moments-2026",
+    "ts": 1798628493.9037282
+   },
    "26be01822d81d202": {
     "dup": "",
     "game": "",
@@ -504,6 +507,14 @@
     "section": "movies",
     "topic": "avengers-doomsday",
     "ts": 1798558300.6567264
+   },
+   "478a90c4f9db17ba": {
+    "dup": "",
+    "game": "",
+    "score": 3,
+    "section": "movies",
+    "topic": "french-box-office-2026",
+    "ts": 1798628493.9037282
    },
    "483d8f62f7451cb9": {
     "dup": "",
@@ -688,6 +699,14 @@
     "section": "movies",
     "topic": "the-traitors",
     "ts": 1798576314.842529
+   },
+   "65ed69daa08ae5f9": {
+    "dup": "",
+    "game": "",
+    "score": 7,
+    "section": "software",
+    "topic": "firefox-dma-growth",
+    "ts": 1798628493.9037282
    },
    "66334887fe5de065": {
     "dup": "",
@@ -1025,6 +1044,14 @@
     "topic": "us-congress-ai-hearing",
     "ts": 1798581688.2481773
    },
+   "8bedaee2e4105696": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "music",
+    "topic": "kerrang-moments-2026",
+    "ts": 1798628493.9037282
+   },
    "8c29aa8795677e8a": {
     "dup": "",
     "game": "",
@@ -1225,6 +1252,14 @@
     "topic": "milwaukee-metal-fest",
     "ts": 1798596113.9155104
    },
+   "a7c19e3cbbaa5f3d": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "music",
+    "topic": "classic-rock-playlist-2026",
+    "ts": 1798628493.9037282
+   },
    "a7d55250ceea8111": {
     "dup": "Актор подав до суду на Rockstar Games через персонажа Boobie в GTA 6",
     "game": "Grand Theft Auto VI",
@@ -1376,6 +1411,14 @@
     "section": "music",
     "topic": "iriy-records",
     "ts": 1798564992.27562
+   },
+   "ba00dd51bbd71dfa": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "movies",
+    "topic": "werwolf-movie",
+    "ts": 1798628493.9037282
    },
    "bace44618fc89a02": {
     "dup": "Четвертий різдвяний крекер RPS 2026 року",
@@ -1825,6 +1868,14 @@
     "topic": "alerts24",
     "ts": 1798624894.3017068
    },
+   "f0af533e0592e646": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "games",
+    "topic": "skyrim",
+    "ts": 1798628493.9037282
+   },
    "f0b492a48b927d47": {
     "dup": "",
     "game": "",
@@ -1930,7 +1981,7 @@
     "ts": 1798572679.951027
    }
   },
-  "ok_at": 1798624894.3017068,
+  "ok_at": 1798628493.9037282,
   "since": 1798462814.5984697
  },
  "freebies": {
@@ -1987,61 +2038,17 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-30 10:07 UTC",
+  "at": "2026-12-30 11:02 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-flash-lite-latest",
+  "gemini_model": "gemini-helium",
   "gemini_models_used": {
-   "gemini-flash-lite-latest": 1
+   "gemini-helium": 1
   },
   "used": [
    "Gemini"
   ]
  },
  "post_log": [
-  [
-   1797934095.449594,
-   9507,
-   "💾",
-   "Rune — новий кросплатформний GPU-фреймворк на Rust для UI",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/anomalyco/rune",
-    "orig": "anomalyco/rune"
-   }
-  ],
-  [
-   1797935239.0123324,
-   9508,
-   "🎮",
-   "Україномовні гравці витратили у Steam $94 млн у 2026 році: які ігри купували найчастіше",
-   "Mezha",
-   {
-    "also": [
-     [
-      "DOU Gamedev",
-      "https://gamedev.dou.ua/news/ukrainian-steam-2026/"
-     ]
-    ],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/ukrainian-speakers-spent-94m-on-steam-games-in-2026-318492/",
-    "orig": "Україномовні гравці витратили у Steam $94 млн у 2026 році: які ігри купували найчастіше"
-   }
-  ],
-  [
-   1797935449.5713823,
-   9509,
-   "💾",
-   "DeepSeek-AI оновила файлову систему 3FS для прискорення роботи ШІ",
-   "GitHub Trending",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://github.com/deepseek-ai/3FS",
-    "orig": "deepseek-ai/3FS"
-   }
-  ],
   [
    1797937459.2825227,
    9510,
@@ -9236,7 +9243,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Google заборонить ШІ-агентам доступ до Google Ad Manager з січня 2027 року</b>\n\nЗ січня 2027 року ШІ-агенти та автономні браузери не зможуть отримувати доступ до Google Ad Manager та Display &amp; Video 360 без дозволу компанії. Це обмеження має захистити рекламну екосистему від зловмисних дій та забезпечити стабільність платформ. Для автоматизації завдань Google рекомендує використовувати офіційні API.\n\n🔗 <a href=\"https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/\">The Decoder</a> · #ШІ #Google",
     "kind": "photo",
     "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
     "orig": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027"
@@ -9250,7 +9256,6 @@
    "PC Gamer",
    {
     "also": [],
-    "caption": "💾 <b>Нагороди PC Gamer Hardware Awards: Найкращий графічний процесор 2026 року — це… AMD Radeon RX 9070 GRE</b>\n\nНайкраще за цей невдалий рік\n\n🔗 <a href=\"https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/\">PC Gamer</a> · #софт",
     "kind": "photo",
     "link": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
     "orig": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE"
@@ -9264,7 +9269,6 @@
    "Polygon",
    {
     "also": [],
-    "caption": "🎮 <b>Найсексуальніший (цифровий) чоловік 2026 року за версією Polygon</b>\n\nЯким був рік красивих чоловіків у відеоіграх — від Jason Duval із GTA 6 до героїв Fire Emblem: Fortune&#x27;s Weave\n\n🔗 <a href=\"https://www.polygon.com/hottest-men-video-games-2026/\">Polygon</a> · #ігри",
     "kind": "photo",
     "link": "https://www.polygon.com/hottest-men-video-games-2026/",
     "orig": "Polygon's Sexiest (Digital) Man (Not) Alive 2026"
@@ -10247,6 +10251,51 @@
     "orig": "Команда \"Мапи тривог\" запустила міжнародний сервіс Alerts24 для моніторингу загроз у різних країнах",
     "topic": "alerts24"
    }
+  ],
+  [
+   1798628565.7300768,
+   10130,
+   "🤖",
+   "Alphabet назвала крадіжку коду Gemini «суттєвою», але не уточнює, чи викрали ваги моделей",
+   "The Decoder",
+   {
+    "also": [],
+    "caption": "🤖 <b>Alphabet назвала крадіжку коду Gemini «суттєвою», але не уточнює, чи викрали ваги моделей</b>\n\nЗловмисник 24–25 грудня 2026 року проник у тестове хмарне середовище Google, використавши облікові дані працівника, та скопіював код моделей Gemini 4 Hydrogen і Gemini 4 Carbon. Інцидент розслідує ФБР. Чи вдалося викрасти ваги моделей, наразі невідомо, проте дані користувачів не постраждали.\n\n🔗 <a href=\"https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/\">The Decoder</a> · #ШІ #Google #Gemini",
+    "kind": "photo",
+    "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+    "orig": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+    "topic": "google-gemini-leak"
+   }
+  ],
+  [
+   1798628568.0453916,
+   10131,
+   "💾",
+   "Firefox додав понад 8 млн користувачів завдяки праву на вибір браузера у ЄС",
+   "Mezha",
+   {
+    "also": [],
+    "caption": "💾 <b>Firefox додав понад 8 млн користувачів завдяки праву на вибір браузера у ЄС</b>\n\nГенеральний директор Mozilla Ентоні Ензор-ДеМео заявив, що Firefox залучив понад 8 млн користувачів завдяки європейському закону про цифрові ринки (DMA), який, серед іншого, зобов&#x27;язує Apple та Google пропонувати власникам смартфонів обрати браузер, а не автоматично залишати власні.\n\n🔗 <a href=\"https://mezha.ua/news/firefox-gains-8-million-users-in-eu-318724/\">Mezha</a> · #софт",
+    "kind": "photo",
+    "link": "https://mezha.ua/news/firefox-gains-8-million-users-in-eu-318724/",
+    "orig": "Firefox додав понад 8 млн користувачів завдяки праву на вибір браузера у ЄС",
+    "topic": "firefox-dma-growth"
+   }
+  ],
+  [
+   1798628570.0710385,
+   10132,
+   "💾",
+   "Intel збирає статистику, а ваш SSD розплачується по 11,5 ГБ на добу",
+   "ITC.ua",
+   {
+    "also": [],
+    "caption": "💾 <b>Intel збирає статистику, а ваш SSD розплачується по 11,5 ГБ на добу</b>\n\nНеобов’язкова програма Intel для збирання статистики за добу записала на SSD ноутбука 11,5 ГБ, хоча самі дані займали значно менше. Проблему помітив розробник утиліти WearWarden, який шукає програми, що даремно навантажують накопичувачі. Intel поки не відповіла, але видалити цю програму можна самостійно.\n\n🔗 <a href=\"https://itc.ua/ua/novini/programa-intel-pyshe-na-ssd/\">ITC.ua</a> · #софт",
+    "kind": "text",
+    "link": "https://itc.ua/ua/novini/programa-intel-pyshe-na-ssd/",
+    "orig": "Intel збирає статистику, а ваш SSD розплачується по 11,5 ГБ на добу",
+    "topic": "intel-telemetry-ssd"
+   }
   ]
  ],
  "posted_by_source": {
@@ -10278,7 +10327,8 @@
   "ai|The Decoder|https://the-decoder.com/feed/": [
    1798549502.2366924,
    1798553155.1431081,
-   1798572908.5593987
+   1798572908.5593987,
+   1798628565.7302668
   ],
   "games|Bloomberg|https://www.bloomberg.com/authors/AUvqMRVAZCw/jason-schreier.rss": [
    1793370738.9416513
@@ -10481,11 +10531,13 @@
   ],
   "software|ITC.ua|https://itc.ua/ua/feed/": [
    1798544001.704186,
-   1798624975.770893
+   1798624975.770893,
+   1798628570.071224
   ],
   "software|Mezha|https://mezha.ua/feed/": [
    1798551158.292228,
-   1798625251.90378
+   1798625251.90378,
+   1798628568.0455718
   ],
   "software|Product Hunt|https://www.producthunt.com/feed": [
    1798444915.1522942,
@@ -10656,6 +10708,7 @@
   "1628184fcd831af9": 1798558359.1102462,
   "1653ea53ca654568": 1798157054.0405731,
   "16d99ca209b59f3c": 1797528658.3613665,
+  "16d9f950ea6f713b": 1798628570.0711844,
   "16e04245996a3299": 1798547530.995355,
   "1722d168d0df73ee": 1797809537.6649451,
   "173026c6226677b5": 1798045304.2621195,
@@ -10733,7 +10786,6 @@
   "1fa98ad535453a9a": 1798030960.4931743,
   "1faf10aa475a92dc": 1798317059.6986005,
   "1fc3de495b7556d9": 1797467533.832161,
-  "1fd834cd8d18c5be": 1797417316.4419017,
   "2037bbc305e97210": 1798624971.5096495,
   "203a35d03ae1aa3e": 1797545402.1358697,
   "2046f5e50fafe44a": 1797419188.0684106,
@@ -10782,6 +10834,7 @@
   "25d90bc63848cdaa": 1797780772.9109564,
   "25db9e2dd134af62": 1797574042.0845196,
   "25f57617447358f0": 1798130064.6844118,
+  "260a314c45f07fe3": 1798628497.7536547,
   "263143ee6e5aee9b": 1798032657.5349474,
   "2631be462742f65d": 1797967957.749064,
   "264b0430e935c486": 1797949907.669934,
@@ -11045,6 +11098,7 @@
   "477361028624db29": 1797649289.3279827,
   "4777bae5ea9b20e7": 1797467538.664805,
   "47839022cc7c6b09": 1797813335.3633184,
+  "478a90c4f9db17ba": 1798628497.7536547,
   "4794ac2497e33efa": 1797753701.2521675,
   "47a34ec862d5a00c": 1797613595.9722922,
   "47c4515b11190593": 1798465230.252896,
@@ -11283,6 +11337,7 @@
   "65a16fa6e09b7b76": 1797595261.8167987,
   "65a4f971c11a7395": 1798025460.5945175,
   "65ea8d19ca752c7b": 1797508882.2261193,
+  "65ed69daa08ae5f9": 1798628568.045531,
   "66334887fe5de065": 1798624971.5096495,
   "6651ca367e59e3d4": 1797998488.9859235,
   "6689246954e1c71f": 1797870685.9409544,
@@ -11470,7 +11525,6 @@
   "7c1d8cd4b764666e": 1797615150.4815552,
   "7c35dd7ddf45b160": 1797723188.4744713,
   "7c82c23784ea0a22": 1798369321.6637168,
-  "7d1f48988a5ee110": 1797417262.1726058,
   "7d33b24febd08c1a": 1797629459.723783,
   "7d3592cec74a5197": 1798495288.3474097,
   "7d85d3e27467775b": 1797728534.94999,
@@ -11491,6 +11545,7 @@
   "7fd3f019d9e56581": 1798468313.9982424,
   "7fe3936a425d9337": 1798430713.0801177,
   "7fe7a4ab51fb2a69": 1798045302.35907,
+  "8034d20d092200eb": 1798628565.730225,
   "8037d64d95e64c31": 1797831457.4193108,
   "803fd80c4e418d1a": 1797633509.307758,
   "804e613997e1a331": 1798209247.598428,
@@ -11544,7 +11599,6 @@
   "85ce17d32500fcf1": 1797469310.776944,
   "85cebb5bf6d69b7d": 1797550287.8525007,
   "8627d18ae4dd7a7e": 1797787880.5966325,
-  "8652cd6a606a25e5": 1797418861.5854106,
   "865f23044dc77464": 1797980705.183507,
   "8684381252e60ae5": 1798277644.3999646,
   "869ceeda78d1f3b4": 1798457776.125228,
@@ -11592,6 +11646,7 @@
   "8ba1310f323bf230": 1797552054.4036844,
   "8bd31bab12d322bb": 1798484562.8693566,
   "8bd887e83b377951": 1798389154.9389486,
+  "8bedaee2e4105696": 1798628497.7536547,
   "8c1533dd4df84f8b": 1798495288.3474097,
   "8c22249547f0ec00": 1797422541.190322,
   "8c29aa8795677e8a": 1798502497.1695678,
@@ -11779,6 +11834,7 @@
   "a0fe8ce61907ddbf": 1798387290.8579679,
   "a1476046a6bbedd2": 1798549502.2366498,
   "a15b67ebd7b58cd6": 1797944780.1969366,
+  "a18e30b75f37b089": 1798628459.5568435,
   "a1a890e0b687450f": 1797878109.855568,
   "a1b30a19c8d534ff": 1798385645.873625,
   "a1b4e6d329444d28": 1797813026.4267783,
@@ -11822,6 +11878,7 @@
   "a7adee8ee6f17f85": 1797976930.6501672,
   "a7adf284d750781e": 1798162420.7946076,
   "a7b019ee3a9d7821": 1798596173.1759074,
+  "a7c19e3cbbaa5f3d": 1798628497.7536547,
   "a7d3cee473692758": 1797966087.3558602,
   "a7d55250ceea8111": 1798564996.9865658,
   "a8067a6c23593aba": 1798257814.2402332,
@@ -11967,6 +12024,7 @@
   "b9b8d835ba0ec950": 1798564996.9865658,
   "b9df29821742422b": 1797471448.558351,
   "b9e1f0bf3f8f424d": 1797444085.8225923,
+  "ba00dd51bbd71dfa": 1798628497.7536547,
   "ba046d6b42a240ec": 1797613588.2991402,
   "ba3d1e7da78f669a": 1797894182.8061059,
   "ba4576ad0f0642cb": 1798509659.8394313,
@@ -12397,6 +12455,7 @@
   "f02a34403d2a0150": 1798006014.5738254,
   "f067ae4c65b8efbb": 1798625251.9037383,
   "f06e5997cc06c5a4": 1797991619.8847835,
+  "f0af533e0592e646": 1798628497.7536547,
   "f0b492a48b927d47": 1798502497.1695678,
   "f0e1d959b6ca87f1": 1797867082.978047,
   "f0efb43de08c1062": 1798155174.8740063,
@@ -13731,24 +13790,25 @@
    "Bloomberg": 1,
    "DOU": 2,
    "DOU Gamedev": 2,
-   "Deadline": 43,
+   "Deadline": 44,
    "Distorted Sound": 3,
-   "Eurogamer": 2,
+   "Eurogamer": 3,
    "Gematsu": 2,
    "IGN": 12,
-   "ITC.ua": 12,
+   "ITC.ua": 13,
    "IndieWire": 9,
    "Insider Gaming": 2,
+   "Kerrang!": 1,
    "Lambgoat": 13,
    "Loudwire": 4,
-   "Metal Hammer (Louder)": 20,
+   "Metal Hammer (Louder)": 22,
    "Metal Injection": 3,
    "Mezha": 9,
    "Neformat": 1,
    "PC Gamer": 15,
    "Pitchfork": 3,
    "PlayUA": 5,
-   "Polygon": 36,
+   "Polygon": 37,
    "SteamDB": 2,
    "Stereogum": 10,
    "The Decoder": 2,
@@ -13769,10 +13829,10 @@
    "Gematsu": 3,
    "GitHub Trending": 2,
    "IGN": 5,
-   "ITC.ua": 14,
+   "ITC.ua": 15,
    "Lambgoat": 5,
    "Metal Hammer (Louder)": 5,
-   "Mezha": 19,
+   "Mezha": 20,
    "Neformat": 5,
    "PC Gamer": 4,
    "PlayUA": 2,
@@ -13780,7 +13840,7 @@
    "Product Hunt": 3,
    "Rock Paper Shotgun": 1,
    "Stereogum": 1,
-   "The Decoder": 6,
+   "The Decoder": 7,
    "ThePRP": 4,
    "Variety": 3
   },
@@ -13790,7 +13850,7 @@
    "gemini-4-hydrogen": 5,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 40,
-   "gemini-helium": 13,
+   "gemini-helium": 14,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 12
   },
@@ -14839,7 +14899,6 @@
    "firefox",
    "meta",
    "mozilla",
-   "spacex",
    "tatra",
    "бпла",
    "браузери",
@@ -14848,7 +14907,8 @@
    "дрони",
    "дім дракона",
    "евакуація",
-   "космос",
+   "зброя",
+   "крилаті ракети",
    "кіно",
    "мапа тривог",
    "новини",
@@ -14856,12 +14916,12 @@
    "оборонка",
    "піратство",
    "радар",
+   "ракети",
    "рлс",
    "рсзв",
    "серіали",
    "софт",
    "спецпроєкти",
-   "супутники",
    "технології",
    "україна",
    "фінляндія",
@@ -14875,10 +14935,6 @@
   1798547581.186007
  ],
  "titles": [
-  [
-   1798455681.071963,
-   "«Світло вимкнено», — збрехала програма від ШІ, а ПК сяяв далі"
-  ],
   [
    1798456063.9961736,
    "Kingdom Hearts 4 will finish development and launch in 2027, says co-director"
@@ -15138,13 +15194,21 @@
   [
    1798625251.9037402,
    "Команда \"Мапи тривог\" запустила міжнародний сервіс Alerts24 для моніторингу загроз у різних країнах"
+  ],
+  [
+   1798628565.7302265,
+   "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
+  ],
+  [
+   1798628568.045533,
+   "Firefox додав понад 8 млн користувачів завдяки праву на вибір браузера у ЄС"
+  ],
+  [
+   1798628570.0711856,
+   "Intel збирає статистику, а ваш SSD розплачується по 11,5 ГБ на добу"
   ]
  ],
  "titles_uk": [
-  [
-   1798455681.0719643,
-   "«Світло вимкнено», — збрехала програма від ШІ, а ПК сяяв далі"
-  ],
   [
    1798456063.9961743,
    "За словами співдиректора, розробка Kingdom Hearts 4 буде завершена, а запуск відбудеться у 2027 році"
@@ -15404,6 +15468,18 @@
   [
    1798625251.903741,
    "Команда \"Мапи тривог\" запустила міжнародний сервіс Alerts24 для моніторингу загроз у різних країнах"
+  ],
+  [
+   1798628565.7302275,
+   "Alphabet назвала крадіжку коду Gemini «суттєвою», але не уточнює, чи викрали ваги моделей"
+  ],
+  [
+   1798628568.0455337,
+   "Firefox додав понад 8 млн користувачів завдяки праву на вибір браузера у ЄС"
+  ],
+  [
+   1798628570.0711865,
+   "Intel збирає статистику, а ваш SSD розплачується по 11,5 ГБ на добу"
   ]
  ],
  "tr_wait": {},
