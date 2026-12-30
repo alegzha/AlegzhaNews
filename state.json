@@ -1,8 +1,33 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:games|Digital Foundry|https://www.digitalfoundry.net/feed": {
+   "detail": "https://www.digitalfoundry.net/feed → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/rss → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.digitalfoundry.net/feed.xml → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3\nhttps://www.eurogamer.net/feed/digitalfoundry → 404 Client Error: Not Found for url: https://www.eurogamer.net/feed/digitalfoundry",
+   "label": "Джерело «Digital Foundry» не працює",
+   "sent": 0,
+   "since": 1798596102.8915246
+  },
+  "src:games|Gematsu|https://www.gematsu.com/feed": {
+   "detail": "https://www.gematsu.com/feed → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «Gematsu» не працює",
+   "sent": 0,
+   "since": 1798596089.0453203
+  },
+  "src:games|VGC|https://www.videogameschronicle.com/feed/": {
+   "detail": "https://www.videogameschronicle.com/feed/ → 403 напряму; через воркер: 403 Client Error: Forbidden for url: https://alegzhanews.alegzha.workers.dev/feed?url=https%3",
+   "label": "Джерело «VGC» не працює",
+   "sent": 0,
+   "since": 1798596084.942352
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798596110.6015291
+  }
+ },
  "daily_digest_date": "2026-12-29",
  "editor": {
-  "asked": 1798588883.7678852,
+  "asked": 1798596113.9155104,
   "items": {
    "004c2fe741abee62": {
     "dup": "",
@@ -564,6 +589,14 @@
     "topic": "gta-6",
     "ts": 1798484496.9908502
    },
+   "34c23d1914c4f7cb": {
+    "dup": "Джим Рут пояснив, чому учасники Slipknot мовчать про зміни у складі гурту",
+    "game": "",
+    "score": 3,
+    "section": "music",
+    "topic": "slipknot",
+    "ts": 1798596113.9155104
+   },
    "351cede08e888dd1": {
     "dup": "Фронтмен SKINLAB Стів Есківель представив сольний проєкт OCEANS OF OBLIVION",
     "game": "",
@@ -707,14 +740,6 @@
     "section": "movies",
     "topic": "avengers-doomsday",
     "ts": 1798558300.6567264
-   },
-   "47c4515b11190593": {
-    "dup": "",
-    "game": "",
-    "score": 4,
-    "section": "music",
-    "topic": "anberlin",
-    "ts": 1798465225.3681781
    },
    "483d8f62f7451cb9": {
     "dup": "",
@@ -932,6 +957,14 @@
     "topic": "best-reissues-2026",
     "ts": 1798547483.7265794
    },
+   "64118d9772808e1e": {
+    "dup": "",
+    "game": "",
+    "score": 1,
+    "section": "other",
+    "topic": "nfl",
+    "ts": 1798596113.9155104
+   },
    "647a73839133d672": {
     "dup": "",
     "game": "",
@@ -1091,6 +1124,14 @@
     "section": "movies",
     "topic": "baywatch-reboot",
     "ts": 1798564992.27562
+   },
+   "715cab93cd1913fa": {
+    "dup": "",
+    "game": "",
+    "score": 1,
+    "section": "other",
+    "topic": "peanuts",
+    "ts": 1798596113.9155104
    },
    "71d3996fe5cad815": {
     "dup": "",
@@ -1308,6 +1349,14 @@
     "topic": "arknights-endfield",
     "ts": 1798558300.6567264
    },
+   "85c23dd6012181b2": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "movies",
+    "topic": "avengers-doomsday",
+    "ts": 1798596113.9155104
+   },
    "88cad6863f1b4f9c": {
     "dup": "",
     "game": "",
@@ -1363,14 +1412,6 @@
     "section": "ai",
     "topic": "anthropic-claude",
     "ts": 1798484496.9908502
-   },
-   "8be2fe49d5e16968": {
-    "dup": "",
-    "game": "",
-    "score": 8,
-    "section": "ai",
-    "topic": "macpaw-ai-coding",
-    "ts": 1798465225.3681781
    },
    "8c1533dd4df84f8b": {
     "dup": "",
@@ -1595,6 +1636,14 @@
     "section": "music",
     "topic": "albums-2027",
     "ts": 1798564992.27562
+   },
+   "a7b019ee3a9d7821": {
+    "dup": "",
+    "game": "",
+    "score": 6,
+    "section": "music",
+    "topic": "milwaukee-metal-fest",
+    "ts": 1798596113.9155104
    },
    "a7d55250ceea8111": {
     "dup": "Актор подав до суду на Rockstar Games через персонажа Boobie в GTA 6",
@@ -1828,6 +1877,14 @@
     "topic": "god-forbid",
     "ts": 1798484496.9908502
    },
+   "bb9fd273105a7701": {
+    "dup": "",
+    "game": "",
+    "score": 1,
+    "section": "other",
+    "topic": "news-ratings",
+    "ts": 1798596113.9155104
+   },
    "bd58bfcef70b62af": {
     "dup": "",
     "game": "",
@@ -2028,6 +2085,14 @@
     "topic": "marlin-southerland",
     "ts": 1798477294.283744
    },
+   "cdcadfb4ad709181": {
+    "dup": "",
+    "game": "",
+    "score": 5,
+    "section": "music",
+    "topic": "taproot",
+    "ts": 1798596113.9155104
+   },
    "cdf259e7e27ea1ec": {
     "dup": "",
     "game": "",
@@ -2043,6 +2108,14 @@
     "section": "games",
     "topic": "intergalactic",
     "ts": 1798564992.27562
+   },
+   "d160faa6494060f5": {
+    "dup": "Актор подав до суду на Rockstar Games через персонажа Boobie в GTA 6",
+    "game": "Grand Theft Auto VI",
+    "score": 4,
+    "section": "games",
+    "topic": "gta-6",
+    "ts": 1798596113.9155104
    },
    "d1dd865292c014b3": {
     "dup": "",
@@ -2268,14 +2341,6 @@
     "topic": "alfred-molina",
     "ts": 1798495279.5551078
    },
-   "e398a622162f9927": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "movies",
-    "topic": "disney-plus",
-    "ts": 1798465225.3681781
-   },
    "e44b22371bc31b6b": {
     "dup": "",
     "game": "",
@@ -2412,14 +2477,6 @@
     "topic": "ahsoka-season-2",
     "ts": 1798564992.27562
    },
-   "f503cdedfa5ff50c": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "software",
-    "topic": "gmail",
-    "ts": 1798465225.3681781
-   },
    "f5209b96434081f5": {
     "dup": "Memoriam's Karl Willetts blasts Metallica’s James Hetfield over apolitical stance",
     "game": "",
@@ -2467,14 +2524,6 @@
     "section": "games",
     "topic": "playstation-ai-upscaler",
     "ts": 1798558300.6567264
-   },
-   "f7ce9fd230908c27": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "music",
-    "topic": "prog-metal-albums-2027",
-    "ts": 1798465225.3681781
    },
    "f85dd6306011622c": {
     "dup": "",
@@ -2541,11 +2590,11 @@
     "ts": 1798572679.951027
    }
   },
-  "ok_at": 1798588883.7678852,
+  "ok_at": 1798596113.9155104,
   "since": 1798462814.5984697
  },
  "freebies": {
-  "last_check": 1798588933.6045625,
+  "last_check": 1798596181.668393,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -11492,7 +11541,12 @@
    "Джим Рут пояснив, чому учасники Slipknot мовчать про зміни у складі гурту",
    "ThePRP",
    {
-    "also": [],
+    "also": [
+     [
+      "Lambgoat",
+      "https://lambgoat.com/news/56527/jim-root-says-slipknot-dont-speak-about-past-members-out-of-respect-and-ndas/"
+     ]
+    ],
     "caption": "⭐ 🤘 <b>Джим Рут пояснив, чому учасники Slipknot мовчать про зміни у складі гурту</b>\n\nГітарист Slipknot Джим Рут пояснив у соцмережах, чому гурт не коментує численні звільнення колишніх учасників. За його словами, причинами є повага до колишніх колег та угоди про нерозголошення (NDA), порушення яких загрожує судом. Рут додав, що попри складні тури, дедлайни та втрату басиста Пола Грея, вони просто хочуть і надалі писати музику.\n\n🔗 <a href=\"https://www.theprp.com/2026/12/29/news/jim-root-reflects-on-slipknots-lineup-changes-ndas-this-is-not-an-easy-profession/\">ThePRP</a> · #музика #Slipknot",
     "kind": "photo",
     "link": "https://www.theprp.com/2026/12/29/news/jim-root-reflects-on-slipknots-lineup-changes-ndas-this-is-not-an-easy-profession/",
@@ -12145,6 +12199,7 @@
   "341b0d6fbcc3477d": 1797429824.4800868,
   "3429c7218e4f7d01": 1797930351.9923856,
   "344ea196b406b4d1": 1798365929.689573,
+  "34c23d1914c4f7cb": 1798596173.1759074,
   "35104a1cb6147bfe": 1797951692.4737124,
   "351cede08e888dd1": 1798581692.2636685,
   "3525398752d94088": 1797598859.303089,
@@ -12518,6 +12573,7 @@
   "63ed1dbf5c410a9c": 1797777060.2706265,
   "63f7814dfec6ad02": 1798095748.9141402,
   "6403d4b783061dd9": 1797498056.621836,
+  "64118d9772808e1e": 1798596173.1759074,
   "64298e987c3d0e69": 1797600824.770098,
   "643c03b32c439b6d": 1797465681.204514,
   "647a73839133d672": 1798495288.3474097,
@@ -12622,6 +12678,7 @@
   "7140a2f4edba0c70": 1798484562.8693566,
   "7144840cd2e49fd0": 1798572835.1498234,
   "7150bfff4c8d9543": 1798564996.9865658,
+  "715cab93cd1913fa": 1798596173.1759074,
   "7173b9de78799020": 1797912237.674361,
   "71b594c3ea2ee0aa": 1798444917.1545331,
   "71f0597bfa7ba9ea": 1798380143.2615445,
@@ -12752,7 +12809,6 @@
   "80f52843de2c954e": 1797519836.3061993,
   "815624e12b456405": 1797400880.402476,
   "8180649c519604bc": 1798572835.1498234,
-  "819f30a45fa8645f": 1797386533.7447772,
   "81b6e95d01a55246": 1797683477.8047905,
   "81ba340ba0ae5de5": 1798216349.8004932,
   "81e7a1c0b88de429": 1797454954.9250164,
@@ -12793,6 +12849,7 @@
   "85319c2b2a8df99c": 1797408229.986794,
   "8535700a10de2be8": 1797544855.0185785,
   "85abcaa7dabd0c73": 1797427884.638091,
+  "85c23dd6012181b2": 1798596173.1759074,
   "85ce17d32500fcf1": 1797469310.776944,
   "85cebb5bf6d69b7d": 1797550287.8525007,
   "8627d18ae4dd7a7e": 1797787880.5966325,
@@ -13078,6 +13135,7 @@
   "a797a71cd4a7d30c": 1797525100.819505,
   "a7adee8ee6f17f85": 1797976930.6501672,
   "a7adf284d750781e": 1798162420.7946076,
+  "a7b019ee3a9d7821": 1798596173.1759074,
   "a7d3cee473692758": 1797966087.3558602,
   "a7d55250ceea8111": 1798564996.9865658,
   "a8067a6c23593aba": 1798257814.2402332,
@@ -13240,6 +13298,7 @@
   "bb0afb8a15928643": 1797732182.4975903,
   "bb3d014cfa390d3f": 1798284815.6214147,
   "bb45f7bc68a340fb": 1798212711.8419588,
+  "bb9fd273105a7701": 1798596173.1759074,
   "bbadc78d66f531d1": 1797386708.6981647,
   "bbe3ce854464c3ac": 1797456652.8519583,
   "bbf0a33fafeb44d4": 1797610356.819826,
@@ -13274,7 +13333,6 @@
   "bf197119616b9aeb": 1797651406.6792672,
   "bf26d317935ee3c1": 1797481950.021408,
   "bf55283c1389ab33": 1798160575.6928096,
-  "bf594cf602378a80": 1797384959.0705404,
   "bf6c717f11e5786e": 1798205637.152259,
   "bf6d7345d29d3c49": 1797500175.9537835,
   "bf80b71e8c165d29": 1798412586.108138,
@@ -13391,6 +13449,7 @@
   "cda323a7753fbbfb": 1798477393.3133845,
   "cda9810fa5fe23e8": 1798167686.3709276,
   "cdc07b44c3eae552": 1798111889.4273891,
+  "cdcadfb4ad709181": 1798596173.1759074,
   "cde226d282fed737": 1798131720.71318,
   "cdf259e7e27ea1ec": 1798564996.9865658,
   "ce09f2d86df3cc59": 1797545850.787824,
@@ -13420,6 +13479,7 @@
   "d14b49ed3c081f0a": 1798419759.8579443,
   "d15e4b8deb61dea3": 1797690676.404664,
   "d15fad2fb5fd3569": 1798119145.8013291,
+  "d160faa6494060f5": 1798596173.1759074,
   "d168474a12e4ef9f": 1797705073.9614234,
   "d1ab64f2b61662ff": 1797784255.9714088,
   "d1b82a92c3ada2e1": 1797525083.0466228,
@@ -13689,7 +13749,6 @@
   "f44c3f164083ea25": 1798333366.8661659,
   "f4dd5dc881636f42": 1797815078.7925816,
   "f5209b96434081f5": 1798572835.1498234,
-  "f527ec32bb67b225": 1797384739.0800998,
   "f56ca7dde319f005": 1798099265.194655,
   "f570d49243ef714e": 1797485684.6947057,
   "f5a917f5699e05ff": 1797554087.3210382,
@@ -14981,14 +15040,14 @@
    "Халява": 3
   },
   "filtered": {
-   "/Film": 28,
+   "/Film": 29,
    "AIN.ua": 1,
    "Ars Technica": 1,
    "Blabbermouth": 20,
    "Bloomberg": 1,
    "DOU": 2,
    "DOU Gamedev": 1,
-   "Deadline": 40,
+   "Deadline": 42,
    "Distorted Sound": 3,
    "Eurogamer": 2,
    "Gematsu": 1,
@@ -15005,11 +15064,11 @@
    "PC Gamer": 15,
    "Pitchfork": 3,
    "PlayUA": 3,
-   "Polygon": 33,
+   "Polygon": 34,
    "SteamDB": 2,
    "Stereogum": 10,
    "The Decoder": 2,
-   "ThePRP": 6,
+   "ThePRP": 8,
    "VGC": 3
   },
   "sources": {
@@ -16426,14 +16485,6 @@
  ],
  "titles": [
   [
-   1798421487.2375143,
-   "CATEGORY 7 Guitarist MIKE ORLANDO Says Band Is Done Writing Second Album, Eyes Late 2027 Release"
-  ],
-  [
-   1798421493.8630507,
-   "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her"
-  ],
-  [
    1798423383.8827631,
    "Bleeding Through To Focus On Writing And Recording Their 10th Studio Album In Early 2027"
   ],
@@ -16803,14 +16854,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1798421487.2375157,
-   "CATEGORY 7 завершили написання другого альбому та планують реліз на 2027 рік"
-  ],
-  [
-   1798421493.863052,
-   "Морган Іствуд поділилася спогадами про свого батька Клінта Іствуда"
-  ],
   [
    1798423383.8827639,
    "Bleeding Through планують запис 10-го студійного альбому на початку 2027 року"
@@ -19768,7 +19811,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798592492.563393,
+  "last_check": 1798596181.6147525,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
