@@ -1,10 +1,10 @@
 {
  "alerts": {
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Distorted Sound» не працює",
    "sent": 0,
-   "since": 1798650094.9995267
+   "since": 1798650466.9166288
   }
  },
  "daily_digest_date": "2026-12-29",
@@ -2455,11 +2455,10 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-30 17:03 UTC",
+  "at": "2026-12-30 17:08 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-helium",
   "gemini_models_used": {
-   "gemini-3.6-flash": 1,
    "gemini-helium": 1
   },
   "used": [
@@ -9522,7 +9521,6 @@
       "https://www.polygon.com/avengers-doomsday-box-office-record-6-billion/"
      ]
     ],
-    "caption": "🎬 <b>Disney стала першою і єдиною кіностудією у 2026 році, чиї фільми зібрали понад $6 млрд</b>\n\nКомпанія Walt Disney стала першою кіностудією, чиї фільми у 2026 році заробили у світовому прокаті понад $6 млрд. Подолати цю позначку допоміг, зокрема, успіх фільму &quot;Месники: Сходження Доктора Дума&quot;, який вийшов у грудні й вже за перші вихідні зібрав близько $1 млрд каси.\n\n🔗 <a href=\"https://mezha.ua/news/disney-tops-6b-in-2026-318656/\">Mezha</a> · #кіно_і_серіали",
     "kind": "photo",
     "link": "https://mezha.ua/news/disney-tops-6b-in-2026-318656/",
     "orig": "Disney стала першою і єдиною кіностудією у 2026 році, чиї фільми зібрали понад $6 млрд",
@@ -10533,7 +10531,12 @@
    "Sony оголосила січневу добірку ігор PlayStation Plus 2027 року",
    "Gematsu",
    {
-    "also": [],
+    "also": [
+     [
+      "GameSpot",
+      "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/"
+     ]
+    ],
     "caption": "🎮 <b>Sony оголосила січневу добірку ігор PlayStation Plus 2027 року</b>\n\nКомпанія Sony Interactive Entertainment представила список ігор на січень 2027 року для передплатників базового тарифу PlayStation Plus Essential.\n\n🔗 <a href=\"https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced\">Gematsu</a> · #ігри #PlayStation #PSPlus",
     "kind": "photo",
     "link": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
@@ -10554,6 +10557,21 @@
     "link": "https://www.slashfilm.com/2360076/avengers-doomsday-natasha-romanoff-tribute-marvel/",
     "orig": "Avengers: Doomsday's Natasha Romanoff Tribute Officially Released By Marvel",
     "topic": "avengers-doomsday"
+   }
+  ],
+  [
+   1798650515.1716976,
+   10146,
+   "🎮",
+   "Перезапуск Crazy Taxi World Tour від Sega має потенціал, але потребує доопрацювання",
+   "VGC",
+   {
+    "also": [],
+    "caption": "🎮 <b>Перезапуск <a href=\"https://store.steampowered.com/app/2924540/\">Crazy Taxi World Tour</a> від Sega має потенціал, але потребує доопрацювання</b>\n🕹 <a href=\"https://store.steampowered.com/app/2924540/\">Crazy Taxi: World Tour</a> — ще не вийшла\n\nЗгідно з прев&#x27;ю на 2027 рік, нова гра серії від Sega демонструє перспективу за першими враженнями, проте розробникам ще потрібно вдало завершити проєкт.\n\n🔗 <a href=\"https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/\">VGC</a> · #ігри #CrazyTaxi #Sega",
+    "kind": "photo",
+    "link": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
+    "orig": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
+    "topic": "crazy-taxi-world-tour"
    }
   ]
  ],
@@ -10655,9 +10673,7 @@
    1798297493.956823
   ],
   "games|VGC|https://www.videogameschronicle.com/feed/": [
-   1798302896.8050714,
-   1798381907.1184254,
-   1798389154.9389954
+   1798650515.1718898
   ],
   "movies|/Film|https://www.slashfilm.com/feed/": [
    1798572933.6983669,
@@ -11315,6 +11331,7 @@
   "4541bab6d9308e74": 1797761081.7400923,
   "455773e6bdf14e0a": 1798032829.194251,
   "4591ad6f2d025813": 1798572835.1498234,
+  "459d11b9e30f73cb": 1798650515.1718419,
   "45bec738eee916b1": 1798050694.6430326,
   "45beef07581c559f": 1798151702.7053852,
   "45c1d61bdd720138": 1798061486.4524913,
@@ -12512,6 +12529,7 @@
   "d4d103f724594cbe": 1798488083.9809237,
   "d4fce996c686f69f": 1798241625.9919734,
   "d52e0ebd6b6d2465": 1798558359.1102462,
+  "d538548efb21af9c": 1798650470.3499749,
   "d55952cf367f8570": 1798644732.2107844,
   "d5717eb097a45483": 1798279311.2267175,
   "d575e7fff7786285": 1797463925.404426,
@@ -14118,6 +14136,7 @@
    "Stereogum": 1,
    "The Decoder": 8,
    "ThePRP": 4,
+   "VGC": 1,
    "Variety": 3
   },
   "translators": {
@@ -14126,7 +14145,7 @@
    "gemini-4-hydrogen": 5,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 41,
-   "gemini-helium": 16,
+   "gemini-helium": 17,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 12
   },
@@ -14327,6 +14346,11 @@
    4732690,
    "Arknights: Endfield",
    1798560085.2556846
+  ],
+  "q3:crazy taxi world tour": [
+   2924540,
+   "Crazy Taxi: World Tour",
+   1798650471.2346458
   ],
   "q3:gears of war judgment": [
    0,
@@ -15165,14 +15189,6 @@
  ],
  "titles": [
   [
-   1798477438.8060331,
-   "‘We Really Wanted the Feeling of Having Swords Clash’ – How Capcom’s Swordplay Masters Used 160 Hours of Motion Capture Footage To Create Onimusha: Way of the Sword’s Hero"
-  ],
-  [
-   1798477443.2748294,
-   "Disney стала першою і єдиною кіностудією у 2026 році, чиї фільми зібрали понад $6 млрд"
-  ],
-  [
    1798479121.72197,
    "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW"
   ],
@@ -15411,17 +15427,13 @@
   [
    1798650183.703075,
    "Avengers: Doomsday's Natasha Romanoff Tribute Officially Released By Marvel"
+  ],
+  [
+   1798650515.171844,
+   "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?"
   ]
  ],
  "titles_uk": [
-  [
-   1798477438.8060338,
-   "Capcom записала 160 годин мокапу для бойової системи Onimusha: Way of the Sword"
-  ],
-  [
-   1798477443.27483,
-   "Disney стала першою і єдиною кіностудією у 2026 році, чиї фільми зібрали понад $6 млрд"
-  ],
   [
    1798479121.7219896,
    "Alienware AW3426DW отримав звання найкращого ігрового монітора 2026 року"
@@ -15661,6 +15673,10 @@
   [
    1798650183.7030752,
    "Marvel опублікувала триб'ют-ролик про Natasha Romanoff після виходу Avengers: Doomsday"
+  ],
+  [
+   1798650515.1718447,
+   "Перезапуск Crazy Taxi World Tour від Sega має потенціал, але потребує доопрацювання"
   ]
  ],
  "tr_wait": {},
