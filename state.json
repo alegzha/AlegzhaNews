@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798626715.2931955
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -14166,11 +14172,6 @@
    "Dark Knight",
    1796783627.6330988
   ],
-  "q:dead spies": [
-   0,
-   "",
-   1798452450.947957
-  ],
   "q:denshattack": [
    2524850,
    "Denshattack!",
@@ -14676,11 +14677,6 @@
    "South of Midnight",
    1796749288.8168056
   ],
-  "q:spies": [
-   0,
-   "",
-   1798452451.4629588
-  ],
   "q:splitgate": [
    677620,
    "Splitgate",
@@ -14835,32 +14831,27 @@
    2863680,
    "ZERO PARADES: Director's Cut",
    1798452450.4543865
-  ],
-  "q:zero parades for dead": [
-   0,
-   "",
-   1798452449.9670603
-  ],
-  "q:zero parades for dead spies": [
-   0,
-   "",
-   1798452449.4296916
   ]
  },
  "tag_hints": {
   "Mezha": [
-   "asus",
+   "dma",
+   "firefox",
    "meta",
+   "mozilla",
    "spacex",
    "tatra",
+   "бпла",
+   "браузери",
    "військова допомога",
    "гур",
+   "дрони",
    "дім дракона",
+   "евакуація",
    "космос",
    "кіно",
    "мапа тривог",
    "новини",
-   "ноутбуки",
    "нідерланди",
    "оборонка",
    "піратство",
@@ -14874,6 +14865,7 @@
    "технології",
    "україна",
    "фінляндія",
+   "херсон",
    "чехія",
    "штучний інтелект",
    "ші-агенти"
@@ -14883,18 +14875,6 @@
   1798547581.186007
  ],
  "titles": [
-  [
-   1798452480.6623485,
-   "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies"
-  ],
-  [
-   1798453880.042431,
-   "Google обмежила можливості Gemini, щоб ШІ не допомагав зламувати шифрування"
-  ],
-  [
-   1798453901.7139878,
-   "AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
-  ],
   [
    1798455681.071963,
    "«Світло вимкнено», — збрехала програма від ШІ, а ПК сяяв далі"
@@ -15161,18 +15141,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1798452480.6623495,
-   "Улюблений ігровий момент 2026 року в Zero Parades: For Dead Spies"
-  ],
-  [
-   1798453880.0424323,
-   "Google обмежила можливості Gemini, щоб ШІ не допомагав зламувати шифрування"
-  ],
-  [
-   1798453901.7139885,
-   "ШІ-агенти стандартизують статистичні методи в наукових дослідженнях"
-  ],
   [
    1798455681.0719643,
    "«Світло вимкнено», — збрехала програма від ШІ, а ПК сяяв далі"
@@ -16220,8 +16188,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1798605090.3748384,
-  "with_uk": 103
+  "last_check": 1798626723.8723276,
+  "with_uk": 102
  },
  "weekly_releases_week": "2026-W53",
  "wishlist": {
