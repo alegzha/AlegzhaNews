@@ -1,8 +1,27 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798749129.9371517
+  },
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Distorted Sound» не працює",
+   "sent": 0,
+   "since": 1798749106.0053933
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798749106.520479
+  }
+ },
  "daily_digest_date": "2026-12-31",
  "editor": {
-  "asked": 1798745503.9865377,
+  "asked": 1798749130.2738495,
   "items": {
    "010ee9351ad697f2": {
     "dup": "",
@@ -35,6 +54,14 @@
     "section": "other",
     "topic": "tom-morello",
     "ts": 1798668084.3847706
+   },
+   "032cab1a02d499bd": {
+    "dup": "",
+    "game": "Dawnwalker",
+    "score": 4,
+    "section": "games",
+    "topic": "dawnwalker",
+    "ts": 1798749130.2738495
    },
    "03452bf9ea2297be": {
     "dup": "",
@@ -524,6 +551,14 @@
     "topic": "blessthefall-craig-mabbitt",
     "ts": 1798741887.6598237
    },
+   "39374816f9f38537": {
+    "dup": "",
+    "game": "",
+    "score": 3,
+    "section": "music",
+    "topic": "otto-benson",
+    "ts": 1798749130.2738495
+   },
    "3973da361395526a": {
     "dup": "",
     "game": "",
@@ -635,6 +670,14 @@
     "section": "games",
     "topic": "playstation-ai-privacy",
     "ts": 1798650099.1621704
+   },
+   "42e3d76718831db0": {
+    "dup": "",
+    "game": "",
+    "score": 4,
+    "section": "music",
+    "topic": "iced-earth",
+    "ts": 1798749130.2738495
    },
    "430fd73d9b7221bd": {
     "dup": "",
@@ -948,14 +991,6 @@
     "topic": "indie-releases-2027",
     "ts": 1798675280.124451
    },
-   "5d63d58edaad62d3": {
-    "dup": "Технологія QSSR від Sony з'явилася у трьох нових іграх для базової PS5",
-    "game": "",
-    "score": 7,
-    "section": "games",
-    "topic": "playstation-ai-upscaler",
-    "ts": 1798619483.651025
-   },
    "5e6b3e52a00d80fb": {
     "dup": "",
     "game": "",
@@ -1027,6 +1062,14 @@
     "section": "games",
     "topic": "ps-plus-january-2027",
     "ts": 1798660882.9338841
+   },
+   "65db23a2879b4999": {
+    "dup": "",
+    "game": "",
+    "score": 3,
+    "section": "movies",
+    "topic": "pendulum",
+    "ts": 1798749130.2738495
    },
    "65ed69daa08ae5f9": {
     "dup": "",
@@ -1572,14 +1615,6 @@
     "topic": "kelly-osbourne",
     "ts": 1798745503.9865377
    },
-   "9a83b352dd6c9d16": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "other",
-    "topic": "navi-insani",
-    "ts": 1798619483.651025
-   },
    "9b2d742061cd6375": {
     "dup": "",
     "game": "Peak",
@@ -1595,14 +1630,6 @@
     "section": "ai",
     "topic": "gemini-live-android",
     "ts": 1798644684.0595891
-   },
-   "9c02f41ade4643bc": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "movies",
-    "topic": "house-of-the-dragon",
-    "ts": 1798619483.651025
    },
    "9cb4a7fe035cc425": {
     "dup": "Керівник Microsoft пропонує створити \"аварійний вимикач\" ШІ-агентів і поставив під сумнів користь розвитку ШІ для людей",
@@ -2012,6 +2039,14 @@
     "topic": "the-far-side",
     "ts": 1798624894.3017068
    },
+   "c5dd2bc324495bb2": {
+    "dup": "",
+    "game": "",
+    "score": 3,
+    "section": "other",
+    "topic": "sza",
+    "ts": 1798749130.2738495
+   },
    "c5eb461dba9a2a07": {
     "dup": "",
     "game": "",
@@ -2292,14 +2327,6 @@
     "topic": "uncle-acid-the-deadbeats",
     "ts": 1798716678.934235
    },
-   "e6e7bc10ee609493": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "ai",
-    "topic": "alexander-wang-meta-ai",
-    "ts": 1798619483.651025
-   },
    "e89bbd06a293b623": {
     "dup": "",
     "game": "",
@@ -2525,7 +2552,7 @@
     "ts": 1798713091.4456518
    }
   },
-  "ok_at": 1798745503.9865377,
+  "ok_at": 1798749130.2738495,
   "since": 1798462814.5984697
  },
  "freebies": {
@@ -9821,6 +9848,7 @@
   "02f4ac5830c851a4": 1798668090.4769187,
   "031ce2762c7b9293": 1797977073.6010854,
   "031e33107ee0d035": 1798005676.8627317,
+  "032cab1a02d499bd": 1798749139.0419862,
   "03452bf9ea2297be": 1798657288.0180447,
   "03d3671316fffe62": 1798534957.363111,
   "03e8114bc5e8005d": 1797575557.203331,
@@ -10244,7 +10272,7 @@
   "38c87651cdfe1789": 1797964281.921292,
   "391845a41bc3dba1": 1797597060.2514174,
   "3929fe9b2b2c968f": 1798347715.8412082,
-  "39342bd53ebeec2c": 1797539455.1944077,
+  "39374816f9f38537": 1798749139.0419862,
   "393e7b06ae9930fe": 1798458684.218389,
   "394e9ac4c8446e3e": 1797623503.4249575,
   "3973da361395526a": 1798709523.7394469,
@@ -10317,6 +10345,7 @@
   "4268f6651f7f2a69": 1798092250.7833476,
   "4276e806bb333806": 1798491665.5527432,
   "4282866c54f3b0a2": 1797906658.7995605,
+  "42e3d76718831db0": 1798749139.0419862,
   "430fd73d9b7221bd": 1798637524.7386677,
   "431050a5327cb657": 1798538576.8827853,
   "43113690218ae79a": 1797890548.9846106,
@@ -10550,7 +10579,6 @@
   "5eba25ebba32ef12": 1797661918.249093,
   "5ec0244bb06e72c8": 1798450560.8574114,
   "5ee50588cb888eff": 1798650136.4295247,
-  "5ef9dbff067d6ab2": 1797537948.1067548,
   "5f0a83a31351c193": 1798632168.2976825,
   "5f29a69d65caa2ed": 1798288412.269881,
   "5f73f1778af38d80": 1797656646.962396,
@@ -10610,6 +10638,7 @@
   "659f7efae39a9394": 1798576319.5105312,
   "65a16fa6e09b7b76": 1797595261.8167987,
   "65a4f971c11a7395": 1798025460.5945175,
+  "65db23a2879b4999": 1798749139.0419862,
   "65ed69daa08ae5f9": 1798628568.045531,
   "66334887fe5de065": 1798624971.5096495,
   "6651ca367e59e3d4": 1797998488.9859235,
@@ -11432,6 +11461,7 @@
   "c592a87ca1479af5": 1798063441.6050222,
   "c59dece3baafcc3b": 1798624971.5096495,
   "c5be53926747207c": 1797627993.8338895,
+  "c5dd2bc324495bb2": 1798749139.0419862,
   "c5eb461dba9a2a07": 1798731163.756099,
   "c6190d86ceb31308": 1798162547.777506,
   "c61912f1a2daf516": 1797980659.7324097,
@@ -11549,7 +11579,6 @@
   "d1ab64f2b61662ff": 1797784255.9714088,
   "d1c53ba9b87496ad": 1797577391.8143964,
   "d1dd865292c014b3": 1798538576.8827853,
-  "d1eae8dec517d06f": 1797537854.4569693,
   "d205c89165296e2f": 1798331571.6077976,
   "d20987fff054af3d": 1798004162.2880793,
   "d21c72a04d72b165": 1798551157.3942904,
@@ -12353,9 +12382,9 @@
    "6jdXkhI59ngreTw9GwoKNv",
    "0A7d0PJxaLO7CGI94ht6PX"
   ],
-  "artists_checked": 1798661065.857394,
+  "artists_checked": 1798749142.7072732,
   "blocked_until": 1798747525.1254585,
-  "cursor": 330,
+  "cursor": 340,
   "digest_week": "2026-W52",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
@@ -13112,7 +13141,7 @@
    "/Film": 38,
    "AIN.ua": 3,
    "Ars Technica": 2,
-   "Blabbermouth": 41,
+   "Blabbermouth": 42,
    "Bloomberg": 1,
    "DOU": 2,
    "DOU Gamedev": 2,
@@ -13123,7 +13152,7 @@
    "Gematsu": 7,
    "IGN": 23,
    "ITC.ua": 33,
-   "IndieWire": 19,
+   "IndieWire": 20,
    "Insider Gaming": 2,
    "Kerrang!": 1,
    "Lambgoat": 26,
@@ -13133,12 +13162,12 @@
    "Mezha": 19,
    "Neformat": 2,
    "PC Gamer": 27,
-   "Pitchfork": 6,
+   "Pitchfork": 7,
    "PlayUA": 9,
-   "Polygon": 73,
+   "Polygon": 74,
    "Rock Paper Shotgun": 1,
    "SteamDB": 2,
-   "Stereogum": 19,
+   "Stereogum": 20,
    "The Decoder": 9,
    "ThePRP": 19,
    "VGC": 6
