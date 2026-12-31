@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798680688.7802675
+  }
+ },
  "daily_digest_date": "2026-12-30",
  "editor": {
   "asked": 1798675280.124451,
@@ -11,14 +18,6 @@
     "section": "movies",
     "topic": "marlin-boots-southerland",
     "ts": 1798588883.7678852
-   },
-   "00dbcf1bd47ca711": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "movies",
-    "topic": "astartes-2",
-    "ts": 1798551079.4036825
    },
    "019d6289ad4f7ac6": {
     "dup": "",
@@ -147,14 +146,6 @@
     "section": "ai",
     "topic": "meta-ai-alexander-wang",
     "ts": 1798615891.3795953
-   },
-   "1222bc546d55a8e9": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "movies",
-    "topic": "kit-harington-bond",
-    "ts": 1798551079.4036825
    },
    "13c77367923d6a12": {
     "dup": "",
@@ -1164,14 +1155,6 @@
     "topic": "ps-plus-january-2027",
     "ts": 1798657284.3418908
    },
-   "74df926b833085ce": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "movies",
-    "topic": "avengers-doomsday",
-    "ts": 1798551079.4036825
-   },
    "77547bac83d0cbf6": {
     "dup": "",
     "game": "",
@@ -1548,14 +1531,6 @@
     "topic": "gemini-live-android",
     "ts": 1798644684.0595891
    },
-   "9be8d0bd19d92750": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "games",
-    "topic": "pc-gamer-top-games-2026",
-    "ts": 1798551079.4036825
-   },
    "9c02f41ade4643bc": {
     "dup": "",
     "game": "",
@@ -1603,14 +1578,6 @@
     "section": "other",
     "topic": "nfl-christmas-eve",
     "ts": 1798660882.9338841
-   },
-   "9fdf49f843feb65b": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "software",
-    "topic": "withings-grapheneos-block",
-    "ts": 1798551079.4036825
    },
    "a2bcdc6efb75d3c3": {
     "dup": "",
@@ -1852,14 +1819,6 @@
     "topic": "mojave-experience-festival-2027",
     "ts": 1798660882.9338841
    },
-   "b6a7c76cd35af72c": {
-    "dup": "",
-    "game": "",
-    "score": 6,
-    "section": "ai",
-    "topic": "neolens-aerostrateg-ai",
-    "ts": 1798551079.4036825
-   },
    "b970082324a65e97": {
     "dup": "",
     "game": "",
@@ -2076,14 +2035,6 @@
     "topic": "avengers-doomsday",
     "ts": 1798650099.1621704
    },
-   "cd7105617f20a679": {
-    "dup": "",
-    "game": "Pokémon Winds and Waves",
-    "score": 4,
-    "section": "games",
-    "topic": "pokemon-winds-and-waves",
-    "ts": 1798551079.4036825
-   },
    "cdcadfb4ad709181": {
     "dup": "",
     "game": "",
@@ -2140,14 +2091,6 @@
     "topic": "gta-6",
     "ts": 1798596113.9155104
    },
-   "d21c72a04d72b165": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "games",
-    "topic": "playstation-2026-recap",
-    "ts": 1798551079.4036825
-   },
    "d2d05aa899b5320e": {
     "dup": "",
     "game": "",
@@ -2203,14 +2146,6 @@
     "section": "music",
     "topic": "loathe",
     "ts": 1798581688.2481773
-   },
-   "d647d0871bd2e334": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "software",
-    "topic": "mission-defense-partners-ai",
-    "ts": 1798551079.4036825
    },
    "d663fe92a05fc876": {
     "dup": "",
@@ -12023,7 +11958,6 @@
   "85234b5986657714": 1797949863.2875543,
   "8535700a10de2be8": 1797544855.0185785,
   "85c23dd6012181b2": 1798596173.1759074,
-  "85ce17d32500fcf1": 1797469310.776944,
   "85cebb5bf6d69b7d": 1797550287.8525007,
   "8627d18ae4dd7a7e": 1797787880.5966325,
   "865f23044dc77464": 1797980705.183507,
@@ -12587,7 +12521,6 @@
   "c89e6703e838b244": 1798243582.5309944,
   "c8c4a4cd39d42979": 1798675433.7810075,
   "c8ed220a0b922259": 1798166199.857794,
-  "c90e9290a02ab1eb": 1797469307.5807607,
   "c942def3b7b0122a": 1798004036.3490598,
   "c947d269a3f61dd5": 1798564996.9865658,
   "c977dc4d0737f0a8": 1797804076.0868666,
@@ -13016,7 +12949,6 @@
   "fd440d7c0ba8b357": 1797879971.9818487,
   "fd4433b7aac80b7c": 1797870686.8012512,
   "fd53f0920f1bbc31": 1798468313.9982424,
-  "fd87b7c54d76cb7c": 1797469653.6533875,
   "fda0c10d11d2cfad": 1798286484.929743,
   "fda8c231cbd2784d": 1798650136.4295247,
   "fde31b319c012f9b": 1797535940.4798505,
@@ -18391,7 +18323,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798677087.8029902,
+  "last_check": 1798680699.8939638,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
