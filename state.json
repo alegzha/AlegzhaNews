@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798725722.733329
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798725699.9264011
+  }
+ },
  "daily_digest_date": "2026-12-30",
  "editor": {
   "asked": 1798723876.5469725,
@@ -355,14 +368,6 @@
     "section": "games",
     "topic": "michael-jai-white-gta-6",
     "ts": 1798720284.2869656
-   },
-   "34c23d1914c4f7cb": {
-    "dup": "Джим Рут пояснив, чому учасники Slipknot мовчать про зміни у складі гурту",
-    "game": "",
-    "score": 3,
-    "section": "music",
-    "topic": "slipknot",
-    "ts": 1798596113.9155104
    },
    "36a8545522943dc8": {
     "dup": "",
@@ -820,14 +825,6 @@
     "topic": "ps-plus-january-2027",
     "ts": 1798660882.9338841
    },
-   "64118d9772808e1e": {
-    "dup": "",
-    "game": "",
-    "score": 1,
-    "section": "other",
-    "topic": "nfl",
-    "ts": 1798596113.9155104
-   },
    "65ed69daa08ae5f9": {
     "dup": "",
     "game": "",
@@ -940,14 +937,6 @@
     "topic": "northlane",
     "ts": 1798637497.2539961
    },
-   "715cab93cd1913fa": {
-    "dup": "",
-    "game": "",
-    "score": 1,
-    "section": "other",
-    "topic": "peanuts",
-    "ts": 1798596113.9155104
-   },
    "7398b967cfe602f9": {
     "dup": "",
     "game": "",
@@ -1051,14 +1040,6 @@
     "section": "music",
     "topic": "milwaukee-metal-fest-2027",
     "ts": 1798696881.368052
-   },
-   "85c23dd6012181b2": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "movies",
-    "topic": "avengers-doomsday",
-    "ts": 1798596113.9155104
    },
    "8692ad65fd3e50d5": {
     "dup": "",
@@ -1332,14 +1313,6 @@
     "topic": "timo-tolkki",
     "ts": 1798644684.0595891
    },
-   "a7b019ee3a9d7821": {
-    "dup": "",
-    "game": "",
-    "score": 6,
-    "section": "music",
-    "topic": "milwaukee-metal-fest",
-    "ts": 1798596113.9155104
-   },
    "a7c19e3cbbaa5f3d": {
     "dup": "",
     "game": "",
@@ -1500,14 +1473,6 @@
     "topic": "one-punch-man-season-3",
     "ts": 1798713091.4456518
    },
-   "bb9fd273105a7701": {
-    "dup": "",
-    "game": "",
-    "score": 1,
-    "section": "other",
-    "topic": "news-ratings",
-    "ts": 1798596113.9155104
-   },
    "be413877d2d20e77": {
     "dup": "Google повідомила про викрадення коду двох моделей Gemini 4 внаслідок хакерської атаки",
     "game": "",
@@ -1628,14 +1593,6 @@
     "topic": "avengers-doomsday",
     "ts": 1798650099.1621704
    },
-   "cdcadfb4ad709181": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "music",
-    "topic": "taproot",
-    "ts": 1798596113.9155104
-   },
    "ce25756524124125": {
     "dup": "",
     "game": "Grand Theft Auto VI",
@@ -1667,14 +1624,6 @@
     "section": "movies",
     "topic": "avengers-doomsday",
     "ts": 1798653690.2457464
-   },
-   "d160faa6494060f5": {
-    "dup": "Актор подав до суду на Rockstar Games через персонажа Boobie в GTA 6",
-    "game": "Grand Theft Auto VI",
-    "score": 4,
-    "section": "games",
-    "topic": "gta-6",
-    "ts": 1798596113.9155104
    },
    "d538548efb21af9c": {
     "dup": "PlayStation Plus Monthly Games lineup for January 2027 announced",
@@ -9904,7 +9853,6 @@
   "3ccba011f3776920": 1798351447.7446144,
   "3cdac7c1255284d3": 1798661038.7115285,
   "3d247f0d208f4423": 1798588926.2277534,
-  "3d64a7aa172ee4d7": 1797516062.6154404,
   "3da07c3df7afac5f": 1798624971.5096495,
   "3dd80c84c8d797f1": 1798083131.19635,
   "3dea1767882c5d45": 1797563045.7058218,
@@ -10620,7 +10568,6 @@
   "94344c905b6aae92": 1798612280.1881468,
   "94411e79a9dc795d": 1798462824.455372,
   "9447311a007566f6": 1798495288.3474097,
-  "944d6e793e96a6c2": 1797516085.361017,
   "944ea143efcebbee": 1797534085.4808156,
   "94886298916bd439": 1798576319.5105312,
   "948cfe83e70ba21f": 1798155089.354657,
@@ -11407,7 +11354,6 @@
   "f38b7c2f150146f5": 1798502497.1695678,
   "f399ad7f4804b2cd": 1798124474.5041516,
   "f39bbb9e532fcb3d": 1798564996.9865658,
-  "f3c258c4f78329bc": 1797516083.1133225,
   "f4049bf4397768b2": 1798653777.361054,
   "f4110be563fa6a85": 1797530382.1859615,
   "f41a7ee191ace038": 1798038094.5533102,
@@ -13806,9 +13752,7 @@
    "ігри"
   ]
  },
- "telegraph": [
-  1798637603.600363
- ],
+ "telegraph": [],
  "titles": [
   [
    1798553155.1430645,
@@ -16793,7 +16737,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798722089.8114986,
+  "last_check": 1798725729.7753966,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
