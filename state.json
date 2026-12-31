@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798745503.8096247
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798745482.248348
+  }
+ },
  "daily_digest_date": "2026-12-31",
  "editor": {
-  "asked": 1798741887.6598237,
+  "asked": 1798745503.9865377,
   "items": {
    "010ee9351ad697f2": {
     "dup": "",
@@ -43,6 +56,14 @@
     "section": "games",
     "topic": "delisted-games-2026",
     "ts": 1798657284.3418908
+   },
+   "0390cb99e4ef8094": {
+    "dup": "",
+    "game": "",
+    "score": 7,
+    "section": "music",
+    "topic": "lana-del-rey",
+    "ts": 1798745503.9865377
    },
    "04b49f4cb3c49d57": {
     "dup": "",
@@ -163,14 +184,6 @@
     "section": "music",
     "topic": "aerosmith",
     "ts": 1798682492.9420238
-   },
-   "10d9a4c181fb48e2": {
-    "dup": "",
-    "game": "",
-    "score": 6,
-    "section": "ai",
-    "topic": "meta-ai-alexander-wang",
-    "ts": 1798615891.3795953
    },
    "12a6269185a0febc": {
     "dup": "",
@@ -860,6 +873,14 @@
     "topic": "cliff-booth-netflix",
     "ts": 1798644684.0595891
    },
+   "5546cc36546f907e": {
+    "dup": "",
+    "game": "",
+    "score": 4,
+    "section": "music",
+    "topic": "lorna-shore",
+    "ts": 1798745503.9865377
+   },
    "565872c93ab363cb": {
     "dup": "",
     "game": "",
@@ -1036,6 +1057,14 @@
     "topic": "archspire",
     "ts": 1798624894.3017068
    },
+   "670552eb9a70a387": {
+    "dup": "",
+    "game": "",
+    "score": 3,
+    "section": "games",
+    "topic": "steam-2026-sales",
+    "ts": 1798745503.9865377
+   },
    "67f160adac30d2f2": {
     "dup": "",
     "game": "",
@@ -1171,6 +1200,22 @@
     "section": "games",
     "topic": "ps-plus-january-2027",
     "ts": 1798657284.3418908
+   },
+   "74d321b2891b5299": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "games",
+    "topic": "polygon-opinion",
+    "ts": 1798745503.9865377
+   },
+   "76dafe557b21d19f": {
+    "dup": "",
+    "game": "",
+    "score": 7,
+    "section": "music",
+    "topic": "underscores",
+    "ts": 1798745503.9865377
    },
    "77547bac83d0cbf6": {
     "dup": "",
@@ -1532,6 +1577,14 @@
     "topic": "pangram-ai-detector",
     "ts": 1798723876.5469725
    },
+   "98f11ebe28e26f72": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "music",
+    "topic": "kelly-osbourne",
+    "ts": 1798745503.9865377
+   },
    "9a83b352dd6c9d16": {
     "dup": "",
     "game": "",
@@ -1780,6 +1833,14 @@
     "topic": "game-industry-layoffs-2026",
     "ts": 1798720284.2869656
    },
+   "b5273c5e8b75263b": {
+    "dup": "",
+    "game": "",
+    "score": 5,
+    "section": "music",
+    "topic": "flyleaf",
+    "ts": 1798745503.9865377
+   },
    "b598db79bd2e9f23": {
     "dup": "",
     "game": "",
@@ -1836,6 +1897,14 @@
     "topic": "gi-joe-reboot",
     "ts": 1798696881.368052
    },
+   "b8826848b3b9408d": {
+    "dup": "",
+    "game": "",
+    "score": 9,
+    "section": "movies",
+    "topic": "caroline-thompson",
+    "ts": 1798745503.9865377
+   },
    "b970082324a65e97": {
     "dup": "",
     "game": "",
@@ -1867,6 +1936,14 @@
     "section": "music",
     "topic": "polyphia",
     "ts": 1798731086.426612
+   },
+   "bba1215052e01fdd": {
+    "dup": "",
+    "game": "",
+    "score": 5,
+    "section": "music",
+    "topic": "slaughter-to-prevail",
+    "ts": 1798745503.9865377
    },
    "be413877d2d20e77": {
     "dup": "Google повідомила про викрадення коду двох моделей Gemini 4 внаслідок хакерської атаки",
@@ -2099,6 +2176,14 @@
     "section": "ai",
     "topic": "alexander-wang-meta-ai",
     "ts": 1798727478.0831838
+   },
+   "d4adf0694f372905": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "other",
+    "topic": "media-politics-2027",
+    "ts": 1798745503.9865377
    },
    "d538548efb21af9c": {
     "dup": "PlayStation Plus Monthly Games lineup for January 2027 announced",
@@ -2380,6 +2465,14 @@
     "topic": "box-office-2027",
     "ts": 1798668084.3847706
    },
+   "f8606a9d7a70ba66": {
+    "dup": "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70",
+    "game": "",
+    "score": 9,
+    "section": "movies",
+    "topic": "caroline-thompson",
+    "ts": 1798745503.9865377
+   },
    "fabda86b2f758176": {
     "dup": "",
     "game": "",
@@ -2445,7 +2538,7 @@
     "ts": 1798713091.4456518
    }
   },
-  "ok_at": 1798741887.6598237,
+  "ok_at": 1798745503.9865377,
   "since": 1798462814.5984697
  },
  "freebies": {
@@ -2503,10 +2596,11 @@
   }
  },
  "last_translation": {
-  "at": "2026-12-31 17:32 UTC",
+  "at": "2026-12-31 19:33 UTC",
   "gemini_error": "",
-  "gemini_model": "gemini-helium",
+  "gemini_model": "gemini-3.6-flash",
   "gemini_models_used": {
+   "gemini-3.6-flash": 1,
    "gemini-helium": 1
   },
   "used": [
@@ -2514,84 +2608,6 @@
   ]
  },
  "post_log": [
-  [
-   1798048958.6377375,
-   9640,
-   "🤖",
-   "ШІ перетворив відеоігри на дуже дороге хобі",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby",
-    "orig": "AI Turned Video Games Into a Very Expensive Hobby"
-   }
-  ],
-  [
-   1798049033.194233,
-   9641,
-   "🤖",
-   "Tata Group розробляє платформу кіберзахисту через загрози від ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
-    "orig": "Tata Building Cyber Defense Platform as AI Threats Increase"
-   }
-  ],
-  [
-   1798050694.6428182,
-   9642,
-   "💾",
-   "Instagram пояснив, чому позначає звичайні фотографії як створені ШІ",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/instagram-explains-false-ai-labels-318550/",
-    "orig": "Instagram пояснив, чому позначає звичайні фотографії як створені ШІ"
-   }
-  ],
-  [
-   1798052809.3488116,
-   9644,
-   "🤖",
-   "Покупці влаштували бойкот через ШІ-суррогат на різдвяних ярмарках",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/holiday-shoppers-revolt-over-ai-slop-infiltrating-christmas-markets",
-    "orig": "Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets"
-   }
-  ],
-  [
-   1798052811.5052166,
-   9645,
-   "🤖",
-   "Тепер Claude відмовляється займатись математикою: дослідники обурені",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/claude-opus-5-6-blokuye-matematyku/#new_tab",
-    "orig": "Тепер Claude відмовляється займатись математикою: дослідники обурені"
-   }
-  ],
-  [
-   1798054333.4045465,
-   9646,
-   "🤖",
-   "JPMorgan бачить довгострокові перспективи інвестицій у ШІ",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
-    "orig": "AI Investment Cycle Has Longevity says JPMorgan's Clee"
-   }
-  ],
   [
    1798056173.998868,
    9647,
@@ -8485,7 +8501,6 @@
    "ITC.ua",
    {
     "also": [],
-    "caption": "💾 <b>498 із 500 торрентів з вірусом: що сталося з популярним трекером</b>\n\nПопулярний торрент-сайт із серіалами EZTV зламали, і замість нових епізодів він роздає шкідливі програми для Windows. Журналісти TorrentFreak перевірили 500 роздач, і 498 із них виявилися зараженими. Більшість антивірусів небезпечний файл поки не розпізнає.\n\n🔗 <a href=\"https://itc.ua/ua/novini/zlamaly-torrent-sait-eztv-virus/\">ITC.ua</a> · #софт",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/zlamaly-torrent-sait-eztv-virus/",
     "orig": "498 із 500 торрентів з вірусом: що сталося з популярним трекером",
@@ -8509,7 +8524,6 @@
       "https://mezha.ua/news/spacex-rik-navchala-grok-na-rezultatah-claude-318755/"
      ]
     ],
-    "caption": "🤖 <b>Ралі за $15: Claude за ніч навайбкодив гонковий симулятор</b>\n\nЮтубер заснув, а Claude Opus 5.6 за ніч зібрав браузерну ралійну гру з трьома автомобілями. Увесь проєкт обійшовся приблизно у $15, але найважче почалося вже після пробудження.\n\n🔗 <a href=\"https://itc.ua/ua/novini/claude-opus-5-6-raliyna-hra/\">ITC.ua</a> · #ШІ",
     "kind": "text",
     "link": "https://itc.ua/ua/novini/claude-opus-5-6-raliyna-hra/",
     "orig": "Ралі за $15: Claude за ніч навайбкодив гонковий симулятор",
@@ -9527,6 +9541,36 @@
     "orig": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
     "topic": "4a-games-russia-undesirable"
    }
+  ],
+  [
+   1798745595.2485652,
+   10167,
+   "🤘",
+   "Underscores випустила чорно-білий кліп «Innuendo (I Get U)»",
+   "Pitchfork",
+   {
+    "also": [],
+    "caption": "🤘 <b>Underscores випустила чорно-білий кліп «Innuendo (I Get U)»</b>\n▶️ <a href=\"https://youtu.be/IpqFRbfoCkM\">Дивитися кліп</a>\n\nСпівачка зустрічає 2027 рік новим відео з альбому 2026 року, яке зрежисував проєкт Crystalline Structures. У ролику Underscores із двома танцівницями виконує хореографію в готельному лобі, на візку для багажу та в спальні. Це вже другий кліп після «The Peace», а в березні виконавиця відіграє перенесені дати туру Galleria та позмагається за свою першу Grammy в категорії Best Dance/Electronic Recording.\n\n🔗 <a href=\"https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video/\">Pitchfork</a> · #музика #Underscores #Grammy",
+    "kind": "photo",
+    "link": "https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video/",
+    "orig": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
+    "topic": "underscores"
+   }
+  ],
+  [
+   1798745637.7749805,
+   10168,
+   "🎬",
+   "Померла Керолайн Томпсон — сценаристка Edward Scissorhands та The Nightmare Before Christmas",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🎬 <b>Померла Керолайн Томпсон — сценаристка Edward Scissorhands та The Nightmare Before Christmas</b>\n\nУ віці 70 років померла американська сценаристка Керолайн Томпсон. Причиною смерті став бічний аміотрофічний склероз. Вона найвідоміша плідною співпрацею з режисером Тімом Бертоном та сценаріями до фільмів Edward Scissorhands, The Addams Family, The Nightmare Before Christmas і Corpse Bride.\n\n🔗 <a href=\"https://deadline.com/2026/12/caroline-thompson-dead-1237260827/\">Deadline</a> · #кіно_і_серіали #EdwardScissorhands #TimBurton",
+    "kind": "photo",
+    "link": "https://deadline.com/2026/12/caroline-thompson-dead-1237260827/",
+    "orig": "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70",
+    "topic": "caroline-thompson"
+   }
   ]
  ],
  "posted_by_source": {
@@ -9634,7 +9678,7 @@
    1798063511.0729077
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1798644836.855841
+   1798745637.7751348
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1798646485.1449277
@@ -9705,7 +9749,7 @@
    1798696958.9277954
   ],
   "music|Pitchfork|https://pitchfork.com/feed/feed-news/rss": [
-   1798155174.8740437
+   1798745595.2487304
   ],
   "music|Revolver|https://www.revolvermag.com/rss.xml": [
    1797397347.095635
@@ -10159,7 +10203,6 @@
   "336d91bf9dba9eff": 1798160459.4451184,
   "33757a3f145d6830": 1798650136.4295247,
   "338d4a914e726c3c": 1798286481.0024045,
-  "3397a02b1225d493": 1797535860.0579023,
   "33d1a75bfc78f77c": 1798720289.083281,
   "33d22a3e42f6132f": 1798065269.6713,
   "33f475e4e0ca5cde": 1798336883.6857162,
@@ -10325,7 +10368,6 @@
   "46f9c628ce60ab0c": 1798558359.1102462,
   "46f9c7c2bc471726": 1798462828.1010118,
   "47189ad6d400cdf3": 1798661053.0487258,
-  "472333b8c345aecb": 1797535860.0579023,
   "473e08cb4a78f71a": 1797894128.4678397,
   "4747a804fd458486": 1798196657.132951,
   "477361028624db29": 1797649289.3279827,
@@ -10447,6 +10489,7 @@
   "54e3c493f2b00e38": 1798468261.7536807,
   "55007e4b01fc1d81": 1798567370.6569436,
   "5528ee5e5368e2b2": 1798318860.0119643,
+  "5546cc36546f907e": 1798745591.9865692,
   "5555f62f43dfc94d": 1797984385.4907336,
   "55a85a77db6cf272": 1797861657.2993312,
   "55b858e31feec6b8": 1797951665.2692485,
@@ -10569,6 +10612,7 @@
   "6505bcb40f630319": 1797665758.4891434,
   "6512562b86bf2ddc": 1798372858.6973646,
   "6523fae5c1a9a17f": 1797580923.7684927,
+  "652a1b28b8612b2e": 1798745471.9637282,
   "6541478e1ff33cc8": 1798358518.6777008,
   "6595e02b410bc268": 1797645711.247596,
   "659f7efae39a9394": 1798576319.5105312,
@@ -10583,6 +10627,7 @@
   "66eeb14ce2ccb572": 1798581692.2636685,
   "66ef82ed526f8cef": 1797931980.8285465,
   "66fa8555e7218acb": 1798547530.995355,
+  "670552eb9a70a387": 1798745591.9865692,
   "67568f45a1fceac7": 1797994860.8339899,
   "6779a928ac0808d7": 1798188026.5844452,
   "67d0f6e25c3d42ae": 1798363858.6131334,
@@ -10691,7 +10736,6 @@
   "739757869a68c709": 1797638622.287053,
   "7398b967cfe602f9": 1798653777.361054,
   "739ab8455f583721": 1797579096.0218456,
-  "73d028122eb7b1f3": 1797535883.078351,
   "73d5ac4a0f8c593a": 1798286457.8708005,
   "73e3afaf740ba65d": 1798083123.9565914,
   "73e6756c8c41fbf2": 1798502497.1695678,
@@ -10703,6 +10747,7 @@
   "74af63d2a65d1ff2": 1797822158.5465996,
   "74c8cf43b86857d5": 1798558474.3543003,
   "74d265069c280e42": 1798657288.0180447,
+  "74d321b2891b5299": 1798745591.9865692,
   "74df8ea0c5a961a1": 1798288259.8971448,
   "74df926b833085ce": 1798551157.3942904,
   "74eb398e542be8ea": 1798462824.455372,
@@ -10722,6 +10767,7 @@
   "76bc22047c367629": 1798284904.9903922,
   "76d23ae5ea7608bc": 1797847289.8591945,
   "76d7306d7339a0f9": 1797793256.1710143,
+  "76dafe557b21d19f": 1798745595.2486858,
   "76eec5604ac73c4d": 1797957095.1237822,
   "7722f97eeff64803": 1797995007.6593454,
   "77547bac83d0cbf6": 1798624971.5096495,
@@ -10916,7 +10962,6 @@
   "8e07b390379be8aa": 1798427274.36039,
   "8e09a265176d5933": 1797948087.371758,
   "8e0ef746a2c0834d": 1797975060.95448,
-  "8e397953e3b4a22b": 1797535860.0579023,
   "8e3ce39425f8756f": 1798653777.361054,
   "8e64409f361732f4": 1797934095.4498205,
   "8e70117325859fed": 1797660076.9445097,
@@ -11012,6 +11057,7 @@
   "98a03cfb934a18e2": 1798389404.884935,
   "98a255d741605a62": 1798245136.0265574,
   "98a37239f699a8e1": 1798581692.2636685,
+  "98f11ebe28e26f72": 1798745591.9865692,
   "98f415ba031b0124": 1797926456.3095818,
   "990a377704bb862a": 1797836474.6390574,
   "9913a47d42d4670c": 1798157056.4115958,
@@ -11110,7 +11156,6 @@
   "a3c510607cf122c5": 1798675433.7810075,
   "a3da530e075336eb": 1798734693.236715,
   "a3ec553640a604b0": 1797935449.5715923,
-  "a3f4c19d175f3821": 1797535860.0579023,
   "a45c7257f4e60357": 1797939162.3062828,
   "a4a53d8327517bff": 1798644732.2107844,
   "a4d8acbceb967ce3": 1797640257.6875253,
@@ -11252,6 +11297,7 @@
   "b50d54ed754953d7": 1797564734.874555,
   "b5269196cd3e7573": 1798720289.083281,
   "b5271054957873de": 1798072259.1691535,
+  "b5273c5e8b75263b": 1798745591.9865692,
   "b53bbd01189d1b0e": 1798462824.455372,
   "b5442b4abe3670a6": 1797838287.212815,
   "b55a4d529d480501": 1798563840.833497,
@@ -11288,6 +11334,7 @@
   "b85397b555abe37d": 1798380082.4601185,
   "b866bd3a161b6067": 1797697860.4375741,
   "b86e007b3ba8c9b5": 1798078031.5685909,
+  "b8826848b3b9408d": 1798745637.7750912,
   "b8e0b4b26f7b56d3": 1797949914.5961075,
   "b8ec9983d48b400b": 1798032735.3410804,
   "b947db2b5e8b3e19": 1797654684.7187948,
@@ -11311,6 +11358,7 @@
   "bb3d014cfa390d3f": 1798284815.6214147,
   "bb45f7bc68a340fb": 1798212711.8419588,
   "bb9fd273105a7701": 1798596173.1759074,
+  "bba1215052e01fdd": 1798745591.9865692,
   "bbf0a33fafeb44d4": 1797610356.819826,
   "bc0961646ef844f3": 1797957063.7549183,
   "bc1b973dd1d74d53": 1798411004.8158574,
@@ -11526,6 +11574,7 @@
   "d42105356b7153a7": 1798473730.2528868,
   "d42f6f85ae7caffe": 1797719749.2729294,
   "d4569617c6a221be": 1798356765.043238,
+  "d4adf0694f372905": 1798745591.9865692,
   "d4bdb9409c5c36a7": 1798144288.8836055,
   "d4c9edfd0d16d702": 1797656566.3203542,
   "d4d103f724594cbe": 1798488083.9809237,
@@ -11783,7 +11832,6 @@
   "f5fd8b3b42fa8a78": 1798374660.7009616,
   "f622b9030ea33423": 1798650136.4295247,
   "f64190dec4d253ab": 1797907472.0422986,
-  "f661906c7a21c224": 1797534139.2102127,
   "f6660ab183000c5a": 1798381907.1183772,
   "f6832f2a2417653d": 1797809712.997875,
   "f69151c4ab4e832e": 1798734693.7919848,
@@ -11851,7 +11899,6 @@
   "fda0c10d11d2cfad": 1798286484.929743,
   "fda8c231cbd2784d": 1798650136.4295247,
   "fdd8c9e221ef5697": 1798713176.5402012,
-  "fde31b319c012f9b": 1797535940.4798505,
   "fe69f91bbd8d9c02": 1797883262.9654121,
   "fe6af76317f98ee6": 1798246879.5721781,
   "fef82bb5924aa117": 1798333300.5900204,
@@ -13073,11 +13120,11 @@
    "/Film": 38,
    "AIN.ua": 3,
    "Ars Technica": 2,
-   "Blabbermouth": 39,
+   "Blabbermouth": 41,
    "Bloomberg": 1,
    "DOU": 2,
    "DOU Gamedev": 2,
-   "Deadline": 73,
+   "Deadline": 74,
    "Digital Foundry": 1,
    "Distorted Sound": 5,
    "Eurogamer": 8,
@@ -13090,18 +13137,18 @@
    "Lambgoat": 26,
    "Loudwire": 10,
    "Metal Hammer (Louder)": 35,
-   "Metal Injection": 6,
+   "Metal Injection": 7,
    "Mezha": 19,
    "Neformat": 2,
    "PC Gamer": 27,
    "Pitchfork": 6,
    "PlayUA": 9,
-   "Polygon": 69,
+   "Polygon": 72,
    "Rock Paper Shotgun": 1,
    "SteamDB": 2,
    "Stereogum": 19,
    "The Decoder": 9,
-   "ThePRP": 18,
+   "ThePRP": 19,
    "VGC": 6
   },
   "sources": {
@@ -13110,7 +13157,7 @@
    "Bloomberg": 1,
    "DOU": 1,
    "DOU Gamedev": 1,
-   "Deadline": 11,
+   "Deadline": 12,
    "Digital Foundry": 1,
    "Distorted Sound": 9,
    "Eurogamer": 6,
@@ -13124,6 +13171,7 @@
    "Mezha": 22,
    "Neformat": 6,
    "PC Gamer": 4,
+   "Pitchfork": 1,
    "PlayUA": 3,
    "Polygon": 7,
    "Product Hunt": 3,
@@ -13136,11 +13184,11 @@
   },
   "translators": {
    "DeepL": 10,
-   "gemini-3.6-flash": 13,
+   "gemini-3.6-flash": 14,
    "gemini-4-hydrogen": 7,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 41,
-   "gemini-helium": 24,
+   "gemini-helium": 25,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 12
   },
@@ -14131,14 +14179,12 @@
    "claude",
    "galaxy watch",
    "google",
-   "ladybird",
    "mezha.ua",
    "nvidia",
    "rog zephyrus g16",
    "samsung",
    "snapchat",
    "блоги",
-   "браузери",
    "вмс",
    "відеокарти",
    "залізо",
@@ -14155,6 +14201,7 @@
    "статті",
    "технології",
    "флот",
+   "фітнес-браслети",
    "штучний інтелект"
   ]
  },
@@ -14331,6 +14378,14 @@
   [
    1798738345.8433483,
    "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release"
+  ],
+  [
+   1798745595.2486873,
+   "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video"
+  ],
+  [
+   1798745637.775093,
+   "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70"
   ]
  ],
  "titles_uk": [
@@ -14505,6 +14560,14 @@
   [
    1798738345.8433492,
    "Росія визнала розробника Metro 4A Games «небажаною» організацією перед релізом Metro 2039"
+  ],
+  [
+   1798745595.2486882,
+   "Underscores випустила чорно-білий кліп «Innuendo (I Get U)»"
+  ],
+  [
+   1798745637.7750938,
+   "Померла Керолайн Томпсон — сценаристка Edward Scissorhands та The Nightmare Before Christmas"
   ]
  ],
  "tr_wait": {},
