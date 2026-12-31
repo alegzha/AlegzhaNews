@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798686109.8880298
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798686088.4653373
+  }
+ },
  "daily_digest_date": "2026-12-30",
  "editor": {
   "asked": 1798682492.9420238,
@@ -2585,7 +2598,7 @@
   "since": 1798462814.5984697
  },
  "freebies": {
-  "last_check": 1798678879.7933395,
+  "last_check": 1798686110.1299474,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -11426,7 +11439,6 @@
   "418fa4ccf3defe30": 1797679899.4307892,
   "41b7e020cd28f244": 1798000278.8101537,
   "41bde274fce341d6": 1797649417.9208071,
-  "41e2b870e5c48b46": 1797476489.812917,
   "4210052d578d1042": 1797840078.748647,
   "42210da033af5d56": 1797860206.2174883,
   "4246b855491871ec": 1798014700.7603693,
@@ -12513,7 +12525,6 @@
   "c2d991717beab58d": 1798581692.2636685,
   "c2f81b669b51b31f": 1797723235.3012407,
   "c35834cc5b6bcdb0": 1798129883.7967257,
-  "c364f71378972e54": 1797474765.4328265,
   "c36d1fafa1071fd6": 1797978946.3777363,
   "c3af45d7c7a1e84d": 1798558359.1102462,
   "c3d8e316c42795c9": 1798564996.9865658,
