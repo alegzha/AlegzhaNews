@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798846302.1617448
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798846279.0312984
+  }
+ },
  "daily_digest_date": "2027-01-01",
  "editor": {
   "asked": 1798840873.6590743,
@@ -788,14 +801,6 @@
     "topic": "skillet",
     "ts": 1798756281.7640903
    },
-   "6cd68a0ac42c60e2": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "other",
-    "topic": "diia",
-    "ts": 1798716678.934235
-   },
    "6dadded3781e6ba1": {
     "dup": "Smashing Pumpkins Play New Year’s Rockin’ Eve With My Chemical Romance’s Frank Iero",
     "game": "",
@@ -923,14 +928,6 @@
     "section": "music",
     "topic": "nu-metal-retrospective",
     "ts": 1798840873.6590743
-   },
-   "80a7879240297660": {
-    "dup": "",
-    "game": "",
-    "score": 4,
-    "section": "ai",
-    "topic": "anthropic",
-    "ts": 1798716678.934235
    },
    "83ca9a6b697b4edb": {
     "dup": "",
@@ -1747,14 +1744,6 @@
     "section": "music",
     "topic": "tied-down-detroit-2027",
     "ts": 1798840873.6590743
-   },
-   "e61a311a4c341c3f": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "music",
-    "topic": "uncle-acid-the-deadbeats",
-    "ts": 1798716678.934235
    },
    "e721f5f783a6ac6f": {
     "dup": "",
@@ -8564,7 +8553,6 @@
   "17cb5df870d325f2": 1798250529.395054,
   "17dcc1fd86fd0ef2": 1798720289.083281,
   "17e4ad41f0b525bc": 1798675433.7810075,
-  "17eadcc44d0e9741": 1797635000.7912173,
   "17fa95a31a89912b": 1798815712.9759836,
   "17fea75f982e4970": 1798228856.8970664,
   "181ed2b3ca47c672": 1798023663.6046774,
@@ -8598,7 +8586,6 @@
   "1c44faee65153d93": 1798066916.1933076,
   "1c4502ed38e45f33": 1798547530.995355,
   "1c4bc6bcf6ae7e34": 1797820484.8156164,
-  "1c9581938ac0df88": 1797634939.7447317,
   "1c9d47a9794512b7": 1797847413.2844975,
   "1cc2b162064aadb0": 1798644732.2107844,
   "1cc953b8a1f67bdd": 1798610518.237993,
@@ -9471,7 +9458,6 @@
   "89bb88c6be37e77a": 1798266685.7996125,
   "89c956ab1bb35fa4": 1798293877.3090434,
   "89cba9015943a8a5": 1798653777.361054,
-  "89ee87dc1b306c39": 1797636660.4279408,
   "8a03558e2fd0f373": 1798128098.1546645,
   "8a347219ac706b20": 1798182081.3766086,
   "8a52eec6a84ef76c": 1798815712.9759836,
@@ -9795,7 +9781,6 @@
   "afeac4f9dceeefc6": 1797829449.000804,
   "aff075842fafdd25": 1798135260.4301698,
   "b00476d0d6e31340": 1797897872.6625197,
-  "b03b6c099824febc": 1797636690.4474776,
   "b04221dd8a0bb39e": 1797699828.2641802,
   "b0551e100a7f1cf7": 1798007742.5137289,
   "b05bb51ea577eeb5": 1798650136.4295247,
@@ -10274,7 +10259,6 @@
   "ea059e0e86758ae9": 1798075968.7287602,
   "ea1f6390e59f7533": 1798795979.7920752,
   "ea279a2b53acadc8": 1797958889.7995317,
-  "ea4f79cadd5605b5": 1797636660.4279408,
   "ea5963677567c8b4": 1797777267.1762686,
   "ea7dd2d0276fc604": 1798738288.4546766,
   "eac44abbded94b6b": 1798340478.7078097,
@@ -10377,7 +10361,6 @@
   "f69c3d1ffb723867": 1797791460.4913723,
   "f6a8ef93c8bd726a": 1798063511.0728636,
   "f6b24f2ac66bb2c5": 1797773552.6337743,
-  "f6b3e1f4174bde56": 1797636660.4279408,
   "f6de3fe5c0731b3e": 1798581692.2636685,
   "f6e5886ccaf391fb": 1798153556.8110535,
   "f6e8b92dbdf33637": 1797812933.6587782,
@@ -10903,7 +10886,7 @@
   ],
   "artists_checked": 1798835621.7718608,
   "blocked_until": 1798835602.718729,
-  "cursor": 116,
+  "cursor": 126,
   "digest_week": "2026-W53",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
