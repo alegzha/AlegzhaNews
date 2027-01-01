@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798804914.414797
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798804891.4651093
+  }
+ },
  "daily_digest_date": "2026-12-31",
  "editor": {
   "asked": 1798803086.1220994,
@@ -84,14 +97,6 @@
     "topic": "grammys-2027",
     "ts": 1798783273.271907
    },
-   "074d2e6900274962": {
-    "dup": "",
-    "game": "",
-    "score": 1,
-    "section": "other",
-    "topic": "donald-trump-gavin-newsom",
-    "ts": 1798675280.124451
-   },
    "093f41c78d5f99ba": {
     "dup": "",
     "game": "",
@@ -99,14 +104,6 @@
     "section": "ai",
     "topic": "claude-biology-conjecture-critique",
     "ts": 1798727478.0831838
-   },
-   "0a61e016b0096ae6": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "music",
-    "topic": "the-rolling-stones",
-    "ts": 1798675280.124451
    },
    "0b61c4c307580739": {
     "dup": "",
@@ -188,14 +185,6 @@
     "topic": "pc-gamer-hardware-awards-2026",
     "ts": 1798720284.2869656
    },
-   "176e2b5cecad241f": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "music",
-    "topic": "obscura",
-    "ts": 1798675280.124451
-   },
    "17a3dfd89a16a1fa": {
     "dup": "",
     "game": "Thick as Thieves",
@@ -211,14 +200,6 @@
     "section": "games",
     "topic": "pragmata-interview",
     "ts": 1798720284.2869656
-   },
-   "17e4ad41f0b525bc": {
-    "dup": "",
-    "game": "The Blood of Dawnwalker",
-    "score": 5,
-    "section": "games",
-    "topic": "the-blood-of-dawnwalker",
-    "ts": 1798675280.124451
    },
    "1a7026af43f392fc": {
     "dup": "",
@@ -300,14 +281,6 @@
     "topic": "cailum-graves",
     "ts": 1798702273.9151342
    },
-   "311079932da173a9": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "movies",
-    "topic": "kings-new-year-honors",
-    "ts": 1798675280.124451
-   },
    "32635cb7befc3301": {
     "dup": "",
     "game": "",
@@ -363,14 +336,6 @@
     "section": "music",
     "topic": "milwaukee-metal-festival-2027",
     "ts": 1798713091.4456518
-   },
-   "3aab48bbc8755467": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "music",
-    "topic": "justin-hawkins",
-    "ts": 1798675280.124451
    },
    "3b5f18ccb1207e52": {
     "dup": "",
@@ -492,14 +457,6 @@
     "topic": "kaiser-singularity",
     "ts": 1798795893.8202882
    },
-   "4d4a3cc1aa9a054b": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "music",
-    "topic": "gore-carnage",
-    "ts": 1798675280.124451
-   },
    "4e27d06613fa28c1": {
     "dup": "",
     "game": "",
@@ -587,14 +544,6 @@
     "section": "games",
     "topic": "retro-christmas-games",
     "ts": 1798720284.2869656
-   },
-   "5d055d490fab9c65": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "movies",
-    "topic": "indie-releases-2027",
-    "ts": 1798675280.124451
    },
    "5e6b3e52a00d80fb": {
     "dup": "",
@@ -692,14 +641,6 @@
     "topic": "avengers-doomsday",
     "ts": 1798696881.368052
    },
-   "6e87d908350e4f41": {
-    "dup": "",
-    "game": "World of Warcraft",
-    "score": 5,
-    "section": "games",
-    "topic": "world-of-warcraft",
-    "ts": 1798675280.124451
-   },
    "6ee3d6e7ed0dd8ae": {
     "dup": "",
     "game": "",
@@ -715,14 +656,6 @@
     "section": "music",
     "topic": "best-prog-albums-2026",
     "ts": 1798803086.1220994
-   },
-   "6f896bf7f6fd0cdd": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "other",
-    "topic": "rose-parade-2027",
-    "ts": 1798675280.124451
    },
    "6f9b786f319523d8": {
     "dup": "2026 Was A “Bleak” Year For Female Directors, According To Annenberg Inclusion Initiative",
@@ -948,14 +881,6 @@
     "topic": "tom-morello",
     "ts": 1798777879.3359017
    },
-   "91c85bb271c75c75": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "music",
-    "topic": "contaminated",
-    "ts": 1798675280.124451
-   },
    "93f33312689d65b3": {
     "dup": "",
     "game": "",
@@ -1091,14 +1016,6 @@
     "section": "movies",
     "topic": "alien-romulus-sequel",
     "ts": 1798734688.3482528
-   },
-   "a3c510607cf122c5": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "movies",
-    "topic": "the-wire",
-    "ts": 1798675280.124451
    },
    "a3da530e075336eb": {
     "dup": "",
@@ -1324,14 +1241,6 @@
     "topic": "blue-card-film",
     "ts": 1798738281.7435122
    },
-   "c8c4a4cd39d42979": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "other",
-    "topic": "nfl-netflix",
-    "ts": 1798675280.124451
-   },
    "c8ce7b10bd5ac8af": {
     "dup": "",
     "game": "",
@@ -1540,14 +1449,6 @@
     "topic": "openai-desktop-privacy-leak",
     "ts": 1798795893.8202882
    },
-   "ef997284b12fd06c": {
-    "dup": "",
-    "game": "",
-    "score": 8,
-    "section": "ai",
-    "topic": "spacex-grok-claude",
-    "ts": 1798675280.124451
-   },
    "f00929d008e6297a": {
     "dup": "",
     "game": "Meccha Chameleon",
@@ -1641,7 +1542,7 @@
   "since": 1798462814.5984697
  },
  "freebies": {
-  "last_check": 1798796171.3523388,
+  "last_check": 1798804942.1259043,
   "seen": {
    "1302": 1796846552.5177522,
    "2994": 1797610370.3240166,
@@ -9028,7 +8929,6 @@
   "6541478e1ff33cc8": 1798358518.6777008,
   "6595e02b410bc268": 1797645711.247596,
   "659f7efae39a9394": 1798576319.5105312,
-  "65a16fa6e09b7b76": 1797595261.8167987,
   "65a4f971c11a7395": 1798025460.5945175,
   "65b170cc6343b769": 1798787120.7667165,
   "65db23a2879b4999": 1798749139.0419862,
@@ -9358,7 +9258,6 @@
   "8ce61130928248c4": 1797833110.507194,
   "8cf2f96a57c920a8": 1798239700.404734,
   "8d00adc791bb3fa4": 1798637608.4996092,
-  "8d22611fc9258697": 1797595261.8167987,
   "8d446a5e7920bdb2": 1798696957.68676,
   "8d9790a55cd099c3": 1798475475.2662575,
   "8d97bb3dad2f5377": 1798797697.8684487,
@@ -15476,7 +15375,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798801297.5062363,
+  "last_check": 1798804922.32236,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
