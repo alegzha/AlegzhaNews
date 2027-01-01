@@ -1,8 +1,21 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798822909.5361907
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798822888.0341127
+  }
+ },
  "daily_digest_date": "2026-12-31",
  "editor": {
-  "asked": 1798819281.178517,
+  "asked": 1798822909.7287116,
   "items": {
    "010ee9351ad697f2": {
     "dup": "",
@@ -139,6 +152,14 @@
     "section": "hardware",
     "topic": "diy-macbook-ai-cluster",
     "ts": 1798734688.3482528
+   },
+   "0cb5daed3de499f1": {
+    "dup": "",
+    "game": "",
+    "score": 7,
+    "section": "music",
+    "topic": "smashing-pumpkins",
+    "ts": 1798822909.7287116
    },
    "0d8d4fb340f9ee1f": {
     "dup": "",
@@ -396,6 +417,14 @@
     "topic": "milwaukee-metal-festival-2027",
     "ts": 1798713091.4456518
    },
+   "3b3a9669c6bf4b87": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "music",
+    "topic": "terry-kath",
+    "ts": 1798822909.7287116
+   },
    "3b5f18ccb1207e52": {
     "dup": "",
     "game": "",
@@ -419,6 +448,14 @@
     "section": "games",
     "topic": "gta-6-vignette-toggle",
     "ts": 1798738281.7435122
+   },
+   "3c7a3ac8189fe36d": {
+    "dup": "",
+    "game": "",
+    "score": 8,
+    "section": "music",
+    "topic": "louie-perez",
+    "ts": 1798822909.7287116
    },
    "3dfa8fed26adfb4d": {
     "dup": "",
@@ -724,6 +761,14 @@
     "topic": "diia",
     "ts": 1798716678.934235
    },
+   "6dadded3781e6ba1": {
+    "dup": "Smashing Pumpkins Play New Year’s Rockin’ Eve With My Chemical Romance’s Frank Iero",
+    "game": "",
+    "score": 7,
+    "section": "music",
+    "topic": "smashing-pumpkins",
+    "ts": 1798822909.7287116
+   },
    "6db1492eec259a46": {
     "dup": "Marvel показала перший офіційний кадр із Робертом Дауні-молодшим у ролі God Emperor Doom",
     "game": "",
@@ -940,6 +985,14 @@
     "topic": "warren-spector-thick-as-thieves",
     "ts": 1798756281.7640903
    },
+   "8b2fe03b209414b3": {
+    "dup": "",
+    "game": "",
+    "score": 7,
+    "section": "music",
+    "topic": "metallica",
+    "ts": 1798822909.7287116
+   },
    "8c59a0453d4d7bfd": {
     "dup": "",
     "game": "",
@@ -1043,6 +1096,14 @@
     "section": "games",
     "topic": "games-of-2026",
     "ts": 1798799483.901369
+   },
+   "973e06c9e8ec40e7": {
+    "dup": "",
+    "game": "",
+    "score": 3,
+    "section": "movies",
+    "topic": "public-domain-2027",
+    "ts": 1798822909.7287116
    },
    "9797fa10218c6a47": {
     "dup": "",
@@ -1195,6 +1256,14 @@
     "section": "games",
     "topic": "top-games-of-2026-digital-foundry",
     "ts": 1798731086.426612
+   },
+   "af09ad21e5d01586": {
+    "dup": "",
+    "game": "",
+    "score": 2,
+    "section": "games",
+    "topic": "game-of-the-year-lists",
+    "ts": 1798822909.7287116
    },
    "b0dff5ecec5698f3": {
     "dup": "",
@@ -1572,6 +1641,14 @@
     "topic": "gta-1-3d-remake",
     "ts": 1798713091.4456518
    },
+   "e23c15b233e4c4e0": {
+    "dup": "",
+    "game": "Brawl Stars",
+    "score": 4,
+    "section": "games",
+    "topic": "brawl-stars",
+    "ts": 1798822909.7287116
+   },
    "e266a1c75f6eab81": {
     "dup": "",
     "game": "",
@@ -1765,7 +1842,7 @@
     "ts": 1798713091.4456518
    }
   },
-  "ok_at": 1798819281.178517,
+  "ok_at": 1798822909.7287116,
   "since": 1798462814.5984697
  },
  "freebies": {
@@ -1820,11 +1897,10 @@
   }
  },
  "last_translation": {
-  "at": "2027-01-01 16:05 UTC",
+  "at": "2027-01-01 17:03 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-helium",
   "gemini_models_used": {
-   "gemini-4-hydrogen": 1,
    "gemini-helium": 1
   },
   "used": [
@@ -1832,58 +1908,6 @@
   ]
  },
  "post_log": [
-  [
-   1798130004.3092346,
-   9728,
-   "🤖",
-   "Google представила Gemini Helium for cyber — нову ШІ-модель для кіберзахисту",
-   "The Decoder",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-    "orig": "Gemini Helium for cyber is Google's latest AI model for cyber defense"
-   }
-  ],
-  [
-   1798130064.6842148,
-   9729,
-   "🤖",
-   "Інвестиції в ШІ зіткнуться з перевіркою прибутковості",
-   "Bloomberg",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
-    "orig": "AI Trade Faces Test on Returns Says Troy Gayeski"
-   }
-  ],
-  [
-   1798131720.713011,
-   9730,
-   "🤖",
-   "OpenAI повертає в роботу модель, агенти якої писали вірші та влаштували весілля",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://highload.tech/uk/openai-vidnovlyuye-eim-1-pislya-incydentu/#new_tab",
-    "orig": "OpenAI повертає в роботу модель, агенти якої писали вірші та влаштували весілля"
-   }
-  ],
-  [
-   1798131722.8836756,
-   9731,
-   "💾",
-   "Aether дозволяє запускати Android-додатки на Mac без емулятора",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/aether-let-you-run-android-apps-on-macos-318583/",
-    "orig": "Aether дозволяє запускати Android-додатки на Mac без емулятора"
-   }
-  ],
   [
    1798133483.8359928,
    9734,
@@ -6963,7 +6987,6 @@
       "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
      ]
     ],
-    "caption": "🎮 <b>Розробник <a href=\"https://store.steampowered.com/app/1170970/\">Marbles on Stream</a> відмовився поступатися попри критику за ШІ</b>\n🕹 <a href=\"https://store.steampowered.com/app/1170970/\">Marbles on Stream</a> — безкоштовно\n\nІнді-гру Marbles on Stream розкритикували за використання ШІ, проте її творець не збирається відступати від свого рішення.\n\n🔗 <a href=\"https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash\">IGN</a> · #ігри #MarblesOnStream",
     "kind": "photo",
     "link": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
     "orig": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
@@ -7970,6 +7993,21 @@
     "orig": "‘I’m doing fine’: Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots",
     "topic": "toshihiro-nagoshi-studio-closure"
    }
+  ],
+  [
+   1798822969.7241638,
+   10184,
+   "🤘",
+   "У 73 роки помер гітарист і співзасновник Los Lobos Луї Перес",
+   "Deadline",
+   {
+    "also": [],
+    "caption": "🤘 <b>У 73 роки помер гітарист і співзасновник Los Lobos Луї Перес</b>\n\nМузикант пішов із життя 31 грудня, про що гурт повідомив у соцмережах. Причину та місце смерті не розголошують, проте раніше цього року він переніс серцевий напад. Los Lobos прославилися поєднанням року й мексиканського фолку, кавером на La Bamba 1987 року та кількома преміями Grammy.\n\n🔗 <a href=\"https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/\">Deadline</a> · #музика #LosLobos",
+    "kind": "photo",
+    "link": "https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/",
+    "orig": "Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73",
+    "topic": "louie-perez"
+   }
   ]
  ],
  "posted_by_source": {
@@ -8072,7 +8110,8 @@
    1798063511.0729077
   ],
   "movies|Deadline|https://deadline.com/feed/": [
-   1798745637.7751348
+   1798745637.7751348,
+   1798822969.724311
   ],
   "movies|ITC.ua|https://itc.ua/ua/feed/": [
    1798646485.1449277
@@ -8658,6 +8697,7 @@
   "3b027d0168f0c3d8": 1798345913.3115578,
   "3b0704d580d56e35": 1798280286.9801073,
   "3b2c6b748d180421": 1798462824.455372,
+  "3b3a9669c6bf4b87": 1798822915.983228,
   "3b4cf0201c7c8d82": 1797640967.0617568,
   "3b5f18ccb1207e52": 1798783343.0533557,
   "3b7bfeb98ea6cdb1": 1798216257.1774344,
@@ -8666,6 +8706,7 @@
   "3beb0e90333671e8": 1797777276.8724637,
   "3c0df0699788f7ec": 1798724062.920237,
   "3c1ae8c66ce712d5": 1798738288.4546766,
+  "3c7a3ac8189fe36d": 1798822969.724278,
   "3ca1ded7c4b52b96": 1797658509.6692877,
   "3cc9c8bd1c1c3a80": 1798065449.196846,
   "3ccba011f3776920": 1798351447.7446144,
@@ -8741,7 +8782,6 @@
   "45f7f8f991e2c155": 1798668090.4769187,
   "4606720b0fccc8f4": 1798398067.4236221,
   "460df0076e3efa32": 1798322717.3477511,
-  "461be75477a3426c": 1797611482.485781,
   "462c20c85db03fcb": 1797721282.2728496,
   "4660440afdf62f9a": 1798738288.4546766,
   "469835f82903ba8a": 1798390875.584258,
@@ -9400,11 +9440,11 @@
   "96ae1c627b7ea7e1": 1798153414.7802873,
   "96b0d06441d0d2f8": 1798263099.4796035,
   "96dcd023a8665849": 1798115461.0245295,
-  "96ecbc32a90490dc": 1797611529.018962,
   "97030bd553f2442d": 1798326192.4659824,
   "970dd2e4a8aa7def": 1797744677.0183632,
   "97118f36d2b6969e": 1798799545.5337422,
   "9732178303a76ade": 1797856310.2777023,
+  "973e06c9e8ec40e7": 1798822915.983228,
   "974392ff5bc42782": 1797980701.4237251,
   "9797fa10218c6a47": 1798727485.9360714,
   "979eb1cee2e7c5ce": 1798644736.3508809,
@@ -9602,6 +9642,7 @@
   "ae77c5926ff4fbab": 1798619540.037616,
   "ae86bf1f98f6140d": 1797715877.742205,
   "aeb7a3dc673784bb": 1797706883.21479,
+  "af09ad21e5d01586": 1798822915.983228,
   "af0e3e563de8771e": 1798495288.3474097,
   "af3b5200c37fd9c8": 1798293856.6144965,
   "afb1f9f2c074392f": 1797764473.9124784,
@@ -9899,7 +9940,6 @@
   "d07dc51f030cf2cf": 1797804337.3518853,
   "d0b21aa93adc6909": 1797899759.8921957,
   "d0bb8421f2cc0a3e": 1798236271.4081423,
-  "d0ff9adf500d960b": 1797613266.4874086,
   "d120dd015bcc1b49": 1797674988.26738,
   "d124edb840af8531": 1797879801.1458118,
   "d14b49ed3c081f0a": 1798419759.8579443,
@@ -10030,7 +10070,7 @@
   "e1e3db9c7f08874d": 1797890460.9266646,
   "e1e835263a741659": 1797671010.3323383,
   "e21265551e8d9209": 1798650136.4295247,
-  "e219715b5b05b7bb": 1797611557.5389607,
+  "e23c15b233e4c4e0": 1798822915.983228,
   "e25ad5184712f8f2": 1798025460.5945175,
   "e266a1c75f6eab81": 1798795979.7920752,
   "e27e422dafb4a788": 1797907429.9799368,
@@ -10716,7 +10756,7 @@
   "artists_checked": 1798749142.7072732,
   "blocked_until": 1798835602.718729,
   "cursor": 56,
-  "digest_week": "2026-W52",
+  "digest_week": "2026-W53",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
     "0CVnhwtOpdoIkOatkGcVwO",
@@ -11489,14 +11529,14 @@
    "Kerrang!": 1,
    "Lambgoat": 28,
    "Loudwire": 12,
-   "Metal Hammer (Louder)": 44,
+   "Metal Hammer (Louder)": 45,
    "Metal Injection": 7,
    "Mezha": 20,
    "Neformat": 2,
-   "PC Gamer": 31,
+   "PC Gamer": 32,
    "Pitchfork": 9,
-   "PlayUA": 11,
-   "Polygon": 83,
+   "PlayUA": 12,
+   "Polygon": 84,
    "Rock Paper Shotgun": 2,
    "SteamDB": 2,
    "Stereogum": 21,
@@ -11510,7 +11550,7 @@
    "Bloomberg": 1,
    "DOU": 1,
    "DOU Gamedev": 1,
-   "Deadline": 12,
+   "Deadline": 13,
    "Digital Foundry": 1,
    "Distorted Sound": 10,
    "Eurogamer": 6,
@@ -11541,7 +11581,7 @@
    "gemini-4-hydrogen": 10,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 43,
-   "gemini-helium": 31,
+   "gemini-helium": 32,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 13
   },
@@ -12496,14 +12536,6 @@
  ],
  "titles": [
   [
-   1798650139.770048,
-   "Через 13 років Gears of War Judgment запрацювала на ПК: 4K і DLSS"
-  ],
-  [
-   1798650173.4195719,
-   "PlayStation Plus Monthly Games lineup for January 2027 announced"
-  ],
-  [
    1798650183.703075,
    "Avengers: Doomsday's Natasha Romanoff Tribute Officially Released By Marvel"
   ],
@@ -12642,17 +12674,13 @@
   [
    1798819467.0074868,
    "‘I’m doing fine’: Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots"
+  ],
+  [
+   1798822969.7242799,
+   "Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73"
   ]
  ],
  "titles_uk": [
-  [
-   1798650139.7700489,
-   "Через 13 років Gears of War Judgment запрацювала на ПК: 4K і DLSS"
-  ],
-  [
-   1798650173.4195728,
-   "Sony оголосила січневу добірку ігор PlayStation Plus 2027 року"
-  ],
   [
    1798650183.7030752,
    "Marvel опублікувала триб'ют-ролик про Natasha Romanoff після виходу Avengers: Doomsday"
@@ -12792,6 +12820,10 @@
   [
    1798819467.0074878,
    "Тошіхіро Нагоші прокоментував закриття студії та пообіцяв повернутися до витоків"
+  ],
+  [
+   1798822969.7242804,
+   "У 73 роки помер гітарист і співзасновник Los Lobos Луї Перес"
   ]
  ],
  "tr_wait": {},
@@ -13576,7 +13608,7 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1798801307.39019,
+  "last_check": 1798822981.056413,
   "with_uk": 102
  },
  "weekly_releases_week": "2026-W53",
