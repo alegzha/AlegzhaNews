@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Distorted Sound» не працює",
+   "sent": 0,
+   "since": 1798794094.1788287
+  }
+ },
  "daily_digest_date": "2026-12-31",
  "editor": {
   "asked": 1798792276.5131469,
@@ -1668,7 +1675,7 @@
   }
  },
  "last_translation": {
-  "at": "2027-01-01 08:32 UTC",
+  "at": "2027-01-01 09:01 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-helium",
   "gemini_models_used": {
@@ -1679,32 +1686,6 @@
   ]
  },
  "post_log": [
-  [
-   1798101159.0243537,
-   9698,
-   "💾",
-   "Skylight",
-   "Product Hunt",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://www.producthunt.com/products/skylight-5",
-    "orig": "Skylight"
-   }
-  ],
-  [
-   1798101161.1055453,
-   9699,
-   "🎬",
-   "«Це дитяче кіно»: режисери «Месників» відповіли критикам",
-   "ITC.ua",
-   {
-    "also": [],
-    "kind": "text",
-    "link": "https://itc.ua/ua/novini/tse-dytyache-kino-rezhysery-mesnykiv-vidpovily-krytykam/",
-    "orig": "«Це дитяче кіно»: режисери «Месників» відповіли критикам"
-   }
-  ],
   [
    1798102918.10817,
    9700,
@@ -7055,7 +7036,6 @@
    "The Decoder",
    {
     "also": [],
-    "caption": "🤖 <b>Health AI від Amazon вказав на вразливості у власному коді</b>\n\nДослідники з Rein Security за допомогою простих запитів змусили Health AI від Amazon розповісти про вразливості у власному коді, що могли призвести до витоку даних пацієнтів. ШІ використовується в сервісах One Medical та Amazon Pharmacy. Amazon виправив помилки та виплатив винагороду, хоча й вважає висновки дослідників перебільшеними.\n\n🔗 <a href=\"https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/\">The Decoder</a> · #ШІ #Amazon",
     "kind": "photo",
     "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
     "orig": "Amazon's Health AI points out potential security flaws in its own code",
@@ -8071,6 +8051,21 @@
     "orig": "Walls Of Jericho added to Milwaukee Metal Fest 2027 line up",
     "topic": "milwaukee-metal-festival-2027"
    }
+  ],
+  [
+   1798794114.6499884,
+   10175,
+   "🎮",
+   "Стелс-гру Воррена Спектора Thick as Thieves відкрили у форматі open source",
+   "PC Gamer",
+   {
+    "also": [],
+    "caption": "🎮 <b>Стелс-гру Воррена Спектора Thick as Thieves відкрили у форматі open source</b>\n🕹 <a href=\"https://store.steampowered.com/app/3341000/\">Thick As Thieves</a> — 136,00₴ (−30%)\n\nOtherSide Entertainment виклала вихідний код Thick as Thieves на GitHub, вирізавши сторонні асети. Онлайн-кооператив через P2P та доступ у Steam збережуться для власників гри. Доля самої студії невідома: після травневого релізу й двох хвиль звільнень у ній залишилося менше 10 працівників.\n\n🔗 <a href=\"https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/\">PC Gamer</a> · #ігри #ThickAsThieves #OtherSideEntertainment",
+    "kind": "photo",
+    "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+    "orig": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+    "topic": "warren-spector-thick-as-thieves"
+   }
   ]
  ],
  "posted_by_source": {
@@ -8150,8 +8145,7 @@
    1798547534.8764307
   ],
   "games|PC Gamer|https://www.pcgamer.com/rss/": [
-   1798479121.7220385,
-   1798549804.199806
+   1798794114.6501818
   ],
   "games|PlayUA|https://playua.net/feed/": [
    1798644736.3509214
@@ -9405,6 +9399,7 @@
   "89ee87dc1b306c39": 1797636660.4279408,
   "8a03558e2fd0f373": 1798128098.1546645,
   "8a347219ac706b20": 1798182081.3766086,
+  "8a67ab5084253148": 1798794114.6501076,
   "8a7f7066954fc29a": 1797813116.5224147,
   "8a8a87b821b5d62f": 1798484562.8693566,
   "8a934844eac94f81": 1798295537.9574618,
@@ -9500,7 +9495,6 @@
   "9621c682114e045a": 1797780770.9251776,
   "9640ab92f3838182": 1798723952.9785476,
   "964ef38a8cd756b5": 1798094005.3962197,
-  "9665edd9ee2b99e7": 1797584485.586561,
   "966baf5bdc1bb487": 1797881497.3250475,
   "96709a7a0e35fa10": 1798644732.2107844,
   "9672c33f3193f0a7": 1798049033.1944346,
@@ -9669,7 +9663,6 @@
   "a9a824fa9d14efb1": 1797957086.3384404,
   "a9b9c6188abf7a73": 1797840115.3536525,
   "a9de8d7ec8496a6a": 1798576319.5105312,
-  "a9e085b07e6478c7": 1797584459.0903022,
   "a9e259411c9a9761": 1798119194.509445,
   "a9ed0571f6592cfa": 1797640445.3478227,
   "a9ff74fd761e26f6": 1797858087.7344117,
@@ -10164,6 +10157,7 @@
   "e513d9bd6e7d9e55": 1798661038.7115285,
   "e51f7d64f3d2c2d6": 1798468313.9982424,
   "e5437c91ca8462b2": 1797994917.255562,
+  "e570a4baa05cce2f": 1798794057.3479612,
   "e58161aef9b2aa1e": 1798381913.1495197,
   "e59e83cbbb0ae019": 1797689172.7772174,
   "e5a74f706f8865a7": 1798588926.2277534,
@@ -10308,7 +10302,6 @@
   "f7cfdfd7bcc39abd": 1798014914.929756,
   "f8180acf5543ef8c": 1798462824.455372,
   "f81d4bc83cdec08c": 1798756304.2631674,
-  "f825624592feb37f": 1797584482.8202858,
   "f8295f4d556b9866": 1798668090.4769187,
   "f8583095792e5503": 1798446688.9441009,
   "f85dd6306011622c": 1798564996.9865658,
@@ -11601,7 +11594,7 @@
    "PC Gamer": 28,
    "Pitchfork": 7,
    "PlayUA": 9,
-   "Polygon": 77,
+   "Polygon": 78,
    "Rock Paper Shotgun": 1,
    "SteamDB": 2,
    "Stereogum": 20,
@@ -11628,7 +11621,7 @@
    "Metal Hammer (Louder)": 6,
    "Mezha": 22,
    "Neformat": 7,
-   "PC Gamer": 4,
+   "PC Gamer": 5,
    "Pitchfork": 1,
    "PlayUA": 3,
    "Polygon": 7,
@@ -11646,7 +11639,7 @@
    "gemini-4-hydrogen": 7,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 42,
-   "gemini-helium": 27,
+   "gemini-helium": 28,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 13
   },
@@ -11862,6 +11855,11 @@
    292030,
    "The Witcher 3: Wild Hunt — Remastered",
    1798564999.9315932
+  ],
+  "q3:thick as thieves": [
+   3341000,
+   "Thick As Thieves",
+   1798794098.4718244
   ],
   "q3:warhammer 40 000 dark heresy": [
    3710600,
@@ -12152,11 +12150,6 @@
    3347400,
    "GIRLS' FRONTLINE 2: EXILIUM",
    1796738479.7404068
-  ],
-  "q:godot engine": [
-   404790,
-   "Godot Engine",
-   1796202080.1663597
   ],
   "q:gothic 2": [
    39510,
@@ -12802,6 +12795,10 @@
   [
    1798792355.3645537,
    "Walls Of Jericho added to Milwaukee Metal Fest 2027 line up"
+  ],
+  [
+   1798794114.6501093,
+   "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown"
   ]
  ],
  "titles_uk": [
@@ -12972,6 +12969,10 @@
   [
    1798792355.3645544,
    "Walls Of Jericho приєдналися до складу Milwaukee Metal Fest 2027"
+  ],
+  [
+   1798794114.6501098,
+   "Стелс-гру Воррена Спектора Thick as Thieves відкрили у форматі open source"
   ]
  ],
  "tr_wait": {},
