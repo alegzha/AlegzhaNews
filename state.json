@@ -1,18 +1,5 @@
 {
- "alerts": {
-  "src:ai|The Decoder|https://the-decoder.com/feed/": {
-   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
-   "label": "Джерело «The Decoder» не працює",
-   "sent": 0,
-   "since": 1798822909.5361907
-  },
-  "src:music|Neformat|https://www.neformat.com.ua/": {
-   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
-   "label": "Джерело «Neformat» не працює",
-   "sent": 0,
-   "since": 1798822888.0341127
-  }
- },
+ "alerts": {},
  "daily_digest_date": "2026-12-31",
  "editor": {
   "asked": 1798822909.7287116,
@@ -8361,6 +8348,7 @@
   "1158a559389aac81": 1797813018.076565,
   "1163149502605a85": 1797768430.3590395,
   "1168198f2d600846": 1798202113.8305264,
+  "119a3c587d731846": 1798824658.8655744,
   "11afcf329eb085b7": 1797926477.0902975,
   "11bb2f1d19554c73": 1798547530.995355,
   "11fff8ef8e86045e": 1798495288.3474097,
@@ -8797,7 +8785,6 @@
   "47839022cc7c6b09": 1797813335.3633184,
   "478a90c4f9db17ba": 1798628497.7536547,
   "4794ac2497e33efa": 1797753701.2521675,
-  "47a34ec862d5a00c": 1797613595.9722922,
   "47c4515b11190593": 1798465230.252896,
   "47d8ceb1a33b9b9d": 1797845803.3509643,
   "47ebb4ee24f90541": 1798362373.3675625,
@@ -9213,7 +9200,6 @@
   "7ab23505dcc78be0": 1797991257.7717745,
   "7aba2ed7583474e1": 1797728455.6577852,
   "7ad883e0aa5b88eb": 1798324366.8156712,
-  "7ae08e556eb838a1": 1797615059.874876,
   "7b32171c6cea0dee": 1798243423.935804,
   "7b32499b8420a6f7": 1798713176.5402012,
   "7b7fe57f57c9b5b3": 1798129860.401793,
@@ -9494,7 +9480,6 @@
   "9c02f41ade4643bc": 1798619540.037616,
   "9c2480f1db44e43e": 1798468313.9982424,
   "9c44de6fc22afbc6": 1797732058.4516501,
-  "9c5bb632c927b86c": 1797615059.874876,
   "9c5ed22850351949": 1798072306.2135432,
   "9c60c1a35b9abb7a": 1798756304.2631674,
   "9c9565a6addd6aea": 1797616957.6733534,
@@ -9741,7 +9726,6 @@
   "b9b8d835ba0ec950": 1798564996.9865658,
   "b9e991443f396415": 1798806748.892927,
   "ba00dd51bbd71dfa": 1798628497.7536547,
-  "ba046d6b42a240ec": 1797613588.2991402,
   "ba3d1e7da78f669a": 1797894182.8061059,
   "ba3f9ef343dd7b40": 1798713176.5402012,
   "ba4576ad0f0642cb": 1798509659.8394313,
@@ -11509,7 +11493,7 @@
    "Халява": 7
   },
   "filtered": {
-   "/Film": 41,
+   "/Film": 42,
    "AIN.ua": 4,
    "Ars Technica": 3,
    "Blabbermouth": 50,
@@ -11752,11 +11736,6 @@
    2924540,
    "Crazy Taxi: World Tour",
    1798650471.2346458
-  ],
-  "q3:gears of war judgment": [
-   0,
-   "",
-   1798650139.1724792
   ],
   "q3:marbles on stream": [
    1170970,
@@ -12536,14 +12515,6 @@
  ],
  "titles": [
   [
-   1798650183.703075,
-   "Avengers: Doomsday's Natasha Romanoff Tribute Officially Released By Marvel"
-  ],
-  [
-   1798650515.171844,
-   "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?"
-  ],
-  [
    1798657297.8840814,
    "HEALTH reveal animated music video for \"Negative Edge\""
   ],
@@ -12681,14 +12652,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1798650183.7030752,
-   "Marvel опублікувала триб'ют-ролик про Natasha Romanoff після виходу Avengers: Doomsday"
-  ],
-  [
-   1798650515.1718447,
-   "Перезапуск Crazy Taxi World Tour від Sega має потенціал, але потребує доопрацювання"
-  ],
   [
    1798657297.884082,
    "HEALTH випустили анімаційний кліп на трек \"Negative Edge\""
@@ -15414,7 +15377,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798821080.6963153,
+  "last_check": 1798824689.1637838,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
