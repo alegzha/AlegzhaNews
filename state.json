@@ -1,5 +1,11 @@
 {
  "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798839113.2767434
+  },
   "src:music|Neformat|https://www.neformat.com.ua/": {
    "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
    "label": "Джерело «Neformat» не працює",
@@ -419,14 +425,6 @@
     "topic": "otto-benson",
     "ts": 1798749130.2738495
    },
-   "3973da361395526a": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "movies",
-    "topic": "shakespeares-globe-film",
-    "ts": 1798709484.689348
-   },
    "398ea19d5fc28cdb": {
     "dup": "",
     "game": "",
@@ -651,14 +649,6 @@
     "topic": "ink-movie",
     "ts": 1798815680.0928512
    },
-   "5924fe90e41b56a3": {
-    "dup": "",
-    "game": "",
-    "score": 6,
-    "section": "software",
-    "topic": "dos95",
-    "ts": 1798709484.689348
-   },
    "59cb89bb43e5ffce": {
     "dup": "",
     "game": "",
@@ -722,14 +712,6 @@
     "section": "music",
     "topic": "parannoul",
     "ts": 1798828278.6185627
-   },
-   "62a7b8ec98641d83": {
-    "dup": "",
-    "game": "",
-    "score": 6,
-    "section": "movies",
-    "topic": "werwulf",
-    "ts": 1798709484.689348
    },
    "65b170cc6343b769": {
     "dup": "",
@@ -1475,14 +1457,6 @@
     "topic": "slaughter-to-prevail",
     "ts": 1798745503.9865377
    },
-   "be413877d2d20e77": {
-    "dup": "Google повідомила про викрадення коду двох моделей Gemini 4 внаслідок хакерської атаки",
-    "game": "",
-    "score": 7,
-    "section": "ai",
-    "topic": "google-gemini-leak",
-    "ts": 1798709484.689348
-   },
    "c00607b493cc27bb": {
     "dup": "",
     "game": "",
@@ -1706,14 +1680,6 @@
     "section": "music",
     "topic": "hokka",
     "ts": 1798713091.4456518
-   },
-   "dd22f563d6580103": {
-    "dup": "Sony оголосила січневу добірку ігор PlayStation Plus 2027 року",
-    "game": "",
-    "score": 7,
-    "section": "games",
-    "topic": "ps-plus-january-2027",
-    "ts": 1798709484.689348
    },
    "df65ffb3babda307": {
     "dup": "",
@@ -9088,7 +9054,6 @@
   "569f7b284aa461f5": 1798291979.8906133,
   "56da87906eb3d2ab": 1798576319.5105312,
   "5741d3806b0c0b55": 1798588926.2277534,
-  "575bf8e522d2c6f2": 1797629459.723783,
   "57750163cef4619d": 1798558359.1102462,
   "577bbad2791e5f06": 1798171293.8382297,
   "577d168231f1d9fa": 1798414512.3666399,
@@ -9396,7 +9361,6 @@
   "7c031ac7239b8f15": 1798257788.9280765,
   "7c35dd7ddf45b160": 1797723188.4744713,
   "7c82c23784ea0a22": 1798369321.6637168,
-  "7d33b24febd08c1a": 1797629459.723783,
   "7d3592cec74a5197": 1798495288.3474097,
   "7d85d3e27467775b": 1797728534.94999,
   "7d9d09641ad1c4e1": 1798624971.5096495,
@@ -10002,7 +9966,6 @@
   "c53e8cc6ceaaa648": 1798304479.2699282,
   "c592a87ca1479af5": 1798063441.6050222,
   "c59dece3baafcc3b": 1798624971.5096495,
-  "c5be53926747207c": 1797627993.8338895,
   "c5dd2bc324495bb2": 1798749139.0419862,
   "c5e3b332add79c8b": 1798770656.5021873,
   "c5eb461dba9a2a07": 1798731163.756099,
@@ -10929,7 +10892,7 @@
   ],
   "artists_checked": 1798835621.7718608,
   "blocked_until": 1798835602.718729,
-  "cursor": 76,
+  "cursor": 86,
   "digest_week": "2026-W53",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
