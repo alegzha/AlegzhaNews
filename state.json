@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Distorted Sound» не працює",
+   "sent": 0,
+   "since": 1798849896.6769607
+  }
+ },
  "daily_digest_date": "2027-01-01",
  "editor": {
   "asked": 1798848080.8257518,
@@ -204,14 +211,6 @@
     "topic": "ozzy-osbourne",
     "ts": 1798770679.120541
    },
-   "14a32013304a1ee9": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "software",
-    "topic": "pc-gamer-hardware-awards-2026",
-    "ts": 1798720284.2869656
-   },
    "15c6bd17cffeacad": {
     "dup": "",
     "game": "",
@@ -227,14 +226,6 @@
     "section": "games",
     "topic": "thick-as-thieves-open-source",
     "ts": 1798731086.426612
-   },
-   "17dcc1fd86fd0ef2": {
-    "dup": "",
-    "game": "Pragmata",
-    "score": 3,
-    "section": "games",
-    "topic": "pragmata-interview",
-    "ts": 1798720284.2869656
    },
    "17fa95a31a89912b": {
     "dup": "",
@@ -388,14 +379,6 @@
     "topic": "krist-novoselic-socialism",
     "ts": 1798741887.6598237
    },
-   "33d1a75bfc78f77c": {
-    "dup": "",
-    "game": "Grand Theft Auto VI",
-    "score": 3,
-    "section": "games",
-    "topic": "michael-jai-white-gta-6",
-    "ts": 1798720284.2869656
-   },
    "3811587369e2f286": {
     "dup": "",
     "game": "",
@@ -524,14 +507,6 @@
     "topic": "louie-perez",
     "ts": 1798828278.6185627
    },
-   "46c155d34ec4883c": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "games",
-    "topic": "mezha-goty-2026",
-    "ts": 1798720284.2869656
-   },
    "4a690334b2c9d0fd": {
     "dup": "",
     "game": "",
@@ -652,14 +627,6 @@
     "topic": "the-flaming-lips",
     "ts": 1798734688.3482528
    },
-   "5c364b299cf58442": {
-    "dup": "",
-    "game": "",
-    "score": 1,
-    "section": "games",
-    "topic": "retro-christmas-games",
-    "ts": 1798720284.2869656
-   },
    "5cf79bed05c1c6c0": {
     "dup": "",
     "game": "",
@@ -683,14 +650,6 @@
     "section": "other",
     "topic": "biology-research",
     "ts": 1798815680.0928512
-   },
-   "5f78adc18a22f037": {
-    "dup": "",
-    "game": "",
-    "score": 4,
-    "section": "games",
-    "topic": "tim-sweeney-ai-games",
-    "ts": 1798720284.2869656
    },
    "61738d0e63eba70b": {
     "dup": "",
@@ -1364,14 +1323,6 @@
     "topic": "post-quantum-cryptography-nsa",
     "ts": 1798731086.426612
    },
-   "b5269196cd3e7573": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "games",
-    "topic": "game-industry-layoffs-2026",
-    "ts": 1798720284.2869656
-   },
    "b5273c5e8b75263b": {
     "dup": "",
     "game": "",
@@ -1579,14 +1530,6 @@
     "section": "music",
     "topic": "volaj",
     "ts": 1798763477.1703649
-   },
-   "ce25756524124125": {
-    "dup": "",
-    "game": "Grand Theft Auto VI",
-    "score": 2,
-    "section": "games",
-    "topic": "eurogamer-goty-2026",
-    "ts": 1798720284.2869656
    },
    "cf33d88c31b5ea62": {
     "dup": "",
@@ -9174,7 +9117,6 @@
   "6883b4a66baeaf25": 1798830131.7069597,
   "688feaa3e94d20d3": 1798420823.1944377,
   "68caa26a8d729704": 1798009462.5125022,
-  "68cfe627e838ece6": 1797638797.8534238,
   "68f96c4826e10cdb": 1798463923.1305907,
   "690b7adb0f1d4cad": 1798564996.9865658,
   "692dc764f938cf2f": 1798423383.882762,
@@ -9623,7 +9565,6 @@
   "9e390eee3cbcbbd3": 1797890460.9266646,
   "9e5b152fb5835db4": 1798254193.5931723,
   "9e7b4dbbe9b75058": 1797705054.5224578,
-  "9e82d712d3765d24": 1797638703.934138,
   "9e89858efe261490": 1798182061.5532758,
   "9e8a57027d5956fb": 1798175145.8229537,
   "9ee0e8da5005ef34": 1797849084.7485263,
@@ -9673,7 +9614,6 @@
   "a420b760c0b3763b": 1798828305.20754,
   "a45c7257f4e60357": 1797939162.3062828,
   "a4a53d8327517bff": 1798644732.2107844,
-  "a4d8acbceb967ce3": 1797640257.6875253,
   "a4e79ad2c8fc5838": 1798358520.7043793,
   "a4f3f99d927e4b92": 1797858095.2837212,
   "a4f62bb5f327ceb1": 1797881493.2141852,
@@ -10870,7 +10810,7 @@
   ],
   "artists_checked": 1798835621.7718608,
   "blocked_until": 1798835602.718729,
-  "cursor": 146,
+  "cursor": 156,
   "digest_week": "2026-W53",
   "seen": {
    "00YTqRClk82aMchQQpYMd5": [
