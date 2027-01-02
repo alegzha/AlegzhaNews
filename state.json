@@ -1,5 +1,12 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798876902.8167882
+  }
+ },
  "daily_digest_date": "2027-01-01",
  "editor": {
   "asked": 1798869674.3510945,
@@ -35,14 +42,6 @@
     "section": "music",
     "topic": "incubus",
     "ts": 1798756281.7640903
-   },
-   "0390cb99e4ef8094": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "music",
-    "topic": "lana-del-rey",
-    "ts": 1798745503.9865377
    },
    "039139cea32b1926": {
     "dup": "",
@@ -404,14 +403,6 @@
     "topic": "kiefer-sutherland",
     "ts": 1798756281.7640903
    },
-   "5546cc36546f907e": {
-    "dup": "",
-    "game": "",
-    "score": 4,
-    "section": "music",
-    "topic": "lorna-shore",
-    "ts": 1798745503.9865377
-   },
    "557901b973a000ab": {
     "dup": "",
     "game": "",
@@ -500,14 +491,6 @@
     "topic": "pendulum",
     "ts": 1798749130.2738495
    },
-   "670552eb9a70a387": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "games",
-    "topic": "steam-2026-sales",
-    "ts": 1798745503.9865377
-   },
    "673cabeaa6522767": {
     "dup": "",
     "game": "",
@@ -587,22 +570,6 @@
     "section": "music",
     "topic": "best-prog-albums-2026",
     "ts": 1798803086.1220994
-   },
-   "74d321b2891b5299": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "games",
-    "topic": "polygon-opinion",
-    "ts": 1798745503.9865377
-   },
-   "76dafe557b21d19f": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "music",
-    "topic": "underscores",
-    "ts": 1798745503.9865377
    },
    "76ffd407882f293e": {
     "dup": "",
@@ -788,14 +755,6 @@
     "topic": "merauder",
     "ts": 1798795893.8202882
    },
-   "98f11ebe28e26f72": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "music",
-    "topic": "kelly-osbourne",
-    "ts": 1798745503.9865377
-   },
    "9904e02f1debaddd": {
     "dup": "",
     "game": "",
@@ -948,14 +907,6 @@
     "topic": "andy-cohen",
     "ts": 1798777879.3359017
    },
-   "b5273c5e8b75263b": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "music",
-    "topic": "flyleaf",
-    "ts": 1798745503.9865377
-   },
    "b56f0d1b59becb90": {
     "dup": "У 73 роки помер гітарист і співзасновник Los Lobos Луї Перес",
     "game": "",
@@ -980,14 +931,6 @@
     "topic": "box-office-2026",
     "ts": 1798835471.6272798
    },
-   "b8826848b3b9408d": {
-    "dup": "",
-    "game": "",
-    "score": 9,
-    "section": "movies",
-    "topic": "caroline-thompson",
-    "ts": 1798745503.9865377
-   },
    "b8f2485edcda30ed": {
     "dup": "",
     "game": "",
@@ -1011,14 +954,6 @@
     "section": "movies",
     "topic": "mona-lisa-musical",
     "ts": 1798828278.6185627
-   },
-   "bba1215052e01fdd": {
-    "dup": "",
-    "game": "",
-    "score": 5,
-    "section": "music",
-    "topic": "slaughter-to-prevail",
-    "ts": 1798745503.9865377
    },
    "bbd5a4567f10a03f": {
     "dup": "",
@@ -1083,14 +1018,6 @@
     "section": "movies",
     "topic": "blade-runner-2049",
     "ts": 1798869674.3510945
-   },
-   "d4adf0694f372905": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "other",
-    "topic": "media-politics-2027",
-    "ts": 1798745503.9865377
    },
    "d5376942dbd4201f": {
     "dup": "",
@@ -1324,14 +1251,6 @@
     "topic": "david-ellefson",
     "ts": 1798756281.7640903
    },
-   "f8606a9d7a70ba66": {
-    "dup": "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70",
-    "game": "",
-    "score": 9,
-    "section": "movies",
-    "topic": "caroline-thompson",
-    "ts": 1798745503.9865377
-   },
    "f95cfc5be0e2ef60": {
     "dup": "",
     "game": "",
@@ -1404,7 +1323,7 @@
   }
  },
  "last_translation": {
-  "at": "2027-01-02 07:31 UTC",
+  "at": "2027-01-02 08:01 UTC",
   "gemini_error": "",
   "gemini_model": "gemini-helium",
   "gemini_models_used": {
@@ -1415,19 +1334,6 @@
   ]
  },
  "post_log": [
-  [
-   1798185683.7201023,
-   9783,
-   "🎬",
-   "Apple TV закрила одразу 8 серіалів, деякі залишилися без фіналу",
-   "Mezha",
-   {
-    "also": [],
-    "kind": "photo",
-    "link": "https://mezha.ua/news/apple-tv-drops-eight-shows-318599/",
-    "orig": "Apple TV закрила одразу 8 серіалів, деякі залишилися без фіналу"
-   }
-  ],
   [
    1798185751.3413272,
    9784,
@@ -6027,7 +5933,6 @@
       "https://itc.ua/ua/novini/liudy-taki-tupi-kerivnyk-shi-meta-vybachyvsia/"
      ]
     ],
-    "caption": "🤖 <b>Один із керівників Meta назвав людей &quot;дебілами&quot; та заявив, що ШІ краще зароблятиме гроші</b>\n\nАлександр Ванг назвав людей дурними, заявив, що ШІ краще створюватиме бізнес, а кілька технологічних гігантів незабаром контролюватимуть світову економіку. Після оприлюднення запису 29-річний мільярдер вибачився за лексику, але звинуватив The New York Times у тому, що журналісти вирвали його слова з контексту.\n\n🔗 <a href=\"https://mezha.ua/news/meta-ai-labs-about-people-318718/\">Mezha</a> · #ШІ",
     "kind": "photo",
     "link": "https://mezha.ua/news/meta-ai-labs-about-people-318718/",
     "orig": "Один із керівників Meta назвав людей \"дебілами\" та заявив, що ШІ краще зароблятиме гроші",
@@ -7030,6 +6935,21 @@
     "orig": "Sybreed release music video for “A Future Undone”, first new track in 15 years",
     "topic": "sybreed"
    }
+  ],
+  [
+   1798876915.1805878,
+   10194,
+   "🤘",
+   "Гурт Magazine Beach оголосив про розпад і випустив прощальний альбом Julie Shrine",
+   "Stereogum",
+   {
+    "also": [],
+    "caption": "🤘 <b>Гурт Magazine Beach оголосив про розпад і випустив прощальний альбом Julie Shrine</b>\n\nІнді-гурт Magazine Beach несподівано випустив свій другий і останній альбом Julie Shrine, одночасно повідомивши про розпад у Instagram. Платівка поєднує шугейз, емо та інді-поп із відтінком постхардкору, а також доступна на лейблі If We Don&#x27;t Have It, You Don&#x27;t Need It!. Музиканти планують згодом викласти на YouTube лайв-сесію альбому й старі демо на Bandcamp.\n\n🔗 <a href=\"https://stereogum.com/2689071/magazine-beach-share-surprise-new-album-julie-shrine/music/\">Stereogum</a> · #музика #MagazineBeach",
+    "kind": "photo",
+    "link": "https://stereogum.com/2689071/magazine-beach-share-surprise-new-album-julie-shrine/music/",
+    "orig": "Magazine Beach Announce Breakup, Release Surprise Final Album Julie Shrine",
+    "topic": "magazine-beach"
+   }
   ]
  ],
  "posted_by_source": {
@@ -7204,8 +7124,7 @@
    1797397347.095635
   ],
   "music|Stereogum|https://www.stereogum.com/feed/": [
-   1798699524.6710474,
-   1798731232.9368155
+   1798876915.1807823
   ],
   "music|ThePRP|https://www.theprp.com/feed/": [
    1798799554.0379274
@@ -7336,6 +7255,7 @@
   "0aea909f8d1f3a9d": 1797898014.1349375,
   "0af367704a334208": 1798248683.977147,
   "0b296df02f4dfa38": 1798261306.8517153,
+  "0b589190eb5ff65b": 1798876915.1807306,
   "0b5bf9967ac7bb09": 1798095730.9256282,
   "0b61c4c307580739": 1798741893.1602185,
   "0b625d53bc27ed7f": 1798731163.756099,
@@ -7660,7 +7580,6 @@
   "35104a1cb6147bfe": 1797951692.4737124,
   "351cede08e888dd1": 1798581692.2636685,
   "352da41356fc8b38": 1798297622.1892376,
-  "352f76ea40c12e73": 1797665622.7534237,
   "353a8c85b777aca2": 1798383738.7564032,
   "353be86e27f1e727": 1798389066.1444194,
   "3566476ddb8e602c": 1798194927.9224076,
@@ -8037,7 +7956,6 @@
   "64af8f3aee663a30": 1798021338.2575898,
   "64b058740f39f581": 1798516893.886075,
   "64b7b95c030bcdc3": 1798189385.4825182,
-  "6505bcb40f630319": 1797665758.4891434,
   "6512562b86bf2ddc": 1798372858.6973646,
   "652a1b28b8612b2e": 1798745471.9637282,
   "6541478e1ff33cc8": 1798358518.6777008,
@@ -9056,7 +8974,6 @@
   "e08419b542252374": 1798650139.7700462,
   "e0ac7fa758be7907": 1797688854.6847367,
   "e0b4356fcf04bf1e": 1798117283.0037763,
-  "e16c72d9e99c65e7": 1797667298.5204291,
   "e1b86bb1253924e0": 1797829563.462564,
   "e1e207bcffe2d79a": 1798603366.6522608,
   "e1e3db9c7f08874d": 1797890460.9266646,
@@ -10564,7 +10481,7 @@
    "Polygon": 8,
    "Product Hunt": 3,
    "Rock Paper Shotgun": 1,
-   "Stereogum": 3,
+   "Stereogum": 4,
    "The Decoder": 12,
    "ThePRP": 5,
    "VGC": 2,
@@ -10576,7 +10493,7 @@
    "gemini-4-hydrogen": 11,
    "gemini-flash-latest": 1,
    "gemini-flash-lite-latest": 44,
-   "gemini-helium": 34,
+   "gemini-helium": 35,
    "gemma-4-26b-a4b-it": 16,
    "gemma-4-31b-it": 13
   },
@@ -11649,6 +11566,10 @@
   [
    1798875096.1482563,
    "Sybreed release music video for “A Future Undone”, first new track in 15 years"
+  ],
+  [
+   1798876915.1807325,
+   "Magazine Beach Announce Breakup, Release Surprise Final Album Julie Shrine"
   ]
  ],
  "titles_uk": [
@@ -11791,6 +11712,10 @@
   [
    1798875096.1482568,
    "Sybreed випустили кліп на \"A Future Undone\" — свій перший трек за майже 15 років"
+  ],
+  [
+   1798876915.1807334,
+   "Гурт Magazine Beach оголосив про розпад і випустив прощальний альбом Julie Shrine"
   ]
  ],
  "tr_wait": {},
