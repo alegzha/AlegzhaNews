@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:ai|The Decoder|https://the-decoder.com/feed/": {
+   "detail": "https://the-decoder.com/feed/ → HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr",
+   "label": "Джерело «The Decoder» не працює",
+   "sent": 0,
+   "since": 1798887708.6337984
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798887686.7974198
+  }
+ },
  "daily_digest_date": "2027-01-01",
  "editor": {
   "asked": 1798885879.8526287,
@@ -19,14 +32,6 @@
     "section": "games",
     "topic": "silent-hill-future",
     "ts": 1798788693.9987159
-   },
-   "032dff8b248a39f0": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "music",
-    "topic": "incubus",
-    "ts": 1798756281.7640903
    },
    "039139cea32b1926": {
     "dup": "",
@@ -195,14 +200,6 @@
     "section": "games",
     "topic": "zelda-breath-of-the-wild",
     "ts": 1798862475.28351
-   },
-   "2a74fda547cd1f40": {
-    "dup": "",
-    "game": "",
-    "score": 4,
-    "section": "music",
-    "topic": "motionless-in-white",
-    "ts": 1798756281.7640903
    },
    "2c1e67f4eefd6e80": {
     "dup": "Dream Unending Share Surprise New EP I Carry The Light Of A New Day",
@@ -380,14 +377,6 @@
     "topic": "steam-free-games",
     "ts": 1798840873.6590743
    },
-   "53e2d871dd9dcbf7": {
-    "dup": "",
-    "game": "",
-    "score": 3,
-    "section": "other",
-    "topic": "kiefer-sutherland",
-    "ts": 1798756281.7640903
-   },
    "557901b973a000ab": {
     "dup": "",
     "game": "",
@@ -524,14 +513,6 @@
     "topic": "yellowjackets",
     "ts": 1798810273.5459058
    },
-   "6bf9760104c106e1": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "music",
-    "topic": "skillet",
-    "ts": 1798756281.7640903
-   },
    "6dadded3781e6ba1": {
     "dup": "Smashing Pumpkins Play New Year’s Rockin’ Eve With My Chemical Romance’s Frank Iero",
     "game": "",
@@ -563,14 +544,6 @@
     "section": "games",
     "topic": "mewgenics",
     "ts": 1798862475.28351
-   },
-   "77ded3fcf016aeef": {
-    "dup": "",
-    "game": "Queen's Domain",
-    "score": 3,
-    "section": "games",
-    "topic": "queens-domain",
-    "ts": 1798756281.7640903
    },
    "783669f23057e096": {
     "dup": "",
@@ -659,14 +632,6 @@
     "section": "games",
     "topic": "baldurs-gate-3",
     "ts": 1798815680.0928512
-   },
-   "8a67ab5084253148": {
-    "dup": "",
-    "game": "Thick as Thieves",
-    "score": 7,
-    "section": "games",
-    "topic": "warren-spector-thick-as-thieves",
-    "ts": 1798756281.7640903
    },
    "8b2fe03b209414b3": {
     "dup": "",
@@ -764,14 +729,6 @@
     "topic": "merauder",
     "ts": 1798795893.8202882
    },
-   "9904e02f1debaddd": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "music",
-    "topic": "alice-cooper",
-    "ts": 1798756281.7640903
-   },
    "9a032f9b2ccc729f": {
     "dup": "",
     "game": "Clockwork Revolution",
@@ -779,14 +736,6 @@
     "section": "games",
     "topic": "clockwork-revolution",
     "ts": 1798815680.0928512
-   },
-   "9a206e03c63886ea": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "music",
-    "topic": "tony-iommi",
-    "ts": 1798756281.7640903
    },
    "9aad8f82e0f92e60": {
     "dup": "",
@@ -803,14 +752,6 @@
     "section": "games",
     "topic": "gta-6",
     "ts": 1798810273.5459058
-   },
-   "9c60c1a35b9abb7a": {
-    "dup": "",
-    "game": "",
-    "score": 4,
-    "section": "movies",
-    "topic": "bob-iger-disney",
-    "ts": 1798756281.7640903
    },
    "9e4d0dca153307d9": {
     "dup": "",
@@ -867,14 +808,6 @@
     "section": "other",
     "topic": "rose-bowl",
     "ts": 1798831873.0166147
-   },
-   "a8e02efe6001ecc9": {
-    "dup": "",
-    "game": "",
-    "score": 1,
-    "section": "games",
-    "topic": "best-games-2026",
-    "ts": 1798756281.7640903
    },
    "aa933b0d7715125c": {
     "dup": "Merauder випустили перший сингл за понад 15 років — «The Return»",
@@ -1244,14 +1177,6 @@
     "topic": "terri-white",
     "ts": 1798828278.6185627
    },
-   "f41235f2c1d4ec2f": {
-    "dup": "",
-    "game": "",
-    "score": 7,
-    "section": "music",
-    "topic": "the-who",
-    "ts": 1798756281.7640903
-   },
    "f58095a9912ae8ae": {
     "dup": "",
     "game": "",
@@ -1259,14 +1184,6 @@
     "section": "games",
     "topic": "anticipated-games-2027",
     "ts": 1798803086.1220994
-   },
-   "f81d4bc83cdec08c": {
-    "dup": "",
-    "game": "",
-    "score": 2,
-    "section": "music",
-    "topic": "david-ellefson",
-    "ts": 1798756281.7640903
    },
    "f95cfc5be0e2ef60": {
     "dup": "",
@@ -7437,7 +7354,6 @@
   "2d4845e5e8fa3b55": 1798828445.4151251,
   "2d73e53217080226": 1798000366.1142504,
   "2dbed85e93753499": 1798495288.3474097,
-  "2e0158f9858cb00f": 1797678090.3140757,
   "2e0f26ccd8bb4385": 1798815712.9759836,
   "2e32c3aa10dffacf": 1798178548.0941133,
   "2e3304208a6c00f7": 1798337034.245885,
@@ -7446,7 +7362,6 @@
   "2e9740433e142636": 1797872480.3588767,
   "2eb72eac46a9f6a2": 1798702316.1891627,
   "2ecb26061cec1417": 1797734034.3244379,
-  "2ee0c696ee2a1881": 1797678075.4453015,
   "2efe0f070432203c": 1797969662.4432442,
   "2eff48ec734ed6ec": 1797980454.992557,
   "2f0549f325612ad2": 1798855427.4809964,
@@ -8844,6 +8759,7 @@
   "d84112efcd937fba": 1798029279.4967473,
   "d85e2c8f275f3d17": 1798495288.3474097,
   "d897d8873c4350ce": 1797940860.0035474,
+  "d8a419824673e66e": 1798887677.84015,
   "d915e952b0ea5b63": 1798247869.1004825,
   "d986891942527b2a": 1798819358.126897,
   "d9a650738e32ea43": 1797838396.8441794,
@@ -10370,7 +10286,7 @@
    "PC Gamer": 32,
    "Pitchfork": 11,
    "PlayUA": 12,
-   "Polygon": 96,
+   "Polygon": 97,
    "Rock Paper Shotgun": 2,
    "SteamDB": 2,
    "Stereogum": 24,
@@ -11348,14 +11264,6 @@
  ],
  "titles": [
   [
-   1798713224.6468575,
-   "Washington's latest encryption warning names the algorithms companies should replace first"
-  ],
-  [
-   1798713333.86223,
-   "Milwaukee Metal Festival announce five new bands for 2027"
-  ],
-  [
    1798714988.875738,
    "HOKKA release new music video for ‘Hate On Me’"
   ],
@@ -11505,14 +11413,6 @@
   ]
  ],
  "titles_uk": [
-  [
-   1798713224.646858,
-   "П'ять відомств США закликали компанії терміново замінити вразливі алгоритми шифрування"
-  ],
-  [
-   1798713333.8622308,
-   "Milwaukee Metal Festival оголосив п'ять нових гуртів на 2027 рік"
-  ],
   [
    1798714988.8757386,
    "HOKKA презентували кліп на новий сингл Hate On Me"
@@ -12444,8 +12344,8 @@
    "990080": "",
    "996580": ""
   },
-  "last_check": 1798866088.9232345,
-  "with_uk": 103
+  "last_check": 1798887718.3913655,
+  "with_uk": 102
  },
  "weekly_releases_week": "2026-W53",
  "wishlist": {
