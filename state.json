@@ -1,5 +1,18 @@
 {
- "alerts": {},
+ "alerts": {
+  "src:music|Distorted Sound|https://distortedsoundmag.com/feed/": {
+   "detail": "https://distortedsoundmag.com/feed/ → HTTPSConnectionPool(host='distortedsoundmag.com', port=443): Read timed out. (read timeout=20)",
+   "label": "Джерело «Distorted Sound» не працює",
+   "sent": 0,
+   "since": 1798905698.0290732
+  },
+  "src:music|Neformat|https://www.neformat.com.ua/": {
+   "detail": "https://www.neformat.com.ua/ → 415 Client Error: Unsupported Media Type for url: https://www.neformat.com.ua/",
+   "label": "Джерело «Neformat» не працює",
+   "sent": 0,
+   "since": 1798905698.5344775
+  }
+ },
  "daily_digest_date": "2027-01-01",
  "editor": {
   "asked": 1798903875.2170498,
@@ -7021,7 +7034,6 @@
   "04686a99d5fd88c1": 1798417954.7578058,
   "0492b48fa3324d3e": 1798588926.2277534,
   "04b49f4cb3c49d57": 1798734693.236715,
-  "04cbf0f571ebf4c2": 1797694446.3262863,
   "04d4af837f61ee9e": 1798480897.6440837,
   "04e0b3ca8a87a3e8": 1798637524.7386677,
   "053502d64cb82e73": 1798462824.455372,
@@ -8546,7 +8558,6 @@
   "c23c047133d652c6": 1797955290.649422,
   "c26f1a9067e46184": 1798196489.067361,
   "c29a99e31d0c6fc9": 1798365917.4332612,
-  "c2c4f92350b01e4b": 1797694451.0935912,
   "c2d95e5916693fd0": 1798668090.4769187,
   "c2d991717beab58d": 1798581692.2636685,
   "c2f81b669b51b31f": 1797723235.3012407,
@@ -10585,11 +10596,6 @@
    3352490,
    "Besiege Together",
    1796950883.249063
-  ],
-  "q:big walk": [
-   1478500,
-   "Big Walk",
-   1796311899.6909623
   ],
   "q:bioshock": [
    4029400,
@@ -14148,7 +14154,7 @@
     "release": 1706198311
    }
   },
-  "last_check": 1798902086.7386463,
+  "last_check": 1798905709.4790049,
   "profile": "https://steamcommunity.com/id/alegzha/",
   "steamid": "76561198074935882"
  }
